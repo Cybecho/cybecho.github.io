@@ -10949,6 +10949,185 @@
     "status": "published",
     "asset_warnings": 2
   },
+  "4221bab9-e3f8-818f-aa95-cf2d2ffa2386": {
+    "last_edited_time": "2026-12-01T00:22:00.000Z",
+    "title": "Google AI Pro 5TB 1년 10분의 1 가격, 첫 해 월 65대만 달러가 핵심입니다",
+    "slug": "Google-AI-Pro-5TB-1년-10분의-1-가격,-첫-해-월-65대만-달러가-핵심입니다-4221bab9e3f8818faa95cf2d2ffa2386",
+    "tags": [
+      "GCP",
+      "Sales",
+      "인사이트"
+    ],
+    "themes": [
+      "Tips"
+    ],
+    "has_content": true,
+    "content_hash": "e4c496fa90224bca66f0b16f9b9c8cbe88e3e7429275d61d43b70c429a18d707",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4231bab9-e3f8-81a2-884c-c5a0664c9aff": {
+    "last_edited_time": "2026-12-01T00:41:00.000Z",
+    "title": "ClickHouse Observability: 관측성 운영은 맡기고, 보내는 데이터량만큼만 냅니다",
+    "slug": "ClickHouse-Observability_-관측성-운영은-맡기고,-보내는-데이터량만큼만-냅니다-4231bab9e3f881a2884cc5a0664c9aff",
+    "tags": [
+      "Infra",
+      "인사이트",
+      "mcp"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "de5bd1d7f3c68655c6d20e6b1b7f0689a34a44c9d1511f4caffcfb030778d74a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4231bab9-e3f8-81ad-9a14-db133aeeda21": {
+    "last_edited_time": "2026-12-01T00:31:00.000Z",
+    "title": "Gemini AI Ultra 1개월 무료 체험 주장, 공식 경로부터 확인하는 게 먼저입니다",
+    "slug": "Gemini-AI-Ultra-1개월-무료-체험-주장,-공식-경로부터-확인하는-게-먼저입니다-4231bab9e3f881ad9a14db133aeeda21",
+    "tags": [
+      "GCP",
+      "Sales",
+      "인사이트"
+    ],
+    "themes": [
+      "Tips"
+    ],
+    "has_content": true,
+    "content_hash": "b088d4f3063eef6df63785b510731d22341ce75385010b136c04955de8837b0a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4231bab9-e3f8-81e5-a2d2-c3987dd8135a": {
+    "last_edited_time": "2026-12-01T00:41:00.000Z",
+    "title": "Nemotron-Personas-Korea: 100만 건의 가상 페르소나로 출시 전에 물어봅니다",
+    "slug": "Nemotron-Personas-Korea_-100만-건의-가상-페르소나로-출시-전에-물어봅니다-4231bab9e3f881e5a2d2c3987dd8135a",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "69f81cdcee15bb88b95df399bec3282d492fd16bea6af41876ba196745cb1375",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4231bab9-e3f8-81e6-a710-e3a244ec867b": {
+    "last_edited_time": "2026-12-01T00:31:00.000Z",
+    "title": "iphone-control: 맥 없이 리눅스에서 아이폰을 AI 에이전트가 조종합니다",
+    "slug": "iphone-control_-맥-없이-리눅스에서-아이폰을-AI-에이전트가-조종합니다-4231bab9e3f881e6a710e3a244ec867b",
+    "tags": [
+      "mcp",
+      "agent",
+      "phone-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "fccc9d4ab5b02fc313e5354c465003ca9061dd777bb6f0d02afa37e386b3a1cd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4241bab9-e3f8-8104-8aa0-fdfe3e8e890e": {
+    "last_edited_time": "2026-12-01T00:41:00.000Z",
+    "title": "AutoRAG: 쓸수록 검색이 좋아지는 사서, 가중치를 데이터가 정합니다",
+    "slug": "AutoRAG_-쓸수록-검색이-좋아지는-사서,-가중치를-데이터가-정합니다-4241bab9e3f881048aa0fdfe3e8e890e",
+    "tags": [
+      "rag",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "ccbf7dc54a7135a2cd6d09b36cbdf0d0027b22185fd5bd1b526272147a3d9939",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4241bab9-e3f8-8140-a668-e6ab159c8a6b": {
+    "last_edited_time": "2026-12-01T00:32:00.000Z",
+    "title": "Gemini 4 Neon: 탈옥 주장보다 순위와 가격이 먼저입니다",
+    "slug": "Gemini-4-Neon_-탈옥-주장보다-순위와-가격이-먼저입니다-4241bab9e3f88140a668e6ab159c8a6b",
+    "tags": [
+      "prompt-engineering",
+      "보안",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "70cfcc62f45dd0345a8c24313fb9d8761378f651238338abb9d8f7d72731b2a9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4241bab9-e3f8-8160-bcff-c0279de54274": {
+    "last_edited_time": "2026-12-01T00:41:00.000Z",
+    "title": "에이전트 스킬 5,300개 시대, 쓰고 평가하고 줄이는 게 일입니다",
+    "slug": "에이전트-스킬-5,300개-시대,-쓰고-평가하고-줄이는-게-일입니다-4241bab9e3f88160bcffc0279de54274",
+    "tags": [
+      "agent",
+      "skill",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "52e813a71e69f1ecfc4da4d42ae9e9d77de358c5d7d30655a7176295c62c1fbd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4241bab9-e3f8-818d-865f-ff15fc4169fb": {
+    "last_edited_time": "2026-12-01T00:32:00.000Z",
+    "title": "GrokBot: 게이밍 GPU 한 대로 무검열 모델을 돌린다는 주장, 개념부터 봐야 합니다",
+    "slug": "GrokBot_-게이밍-GPU-한-대로-무검열-모델을-돌린다는-주장,-개념부터-봐야-합니다-4241bab9e3f8818d865fff15fc4169fb",
+    "tags": [
+      "local-llm",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "3b267d107822ba1d7fbe67d28feabea0c5da2eb03a773577be88b1d5b6c76941",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4241bab9-e3f8-8199-b329-feebc557ed8d": {
+    "last_edited_time": "2026-12-01T00:32:00.000Z",
+    "title": "DeepSeek V4.1 Flash: 무검열 모델이 무료로 열렸습니다, 1M 컨텍스트가 먼저입니다",
+    "slug": "DeepSeek-V4.1-Flash_-무검열-모델이-무료로-열렸습니다,-1M-컨텍스트가-먼저입니다-4241bab9e3f88199b329feebc557ed8d",
+    "tags": [
+      "local-llm",
+      "보안",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "85de670084345aaeffbd39076e13b9f5f65d16361ef991fb018c30f69c88dace",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4262fa2a-444d-4d13-b1a6-08a8da0b762c": {
     "last_edited_time": "2026-11-23T14:33:00.000Z",
     "title": "유니티 로그라이크 05",
