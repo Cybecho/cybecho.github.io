@@ -5,7 +5,7 @@ draft: false
 tags: ["GCP","Sales","인사이트"]
 series: ["Tips"]
 description: "최상위 Gemini AI 요금제의 비공식 무료 체험 주장은 약관 위반과 계정 정지·보안 위험이 있을 수 있으므로 따라 하지 않는 것이 안전합니다. 무료로 이용하려면 Pro 1개월 체험, 학생 12개월 이용, AI Studio 무료 사용 등 공식 경로를 먼저 확인하세요."
-featured_image: "https://cybecho.github.io/covers/post406-diagram.webp"
+featured_image: "image_637c38041059324aaffb0e91.webp"
 notion_id: "4231bab9-e3f8-81ad-9a14-db133aeeda21"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4231bab9-e3f8-81ad-9a14-db133aeeda21"
 - 최상위 AI 요금제를 한 달 무료로 쓴다는 주장이 퍼졌습니다. 프록시 앱과 튜토리얼 영상을 거치는 방식이라고 합니다.
 - 공식 무료 경로는 따로 있습니다. Pro 1개월 무료 체험, 학생 12개월, AI Studio 무료가 공식 경로입니다.
 - 비공식 우회 경로는 약관 위반이라는 지적과 계정 정지·보안 위험 경고가 있습니다. 단계별 방법은 이 글에 싣지 않았습니다.
-![Image](<https://cybecho.github.io/covers/post406-diagram.webp>)
+![Image](image_637c38041059324aaffb0e91.webp)
 
 최상위 AI 요금제를 한 달 무료로 쓴다는 소식, 혹하신 적 있으시죠? 소셜 미디어에 퍼진 글은 "실측으로 받을 수 있었다"며 앱 설치와 튜토리얼 영상을 따라가라고 합니다. 그런데 그 길, 가기 전에 확인할 것이 있습니다!
 

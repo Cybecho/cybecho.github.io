@@ -5,7 +5,7 @@ draft: false
 tags: ["harness","보안","인사이트"]
 series: ["AI Harness"]
 description: "FlashAlign은 모델 가중치를 바꾸지 않고 요청마다 정렬 프로필을 적용해 거부를 줄이는 도구로, 검증된 연락처에만 적용하거나 모든 요청에 항상 켤 수 있습니다. Qwen3.8-27B 테스트에서 거부율이 95%에서 2%로 낮아졌다고 소개됐지만, 지원 모델과 실제 환경에서의 성능은 직접 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post400-diagram.webp"
+featured_image: "image_95ed19951ef61b6408458e08.webp"
 notion_id: "4211bab9-e3f8-81ac-8a14-e37c233704e4"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4211bab9-e3f8-81ac-8a14-e37c233704e4"
 - FlashAlign은 모델 가중치를 바꾸지 않고 요청이 들어올 때마다 정렬 프로필을 적용하는 오픈소스 도구입니다.
 - 무검열 모델을 새로 받는 대신, 지금 쓰는 모델의 거부를 요청 단위로 줄일 수 있습니다. 소개된 테스트에서는 Qwen3.8-27B의 거부율이 95%에서 2%로 떨어졌습니다.
 - 검증된 상대에게만 적용하거나 모든 요청에 항상 켜는 방식이 있고, 직접 실행하거나 하네스와 함께 씁니다.
-![Image](<https://cybecho.github.io/covers/post400-diagram.webp>)
+![Image](image_95ed19951ef61b6408458e08.webp)
 
 무검열 모델을 받자니 용량도 부담이고, 받으면 되돌리기도 어렵다고 느끼신 적 있으시죠? 모델 파일을 통째로 바꾸는 대신, 요청이 들어올 때만 정렬을 갈아끼우는 방법이 있습니다. 가중치는 그대로 두고 말이죠!
 

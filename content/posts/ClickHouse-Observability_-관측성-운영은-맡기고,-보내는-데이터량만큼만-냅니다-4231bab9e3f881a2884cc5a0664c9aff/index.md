@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","인사이트","mcp"]
 series: ["Infra & Network"]
 description: "관리형 OTLP 엔드포인트로 보내면 수집·스키마·확장을 서비스가 맡고, 요금은 로그·트레이스 GB당과 메트릭 데이터 포인트 수로만 냅니다. 베타 기간 50% 할인에 30일 보존이 포함되고, 내장 MCP로 에이전트가 조사하며 자연어로 맞춤형 관측성 앱도 만들 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post405-diagram.webp"
+featured_image: "image_dee994ec11b5fb52818c42ce.webp"
 notion_id: "4231bab9-e3f8-81a2-884c-c5a0664c9aff"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4231bab9-e3f8-81a2-884c-c5a0664c9aff"
 - 관측성 운영을 통째로 맡기는 관리형 서비스가 퍼블릭 베타로 나왔습니다. 보내는 데이터만 정하면 수집·스키마·확장은 서비스가 챙깁니다.
 - 요금은 로그·트레이스 GB당, 메트릭은 데이터 포인트 수로만 냅니다. 베타 기간에는 정가의 절반만 냅니다.
 - AI 에이전트는 내장 MCP로 로그를 찾고 트레이스를 따라가며, 자연어로 맞춤형 관측성 앱도 만들 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post405-diagram.webp>)
+![Image](image_dee994ec11b5fb52818c42ce.webp)
 
 장애 알림이 울려서 대시보드를 켰는데, 정작 로그는 샘플링돼서 없고 메트릭은 비싸다고 줄인 적 있으시죠? 남긴 데이터만으로는 원인을 찾기 어렵습니다. 그래서 많은 팀이 비싼 것과 안 남기는 것 사이에서 타협해 왔습니다.
 

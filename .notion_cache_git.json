@@ -10837,10 +10837,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "e9053971053d1e0d9d8d3f3d78be29e69da6e7b969b0e2ce3cda24337933598b",
+    "content_hash": "712d2594873715bd9ed2843c7c144155381ad58663723bc7e2c8518d85f0fa4c",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4211bab9-e3f8-8121-a740-df7edba23928": {
     "last_edited_time": "2026-11-30T02:35:00.000Z",
@@ -10855,10 +10855,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "c397ba124f229d0df0dfc9cdbfe0fcb8b0d2e10a446f14cc9bcc90098cd086bc",
+    "content_hash": "0427e23ab1e74e724699fe3c499ee515eba5310b6356b07e3988fc6c6b9ceaec",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4211bab9-e3f8-818f-994f-d04f72b87311": {
     "last_edited_time": "2026-11-30T02:54:00.000Z",
@@ -10873,10 +10873,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "00097867b6a8e168cd9e481dea308aec8f7b5dc0daf64f4655f6f2cf79244774",
+    "content_hash": "d937825f670d52dc91d0a0a1fd6af511fc31c1f0cea0a64ba289dd5fda116d8e",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4211bab9-e3f8-81ac-8a14-e37c233704e4": {
     "last_edited_time": "2026-11-30T02:54:00.000Z",
@@ -10891,10 +10891,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "79e5fe8f00925fbd72dd9c802a9ff3455e6906b36271deed74bea2e9b90e40d5",
+    "content_hash": "7f22e0962f6a728accd1115d0c6400c413d5ab9d60628a09213e4830b2130951",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4211bab9-e3f8-81e3-9572-ec88fb50bd25": {
     "last_edited_time": "2026-11-30T02:54:00.000Z",
@@ -10909,10 +10909,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "b68ba19d930f331159edd5928786939f648b13cf35adb049e5e9474402b18ada",
+    "content_hash": "12eeee5b5b73139e1a449e232dfb197320a5655225a88b8cd5ded1a3e668691d",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4211bab9-e3f8-81ff-be57-dec230eadcd7": {
     "last_edited_time": "2026-11-30T02:22:00.000Z",
@@ -10926,10 +10926,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "7cf2fe91d76bddf302e0372a7289b88344356cd6fa1687932803f191078577ac",
+    "content_hash": "53614c3b015d1312ef7d1ffba0978838b1549efbce2583971d7fe67bbc3039cf",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4221bab9-e3f8-8157-91bb-e3bf2c8532da": {
     "last_edited_time": "2026-11-30T02:54:00.000Z",
@@ -10944,10 +10944,10 @@
       "Tips"
     ],
     "has_content": true,
-    "content_hash": "cfb25c8a7d820091b353ea780d2ef11e88ecb9812a047cde15a8d15f9e38ad11",
+    "content_hash": "a6f7c645b3198f0c86a5df44b378c5e91fc4a5592be74c21fa5783c317cdafc8",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4221bab9-e3f8-818f-aa95-cf2d2ffa2386": {
     "last_edited_time": "2026-12-01T00:22:00.000Z",
@@ -10962,10 +10962,10 @@
       "Tips"
     ],
     "has_content": true,
-    "content_hash": "e4c496fa90224bca66f0b16f9b9c8cbe88e3e7429275d61d43b70c429a18d707",
+    "content_hash": "623d05d826f04beae5fb401c2aa3166ea181654b43e6d40da1c561cf2e72bf10",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4231bab9-e3f8-81a2-884c-c5a0664c9aff": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
@@ -10980,10 +10980,10 @@
       "Infra & Network"
     ],
     "has_content": true,
-    "content_hash": "de5bd1d7f3c68655c6d20e6b1b7f0689a34a44c9d1511f4caffcfb030778d74a",
+    "content_hash": "f82b7c541e72f335fb268e0ddc4ce40441b73bd09ac5c718cb9f37d1163e420e",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4231bab9-e3f8-81ad-9a14-db133aeeda21": {
     "last_edited_time": "2026-12-01T00:31:00.000Z",
@@ -10998,10 +10998,10 @@
       "Tips"
     ],
     "has_content": true,
-    "content_hash": "b088d4f3063eef6df63785b510731d22341ce75385010b136c04955de8837b0a",
+    "content_hash": "a76fe6645005aad43bbe101c0682ed30c066ecee523c564297db2f915b7c2d81",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4231bab9-e3f8-81e5-a2d2-c3987dd8135a": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
@@ -11015,10 +11015,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "69f81cdcee15bb88b95df399bec3282d492fd16bea6af41876ba196745cb1375",
+    "content_hash": "452dec05e4959bc3a650b383940e1237c9662d08f8b2874518a6711adfe6f620",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4231bab9-e3f8-81e6-a710-e3a244ec867b": {
     "last_edited_time": "2026-12-01T00:31:00.000Z",
@@ -11033,10 +11033,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "fccc9d4ab5b02fc313e5354c465003ca9061dd777bb6f0d02afa37e386b3a1cd",
+    "content_hash": "b06f495908cfb7356d53b067f6171c4339e3e1f37278a5501ab80f0405596a66",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8104-8aa0-fdfe3e8e890e": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
@@ -11051,10 +11051,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "ccbf7dc54a7135a2cd6d09b36cbdf0d0027b22185fd5bd1b526272147a3d9939",
+    "content_hash": "5f87a451cda1ad235ce5646aef766303afa9135a232f7f27c05e84720c21d693",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8140-a668-e6ab159c8a6b": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11069,10 +11069,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "70cfcc62f45dd0345a8c24313fb9d8761378f651238338abb9d8f7d72731b2a9",
+    "content_hash": "1d76b287ef001134003db146ef92e5ab34822407e58965d932249c8769376a34",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8160-bcff-c0279de54274": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
@@ -11087,10 +11087,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "52e813a71e69f1ecfc4da4d42ae9e9d77de358c5d7d30655a7176295c62c1fbd",
+    "content_hash": "ba3fecd50ff295164ff4a450684dc3ac8f5fe552966d8347bf209b3bd9622d18",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-818d-865f-ff15fc4169fb": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11105,10 +11105,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "3b267d107822ba1d7fbe67d28feabea0c5da2eb03a773577be88b1d5b6c76941",
+    "content_hash": "171a013093bbb9e2a374687e95dbad89f74de9c00a96403da1de3ab4bdd1c906",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8199-b329-feebc557ed8d": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11123,10 +11123,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "85de670084345aaeffbd39076e13b9f5f65d16361ef991fb018c30f69c88dace",
+    "content_hash": "7ee05e9678e94c710b79916672dac7e7d88222a2af0ba6b35ae564567e99c25b",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4262fa2a-444d-4d13-b1a6-08a8da0b762c": {
     "last_edited_time": "2026-11-23T14:33:00.000Z",

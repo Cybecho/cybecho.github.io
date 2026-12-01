@@ -5,7 +5,7 @@ draft: false
 tags: ["GCP","Sales","인사이트"]
 series: ["Tips"]
 description: "Google AI Pro 5TB는 대만 기준 첫해 월 65대만 달러로 이용할 수 있지만, 다음 해부터는 월 650대만 달러로 정가가 적용됩니다. 20TB에서도 10분의 1 가격 사례가 있었으나 30TB는 되지 않는 등 용량별 결과가 다를 수 있으므로, 결제 전 금액과 조건을 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post402-diagram.webp"
+featured_image: "image_92fa2c18c81416258019973c.webp"
 notion_id: "4221bab9-e3f8-818f-aa95-cf2d2ffa2386"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4221bab9-e3f8-818f-aa95-cf2d2ffa2386"
 - Google AI Pro 5TB 1년을 10분의 1 가격에 사는 방법이 나왔습니다. 대만 지역 기준 월 65대만 달러, 우리 돈으로 약 2달러 수준이 1년 이어집니다.
 - 아무 지역 아이폰에서 연 결제를 띄우면 되고, 결제 화면에는 첫 해 월 65대만 달러, 다음 해부터 월 650대만 달러가 찍힙니다.
 - 20TB는 지역을 가리지 않고 10분의 1로 띄울 수 있었다는 실측이 있지만 30TB는 안 됐습니다. 용량마다 결과가 다릅니다.
-![Image](<https://cybecho.github.io/covers/post402-diagram.webp>)
+![Image](image_92fa2c18c81416258019973c.webp)
 
 Google AI Pro, 5TB에 최신 모델까지 쓸 수 있는데 월 20달러가 부담스럽다고 느끼신 적 있으시죠? 1년 치면 240달러입니다. 그런데 첫 해를 10분의 1에 사는 방법이 나왔습니다!
 
@@ -41,7 +41,7 @@ flowchart LR
     B -->|1년 뒤| A
 ```
 
-![Image](<https://cybecho.github.io/covers/post402-price.jpg>)
+![Image](image_3f4f348dceac06c33ae03578.jpg)
 
 ## 어떻게 띄우나요?
 

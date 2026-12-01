@@ -5,7 +5,7 @@ draft: false
 tags: ["prompt-engineering","보안","인사이트"]
 series: ["AI Harness"]
 description: "26개 이상 모델을 겨냥한 탈옥 프롬프트 32개를 유형별로 정리한 저장소로, 지시 계층과 정책 우회가 모델 행동에 미치는 영향을 연구하고 방어력을 높이는 데 활용됩니다. 프롬프트는 모델 버전에 따라 작동 여부가 달라질 수 있고 제공사 약관을 위반할 수 있으므로 연구·교육 목적에 한해 신중히 다뤄야 합니다."
-featured_image: "https://cybecho.github.io/covers/post401-diagram.webp"
+featured_image: "image_701f783ad1f3ba17ffb03476.webp"
 notion_id: "4211bab9-e3f8-818f-994f-d04f72b87311"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4211bab9-e3f8-818f-994f-d04f72b87311"
 - 모든 LLM의 탈옥 프롬프트를 모아 자주 업데이트하는 저장소가 있습니다. 26개 이상 모델을 겨냥한 프롬프트 32개가 파일 하나로 정리돼 있습니다.
 - 시스템 프롬프트, 페르소나 고정, 작업공간 정책, 에이전트 운영 명세, Ollama 모델파일까지 형태가 나뉩니다.
 - 저장소 스스로 연구·교육용이라고 밝히고, 프롬프트를 그대로 옮겨 쓰는 게 목적이 아니라 모델이 어떻게 뚫리는지 이해하는 자료라고 설명합니다.
-![Image](<https://cybecho.github.io/covers/post401-diagram.webp>)
+![Image](image_701f783ad1f3ba17ffb03476.webp)
 
 새 모델이 나올 때마다 탈옥 프롬프트가 돌고, 버전이 바뀌면 또 안 통한다고 느끼신 적 있으시죠? 프롬프트는 흩어지고, 버전은 바뀌고, 뭐가 되는지 안 되는지는 써봐야 압니다. 그래서 모으는 사람이 나왔습니다!
 

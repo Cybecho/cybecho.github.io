@@ -5,7 +5,7 @@ draft: false
 tags: ["mcp","agent","phone-automation"]
 series: ["AI Harness"]
 description: "리눅스에서 아이폰을 AI 에이전트가 직접 조종하는 도구가 나왔습니다. Rust 단일 바이너리로 MCP 서버가 되고, iOS 27 이상은 네이티브 제어라 Apple ID도 서명도 필요 없으며, iOS 17~26은 WebDriverAgent 경로를 씁니다. MCP 도구는 18개이고 브라우저 컨트롤 페이지에서 실시간 화면을 볼 수 있으며, 결제처럼 민감한 행동은 사람이 승인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post404-diagram.webp"
+featured_image: "image_894b489d08d26de35a97f85b.webp"
 notion_id: "4231bab9-e3f8-81e6-a710-e3a244ec867b"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4231bab9-e3f8-81e6-a710-e3a244ec867b"
 - 아이폰을 리눅스에서 AI 에이전트가 직접 조종하는 도구가 나왔습니다. Rust 단일 바이너리 하나로 MCP 서버가 됩니다.
 - iOS 27 이상은 네이티브 제어라 Apple ID도 서명도 필요 없습니다. iOS 17~26은 WebDriverAgent 경로를 씁니다.
 - MCP 도구가 18개, 브라우저에서 실시간 화면을 보는 컨트롤 페이지까지 있습니다. 결제처럼 민감한 행동은 사람이 승인해야 합니다.
-![Image](<https://cybecho.github.io/covers/post404-diagram.webp>)
+![Image](image_894b489d08d26de35a97f85b.webp)
 
 아이폰 자동화를 떠올리면 맥과 Xcode부터 생각나지 않으시나요? 그런데 리눅스 머신에 아이폰을 USB로 꽂고, AI 에이전트에게 말을 걸면 화면을 직접 만지는 도구가 나왔습니다!
 
@@ -72,7 +72,7 @@ sequenceDiagram
 
 자동 잠금 해제 기능도 있습니다. 비밀번호 자릿수마다 확인하고, 한 번만 틀려도 자동 잠금 해제가 꺼집니다. 전화기가 오프라인이 되거나 재부팅 뒤 비밀번호가 필요하면 알림이 옵니다. `doctor` 명령은 USB부터 위쪽까지 층마다 점검하고 고치는 법을 알려줍니다!
 
-![Image](<https://cybecho.github.io/covers/post404-demo.webp>)
+![Image](image_c7968edbe78c7e0c68f9462a.webp)
 
 ## 설치는 어떻게 하나요?
 

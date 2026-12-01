@@ -5,7 +5,7 @@ draft: false
 tags: ["rag","AI Generate"]
 series: ["Self-Hosted AI"]
 description: "Unlimited-OCR 2는 희소 참조 슬라이딩 윈도우 어텐션으로 수백 쪽 문서를 페이지 분할 없이 처리하면서 메모리와 디코딩 속도를 거의 일정하게 유지하는 경량 OCR 모델입니다. 벤치마크에서 뛰어난 성능을 보였으며, MIT 라이선스로 공개되어 로컬에서 활용할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post396-diagram.webp"
+featured_image: "image_819a4624bb0b0829ed577f7b.webp"
 notion_id: "4211bab9-e3f8-81ff-be57-dec230eadcd7"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4211bab9-e3f8-81ff-be57-dec230eadcd7"
 - 수백 쪽짜리 긴 문서를 한 번에 읽는 OCR 모델입니다. 페이지를 자르지 않고 통째로 파싱합니다.
 - 비결은 희소 참조 슬라이딩 윈도우 어텐션입니다. 문서가 길어져도 메모리와 디코딩 속도가 거의 그대로 유지됩니다.
 - 수십 쪽과 수백 쪽 벤치마크에서 최고 성능을 냈고, MIT 라이선스로 공개돼 로컬에서 직접 돌릴 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post396-diagram.webp>)
+![Image](image_819a4624bb0b0829ed577f7b.webp)
 
 40쪽짜리 계약서, 300쪽짜리 교재를 OCR로 읽어본 적 있으시죠? 보통은 페이지를 한 장씩 자르고, 표가 페이지 경계에서 잘리고, 앞뒤 맥락이 끊깁니다. 긴 문서일수록 이 잘라 읽기가 병목이 됩니다. 이 모델은 그 자르기를 없애겠다는 시도입니다!
 
@@ -41,7 +41,7 @@ flowchart LR
 
 비결은 희소 참조 슬라이딩 윈도우 어텐션, 줄여서 SR-SWA입니다. 텍스트와 이미지 사이의 어텐션을 고정된 작업 참조, 예를 들어 512토큰으로 압축합니다. 문서가 길어져도 디코딩 단계마다 지연 시간과 메모리가 거의 그대로 유지됩니다. 길이에 제곱으로 커지던 계산이 사라지고, 유한한 컨텍스트 안에서 사실상 무제한 길이의 문서를 읽습니다. 메모리가 길이에 따라 불어나지 않습니다!
 
-![Image](<https://cybecho.github.io/covers/post396-sr-swa.png>)
+![Image](image_967b11968d308b02903e12a3.png)
 
 모델은 3B MoE 구조에 활성 파라미터 5억 개로 가볍습니다. 수십 쪽 벤치마크와 수백 쪽 벤치마크에서 최고 성능을 냈고, 한 리뷰에서는 300쪽 문서를 한 번에 파싱하며 피크 KV 캐시 1.77GB, 디코딩 7배 속도 향상을 전했습니다. 책 한 권을 한 번의 요청으로 파싱한 재생 데모도 있습니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["agent","skill","harness"]
 series: ["AI Harness"]
 description: "에이전트 스킬은 5,300개 이상으로 늘었으며, 이름과 설명만 상시 로드하고 본문과 파일은 필요할 때 불러 비용을 관리합니다. 스킬을 대규모로 운영하려면 궤적 평가와 실제 프롬프트 기반 실험으로 효과를 검증하고 불필요한 스킬을 줄여야 합니다. 코드 활용, 작은 모델, 호출 단계 축소로 비용을 낮추고, 에이전트의 버그 신고와 사용자 반응을 평가와 개선에 반영합니다."
-featured_image: "https://cybecho.github.io/covers/post408-diagram.webp"
+featured_image: "image_61b685269aa3dea5b13faa96.webp"
 notion_id: "4241bab9-e3f8-8160-bcff-c0279de54274"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-8160-bcff-c0279de54274"
 - 에이전트 스킬이 2025년 10월 1개에서 1년 만에 5,300개 넘게 늘었고, 한 달 실행은 100만 번을 넘었습니다.
 - 스킬은 세 단계로 로딩됩니다. 항상 로드되는 건 이름과 설명, 약 100토큰뿐입니다.
 - 평가는 궤적까지 보고, 필요 없는 스킬은 덜어내고, 에이전트가 직접 버그 신고까지 합니다.
-![Image](<https://cybecho.github.io/covers/post408-diagram.webp>)
+![Image](image_61b685269aa3dea5b13faa96.webp)
 
 에이전트한테 일을 시켰는데 엉뚱한 파일을 잔뜩 읽고 토큰이 줄줄 새는 걸 본 적 있으시죠? 스킬이 하나일 때는 괜찮습니다. 그런데 스킬이 5,300개가 되면 이야기가 달라집니다. 찾는 법, 고르는 법, 줄이는 법이 모두 필요해집니다.
 

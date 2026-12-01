@@ -5,7 +5,7 @@ draft: false
 tags: ["local-llm","보안","인사이트"]
 series: ["Self-Hosted AI"]
 description: "DeepSeek V4.1 Flash 1017의 커뮤니티 편집 무검열 빌드가 1M 토큰 컨텍스트로 채팅과 API에서 무료 제공됩니다. 공식 모델이 아니며, 무료 티어 한도와 안전장치 차이가 있으므로 출처와 답변을 확인하고 신중하게 사용해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post409-diagram.webp"
+featured_image: "image_2551628db5544e26410fdef5.webp"
 notion_id: "4241bab9-e3f8-8199-b329-feebc557ed8d"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-8199-b329-feebc557ed8d"
 - DeepSeek V4.1 Flash 1017의 무검열 빌드가 무료로 나왔습니다. 채팅과 API에서 1M 토큰 컨텍스트를 쓸 수 있습니다.
 - 이 빌드는 DeepSeek 공식 모델이 아닙니다. 커뮤니티가 가중치를 편집해 거절을 지운 1017 빌드입니다.
 - 무료라는 말보다 먼저 볼 것은 1M 컨텍스트와 무검열의 뜻입니다. 검열이 없다는 말은 판단의 책임도 함께 온다는 뜻입니다.
-![Image](<https://cybecho.github.io/covers/post409-diagram.webp>)
+![Image](image_2551628db5544e26410fdef5.webp)
 
 무료 모델 소식을 들으면 먼저 손이 가시죠? 그것도 컨텍스트 1M 토큰짜리라면 더 그렇습니다. 이번에 나온 모델이 바로 그런 소식입니다!
 

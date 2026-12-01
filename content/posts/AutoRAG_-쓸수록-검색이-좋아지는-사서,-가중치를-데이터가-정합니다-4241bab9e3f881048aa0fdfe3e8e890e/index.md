@@ -5,7 +5,7 @@ draft: false
 tags: ["rag","agent","인사이트"]
 series: ["AI Harness"]
 description: "사용하며 쌓이는 질문·인용 기록으로 순위 학습 모델을 훈련해 하이브리드 검색 가중치를 데이터가 정합니다. 두 벤치마크에서 검색 품질이 3~4%, 서술형 질문 답변 정확도가 최대 32.1% 올랐고, 약 300개 쿼리부터 유의미한 개선이 나타납니다."
-featured_image: "https://cybecho.github.io/covers/post412-diagram.webp"
+featured_image: "image_27c5440bb425d3fbc25c58d9.webp"
 notion_id: "4241bab9-e3f8-8104-8aa0-fdfe3e8e890e"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-8104-8aa0-fdfe3e8e890e"
 - 기존 방식은 0.00부터 1.00까지 101개 가중치를 일일이 탐색했고, 평가용 데이터셋도 직접 만들어야 했습니다.
 - 새 방식은 사용하며 쌓이는 질문과 인용 기록으로 순위 학습 모델을 훈련해 가중치를 데이터가 정합니다.
 - 실험에서는 서술형 질문 답변 정확도가 최대 32.1% 올랐고, 검색 품질도 3~4% 좋아졌습니다.
-![Image](<https://cybecho.github.io/covers/post412-diagram.webp>)
+![Image](image_27c5440bb425d3fbc25c58d9.webp)
 
 내 컴퓨터에 쌓인 파일을 물어봤는데, 엉뚱한 문서가 먼저 나오는 걸 본 적 있으실 겁니다. 키워드 검색은 단어는 맞추는데 뜻을 놓치고, 벡터 검색은 뜻은 잡는데 단어를 놓칩니다. 둘을 섞는 게 답인데, 얼마나 섞을지가 문제였습니다!
 

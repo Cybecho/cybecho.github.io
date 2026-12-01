@@ -5,7 +5,7 @@ draft: false
 tags: ["GCP","Sales","인사이트"]
 series: ["Tips"]
 description: "Google AI Pro는 첫해 99.99달러의 블랙프라이데이 할인을 제공하며, 제3자 구독을 해지한 뒤 월 4.99달러 결제를 거쳐 연간 요금으로 전환하면 할인이 표시될 수 있습니다. 결제 전 가격을 확인하고, 대상이 아니면 무리하게 변경하지 않으며, 결제 후 자동 갱신을 끄는 것이 좋습니다. 할인은 첫해에만 적용되므로 현재 가격과 행사 기간도 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post403-diagram.webp"
+featured_image: "image_6a48a9f0b8353393b66a036c.webp"
 notion_id: "4221bab9-e3f8-8157-91bb-e3bf2c8532da"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4221bab9-e3f8-8157-91bb-e3bf2c8532da"
 - Google AI Pro 블랙프라이데이 반값이 나왔습니다. 첫 해 99.99달러, 월로 나누면 약 8.33달러입니다.
 - Jio 같은 제3자 구독이 있으면 먼저 지워야 합니다. 구독 자리를 차지하고 있어 반값이 안 보입니다.
 - 월 4.99달러 결제를 먼저 하고 연 결제로 바꾸면 99.99달러가 뜹니다. 바꾼 뒤에는 자동 갱신을 끄는 게 안전합니다.
-![Image](<https://cybecho.github.io/covers/post403-diagram.webp>)
+![Image](image_6a48a9f0b8353393b66a036c.webp)
 
 Gemini 4가 화제인데 Pro 요금이 부담돼서 블랙프라이데이만 기다리신 적 있으시죠? 반값이 떴습니다. 첫 해 99.99달러입니다!
 
@@ -47,7 +47,7 @@ flowchart TD
 
 멤버십 관리에서 연 결제로 바꾸면 99.99달러가 뜹니다. 누르기 전에 금액이 99.99달러인지 꼭 확인하세요. 결제 뒤에는 월 4.99달러 중 남은 기간만큼 비례 환불이 들어옵니다. 실측으로는 4.82달러가 돌아왔습니다. Gemini에서 Gemini 4 Neon을 고를 수 있으면 제대로 산 겁니다!
 
-![Image](<https://cybecho.github.io/covers/post403-one-plans.jpg>)
+![Image](image_15e5aa10359936f0cacbff2d.jpg)
 
 ## 안 될 때는요?
 

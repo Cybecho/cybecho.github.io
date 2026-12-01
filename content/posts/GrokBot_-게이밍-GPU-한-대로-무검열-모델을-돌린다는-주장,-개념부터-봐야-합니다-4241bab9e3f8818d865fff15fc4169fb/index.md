@@ -5,7 +5,7 @@ draft: false
 tags: ["local-llm","agent","인사이트"]
 series: ["Self-Hosted AI"]
 description: "GrokBot은 각 봇에 채팅과 클라우드 리눅스 컴퓨터를 제공해 모델 설치와 탐색을 자동화한다는 개념입니다. 게이밍 GPU 한 대로 무검열 모델을 돌릴 수 있다는 주장은 검증되지 않았으며, 로컬 실행에는 보안·합법성·안전 책임이 따르므로 출처와 재현 가능성을 먼저 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post411-diagram.webp"
+featured_image: "image_1bc1633dcb8512931f0684c6.webp"
 notion_id: "4241bab9-e3f8-818d-865f-ff15fc4169fb"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-818d-865f-ff15fc4169fb"
 - GrokBot으로 무검열 AI 모델을 돌리자는 주장이 나왔습니다. 게이밍 GPU 한 대면 된다는 말이 핵심입니다.
 - GrokBot은 각 봇이 자체 채팅과 클라우드 리눅스 컴퓨터를 가진 에이전트라는 개념입니다. 모델을 설치하고 매주 더 강한 모델을 찾는다고 합니다.
 - 설치 단계나 다운로드 링크는 이 글에 싣지 않았습니다. 개념·주장·주의점을 먼저 정리했습니다.
-![Image](<https://cybecho.github.io/covers/post411-diagram.webp>)
+![Image](image_1bc1633dcb8512931f0684c6.webp)
 
 게이밍 GPU 한 대로 무검열 AI를 돌린다고 합니다! 필터도 제한도 없다고 합니다. 이런 말을 들으면 솔깃하시죠?
 

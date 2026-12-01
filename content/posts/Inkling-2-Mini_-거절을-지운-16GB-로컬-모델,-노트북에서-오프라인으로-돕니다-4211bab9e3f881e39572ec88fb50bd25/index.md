@@ -5,7 +5,7 @@ draft: false
 tags: ["local-llm","보안","인사이트"]
 series: ["Self-Hosted AI"]
 description: "Inkling 2 Mini to otwarty, multimodalny model, który można uruchomić lokalnie i offline, choć zalecane zasoby są większe, niż sugeruje deklaracja o 16 GB pamięci. Społecznościowa wersja bez odmów usuwa zabezpieczenia, dlatego wymaga ostrożnego użycia i dodatkowych barier ochronnych, zwłaszcza przed udostępnieniem innym."
-featured_image: "https://cybecho.github.io/covers/post399-diagram.webp"
+featured_image: "image_0dd73c3cb7d24b5926bfabec.webp"
 notion_id: "4211bab9-e3f8-81e3-9572-ec88fb50bd25"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4211bab9-e3f8-81e3-9572-ec88fb50bd25"
 - Thinking Machines Lab의 오픈 웨이트 모델 Inkling 2 Mini가 나왔습니다. 26.4B MoE에 활성 파라미터 3.4B, 텍스트와 이미지를 받고 최대 100만 토큰까지 봅니다.
 - 커뮤니티의 무검열 빌드는 거절 방향을 지워 유해 프롬프트 81개에 대한 거절을 0번으로 만들었고, 사이버보안 벤치마크에서는 Opus 5.5를 앞섰다고 소개됐습니다.
 - 16GB 메모리면 노트북에서 오프라인으로 돌릴 수 있고 비용은 0원입니다. 다만 거절이 없는 모델이라 쓰는 사람이 직접 기준을 정해야 합니다.
-![Image](<https://cybecho.github.io/covers/post399-diagram.webp>)
+![Image](image_0dd73c3cb7d24b5926bfabec.webp)
 
 로컬 AI를 돌려보고 싶은데, 클라우드 요금도, 내 글이 서버로 나가는 것도 꺼려진 적 있으시죠? 모델을 내 컴퓨터에 두면 그 두 가지 걱정은 사라집니다. 문제는 성능과 용량이었습니다. 이번 모델은 그 경계에 정확히 걸쳐 있습니다!
 
@@ -35,7 +35,7 @@ notion_id: "4211bab9-e3f8-81e3-9572-ec88fb50bd25"
 
 소개된 수치는 이렇습니다. 유해 프롬프트 81개에 원본은 81개 전부 거절했지만, 무검열 빌드는 0번 거절했습니다. 사이버보안 벤치마크에서는 74.58%로 Opus 5.5의 55.36%를 앞섰다고 소개됐습니다. 숫자는 소개 글의 주장이라 그대로 믿기보다, 방향 자체가 바뀌었다는 점에 주목하는 게 맞습니다.
 
-![Image](<https://cybecho.github.io/covers/post399-inkling.jpg>)
+![Image](image_50d530f2318d2d89be8d9418.jpg)
 
 ## 내 컴퓨터에서 어떻게 돌릴까요?
 

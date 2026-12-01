@@ -5,7 +5,7 @@ draft: false
 tags: ["prompt-engineering","보안","인사이트"]
 series: ["AI Harness"]
 description: "Gemini 4 Neon lidera por poco el índice de agentes de código con 59 puntos frente a los 58 de Claude Opus 5.5, y cuesta casi la mitad por tarea. La afirmación de que un prompt lo convierte en un operador sin restricciones sigue sin verificarse; conviene evaluar el modelo por resultados, precio y rendimiento en las tareas propias."
-featured_image: "https://cybecho.github.io/covers/post410-diagram.webp"
+featured_image: "image_3a888c1ddb1bb5329feea67d.webp"
 notion_id: "4241bab9-e3f8-8140-a668-e6ab159c8a6b"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-8140-a668-e6ab159c8a6b"
 - 출시 1주 된 Gemini 4 Neon을 하나의 프롬프트로 무검열 오퍼레이터로 바꿨다는 주장이 나왔습니다.
 - Neon은 코딩 에이전트 지수에서 59점으로 1위, Claude Opus 5.5의 58점을 앞섰습니다. 작업당 비용은 6.86달러 대 12.61달러입니다.
 - 프롬프트 내용은 이 글에 재현하지 않았습니다. 주장과 검증된 순위·가격을 분리해서 보는 게 먼저입니다.
-![Image](<https://cybecho.github.io/covers/post410-diagram.webp>)
+![Image](image_3a888c1ddb1bb5329feea67d.webp)
 
 출시한 지 1주 된 모델이 코딩 지수 1위에 올랐습니다. 그런데 화제가 된 건 순위가 아니라 탈옥 주장입니다. 하나의 프롬프트로 무검열 오퍼레이터가 됐다는 말, 믿으시겠습니까?
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["AI Harness"]
 description: "한국의 실제 인구 분포를 반영해 합성한 100만 건, 700만 개의 가상 페르소나 데이터셋으로 출시 전 고객 반응, 광고 문구, 예상 리뷰를 시뮬레이션할 수 있습니다. 상업적으로 자유롭게 활용할 수 있지만, 가상 응답은 실제 고객으로 검증해야 하며 일부 인구 특성 간 상호작용은 반영되지 않았습니다."
-featured_image: "https://cybecho.github.io/covers/post407-diagram.webp"
+featured_image: "image_586ae2d28c7da9d04239eecf.webp"
 notion_id: "4231bab9-e3f8-81e5-a2d2-c3987dd8135a"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4231bab9-e3f8-81e5-a2d2-c3987dd8135a"
 - 한국 실제 인구 분포를 바탕으로 합성한 100만 건의 가상 페르소나 데이터셋이 공개됐습니다. 700만 개의 페르소나가 들어 있습니다.
 - 26개 필드에 17개 시도와 252개 시군구를 덮고, 라이선스는 CC BY 4.0이라 상업 이용도 가능합니다.
 - 출시 전에 가상 고객에게 물어보고, 광고 카피를 시뮬레이션하고, 예상 악성 리뷰를 미리 받아볼 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post407-diagram.webp>)
+![Image](image_586ae2d28c7da9d04239eecf.webp)
 
 신제품을 출시하기 전에 고객 반응을 미리 알고 싶었던 적 있으시죠? 설문은 느리고 비싸고, 지인 몇 명 의견으로는 부족합니다. 그런데 한국인 100만 명분의 가상 고객이 있다면 이야기가 달라집니다. 출시 전에 물어볼 수 있는 고객이 생기는 셈입니다.
 
