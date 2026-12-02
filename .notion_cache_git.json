@@ -11056,6 +11056,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4241bab9-e3f8-8105-9ec6-ca839313f70d": {
+    "last_edited_time": "2026-12-02T00:33:00.000Z",
+    "title": "Davish: 서버에는 아무것도 설치하지 않고, 화면만 데스크톱으로 바꿨습니다",
+    "slug": "Davish_-서버에는-아무것도-설치하지-않고,-화면만-데스크톱으로-바꿨습니다-4241bab9e3f881059ec6ca839313f70d",
+    "tags": [
+      "Infra",
+      "Docker",
+      "shell"
+    ],
+    "themes": [
+      "Let's Homelab!"
+    ],
+    "has_content": true,
+    "content_hash": "32c137ab2900a42c6f368e8ae681b7769b66f96e08bfc6ceb536740948ce876a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
   "4241bab9-e3f8-8140-a668-e6ab159c8a6b": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
     "title": "Gemini 4 Neon: 탈옥 주장보다 순위와 가격이 먼저입니다",
@@ -11074,6 +11092,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4241bab9-e3f8-8153-9a74-e6d9c343f1c6": {
+    "last_edited_time": "2026-12-02T00:33:00.000Z",
+    "title": "Treg: 이름 하나면 연락처까지 찾아주는 에이전트 도구, 편리함 뒤에 무엇이 있을까요?",
+    "slug": "Treg_-이름-하나면-연락처까지-찾아주는-에이전트-도구,-편리함-뒤에-무엇이-있을까요_-4241bab9e3f881539a74e6d9c343f1c6",
+    "tags": [
+      "AI",
+      "agent",
+      "보안"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "48699b773cbf32cd92a689d1612893c95ed42d27ef8849418f9e741a354bd08c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4241bab9-e3f8-8160-bcff-c0279de54274": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
     "title": "에이전트 스킬 5,300개 시대, 쓰고 평가하고 줄이는 게 일입니다",
@@ -11091,6 +11127,24 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4241bab9-e3f8-8171-bb28-d02d6c1ec480": {
+    "last_edited_time": "2026-12-02T00:33:00.000Z",
+    "title": "MotionVideo: 코딩 에이전트에게 모션 디자인의 맛을 가르치는 법",
+    "slug": "MotionVideo_-코딩-에이전트에게-모션-디자인의-맛을-가르치는-법-4241bab9e3f88171bb28d02d6c1ec480",
+    "tags": [
+      "AI",
+      "video-generation",
+      "skill"
+    ],
+    "themes": [
+      "Let's Open Source"
+    ],
+    "has_content": true,
+    "content_hash": "86b81d2c77fa1ef4186ce7edc94490ffda7a52927ef80e924a9d469ab0f11efb",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
   },
   "4241bab9-e3f8-818d-865f-ff15fc4169fb": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11127,6 +11181,132 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4241bab9-e3f8-81cc-a2b9-fde07a668657": {
+    "last_edited_time": "2026-12-02T00:33:00.000Z",
+    "title": "AI 에이전트 하나가 50개 계정을 사람처럼 연기하는 시대, 바이럴의 정체가 바뀌었습니다",
+    "slug": "AI-에이전트-하나가-50개-계정을-사람처럼-연기하는-시대,-바이럴의-정체가-바뀌었습니다-4241bab9e3f881cca2b9fde07a668657",
+    "tags": [
+      "AI",
+      "agent",
+      "phone-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "253626fe0e1ac67688a4c6dd53eb109a49a3c4e7db97ab716479f82a17316a59",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-812a-8c8b-e6b0d76666f8": {
+    "last_edited_time": "2026-12-02T00:34:00.000Z",
+    "title": "클로드 코드와 AI 브라우저로 80일, 업무의 80%를 맡기는 루틴이 완성됐습니다",
+    "slug": "클로드-코드와-AI-브라우저로-80일,-업무의-80%를-맡기는-루틴이-완성됐습니다-4251bab9e3f8812a8c8be6b0d76666f8",
+    "tags": [
+      "Claude",
+      "harness",
+      "browser-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "91b92dfa413931943e6c5f0387f20bff38f786b23b4d7553c3d6f2b9a00d49e8",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-81a0-9755-f5d5e2a6609f": {
+    "last_edited_time": "2026-12-02T00:36:00.000Z",
+    "title": "자물쇠는 앞문만 잠급니다: 오리진까지 이어지지 않은 암호화의 빈틈",
+    "slug": "자물쇠는-앞문만-잠급니다_-오리진까지-이어지지-않은-암호화의-빈틈-4251bab9e3f881a09755f5d5e2a6609f",
+    "tags": [
+      "Infra",
+      "보안",
+      "이론"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "41800cbd7670dd8c2e946580f45308f1793fdfd4781374c5ae000c5bbc569569",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-81a2-aea2-f27bb3d7b9f4": {
+    "last_edited_time": "2026-12-02T00:36:00.000Z",
+    "title": "루프 트랜스포머: 같은 가중치를 세 번 돌리면, 작은 모델이 큰 모델을 따라잡습니다",
+    "slug": "루프-트랜스포머_-같은-가중치를-세-번-돌리면,-작은-모델이-큰-모델을-따라잡습니다-4251bab9e3f881a2aea2f27bb3d7b9f4",
+    "tags": [
+      "AI",
+      "local-llm",
+      "이론"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "5ba65276260140fbe559dad55c6a21ed81e9a145bcf9280dfdc249402c2787a6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 3
+  },
+  "4251bab9-e3f8-81a5-bde2-fbfb0dec393a": {
+    "last_edited_time": "2026-12-02T00:34:00.000Z",
+    "title": "Cloudflare 우회, 어떻게 뚫는지가 아니라 왜 막히는지부터 봐야 합니다",
+    "slug": "Cloudflare-우회,-어떻게-뚫는지가-아니라-왜-막히는지부터-봐야-합니다-4251bab9e3f881a5bde2fbfb0dec393a",
+    "tags": [
+      "보안",
+      "이론",
+      "Infra"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "e23f8d1bf5e8eccc76fd896d1cc42495b47ea035f9caa154084ff45020fe3f01",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-81e3-8fc3-e426a7bf1342": {
+    "last_edited_time": "2026-12-02T00:36:00.000Z",
+    "title": "스캐너의 404 폭격, 엣지에서 0-4ms로 끊으면 워커 CPU가 살아납니다",
+    "slug": "스캐너의-404-폭격,-엣지에서-0-4ms로-끊으면-워커-CPU가-살아납니다-4251bab9e3f881e38fc3e426a7bf1342",
+    "tags": [
+      "Infra",
+      "보안",
+      "Distributed Computing"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "7b2ecd871fbe3d1c0384744252d782cde4912dcc54965fb2fee0acce21310276",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-81ec-9f1b-ddcf78283433": {
+    "last_edited_time": "2026-12-02T00:34:00.000Z",
+    "title": "최신 모델을 탈옥했다는 주장, 검증된 건 벤치마크 숫자뿐입니다",
+    "slug": "최신-모델을-탈옥했다는-주장,-검증된-건-벤치마크-숫자뿐입니다-4251bab9e3f881ec9f1bddcf78283433",
+    "tags": [
+      "AI",
+      "Claude",
+      "Prompt"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "9f333f7e66d699ed1598f8149f4a0ea13613a5cf671f4366f4ced487cca19014",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4262fa2a-444d-4d13-b1a6-08a8da0b762c": {
     "last_edited_time": "2026-11-23T14:33:00.000Z",
