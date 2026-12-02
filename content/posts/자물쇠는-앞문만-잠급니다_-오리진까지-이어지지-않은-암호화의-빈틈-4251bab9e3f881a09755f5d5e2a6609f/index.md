@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","보안","이론"]
 series: ["Infra & Network"]
 description: "브라우저 자물쇠가 보증하는 구간과 프록시-원본 서버 구간의 간극, IPv4 우선 연결과 대시보드 알림 부족 문제를 정리했습니다. 반론과 함께 내 사이트를 직접 점검하는 방법까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post419-diagram.webp"
+featured_image: "image_bdf1f39802f7bdc1c1541755.webp"
 notion_id: "4251bab9-e3f8-81a0-9755-f5d5e2a6609f"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-81a0-9755-f5d5e2a6609f"
 - 브라우저 자물쇠는 방문자와 프록시 사이만 보증합니다. 프록시와 원본 서버 사이는 암호화 없이, IPv4만으로 이어질 수 있습니다.
 - 대시보드는 이 간극을 먼저 알려주지 않습니다. 관리자가 직접 찾아다녀야 합니다.
 - 해결책은 경고와 투명성입니다. 오리진 연결 상태가 보이면, 현대화는 미룰 수 없는 숙제가 됩니다.
-![Image](<https://cybecho.github.io/covers/post419-diagram.webp>)
+![Image](image_bdf1f39802f7bdc1c1541755.webp)
 
 주소창의 자물쇠를 보면 안심이 됩니다. 그런데 그 자물쇠가 말해주는 건 방문자부터 프록시까지의 구간뿐입니다. 그 뒤의 구간, 프록시에서 원본 서버까지는 전혀 다른 이야기일 수 있습니다.
 

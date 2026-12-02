@@ -5,7 +5,7 @@ draft: false
 tags: ["보안","이론","Infra"]
 series: ["Infra & Network"]
 description: "봇 탐지가 IP 평판·TLS 지문·헤더 순서·자바스크립트 검사·행동 분석을 겹쳐 1~99점의 점수를 매기는 원리를 정리했습니다. 단계별 우회법 대신, 왜 막히는지와 정당한 접근 경로, 남의 사이트를 건드릴 때의 위험을 다뤘습니다."
-featured_image: "https://cybecho.github.io/covers/post418-diagram.webp"
+featured_image: "image_458a355c3c9d207bcd130ba5.webp"
 notion_id: "4251bab9-e3f8-81a5-bde2-fbfb0dec393a"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-81a5-bde2-fbfb0dec393a"
 - 스크립트로는 열리지 않던 페이지가 브라우저에서는 열리는 이유, 그 간극이 바로 봇 탐지의 핵심입니다.
 - 탐지는 한 번의 검사가 아닙니다. IP 평판, TLS 지문, 헤더 순서, 자바스크립트 실행, 행동까지 겹겹이 점수를 매깁니다.
 - 우회 방법을 외우는 것보다 탐지 원리를 이해하는 편이 낫습니다. 그래야 내 사이트의 오탐도, 남의 사이트를 건드릴 때의 위험도 보입니다.
-![Image](<https://cybecho.github.io/covers/post418-diagram.webp>)
+![Image](image_458a355c3c9d207bcd130ba5.webp)
 
 같은 URL인데 스크립트로 열면 403, 브라우저로 열면 멀쩡히 보인 적이 있습니다. 마법이 아닙니다. 요청이 닿기 전에 여러 겹의 검사가 돌고 있고, 스크립트와 브라우저가 내는 신호가 다르기 때문입니다.
 

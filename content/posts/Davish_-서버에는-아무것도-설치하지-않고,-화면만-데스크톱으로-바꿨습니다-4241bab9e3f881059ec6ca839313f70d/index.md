@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","Docker","shell"]
 series: ["Let's Homelab!"]
 description: "davish는 서버에 프로그램이나 에이전트를 설치하지 않고 SSH와 SFTP만으로 터미널, 파일, Docker, 로그 등 서버 관리 기능을 데스크톱 화면에 모아 제공합니다. 파괴적인 작업은 실행 전 명령을 확인하고, 명령 기록을 스크립트로 내보낼 수 있어 투명성과 안전성을 높입니다. 다만 반복 작업 자동화에는 한계가 있고, 아직 초기 단계라 일부 버그와 코드 서명 문제가 있습니다."
-featured_image: "https://cybecho.github.io/covers/post416-diagram.webp"
+featured_image: "image_1ec5cdb48de227fd8063ea63.webp"
 notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 - `davish`는 리눅스 서버를 데스크톱처럼 보여주는 오픈소스 앱입니다.
 - 서버에는 아무것도 설치하지 않습니다. SSH와 SFTP만으로 터미널·파일·Docker·로그·nginx·git을 한 화면에 모았습니다.
 - 파괴적인 작업은 실행 전에 정확한 명령을 보여주고, 실행한 모든 명령은 셸 스크립트로 내보낼 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post416-diagram.webp>)
+![Image](image_1ec5cdb48de227fd8063ea63.webp)
 
 서버가 두 대, 세 대로 늘어나면 터미널 창도 같이 늘어납니다. 한쪽에서는 로그를 보고, 다른 쪽에서는 파일을 옮기고, 또 다른 쪽에서는 컨테이너를 확인하다 보면 어느 창이 어느 서버인지 헷갈린 적 있으시죠? 웹 패널을 하나 더 띄우자니 서버에 또 뭔가를 설치하고 포트를 열고 지켜야 해서 꺼려집니다. 이 앱은 그 지점을 정면으로 파고들었습니다!
 
@@ -33,7 +33,7 @@ notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 
 서버 하나가 데스크톱 하나가 됩니다. 메뉴 바와 독, 창이 있는 운영체제 같은 화면에서 터미널·파일·서비스·Docker·로그·cron·nginx·포트·디스크·보안·데이터베이스·git을 오갑니다. 서버가 여러 대면 작업 공간을 전환하고, 서버마다 태그를 달아 운영 서버를 눈에 띄게 표시합니다. 서버 사이 파일 복사는 드래그로 합니다. 이 장면이 저는 가장 인상 깊었습니다. 익숙한 도구들이 한 화면에 모이니 서버를 '들여다보는' 게 아니라 '앉아서 쓰는' 느낌이 되니까요!
 
-![Image](<https://cybecho.github.io/covers/post416-desktop.webp>)
+![Image](image_232a0772804db0fc14479519.webp)
 
 ```mermaid
 flowchart LR

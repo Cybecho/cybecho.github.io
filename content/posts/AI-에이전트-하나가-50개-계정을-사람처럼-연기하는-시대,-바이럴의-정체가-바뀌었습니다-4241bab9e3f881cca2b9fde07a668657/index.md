@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","phone-automation"]
 series: ["AI Harness"]
 description: "AI 에이전트와 계정 운영 시스템은 여러 SNS 계정을 사람처럼 움직여 바이럴과 트래픽을 만들 수 있지만, 조직적인 참여는 여론을 왜곡하고 플랫폼의 제재를 받을 수 있습니다. 같은 시간에 반복되는 문장, 비슷한 말투, 맥락과 어긋나는 댓글을 살펴 숫자에 현혹되지 않는 것이 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post415-diagram.webp"
+featured_image: "image_1dd88bf71c5d936bb7aff24a.webp"
 notion_id: "4241bab9-e3f8-81cc-a2b9-fde07a668657"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4241bab9-e3f8-81cc-a2b9-fde07a668657"
 - 중국 SNS에서 화제가 된 바이럴의 뒤에는 수십 개 계정을 중앙에서 운영하는 군공제어와 매트릭스 운영 시스템이 있습니다.
 - 과거 폰팜은 수십 명이 손으로 댓글을 달아야 했지만, 이제 AI 에이전트 하나가 24시간 잠도 자지 않고 50개 계정을 사람처럼 연기한다고 합니다.
 - 단순 마케팅을 넘어 여론 형성과 트래픽 수익화가 목적일 수 있습니다. 바이럴 뒤에 사람이 있을까요, 시스템이 있을까요?
-![Image](<https://cybecho.github.io/covers/post415-diagram.webp>)
+![Image](image_1dd88bf71c5d936bb7aff24a.webp)
 
 SNS를 스크롤하다가, 비슷한 문장의 댓글이 여러 계정에서 같은 시간에 달린 걸 본 적 있으시죠? 우연이라 넘기기에는 너무 정교하고, 사람이 했다고 보기에는 너무 빠릅니다. 그 뒤에는 계정을 묶어 운영하는 시스템이 있을 수 있습니다!
 

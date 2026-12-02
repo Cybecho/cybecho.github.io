@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Claude","Prompt"]
 series: ["AI Harness"]
 description: "최신 AI 모델 세 대를 두 프롬프트로 탈옥했다는 주장은 검증 가능한 근거가 없습니다. 확인된 것은 Gemini 4 Neon과 Claude 모델들의 출시 정보와 벤치마크 점수이며, 탈옥 프롬프트를 따라 하기보다 공식 설정과 문서를 활용하고 실제 작업으로 결과를 평가하는 것이 안전하고 재현 가능합니다."
-featured_image: "https://cybecho.github.io/covers/post420-diagram.webp"
+featured_image: "image_529fc78f3ef5f99ad21bd225.webp"
 notion_id: "4251bab9-e3f8-81ec-9f1b-ddcf78283433"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-81ec-9f1b-ddcf78283433"
 - 한 게시물이 두 개의 프롬프트로 최신 AI 모델 세 대를 탈옥했다고 주장했습니다.
 - 검증된 사실은 따로 있습니다. Gemini 4 Neon은 2026년 11월 18일에 출시됐고, 코딩 에이전트 지수에서 1위를 기록했습니다.
 - 탈옥 프롬프트를 따라 하는 대신, 공식 설정과 검증 가능한 사용법으로 모델을 제대로 쓰는 쪽이 안전합니다.
-![Image](<https://cybecho.github.io/covers/post420-diagram.webp>)
+![Image](image_529fc78f3ef5f99ad21bd225.webp)
 
 "최신 모델을 탈옥했다"는 말이 타임라인에 떴습니다. 두 개의 프롬프트만으로 세 대의 최신 모델이 모두 뚫렸고, 대부분은 약해진 버전을 쓰고 있다는 주장입니다. 660개가 넘는 좋아요가 달렸습니다. 그런데 잠깐, 주장과 검증은 다른 일입니다. 무엇이 확인됐고, 무엇이 확인되지 않았는지부터 따져보겠습니다!
 

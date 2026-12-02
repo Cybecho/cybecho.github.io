@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","harness","browser-automation"]
 series: ["AI Harness"]
 description: "클로드 코드와 AI 브라우저 조합 80일의 기록을 정리했습니다. 336개 세션, 1,524개 태스크, 12개 루틴의 숫자와 다섯 갈래 루틴 구성을 소개했습니다. 맥락 공유가 위임을 넓힌 비결과 팀 사용 시 오보고, 중복 실행, 계정 정지 주의점을 함께 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post422-diagram.webp"
+featured_image: "image_7597e5e2bd915a67ca5176ab.webp"
 notion_id: "4251bab9-e3f8-812a-8c8b-e6b0d76666f8"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-812a-8c8b-e6b0d76666f8"
 - 클로드 코드와 AI 브라우저 조합으로 80일을 보낸 경험이 정리됐습니다. 대화 세션 336개, 완료 태스크 1,524개, 매일 도는 루틴 12개가 쌓였습니다.
 - 일의 시작이 준비에서 위임으로 바뀌었습니다. 출근 전, 점심시간, 퇴근 후에도 루틴이 돕니다.
 - 회의, 리서치, 기획, 콘텐츠 제작까지 업무의 80%가 이 방식으로 처리되고, 모든 결과는 노션에 차곡차곡 쌓입니다!
-![Image](<https://cybecho.github.io/covers/post422-diagram.webp>)
+![Image](image_7597e5e2bd915a67ca5176ab.webp)
 
 출근 전에 이미 일이 돌아가고 있다면 어떨까요? 책상에 앉기도 전에 루틴이 메일을 정리하고, 회의 준비를 마치고, 리서치 결과를 쌓아뒀다면 말입니다. 처음에는 의심스러웠던 조합이, 80일 만에 돌아가기 힘든 일상이 됐습니다!
 

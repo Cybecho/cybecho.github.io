@@ -11069,10 +11069,10 @@
       "Let's Homelab!"
     ],
     "has_content": true,
-    "content_hash": "32c137ab2900a42c6f368e8ae681b7769b66f96e08bfc6ceb536740948ce876a",
+    "content_hash": "54c748c7a0c94ce2b9be98273ecf27a9f2b7ee5859e0d7aec8df969df50a041f",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8140-a668-e6ab159c8a6b": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11105,10 +11105,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "48699b773cbf32cd92a689d1612893c95ed42d27ef8849418f9e741a354bd08c",
+    "content_hash": "b1dcd01525cfd05a1de88cabc50d782710b754bd90eeced85b5356e4fcf811f7",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-8160-bcff-c0279de54274": {
     "last_edited_time": "2026-12-01T00:41:00.000Z",
@@ -11141,10 +11141,10 @@
       "Let's Open Source"
     ],
     "has_content": true,
-    "content_hash": "86b81d2c77fa1ef4186ce7edc94490ffda7a52927ef80e924a9d469ab0f11efb",
+    "content_hash": "328b57751fcd02389c542c8a9b7b89439c59fd09b3cea30b66fadf88c891cfb4",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 2
+    "asset_warnings": 0
   },
   "4241bab9-e3f8-818d-865f-ff15fc4169fb": {
     "last_edited_time": "2026-12-01T00:32:00.000Z",
@@ -11195,10 +11195,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "253626fe0e1ac67688a4c6dd53eb109a49a3c4e7db97ab716479f82a17316a59",
+    "content_hash": "16511a712897fc495a78fe1336f50fd7f112fbec84a49d0c1cfaaf1cf6a8363f",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-812a-8c8b-e6b0d76666f8": {
     "last_edited_time": "2026-12-02T00:34:00.000Z",
@@ -11213,10 +11213,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "91b92dfa413931943e6c5f0387f20bff38f786b23b4d7553c3d6f2b9a00d49e8",
+    "content_hash": "e4ff45d8d388aff4aa6f27c58ca6c65834103c83289a05c9fa0acebd6d81209a",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-81a0-9755-f5d5e2a6609f": {
     "last_edited_time": "2026-12-02T00:36:00.000Z",
@@ -11231,10 +11231,10 @@
       "Infra & Network"
     ],
     "has_content": true,
-    "content_hash": "41800cbd7670dd8c2e946580f45308f1793fdfd4781374c5ae000c5bbc569569",
+    "content_hash": "19b3f5c3bffdce5cb4ed309ee855c65d9128b95284cad268676a6658ae98acac",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-81a2-aea2-f27bb3d7b9f4": {
     "last_edited_time": "2026-12-02T00:36:00.000Z",
@@ -11249,10 +11249,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "5ba65276260140fbe559dad55c6a21ed81e9a145bcf9280dfdc249402c2787a6",
+    "content_hash": "f15526e8aa26e936446bbd9ffc8f0d54ba122385a66d6da09be250880437e3e4",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 3
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-81a5-bde2-fbfb0dec393a": {
     "last_edited_time": "2026-12-02T00:34:00.000Z",
@@ -11267,10 +11267,10 @@
       "Infra & Network"
     ],
     "has_content": true,
-    "content_hash": "e23f8d1bf5e8eccc76fd896d1cc42495b47ea035f9caa154084ff45020fe3f01",
+    "content_hash": "9f6167b6007950185501bb6a9cd70868f1fef58bda2307bc6945cbf4d9a82252",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-81e3-8fc3-e426a7bf1342": {
     "last_edited_time": "2026-12-02T00:36:00.000Z",
@@ -11285,10 +11285,10 @@
       "Infra & Network"
     ],
     "has_content": true,
-    "content_hash": "7b2ecd871fbe3d1c0384744252d782cde4912dcc54965fb2fee0acce21310276",
+    "content_hash": "94bbb57aa10e92ae7a0262106a4c1725087d80175664d415227a94cb4385d1ec",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4251bab9-e3f8-81ec-9f1b-ddcf78283433": {
     "last_edited_time": "2026-12-02T00:34:00.000Z",
@@ -11303,10 +11303,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "9f333f7e66d699ed1598f8149f4a0ea13613a5cf671f4366f4ced487cca19014",
+    "content_hash": "6809fe84e47a96a9aa917f9332f5c1cf300e64c8919da24daac7ecd894e652c1",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4262fa2a-444d-4d13-b1a6-08a8da0b762c": {
     "last_edited_time": "2026-11-23T14:33:00.000Z",

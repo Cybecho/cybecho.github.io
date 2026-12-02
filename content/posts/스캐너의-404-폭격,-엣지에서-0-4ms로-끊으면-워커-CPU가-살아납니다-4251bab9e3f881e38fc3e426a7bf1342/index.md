@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","보안","Distributed Computing"]
 series: ["Infra & Network"]
 description: "워커 안에서 404 하나가 수백 ms의 CPU를 태우는 이유와, 빌드 시 만든 경로 허용 목록·탐지용 요청 차단·진짜 IP 기반 속도 제한의 세 겹 방어를 정리했습니다. 스캔 요청을 0-4ms에 끊어 CPU 초과를 0건으로 만든 실전 수치가 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post417-diagram.webp"
+featured_image: "image_a28a0261f8fc869b6eff2d15.webp"
 notion_id: "4251bab9-e3f8-81e3-8fc3-e426a7bf1342"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-81e3-8fc3-e426a7bf1342"
 - 조용한 시간대에 워커 CPU가 치솟는다면, 진짜 방문자가 아니라 전 세계를 훑는 스캐너일 수 있습니다.
 - 알 수 없는 경로는 앱까지 닿기 전에 엣지에서 끊어야 합니다. 앱이 404 페이지를 그리는 순간 수백 ms의 CPU가 타버립니다.
 - 빌드할 때 만든 경로 허용 목록, 탐지용 요청 차단, 진짜 IP 기반 속도 제한. 세 겹을 겹치면 스캔 요청은 0~4ms에 끝납니다.
-![Image](<https://cybecho.github.io/covers/post417-diagram.webp>)
+![Image](image_a28a0261f8fc869b6eff2d15.webp)
 
 새벽 3시, 방문자는 거의 없는데 워커 CPU 그래프가 치솟고 있다면 어떤 기분이 드실까요? 한 소프트웨어 디렉터리 서비스가 딱 그 상황을 만났습니다. 원인은 사람이 아니었습니다. 인터넷을 훑는 스캐너들이 매시간 쏟아붓는 탐지용 요청이었습니다.
 
