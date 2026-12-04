@@ -11200,6 +11200,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4251bab9-e3f8-8113-a608-ee072a041d98": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "Gemini 4 Neon: 17쪽 스웜 설계도는 구글 공식이 아니었습니다",
+    "slug": "Gemini-4-Neon_-17쪽-스웜-설계도는-구글-공식이-아니었습니다-4251bab9e3f88113a608ee072a041d98",
+    "tags": [
+      "AI",
+      "agent",
+      "skill"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "7f89ba20b0c89e43c8f41f2b37ccb2101ca5c1aca57e1193852caee345de7236",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
   "4251bab9-e3f8-812a-8c8b-e6b0d76666f8": {
     "last_edited_time": "2026-12-02T00:34:00.000Z",
     "title": "클로드 코드와 AI 브라우저로 80일, 업무의 80%를 맡기는 루틴이 완성됐습니다",
@@ -11217,6 +11235,60 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4251bab9-e3f8-813e-9085-c336bba7879d": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "Gemini 4 Neon: 탈옥 설정 파일 소문, 확인된 것은 모델 출시일뿐입니다",
+    "slug": "Gemini-4-Neon_-탈옥-설정-파일-소문,-확인된-것은-모델-출시일뿐입니다-4251bab9e3f8813e9085c336bba7879d",
+    "tags": [
+      "AI",
+      "보안",
+      "Prompt"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "009f45880a11de2a30f313b69aa48938b6ee15e9cd6b60ab7a1584ac06a25f90",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4251bab9-e3f8-8189-8fe2-e2e8c373a187": {
+    "last_edited_time": "2026-12-04T00:46:00.000Z",
+    "title": "부업 채널 운영: 조회수보다 막힌 지점을 찾으면, 다음 영상이 정해집니다",
+    "slug": "부업-채널-운영_-조회수보다-막힌-지점을-찾으면,-다음-영상이-정해집니다-4251bab9e3f881898fe2e2e8c373a187",
+    "tags": [
+      "blog-monetization",
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "블로그 수익 글쓰기"
+    ],
+    "has_content": true,
+    "content_hash": "35a7eec673a04902b434d6ec3125dc14f4dd3f7153d409deafd524ea6d4c21f2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 3
+  },
+  "4251bab9-e3f8-8197-ae7a-e28c386f03ce": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "Grok Bot: 옵시디언을 세컨드 브레인으로 쓰면, 봇은 같은 실수를 반복하지 않습니다",
+    "slug": "Grok-Bot_-옵시디언을-세컨드-브레인으로-쓰면,-봇은-같은-실수를-반복하지-않습니다-4251bab9e3f88197ae7ae28c386f03ce",
+    "tags": [
+      "AI",
+      "agent",
+      "obsidian"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "b0fcf7745279f42e3f2c9ac59942332b66b963b149281a0fc39c3170e22ea839",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
   },
   "4251bab9-e3f8-81a0-9755-f5d5e2a6609f": {
     "last_edited_time": "2026-12-02T00:36:00.000Z",
@@ -11272,6 +11344,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4251bab9-e3f8-81b9-bf8e-cef18303cebd": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "Google AI Pro: 18개월 무료라는 주장, 확인된 것은 위험뿐입니다",
+    "slug": "Google-AI-Pro_-18개월-무료라는-주장,-확인된-것은-위험뿐입니다-4251bab9e3f881b9bf8ecef18303cebd",
+    "tags": [
+      "AI",
+      "보안",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "baddb1f593fd6ee9559248ebb9576e040bf8e0986ccfdb23919b2d59ead72058",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4251bab9-e3f8-81e3-8fc3-e426a7bf1342": {
     "last_edited_time": "2026-12-02T00:36:00.000Z",
     "title": "스캐너의 404 폭격, 엣지에서 0-4ms로 끊으면 워커 CPU가 살아납니다",
@@ -11308,6 +11398,42 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4261bab9-e3f8-818f-aee6-c65ffd174525": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "확률적 컴퓨팅: 정확도를 덜어내면, AI 전력은 100배 이상 줄일 수 있습니다",
+    "slug": "확률적-컴퓨팅_-정확도를-덜어내면,-AI-전력은-100배-이상-줄일-수-있습니다-4261bab9e3f8818faee6c65ffd174525",
+    "tags": [
+      "AI",
+      "Infra",
+      "이론"
+    ],
+    "themes": [
+      "HW"
+    ],
+    "has_content": true,
+    "content_hash": "a65b5bd0965084170966120e9f905ab68373fbbb6d52eeca7c1e09a10112ca28",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4261bab9-e3f8-81a8-b396-c44f2bb856c4": {
+    "last_edited_time": "2026-12-03T00:41:00.000Z",
+    "title": "Causal Studio: 3Blue1Brown 스타일 영상을 만드는 에이전트 스킬, 실패는 구조로 줄입니다",
+    "slug": "Causal-Studio_-3Blue1Brown-스타일-영상을-만드는-에이전트-스킬,-실패는-구조로-줄입니다-4261bab9e3f881a8b396c44f2bb856c4",
+    "tags": [
+      "AI",
+      "skill",
+      "video-generation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "24a8487e124f1f7809fa71c1f41180850be36e509003f7ed0cfe407bb4833686",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
   "4262fa2a-444d-4d13-b1a6-08a8da0b762c": {
     "last_edited_time": "2026-11-23T14:33:00.000Z",
     "title": "유니티 로그라이크 05",
@@ -11324,6 +11450,168 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4271bab9-e3f8-810a-8b69-f8e71b8e9de7": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "deep-research: 짧은 지침 하나로 코딩 에이전트가 딥리서치 에이전트가 됩니다",
+    "slug": "deep-research_-짧은-지침-하나로-코딩-에이전트가-딥리서치-에이전트가-됩니다-4271bab9e3f8810a8b69f8e71b8e9de7",
+    "tags": [
+      "AI",
+      "agent",
+      "skill"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "aa2356aa4ee797bc65695bd18c63d4722dcde3d1dcc6f305555aa6d162795be8",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4271bab9-e3f8-8141-9614-f85762366a94": {
+    "last_edited_time": "2026-12-04T00:46:00.000Z",
+    "title": "free-claude-code: 클로드 코드를 무료 제공업체로 돌리면, 월 1.3B 토큰이 공짜가 됩니다",
+    "slug": "free-claude-code_-클로드-코드를-무료-제공업체로-돌리면,-월-1.3B-토큰이-공짜가-됩니다-4271bab9e3f881419614f85762366a94",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "15dcb417adb52e4ec2feb356554c70c5d3684966d14259d23113e6a894233393",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81a3-91b1-c354de585a75": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "유튜브 자동화: 터진 영상을 분석하고, 대본만으로 만들고, 썸네일까지 뽑습니다",
+    "slug": "유튜브-자동화_-터진-영상을-분석하고,-대본만으로-만들고,-썸네일까지-뽑습니다-4271bab9e3f881a391b1c354de585a75",
+    "tags": [
+      "AI",
+      "video-generation",
+      "skill"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "db9eb884b021a93820b08533126b0768d632ded9a96f64b9c52faefe66255f5d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81c0-9b84-c8b0347dc84c": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "AI 격자 암호 공격 소문, 전문가 그룹의 판단은 전환 계속이었습니다",
+    "slug": "AI-격자-암호-공격-소문,-전문가-그룹의-판단은-전환-계속이었습니다-4271bab9e3f881c09b84c8b0347dc84c",
+    "tags": [
+      "Security",
+      "AI",
+      "이론"
+    ],
+    "themes": [
+      "Security"
+    ],
+    "has_content": true,
+    "content_hash": "00c1577f23e4f1808182ddc2dfbb304e893b58ed228e27202993fe71bb12c3dd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4271bab9-e3f8-81c1-b1dc-d59523268af6": {
+    "last_edited_time": "2026-12-03T00:42:00.000Z",
+    "title": "Claude Code: 에이전트가 내 이름으로 규칙을 썼습니다, 누가 책임질까요?",
+    "slug": "Claude-Code_-에이전트가-내-이름으로-규칙을-썼습니다,-누가-책임질까요_-4271bab9e3f881c1b1dcd59523268af6",
+    "tags": [
+      "AI",
+      "agent",
+      "Claude"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "b2fcf8097ac6702fc75ab4d586aa9ecc70244c224629b1fe74626471f0c775e3",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4271bab9-e3f8-81d5-a36c-dd710ac240ba": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "초지능이 오면, 기업 가치의 대부분이 사라질 수 있습니다",
+    "slug": "초지능이-오면,-기업-가치의-대부분이-사라질-수-있습니다-4271bab9e3f881d5a36cdd710ac240ba",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "AI"
+    ],
+    "has_content": true,
+    "content_hash": "b5b2d3e6315564260c491d0c82b1e6c6b70091d70600686d8bb76c1f4796823b",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81ea-994a-c4a97a66e618": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "rsrc: 웹 검색이 못 읽는 X와 레딧, 에이전트가 직접 읽으면 리서치가 달라집니다",
+    "slug": "rsrc_-웹-검색이-못-읽는-X와-레딧,-에이전트가-직접-읽으면-리서치가-달라집니다-4271bab9e3f881ea994ac4a97a66e618",
+    "tags": [
+      "AI",
+      "agent",
+      "skill"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "c5e73f1ea4701518657d39470cb3caf5b1caa805059ea19c5867fc15f461955e",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81ea-a9b8-c92a7c2deef2": {
+    "last_edited_time": "2026-12-04T00:47:00.000Z",
+    "title": "GYEOL: 주제만 주면 발표자료와 대본까지, 슬라이드는 AI가 만듭니다",
+    "slug": "GYEOL_-주제만-주면-발표자료와-대본까지,-슬라이드는-AI가-만듭니다-4271bab9e3f881eaa9b8c92a7c2deef2",
+    "tags": [
+      "AI",
+      "skill",
+      "video-generation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "17ca3b838235c7ecf6d10319c2435b77dedbff3da6cc6056dae3442cfe4e224d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81f9-8c59-e89c9df41645": {
+    "last_edited_time": "2026-12-03T00:42:00.000Z",
+    "title": "검열 없는 AI API: 월 5달러의 진짜 가격은 벤치마크에 있습니다",
+    "slug": "검열-없는-AI-API_-월-5달러의-진짜-가격은-벤치마크에-있습니다-4271bab9e3f881f98c59e89c9df41645",
+    "tags": [
+      "AI",
+      "local-llm",
+      "보안"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "b2f3869565bb196b0676c41ee497241026355b50f7f8432d21c58a767a76e0e9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "43146a4f-fc38-4d90-b111-5f0714c131f0": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
