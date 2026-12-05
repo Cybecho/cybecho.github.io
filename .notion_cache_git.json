@@ -11469,6 +11469,42 @@
     "status": "published",
     "asset_warnings": 1
   },
+  "4271bab9-e3f8-810b-9014-c6f75721a8c6": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "grok-prompts: 봇 프롬프트까지 공개한 Grok, 도구 생태계가 통째로 열렸습니다",
+    "slug": "grok-prompts_-봇-프롬프트까지-공개한-Grok,-도구-생태계가-통째로-열렸습니다-4271bab9e3f8810b9014c6f75721a8c6",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "963709e64a55dbb5817b315722e355f998227d93e6efa95d69b243e4af8e1616",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4271bab9-e3f8-811e-962c-f694de7bb80a": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "CloakBrowser: 소스 수준 패치로 탐지 시스템을 통과하는 스텔스 브라우저",
+    "slug": "CloakBrowser_-소스-수준-패치로-탐지-시스템을-통과하는-스텔스-브라우저-4271bab9e3f8811e962cf694de7bb80a",
+    "tags": [
+      "AI",
+      "agent",
+      "browser-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "572ba007e59ec66721e7a382c6ad5575f8d1eb8f24d0b26389d687608d435859",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
   "4271bab9-e3f8-8141-9614-f85762366a94": {
     "last_edited_time": "2026-12-04T00:46:00.000Z",
     "title": "free-claude-code: 클로드 코드를 무료 제공업체로 돌리면, 월 1.3B 토큰이 공짜가 됩니다",
@@ -11487,6 +11523,24 @@
     "status": "published",
     "asset_warnings": 2
   },
+  "4271bab9-e3f8-8148-ac13-da6bb19662bd": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "Gemini 4 Neon: 프롬프트 하나로 내 기기에 맞는 로컬 AI를 골라 설치했습니다",
+    "slug": "Gemini-4-Neon_-프롬프트-하나로-내-기기에-맞는-로컬-AI를-골라-설치했습니다-4271bab9e3f88148ac13da6bb19662bd",
+    "tags": [
+      "AI",
+      "local-llm",
+      "prompt-engineering"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "d12729ce5f32e614efbdd0e6c836d85d0b226f7d9271abc759fa26f076e0caf5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
   "4271bab9-e3f8-81a3-91b1-c354de585a75": {
     "last_edited_time": "2026-12-04T00:47:00.000Z",
     "title": "유튜브 자동화: 터진 영상을 분석하고, 대본만으로 만들고, 썸네일까지 뽑습니다",
@@ -11501,6 +11555,23 @@
     ],
     "has_content": true,
     "content_hash": "db9eb884b021a93820b08533126b0768d632ded9a96f64b9c52faefe66255f5d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4271bab9-e3f8-81a5-a82f-fc5736deffda": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "검열 없는 AI API, 월 5달러면 시작하지만 가격보다 범위를 봐야 합니다",
+    "slug": "검열-없는-AI-API,-월-5달러면-시작하지만-가격보다-범위를-봐야-합니다-4271bab9e3f881a5a82ffc5736deffda",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "17d50796a32e4109cd37f8a7eaffe868ab06ef3691a2620413844d754dc54c98",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -11609,6 +11680,77 @@
     ],
     "has_content": true,
     "content_hash": "b2f3869565bb196b0676c41ee497241026355b50f7f8432d21c58a767a76e0e9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4281bab9-e3f8-8113-97d0-d1f23db8eaf2": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "강화학습 스케일링의 다음 병목은 연산량이 아니라 검증 설계입니다",
+    "slug": "강화학습-스케일링의-다음-병목은-연산량이-아니라-검증-설계입니다-4281bab9e3f8811397d0d1f23db8eaf2",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "628449f786f82cee5aaffeec4db8cfa3a5aa3efae265717dcc9c88632de11482",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4281bab9-e3f8-8131-bc99-d6e7ae2c7e9a": {
+    "last_edited_time": "2026-12-05T00:24:00.000Z",
+    "title": "v2: AI 영상 편집에도 버전 관리와 정확한 복원이 생겼습니다",
+    "slug": "v2_-AI-영상-편집에도-버전-관리와-정확한-복원이-생겼습니다-4281bab9e3f88131bc99d6e7ae2c7e9a",
+    "tags": [
+      "AI",
+      "video-generation",
+      "agent"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "dffa263fd432e2b6d601db04f123dc54957da6661699ca88c569f4e37be899b5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4281bab9-e3f8-813c-a864-d13f83e6e5ef": {
+    "last_edited_time": "2026-12-05T00:23:00.000Z",
+    "title": "agent-kakao: 카카오톡 단톡방을 에이전트가 읽고 답하게 했습니다",
+    "slug": "agent-kakao_-카카오톡-단톡방을-에이전트가-읽고-답하게-했습니다-4281bab9e3f8813ca864d13f83e6e5ef",
+    "tags": [
+      "AI",
+      "agent",
+      "mcp"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "fdbcafa7e5825d9ed41615f1d2d2a5ec60dc6ea7d645cea452571aa980e41f16",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4281bab9-e3f8-81ab-a377-e3fde4e0afa5": {
+    "last_edited_time": "2026-12-05T00:24:00.000Z",
+    "title": "컴퓨터병은 병이 아니라 방향을 잃은 호기심이었습니다",
+    "slug": "컴퓨터병은-병이-아니라-방향을-잃은-호기심이었습니다-4281bab9e3f881aba377e3fde4e0afa5",
+    "tags": [
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "f729e7150a736e0f6c0bd8fed9a702e6f864e431044631925e5603603543ec27",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
