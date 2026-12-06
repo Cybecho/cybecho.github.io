@@ -11684,6 +11684,24 @@
     "status": "published",
     "asset_warnings": 1
   },
+  "4281bab9-e3f8-810c-9102-c68eb482a531": {
+    "last_edited_time": "2026-12-06T00:22:00.000Z",
+    "title": "Google AI 요금제 숨은 혜택, 도구 네 개 연결하면 에이전트가 꺼내 씁니다",
+    "slug": "Google-AI-요금제-숨은-혜택,-도구-네-개-연결하면-에이전트가-꺼내-씁니다-4281bab9e3f8810c9102c68eb482a531",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "108836da23c76772bab0c0a78534638dfcf60a7b41d35e0320848e224af78375",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4281bab9-e3f8-8113-97d0-d1f23db8eaf2": {
     "last_edited_time": "2026-12-05T00:23:00.000Z",
     "title": "강화학습 스케일링의 다음 병목은 연산량이 아니라 검증 설계입니다",
@@ -11701,6 +11719,42 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
+  },
+  "4281bab9-e3f8-811f-a929-d5f7183876ff": {
+    "last_edited_time": "2026-12-06T00:22:00.000Z",
+    "title": "Nod: 내 컴퓨터를 가진 오픈소스 개인 에이전트, 행동 전에 먼저 묻습니다",
+    "slug": "Nod_-내-컴퓨터를-가진-오픈소스-개인-에이전트,-행동-전에-먼저-묻습니다-4281bab9e3f8811fa929d5f7183876ff",
+    "tags": [
+      "AI",
+      "agent",
+      "browser-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "567ebf6baa42a3c611a694ad51daa1207803ed07ffcb1800c1e6bf4ffb3e6c58",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4281bab9-e3f8-8129-b5aa-e0beb412e9f7": {
+    "last_edited_time": "2026-12-06T00:23:00.000Z",
+    "title": "Handlus: 에이전트에게 내 브라우저와 컴퓨터를 이름으로 골라 맡깁니다",
+    "slug": "Handlus_-에이전트에게-내-브라우저와-컴퓨터를-이름으로-골라-맡깁니다-4281bab9e3f88129b5aae0beb412e9f7",
+    "tags": [
+      "AI",
+      "agent",
+      "mcp"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "6be3f82bcf451fb92bb65dc8cd46094be6dd23340808915eb3061d3cc71cd3b3",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
   },
   "4281bab9-e3f8-8131-bc99-d6e7ae2c7e9a": {
     "last_edited_time": "2026-12-05T00:24:00.000Z",
@@ -11754,6 +11808,78 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
+  },
+  "4281bab9-e3f8-81b8-8ea0-d8d161dd2000": {
+    "last_edited_time": "2026-12-06T00:23:00.000Z",
+    "title": "Heretic: 프롬프트가 아니라 가중치를 고쳐 거절을 지우는 도구",
+    "slug": "Heretic_-프롬프트가-아니라-가중치를-고쳐-거절을-지우는-도구-4281bab9e3f881b88ea0d8d161dd2000",
+    "tags": [
+      "AI",
+      "local-llm",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "cd4c5866e695d98cefd08ef0ef23b4f8d0a340b6b949e562383a5def4433018c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4281bab9-e3f8-81cd-8f6f-e1fe7d651952": {
+    "last_edited_time": "2026-12-06T00:23:00.000Z",
+    "title": "Gemini 때문에 계정이 차단됐다는 소동, 원인은 AI가 아니라 보안 오탐이었습니다",
+    "slug": "Gemini-때문에-계정이-차단됐다는-소동,-원인은-AI가-아니라-보안-오탐이었습니다-4281bab9e3f881cd8f6fe1fe7d651952",
+    "tags": [
+      "AI",
+      "인사이트",
+      "보안"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "4cfc4ffdb95afeefa968a717f2c53fa93b96f199f9284b23fd10517d8442f288",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4291bab9-e3f8-8105-9819-c01b63223640": {
+    "last_edited_time": "2026-12-06T00:23:00.000Z",
+    "title": "집 서버에 만든 소프트웨어 개발 공장, 에이전트는 격리된 VM에서 일합니다",
+    "slug": "집-서버에-만든-소프트웨어-개발-공장,-에이전트는-격리된-VM에서-일합니다-4291bab9e3f881059819c01b63223640",
+    "tags": [
+      "AI",
+      "agent",
+      "ProxMox"
+    ],
+    "themes": [
+      "Let's Homelab!"
+    ],
+    "has_content": true,
+    "content_hash": "eb754a9c7faa0f204824ec498eded4fc50a3b42f17b3666f27875dd61e23c7c4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4291bab9-e3f8-8177-9eef-edfbdf56fcd7": {
+    "last_edited_time": "2026-12-06T00:23:00.000Z",
+    "title": "nvdriver: Rust로 다시 쓴 NVIDIA 커널 드라이버, V100 대역폭이 26.8% 올랐습니다",
+    "slug": "nvdriver_-Rust로-다시-쓴-NVIDIA-커널-드라이버,-V100-대역폭이-26.8%-올랐습니다-4291bab9e3f881779eefedfbdf56fcd7",
+    "tags": [
+      "AI",
+      "리버스엔지니어링",
+      "Infra"
+    ],
+    "themes": [
+      "Let's Linux!"
+    ],
+    "has_content": true,
+    "content_hash": "8324a813dcc431120a68045901c4399c8fffbfe064c4ed628339012e2d2a8957",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
   },
   "43146a4f-fc38-4d90-b111-5f0714c131f0": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
