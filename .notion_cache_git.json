@@ -11845,6 +11845,24 @@
     "status": "published",
     "asset_warnings": 1
   },
+  "4291bab9-e3f8-8102-b861-cd9332cb0fd0": {
+    "last_edited_time": "2026-12-07T00:25:00.000Z",
+    "title": "Windows 썸네일 캐시, 지운 사진의 미리보기가 남을 수 있습니다",
+    "slug": "Windows-썸네일-캐시,-지운-사진의-미리보기가-남을-수-있습니다-4291bab9e3f88102b861cd9332cb0fd0",
+    "tags": [
+      "WINDOWS",
+      "보안",
+      "인사이트"
+    ],
+    "themes": [
+      "Don't Hate Windows!"
+    ],
+    "has_content": true,
+    "content_hash": "8408a80851cf47b2417b0e6e4db67b873ad4d1606b49ce907d94685fa30639fd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4291bab9-e3f8-8105-9819-c01b63223640": {
     "last_edited_time": "2026-12-06T00:23:00.000Z",
     "title": "집 서버에 만든 소프트웨어 개발 공장, 에이전트는 격리된 VM에서 일합니다",
@@ -11859,6 +11877,42 @@
     ],
     "has_content": true,
     "content_hash": "eb754a9c7faa0f204824ec498eded4fc50a3b42f17b3666f27875dd61e23c7c4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4291bab9-e3f8-8125-a2c6-c31ac4e3b681": {
+    "last_edited_time": "2026-12-07T00:25:00.000Z",
+    "title": "에이전트 하네스 비주얼 가이드, 모델이 두뇌라면 하네스는 몸입니다",
+    "slug": "에이전트-하네스-비주얼-가이드,-모델이-두뇌라면-하네스는-몸입니다-4291bab9e3f88125a2c6c31ac4e3b681",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "0a3a2053a7ee484732fa8ba2040177416598162896fa0aa08686679307223e65",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4291bab9-e3f8-8130-aa75-f36887bd59f8": {
+    "last_edited_time": "2026-12-07T00:25:00.000Z",
+    "title": "오픈소스 OCR 모델 고르기, 1등 점수보다 입력 문서가 먼저입니다",
+    "slug": "오픈소스-OCR-모델-고르기,-1등-점수보다-입력-문서가-먼저입니다-4291bab9e3f88130aa75f36887bd59f8",
+    "tags": [
+      "AI",
+      "local-llm",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "171081dcba52b72d90fc0ad5826fa25e87697e59774d936ac9e5d88a8d4f4bea",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -11880,6 +11934,57 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
+  },
+  "42a1bab9-e3f8-8128-9688-ef0268dc2410": {
+    "last_edited_time": "2026-12-07T00:26:00.000Z",
+    "title": "AI 시대의 해자는 없습니다, 대체 속도가 진짜 질문입니다",
+    "slug": "AI-시대의-해자는-없습니다,-대체-속도가-진짜-질문입니다-42a1bab9e3f881289688ef0268dc2410",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "ba352e79636ce2dc0179f3db92822a872d0252b1971bbd09c011ee03a731cee6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42a1bab9-e3f8-8193-b096-f6c9c4909bf7": {
+    "last_edited_time": "2026-12-07T00:26:00.000Z",
+    "title": "Grok 한도가 적은 이유, 역마진 사업은 키울 수 없습니다",
+    "slug": "Grok-한도가-적은-이유,-역마진-사업은-키울-수-없습니다-42a1bab9e3f88193b096f6c9c4909bf7",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "3462ddf8a94f059389d0d7e0f0891af2f9cfd523c2f0a7ca0eac3131f36c7616",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42a1bab9-e3f8-8198-ad20-ce71d8d58757": {
+    "last_edited_time": "2026-12-07T00:25:00.000Z",
+    "title": "사려 깊은 사람이 빠지는 커리어 함정 10가지, 강점이 약점으로 바뀌는 순간입니다",
+    "slug": "사려-깊은-사람이-빠지는-커리어-함정-10가지,-강점이-약점으로-바뀌는-순간입니다-42a1bab9e3f88198ad20ce71d8d58757",
+    "tags": [
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "47491393ba119fbe46969442c463339aa576b329a0f4c8522f61dfd01f80e971",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "43146a4f-fc38-4d90-b111-5f0714c131f0": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
