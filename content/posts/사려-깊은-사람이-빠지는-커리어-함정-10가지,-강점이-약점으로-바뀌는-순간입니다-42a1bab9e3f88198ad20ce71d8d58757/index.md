@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","이론"]
 series: ["Essays"]
 description: "호기심, 공감, 용기 같은 강점은 주인 없는 문제를 떠맡거나 타인의 우려를 혼자 짊어지는 등 커리어의 함정으로 바뀔 수 있습니다. 덜 사려 깊어지기보다 역할과 책임을 살피고, 강점이 원치 않는 방향으로 이끌기 시작하는 신호를 여력이 있을 때 알아차리는 것이 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post459-diagram.webp"
+featured_image: "image_ccedb3a28306bd8a5d8a1bc9.webp"
 notion_id: "42a1bab9-e3f8-8198-ad20-ce71d8d58757"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-8198-ad20-ce71d8d58757"
 - 호기심과 공감과 도움을 주려는 마음 같은 강점도 조직 안에서는 커리어의 함정이 될 수 있습니다.
 - 주인 없는 문제를 돕다가 역할이 불분명해지고, 사적으로 들은 우려를 혼자 짊어지는 패턴이 반복됩니다.
 - 목표는 함정을 전부 피하는 것이 아니라, 판단할 여력이 남아 있을 때 알아차리는 것입니다.
-![Image](<https://cybecho.github.io/covers/post459-diagram.webp>)
+![Image](image_ccedb3a28306bd8a5d8a1bc9.webp)
 
 아무도 맡지 않는 문제를 발견하면 손이 먼저 가는 분, 계시죠? 그 성향이 조직에서는 자산이면서 동시에 함정입니다. 열 가지 함정은 게으름이 아니라 호기심, 공감, 용기, 민감함, 지적 정직성에서 출발합니다. 강점이 약점으로 바뀌는 순간은 실시간으로 알아차리기 어렵다는 점이 무섭습니다!
 

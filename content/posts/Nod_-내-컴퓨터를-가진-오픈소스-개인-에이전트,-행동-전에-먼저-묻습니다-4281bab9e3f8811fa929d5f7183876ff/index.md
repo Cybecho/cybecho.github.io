@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","browser-automation"]
 series: ["AI Harness"]
 description: "자기 컴퓨터와 브라우저를 갖고 실제 웹사이트에서 일을 끝내는 오픈소스 개인 에이전트 Nod를 정리했습니다. 내 기기와 내 모델, 행동 전 확인 규칙과 리서치 프리뷰의 한계까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post449-diagram.webp"
+featured_image: "image_ae1678651292d472b4921084.webp"
 notion_id: "4281bab9-e3f8-811f-a929-d5f7183876ff"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-811f-a929-d5f7183876ff"
 - Nod는 n8n Labs가 공개한 오픈소스 개인 에이전트로, 자기 컴퓨터와 브라우저를 갖고 실제 웹사이트에서 일을 끝냅니다.
 - 내 기기나 서버에서 돌고 모델도 직접 고르며, 행동하기 전에 먼저 묻는 것이 기본 규칙입니다.
 - 아직 리서치 프리뷰라 빠르게 바뀌지만, 개인 에이전트의 기본형이 어디로 가는지 보여 줍니다.
-![Image](<https://cybecho.github.io/covers/post449-diagram.webp>)
+![Image](image_ae1678651292d472b4921084.webp)
 
 할 일이 쌓였는데 정작 손이 가는 건 청구서 챙기기, 회의 준비, 안 쓰는 구독 취소 같은 자잘한 일들이죠? Nod는 바로 그 일을 맡겠다고 나온 개인 에이전트입니다. 워크플로 자동화 도구로 알려진 n8n의 실험 조직인 n8n Labs가 2026년 11월 10일 리서치 프리뷰로 공개했고, 무료 오픈소스이며 Apache 2.0 라이선스입니다!
 
@@ -27,7 +27,7 @@ notion_id: "4281bab9-e3f8-811f-a929-d5f7183876ff"
 
 ## n8n이랑 뭐가 다를까요?
 
-![Image](<https://cybecho.github.io/covers/post449-nod.jpg>)
+![Image](image_2a93c22890204e48b3153efb.jpg)
 
 이름이 한 글자 차이인데, Nod는 노드가 아닙니다. n8n이 팀이 함께 쓰는 워크플로 자동화 플랫폼이라면, Nod는 한 사람만을 위한 독립 앱입니다. n8n 계정도 필요 없습니다. 이미 n8n을 쓰고 있다면 연결해서 워크플로를 만들게 할 수 있지만, 그 연결은 선택 사항입니다.
 

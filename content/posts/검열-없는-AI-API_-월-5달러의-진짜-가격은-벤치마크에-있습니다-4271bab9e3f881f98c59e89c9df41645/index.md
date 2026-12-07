@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","보안"]
 series: ["Self-Hosted AI"]
 description: "월 1만 건 요청 기준으로 검열 없는 AI API는 최저 3.96달러부터 이용할 수 있지만, 가격과 모델 종류는 제공 업체마다 다릅니다. 합법적인 작업의 오거절을 줄이는 데 유용하되 무제한 사용을 뜻하지는 않으므로, 이용 규칙과 프롬프트 저장 여부, API 호환성, 결제 방식까지 확인하고 용도에 맞게 선택해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post432-diagram.webp"
+featured_image: "image_3af0ca30bb34dea830df6d09.webp"
 notion_id: "4271bab9-e3f8-81f9-8c59-e89c9df41645"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81f9-8c59-e89c9df41645"
 - 검열 없는 AI를 월 5달러에 쓴다는 벤치마크가 나왔습니다. 기준은 한 달 1만 건의 요청입니다.
 - 가장 싼 곳은 3.96달러부터이고, 모델 종류가 가장 넓은 곳은 11.20달러부터입니다.
 - 검열이 없다는 말은 무제한이라는 뜻이 아닙니다. 가격표 뒤의 개인정보 보호와 이용 규칙까지 봐야 합니다!
-![Image](<https://cybecho.github.io/covers/post432-diagram.webp>)
+![Image](image_3af0ca30bb34dea830df6d09.webp)
 
 검열 없는 AI를 월 5달러에 쓸 수 있다면 어떨까요? 싼 가격에 끌리기 전에, 무엇을 재는 벤치마크인지 먼저 봐야 합니다. 가격표만 보면 싸 보입니다. 그런데 싼 가격의 기준이 무엇인지, 어떤 모델이 들어가는지, 내 프롬프트가 어디에 남는지를 따져야 합니다. 5달러라는 숫자 뒤에 무엇이 있는지, 하나씩 뜯어보겠습니다!
 

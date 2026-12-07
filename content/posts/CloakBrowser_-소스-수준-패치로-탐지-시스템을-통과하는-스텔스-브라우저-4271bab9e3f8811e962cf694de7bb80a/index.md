@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","browser-automation"]
 series: ["AI Harness"]
 description: "CloakBrowser는 크로미움 소스를 직접 수정해 브라우저 지문과 자동화 신호를 일반 브라우저처럼 보이게 하고, 50개 이상의 탐지 사이트 통과를 내세우는 스텔스 브라우저입니다. Playwright·Puppeteer와 호환되며, 탐지 회피 도구인 만큼 사이트 이용 규칙과 사용 목적을 고려해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post440-diagram.webp"
+featured_image: "image_740ffbb1053ebdc338846d3e.webp"
 notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 - AI 에이전트가 웹을 읽으려 하면 클라우드플레어에 막히고, 캡차와 지문 검사에 걸렸습니다.
 - 이 브라우저는 크로미움 소스 자체를 고쳐서, 탐지 시스템이 일반 브라우저로 판정하게 만듭니다.
 - 플레이 라이트와 같은 코드로 바꿔 끼우면 되고, 50개 넘는 탐지 사이트 통과를 내세웁니다.
-![Image](<https://cybecho.github.io/covers/post440-diagram.webp>)
+![Image](image_740ffbb1053ebdc338846d3e.webp)
 
 에이전트가 웹페이지를 열었는데 클라우드플레어 화면만 뜬 적 있으시죠? 캡차가 뜨고, 지문 이상이라는 말이 나옵니다. 자바스크립트를 넣어 위장해봐도 어딘가에서 들킵니다. 자동화 스크립트로는 문을 열기 어렵습니다. 문제는 설정이 아니라, 브라우저 자체에 있었습니다!
 
@@ -31,7 +31,7 @@ notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 
 이 프로젝트는 접근이 다릅니다. 크로미움의 C++ 소스 자체를 고쳐서 진짜 브라우저를 만듭니다. 패치된 설정도, 자바스크립트 주입도 아닙니다. 탐지 시스템이 일반 브라우저로 판정하는 이유는, 실제로 일반 브라우저이기 때문입니다!
 
-![Image](<https://cybecho.github.io/covers/post440-turnstile.webp>)
+![Image](image_6f4c654c9ab232212e63fd8f.webp)
 
 ```mermaid
 flowchart TD

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","agent"]
 series: ["AI Media"]
 description: "v2는 코드와 대용량 미디어 파일을 분리해 저장하고, 편집 버전·요청 프롬프트·피드백을 함께 기록하는 무료 오픈소스 영상 버전 관리 도구입니다. 브라우저에서 버전을 비교하고 댓글을 남기거나 공유할 수 있으며, 원하는 상태를 정확히 복원해 편집 실험을 안전하게 이어갈 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post447-diagram.webp"
+featured_image: "image_88831b6a7b621666bd1ab4ae.webp"
 notion_id: "4281bab9-e3f8-8131-bc99-d6e7ae2c7e9a"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-8131-bc99-d6e7ae2c7e9a"
 - v2는 코딩 에이전트로 만든 영상 프로젝트의 모든 편집 버전을 저장하고 정확히 복원하는 무료 오픈소스 도구입니다.
 - 코드와 텍스트는 git에, 촬영본과 음악과 렌더 파일은 자체 저장소에 나눠 보관합니다.
 - 버전마다 요청 프롬프트와 피드백이 쌓여, 에이전트가 작업하고 사람이 검토하는 편집 흐름을 만듭니다.
-![Image](<https://cybecho.github.io/covers/post447-diagram.webp>)
+![Image](image_88831b6a7b621666bd1ab4ae.webp)
 
 코딩 에이전트에게 영상 편집을 맡기면 수정본은 빠르게 나오는데, 어제 마음에 들었던 컷으로 돌아가는 일은 왜 그렇게 어렵습니까? 파일 이름은 최종본과 진짜 최종본 사이에서 길을 잃고, 어떤 프롬프트로 그 장면이 나왔는지도 금방 잊혔습니다. v2는 이 문제를 영상 편집을 위한 GitHub라는 비유로 풀어낸 도구입니다! 무료 오픈소스이며 MIT 라이선스로 공개됐고, 확인 시점에는 별이 686개였습니다.
 

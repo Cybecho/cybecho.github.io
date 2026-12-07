@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["AI Harness"]
 description: "월 10,000회 요청 기준 검열 없는 AI API는 약 5달러부터 시작하지만, 같은 가격대에서도 제공 모델 계열 수는 크게 다릅니다. 가격과 함께 모델 범위, 과금 방식, 운영 주체의 투명성, 프라이버시 정책을 확인하고 소액으로 시험하는 것이 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post443-diagram.webp"
+featured_image: "image_4feb9ab073e1d82b764f00a3.webp"
 notion_id: "4271bab9-e3f8-81a5-a82f-fc5736deffda"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81a5-a82f-fc5736deffda"
 - 2026년 11월 기준 검열 없는 AI API는 월 5달러 안팎부터 시작할 수 있었습니다.
 - 가격은 월 10,000회 요청 기준이고, 세로축은 검열 없는 모델 계열 수로 범위를 비교했습니다.
 - 싸게 시작하는 것보다 모델 범위와 운영 투명성, 프라이버시 정책을 함께 봐야 합니다.
-![Image](<https://cybecho.github.io/covers/post443-diagram.webp>)
+![Image](image_4feb9ab073e1d82b764f00a3.webp)
 
 검열 없는 AI API를 찾다 보면 이름은 많은데 가격표는 제각각이라 비교가 어려웠습니다. 이번 차트는 그 시장을 한 장으로 정리했습니다. 가로축은 월 비용, 세로축은 검열 없는 모델 계열 수입니다. 계열이 1개면 specialist, 7~8개면 broadest 구간으로 읽으면 됩니다. 기준은 월 10,000회 요청이었고, 특정 모델 1017을 기준으로 삼았습니다. 같은 잣대로 놓고 보니 가격 차이가 생각보다 컸습니다!
 
@@ -29,7 +29,7 @@ notion_id: "4271bab9-e3f8-81a5-a82f-fc5736deffda"
 
 가장 눈에 띈 구간은 월 5달러 안팎이었습니다. Unlid는 월 5.00달러로, 5~6개 계열의 broad 구간에서 가장 저렴했습니다. Dagon Inference는 3.96달러에 3~4개 계열이었고, Refuseless와 UncensoredLabs는 각각 4.65달러였습니다. Lutheos는 4.00달러에 2개 계열, Lebrel은 5.25달러에 1개 계열이었습니다. 같은 5달러라도 계열 수가 다섯 배까지 벌어졌습니다!
 
-![Image](<https://cybecho.github.io/covers/post443-chart.webp>)
+![Image](image_e98177962aa95c53c44e4a0f.webp)
 
 여기서 별표와 부등호를 읽어야 합니다. 별표는 프로모션 가격이나 경유 가격이라는 뜻이고, 이상 표시는 확인된 최소값이라는 뜻입니다. Dagon Inference의 3.96달러에 별표가 붙은 이유입니다. 할인 기간이 끝나면 순위가 바뀔 수 있습니다.
 

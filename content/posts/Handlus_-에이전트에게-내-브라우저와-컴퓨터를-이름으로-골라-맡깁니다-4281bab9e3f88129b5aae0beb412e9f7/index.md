@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","mcp"]
 series: ["AI Harness"]
 description: "Handlus는 MCP 릴레이를 통해 AI 에이전트가 로그인된 브라우저와 컴퓨터 앱을 원격으로 조작하게 해 주며, 무료로 시작할 수 있습니다. 페이지 내용과 스크린샷은 저장하지 않는다고 안내하지만, 연결 토큰을 가진 사람은 브라우저를 제어할 수 있으므로 토큰을 안전하게 관리하고 사용하지 않는 연결은 끊어야 합니다."
-featured_image: "https://cybecho.github.io/covers/post450-diagram.webp"
+featured_image: "image_817421ef01c28842d263368e.webp"
 notion_id: "4281bab9-e3f8-8129-b5aa-e0beb412e9f7"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-8129-b5aa-e0beb412e9f7"
 - Handlus는 AI 에이전트에게 내 브라우저와 컴퓨터를 이름으로 골라 맡기는 MCP 연결 도구입니다.
 - 확장 프로그램과 컴퓨터 앱을 설치하면 Claude Code 같은 에이전트가 실제 로그인된 화면에서 일합니다.
 - 무료 등급으로 시작할 수 있지만, 토큰을 가진 사람이 내 브라우저를 운전한다는 점은 분명히 알아야 합니다.
-![Image](<https://cybecho.github.io/covers/post450-diagram.webp>)
+![Image](image_817421ef01c28842d263368e.webp)
 
 에이전트에게 일을 시켰는데 정작 필요한 화면은 로그인된 내 브라우저 안에만 있는 경우, 많으시죠? Handlus는 그 간극을 메우는 도구입니다. 에이전트라는 머리와 브라우저와 컴퓨터라는 손을, MCP 릴레이로 연결합니다. 계정별 브라우저를 이름으로 골라 맡길 수 있다는 점이 핵심입니다!
 
@@ -27,7 +27,7 @@ notion_id: "4281bab9-e3f8-8129-b5aa-e0beb412e9f7"
 
 ## 어떻게 연결합니까?
 
-![Image](<https://cybecho.github.io/covers/post450-handlus.webp>)
+![Image](image_5937f9f699451311d66d97c8.webp)
 
 설치는 세 단계입니다. 먼저 Chrome, Edge, Whale 같은 브라우저에 확장 프로그램을 설치하고 계정을 인증합니다. 다음으로 에이전트에 연결 주소를 추가합니다. 컴퓨터까지 맡기고 싶으면 Handlus 앱을 설치해 허용하면 됩니다. Claude Code, Codex, ChatGPT, Claude 같은 에이전트와 연결해 쓸 수 있습니다.
 

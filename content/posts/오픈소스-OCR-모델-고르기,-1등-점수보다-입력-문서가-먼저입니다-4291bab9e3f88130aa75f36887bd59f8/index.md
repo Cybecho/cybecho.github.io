@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["Self-Hosted AI"]
 description: "오픈소스 OCR 모델 여덟 개를 점수, 출력 형식, 필기, 라이선스로 비교했습니다. LightOnOCR-3와 Chandra OCR 2의 점수 차이 해석부터 문서 종류별 선택 기준까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post456-diagram.webp"
+featured_image: "image_1a087e0336971a5b64c3f90e.webp"
 notion_id: "4291bab9-e3f8-8130-aa75-f36887bd59f8"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4291bab9-e3f8-8130-aa75-f36887bd59f8"
 - 오픈소스 OCR 모델의 정답은 1등 점수가 아니라, 어떤 문서를 넣느냐에 따라 달라집니다.
 - 공개 점수 선두는 LightOnOCR-3-4B 86.3점과 Chandra OCR 2 85.8점이지만, 1~2점 차이는 노이즈 수준입니다.
 - 필기·양식·위치 정보·라이선스 중 무엇이 중요한지 정하고, 내 문서로 직접 비교하는 것이 순서입니다.
-![Image](<https://cybecho.github.io/covers/post456-diagram.webp>)
+![Image](image_1a087e0336971a5b64c3f90e.webp)
 
 PDF를 Markdown으로 바꾸려고 OCR 모델을 찾다가, 이름만 열 개가 넘어서 멈춘 적 있으시죠? 요즘 강한 오픈 OCR은 GPU 한 장에서 도는 1B에서 5B 규모의 비전-언어 모델입니다. 문제는 순위가 아니라 용도입니다. 같은 모델도 영어 PDF, 손글씨 양식, 스탬프 찍힌 아카이브에서는 전혀 다르게 동작합니다!
 
@@ -31,7 +31,7 @@ PDF를 Markdown으로 바꾸려고 OCR 모델을 찾다가, 이름만 열 개가
 
 하네스도 다릅니다. 어떤 모델은 페이지를 회전하고 재시도하는 툴킷 점수이고, 어떤 모델은 단일 패스 출력 점수입니다. 필기체 카테고리나 체크박스 양식은 벤치마크가 아예 다루지 않습니다. 내 문서가 그쪽이라면 점수표는 출발점일 뿐입니다.
 
-![Image](<https://cybecho.github.io/covers/post456-output.webp>)
+![Image](image_72aaf85a21862205e671cc92.webp)
 
 ## 출력 형식이 코드를 결정합니다
 

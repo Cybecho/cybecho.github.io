@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","obsidian"]
 series: ["AI Harness"]
 description: "그록 봇과 옵시디언 볼트를 연결하면 여러 에이전트가 공유하는 기억을 마크다운 파일로 관리해 같은 설명과 실수를 줄일 수 있습니다. 원본 자료와 정리된 노트를 분리하고, 봇이 볼트를 정리·검색하도록 구성하되 접근 범위와 동기화를 확인하고 비밀번호나 API 키는 저장하지 않아야 합니다."
-featured_image: "https://cybecho.github.io/covers/post424-diagram.webp"
+featured_image: "image_7aa1088d2261089d100c28ab.webp"
 notion_id: "4251bab9-e3f8-8197-ae7a-e28c386f03ce"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-8197-ae7a-e28c386f03ce"
 - 봇에게 기억을 맡기면, 봇은 지난 실수를 또 합니다. 기억이 봇 안에 갇혀 있기 때문입니다.
 - 옵시디언 볼트를 봇의 기억으로 쓰면, 기억이 마크다운 파일로 내 손에 남습니다.
 - 공식 커넥터가 나왔고, 볼트 정리 전담 봇과 밤마다 정리하는 구조까지 갖춰졌습니다!
-![Image](<https://cybecho.github.io/covers/post424-diagram.webp>)
+![Image](image_7aa1088d2261089d100c28ab.webp)
 
 봇에게 같은 설명을 세 번쯤 반복해본 적 있으시죠? 지난주에 정리한 결정이 이번 주에는 사라져 있고, 했던 실수를 또 합니다. 기억이 봇 안에 갇혀 있어서 그렇습니다. 열면 볼 수 있는 파일이 아니라, 꺼낼 수 없는 대화 기록이기 때문입니다. 기억을 파일로 꺼내는 순간, 봇과의 대화가 달라집니다!
 
@@ -50,7 +50,7 @@ flowchart TD
 
 이 방식을 담은 오픈소스 스킬은 4,700명 넘는 개발자가 별을 눌렀습니다. 클로드 코드, 코덱스, 그록 봇, 제미나이 CLI를 포함해 8개 에이전트에서 같은 볼트를 공유 메모리로 씁니다.
 
-![Image](<https://cybecho.github.io/covers/post424-grok-obsidian.webp>)
+![Image](image_c5bbd348fbdf2d17c7bb82e1.webp)
 
 설치는 몇 분이면 되고, 쓰는 명령은 세 개입니다. 초기화하고, 저장하고, 찾는 것입니다. 밤마다 도는 에이전트가 오래된 사실을 고치고, 연결 안 된 노트를 잇고, 색인을 다시 만듭니다. 여러 봇이 같은 볼트를 읽습니다!
 

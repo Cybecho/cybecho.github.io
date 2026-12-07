@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","보안","인사이트"]
 series: ["AI Harness"]
 description: "구글 AI Pro 18개월 무료라는 주장은 공식 혜택이 아니며, 확인된 혜택은 미국 학생 대상 12개월입니다. 비공식 도구에 계정 정보와 결제 카드를 맡기면 정보 유출, 약관 위반, 혜택 회수나 계정 정지 위험이 있으므로 공식 페이지에서 조건을 확인하고 낯선 도구는 피해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post427-diagram.webp"
+featured_image: "image_bdfe5fd783a591c08bac6ebf.webp"
 notion_id: "4251bab9-e3f8-81b9-bf8e-cef18303cebd"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-81b9-bf8e-cef18303cebd"
 - 구글 AI 프로를 18개월 무료로 쓴다는 주장이 퍼지고 있습니다. 학생 인증도, 지역 변경도 필요 없다는 말입니다.
 - 확인된 공식 혜택은 미국 학생 대상 12개월뿐이고, 18개월은 구글의 혜택이 아닙니다.
 - 무료라는 말 뒤에는 계정 정보와 결제 카드를 낯선 도구에 맡기는 위험이 있습니다!
-![Image](<https://cybecho.github.io/covers/post427-diagram.webp>)
+![Image](image_bdfe5fd783a591c08bac6ebf.webp)
 
 18개월 무료라는 말이 돌고 있다면 어떨까요? 학생 인증도 필요 없고, 지역을 바꿀 필요도 없다는 말까지 붙어 있습니다. 듣기에는 달콤합니다. 그런데 그 말의 뒤를 따라가 보면, 무료가 아니라 다른 대가를 치르는 구조가 나옵니다. 공짜라는 말이 나올수록, 무엇으로 내는지 먼저 봐야 합니다!
 

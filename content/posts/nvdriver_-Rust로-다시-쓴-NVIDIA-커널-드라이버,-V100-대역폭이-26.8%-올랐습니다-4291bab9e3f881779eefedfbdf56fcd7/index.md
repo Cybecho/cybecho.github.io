@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","리버스엔지니어링","Infra"]
 series: ["Let's Linux!"]
 description: "NVIDIA 독점 커널 드라이버를 대체하려는 클린룸 Rust 드라이버 nvdriver를 정리했습니다. 제한 해제 목록, V100 실물 검증 수치와 다른 GPU의 검증 경계까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post454-diagram.webp"
+featured_image: "image_4a02e61472336e95d3fad0e6.webp"
 notion_id: "4291bab9-e3f8-8177-9eef-edfbdf56fcd7"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4291bab9-e3f8-8177-9eef-edfbdf56fcd7"
 - nvdriver는 NVIDIA 독점 커널 드라이버를 대체하려는 클린룸 방식의 오픈소스 Rust 드라이버입니다.
 - 기존 CUDA 라이브러리와 PyTorch를 수정 없이 쓰는 것을 목표로 하고, 제품 등급별 소프트웨어 제한 해제를 내세웁니다.
 - Tesla V100 실물 검증에서는 메모리 대역폭이 26.8% 올랐지만, 다른 GPU는 아직 오프라인 검증 단계입니다.
-![Image](<https://cybecho.github.io/covers/post454-diagram.webp>)
+![Image](image_4a02e61472336e95d3fad0e6.webp)
 
 GPU 드라이버가 하드웨어가 아니라 등급표로 기능을 막는다면 어떨까요? 소비자용 카드끼리 데이터를 직접 주고받는 P2P 전송, NVENC 동시 인코딩 세션 수 같은 제한이 대표적입니다. nvdriver는 그 제한을 커널 드라이버 수준에서 풀겠다는 프로젝트입니다. `#![no_std]` Rust 코어에 최소한의 C 연결 계층을 붙인 구조로, x86_64와 ARM64의 외장 PCIe GPU를 대상으로 합니다!
 
@@ -27,7 +27,7 @@ GPU 드라이버가 하드웨어가 아니라 등급표로 기능을 막는다�
 
 ## 무엇을 그대로 두고 무엇을 바꿉니까?
 
-![Image](<https://cybecho.github.io/covers/post454-hero.webp>)
+![Image](image_1c823d8216a863df5ae70ce1.webp)
 
 바꾸는 건 커널 드라이버뿐입니다. `libcuda.so`, `nvidia-smi`, PyTorch, cuDNN, NCCL, `llama.cpp` 같은 사용자 공간 소프트웨어는 수정 없이 쓰는 것이 목표입니다. 기존 모듈과는 정확한 버전 브리지로 연결합니다. Maxwell부터 Volta까지는 Rust로 직접 지원하고, Turing 이후는 GSP-RM 경로를 탑니다.
 

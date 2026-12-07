@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","skill"]
 series: ["AI Harness"]
 description: "rsrc는 X와 레딧을 포함한 7개 커뮤니티 사이트를 에이전트가 직접 읽어 본문, 날짜, 반응 수를 JSON으로 제공하는 무료 오픈소스 도구입니다. 웹 검색이 놓치는 커뮤니티 반응을 보완하며, CLI와 에이전트 스킬로 사용할 수 있고 API 키는 필요하지 않습니다. 로그인이나 캡차 등으로 읽지 못하면 오류로 알려 리서치 결과를 과장하지 않습니다."
-featured_image: "https://cybecho.github.io/covers/post438-diagram.webp"
+featured_image: "image_7a3f6eeea6e7f9dc05abbb22.webp"
 notion_id: "4271bab9-e3f8-81ea-994a-c4a97a66e618"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81ea-994a-c4a97a66e618"
 - 웹 검색은 X와 레딧을 잘 못 읽어서, 리서치가 늘 반쪽이었습니다.
 - 이 도구는 X와 레딧을 포함해 7개 사이트를 에이전트가 직접 읽게 해 줍니다.
 - 무료 오픈소스에 API 키도 없어서, CLI와 에이전트 스킬 두 가지로 바로 쓸 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post438-diagram.webp>)
+![Image](image_7a3f6eeea6e7f9dc05abbb22.webp)
 
 에이전트에게 리서치를 맡긴 적 있으시죠? 웹 검색을 돌리면 X와 레딧은 거의 안 잡힙니다. 그런데 진짜 반응은 다 커뮤니티에 있습니다. 커뮤니티가 빠지면 조사가 늘 뭔가 비어 있습니다. 클로드에게 리서치를 맡길 때마다 아쉽던 구멍이 바로 여기였습니다!
 
@@ -31,7 +31,7 @@ notion_id: "4271bab9-e3f8-81ea-994a-c4a97a66e618"
 
 이 도구는 에이전트가 그 사이트들을 직접 읽게 해 줍니다. X와 레딧, 해커 뉴스, 유튜브, 링크드인, 인스타그램, 앱 스토어까지 7개 사이트를 다룹니다. 검색이 못 읽는 곳을 에이전트가 직접 가서 읽는 구조입니다!
 
-![Image](<https://cybecho.github.io/covers/post438-thumb.webp>)
+![Image](image_0c0f5a355764355d55293cf0.webp)
 
 ```mermaid
 flowchart TD

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","skill"]
 series: ["AI Media"]
 description: "유튜브 제작의 분석부터 썸네일까지 돕는 도구 4종을 소개하며, 각 도구의 기능과 라이선스, 비용, API 키 등 사용 조건을 함께 살펴봅니다. 다운로드·별 수치는 시점과 집계 기준에 유의해야 하며, 무료·자동화라는 표현에도 실제 사용 경로와 전제 조건이 있음을 강조합니다."
-featured_image: "https://cybecho.github.io/covers/post436-diagram.webp"
+featured_image: "image_3b52fd3b8c94e77344f6c65d.webp"
 notion_id: "4271bab9-e3f8-81a3-91b1-c354de585a75"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81a3-91b1-c354de585a75"
 - 터진 영상의 자막과 정보를 뽑아 분석하고, 대본만으로 모션그래픽을 만들고, 코드로 편집하고, 썸네일까지 뽑는 도구 4종이 모였습니다.
 - 숫자는 소개 글과 다를 수 있습니다. 별 개수와 다운로드 수는 직접 확인한 최신 수치로 정리했습니다.
 - 무료로 보이는 도구도 조건이 있습니다. 라이선스와 유료 크레딧, API 키 전제를 함께 봐야 합니다.
-![Image](<https://cybecho.github.io/covers/post436-diagram.webp>)
+![Image](image_3b52fd3b8c94e77344f6c65d.webp)
 
 유튜브 자동화는 손이 많이 가는 일의 연속입니다. 터진 영상을 분석하고, 모션그래픽을 만들고, 편집하고, 썸네일을 뽑고, 업로드까지 해야 합니다. 각 단계마다 도구가 하나씩 있다면, 손이 가는 곳이 줄어듭니다. 네 가지 도구를 한 자리에 모아봤습니다!
 
@@ -37,7 +37,7 @@ notion_id: "4271bab9-e3f8-81a3-91b1-c354de585a75"
 
 다만 대본만 주면 된다는 말에는 조건이 있습니다. 스튜디오 앱에서는 대본을 적으면 영상이 나옵니다. 에이전트 스킬 9개도 있습니다. 그런데 오픈소스 CLI 경로는 HTML을 직접 써야 합니다. 대본만으로 되는 길과 직접 만들어야 하는 길이 다르다는 점을 구분해야 합니다!
 
-![Image](<https://cybecho.github.io/covers/post436-hyperframes.webp>)
+![Image](image_9b3ec716c6b12825f17a2102.webp)
 
 ```mermaid
 flowchart TD

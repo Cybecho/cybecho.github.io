@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Infra","이론"]
 series: ["HW"]
 description: "MIT 확률적 컴퓨팅 연구를 정리했습니다. 확률 비트로 불확실성을 직접 계산하면 전력을 크게 줄일 수 있다는 내용입니다. 100배에서 1만 배라는 수치의 기준과 100만 피비트 하드웨어의 현주소, 아직 증명되지 않은 에너지 실측까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post429-diagram.webp"
+featured_image: "image_462bdd96303f98064d175d99.webp"
 notion_id: "4261bab9-e3f8-818f-aee6-c65ffd174525"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4261bab9-e3f8-818f-aee6-c65ffd174525"
 - 지금 AI는 모든 계산을 정확하게 하려 듭니다. 그 정확함의 대가는 막대한 전력입니다.
 - MIT 연구진의 해법은 확률적 컴퓨팅입니다. 불확실성을 직접 계산해, 전력을 크게 줄이는 방식입니다.
 - 연구진은 기존 방식보다 100배에서 1만 배까지 전력을 줄일 수 있다고 밝혔습니다!
-![Image](<https://cybecho.github.io/covers/post429-diagram.webp>)
+![Image](image_462bdd96303f98064d175d99.webp)
 
 AI 데이터센터의 전기 요금 고지서를 본 적 있으시죠? 모델이 커질수록 숫자가 따라옵니다. 지금 AI는 모든 값을 32비트나 16비트 고정 정밀도로 계산합니다. 정확하게 계산하려다 보니 전력이 기하급수적으로 늘어납니다. 그런데 인간의 뇌는 불확실한 상황에서도 효율적으로 판단합니다. 정확함을 조금 덜어내면, 전력은 얼마나 줄일 수 있을까요?
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "도메인 지식과 고객 신뢰만으로는 AI 시대의 해자가 되기 어렵고, 중요한 것은 대체 여부가 아니라 대체 속도입니다. 대체되기 전에 고객 워크플로와 데이터에 깊이 자리 잡고 다음 방어선을 구축해야 하며, 규제나 물리적 자산처럼 복제가 어려운 요소도 함께 고려해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post461-diagram.webp"
+featured_image: "image_378c68ee88b0cf5b16328997.webp"
 notion_id: "42a1bab9-e3f8-8128-9688-ef0268dc2410"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-8128-9688-ef0268dc2410"
 - 도메인 지식과 고객 신뢰 관계는 AI 시대의 해자가 아니라는 주장이 나왔습니다.
 - Anthropic이나 OpenAI에게 대체되지 않는다는 안심은 거짓에 가깝고, 모두 대체되며 시간문제라는 것입니다.
 - 진짜 질문은 대체 여부 아니라, 대체되는 속도와 그 전에 무엇을 만들 것인가입니다.
-![Image](<https://cybecho.github.io/covers/post461-diagram.webp>)
+![Image](image_378c68ee88b0cf5b16328997.webp)
 
 우리 사업은 도메인을 아니까 안전하다고 말하는 장면, 익숙하시죠? 그 안심을 정면으로 부정하는 글이 화제가 됐습니다. 요지는 이렇습니다. 대체되지 않는다는 말은 거짓에 가깝고, 결국 모두 대체되며 시간문제일 뿐이라는 것입니다. 불편하지만 피하기 어려운 주장입니다!
 

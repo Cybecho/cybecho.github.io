@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","이론"]
 series: ["Essays"]
 description: "파인만이 말한 컴퓨터병 일화와 그에 대한 토론을 정리했습니다. 아크탄젠트 표 일화, 놀이와 판단력의 경계, AI 시대에 증폭되는 현상까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post446-diagram.webp"
+featured_image: "image_46fbbe2c25f435dd0fa9f9f2.webp"
 notion_id: "4281bab9-e3f8-81ab-a377-e3fde4e0afa5"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-81ab-a377-e3fde4e0afa5"
 - 컴퓨터병은 기계로 할 수 있는 일이 늘어나는 즐거움에 빠져, 정작 중요한 일을 놓치는 상태를 가리키는 말이었습니다.
 - 로스앨러모스의 계산 그룹을 이끈 프랭클이 그 병에 걸려, 이미 있는 아크탄젠트 표를 자동 계산하는 일에 매달렸습니다.
 - 치료법은 호기심을 끄는 게 아니었습니다. 중요한 일과 재미있는 일을 구분하는 판단이었습니다.
-![Image](<https://cybecho.github.io/covers/post446-diagram.webp>)
+![Image](image_46fbbe2c25f435dd0fa9f9f2.webp)
 
 자동화 스크립트를 짜다 보면 어느 순간 목적이 흐려지는 경험이 있었습니다. 원래는 반복 작업 하나를 줄이려던 일이, 어느새 대시보드를 붙이고 알림을 달고 예외 처리를 늘리는 공사로 번졌습니다. 결과물은 멋있어졌는데 정작 원래 하려던 일은 제자리였습니다. 이 감각에 오래된 이름이 있었습니다. 컴퓨터병이었습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "Grok 봇의 사용 한도는 기술적 제약보다 구독료를 웃도는 연산 비용과 역마진 구조에서 비롯됩니다. 상시 실행형 에이전트는 사용자가 늘수록 적자가 커질 수 있어, 서비스는 가격 인상·한도 축소·모델 경량화로 지속 가능성을 확보해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post460-diagram.webp"
+featured_image: "image_53d1356562340f2a4819cf3a.webp"
 notion_id: "42a1bab9-e3f8-8193-b096-f6c9c4909bf7"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-8193-b096-f6c9c4909bf7"
 - Grok 봇 한도가 적다는 불만에, 서비스 비용이 매출에 비해 지속 불가능하게 높았다는 답이 나왔습니다.
 - 유료 상품 전체가 주간 사용량 풀 하나를 공유하고, 절대 수치는 공개되지 않습니다.
 - 역마진 구조에서는 사용자를 늘릴수록 적자가 커지므로, 한도는 기술이 아니라 단위 경제성의 문제입니다.
-![Image](<https://cybecho.github.io/covers/post460-diagram.webp>)
+![Image](image_53d1356562340f2a4819cf3a.webp)
 
 돈을 내고 쓰는데 한도가 금방 차면 억울하시죠? Grok 봇 사용자들이 주간 사용량이 몇 시간 만에 100%에 닿는다고 호소하자, 돌아온 답은 짧았습니다. 봇을 서비스하는 비용이 매출에 비해 지속 불가능하게 높았다는 것입니다. 한도를 줄였다는 공식 발표는 없지만, 이유만큼은 분명해졌습니다!
 

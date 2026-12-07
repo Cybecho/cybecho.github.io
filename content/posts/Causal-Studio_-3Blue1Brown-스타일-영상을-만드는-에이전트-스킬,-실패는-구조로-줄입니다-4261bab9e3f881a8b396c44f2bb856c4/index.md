@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","video-generation"]
 series: ["AI Harness"]
 description: "복잡한 수학 개념을 애니메이션으로 만드는 에이전트 스킬을 정리했습니다. 장면을 작은 파일로 나누고 스크립트와 코드를 동기화하는 구조입니다. 네 가지 스킬의 역할 분담, 세 단계 제작 과정, 전체와 부분 제작 방식을 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post430-diagram.webp"
+featured_image: "image_0fb3015280e24823e23341a4.webp"
 notion_id: "4261bab9-e3f8-81a8-b396-c44f2bb856c4"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4261bab9-e3f8-81a8-b396-c44f2bb856c4"
 - 복잡한 수학 개념을 3Blue1Brown 스타일 애니메이션으로 만드는 에이전트 스킬이 공개됐습니다.
 - 긴 파이프라인에서 작은 실수 하나가 전체를 무너뜨리는 문제를, 장면을 작은 파일로 나누고 스크립트와 코드를 동기화해 줄입니다.
 - 네 가지 스킬이 기획부터 검증까지 나눠 맡고, 전체 영상과 원하는 단계만 골라서 만들 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post430-diagram.webp>)
+![Image](image_0fb3015280e24823e23341a4.webp)
 
 수학 영상을 만들다 보면 이런 순간이 있습니다. 그래프가 겹치고, 나레이션 싱크가 어긋나고, 한 장면을 고치려다 전체를 다시 렌더링하게 됩니다. AI가 만드는 영상에서 흔한 실수입니다. 그런데 이 실수는 모델이 나빠서가 아니라, 파이프라인이 길기 때문입니다. 기획부터 렌더링, 나레이션 합성까지 이어지는 긴 과정에서 작은 실수 하나가 전체를 무너뜨립니다!
 
@@ -31,7 +31,7 @@ notion_id: "4261bab9-e3f8-81a8-b396-c44f2bb856c4"
 
 이 스킬은 그 시행착오를 수십 번 겪으며 다듬어졌습니다. 교육 영상을 만들던 팀이, 매님이 왜 자꾸 실패하는지 파고든 결과입니다. 해법은 거창하지 않습니다. 장면을 작은 파일들로 나누고, 스크립트와 코드를 동기화하는 구조입니다. 수정이 가능해야 하고, 실패해도 처음부터 다시 만들지 않아야 합니다.
 
-![Image](<https://cybecho.github.io/covers/post430-did-preview.webp>)
+![Image](image_a42946efbf43b3a30a7c5b55.webp)
 
 ## 네 가지 스킬은 어떻게 나뉠까요?
 

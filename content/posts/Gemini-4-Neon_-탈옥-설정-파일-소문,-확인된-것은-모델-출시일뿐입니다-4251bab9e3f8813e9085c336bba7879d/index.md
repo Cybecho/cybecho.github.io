@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","보안","Prompt"]
 series: ["AI Harness"]
 description: "제미나이 4 네온의 탈옥 설정 파일이 제한을 풀어준다는 주장은 검증되지 않았으며, 확인된 사실은 모델의 출시일뿐입니다. 출처 불명의 파일은 계정 정지와 보안 위험을 초래할 수 있고 효과도 오래가지 않으므로, 공식 문서와 검증된 하네스 설정을 이용하는 것이 안전합니다."
-featured_image: "https://cybecho.github.io/covers/post425-diagram.webp"
+featured_image: "image_72894ab6ee0ec143b8d94a19.webp"
 notion_id: "4251bab9-e3f8-813e-9085-c336bba7879d"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4251bab9-e3f8-813e-9085-c336bba7879d"
 - 설정 파일 하나로 최신 모델의 제한을 풀 수 있다는 주장이 퍼지고 있습니다.
 - 확인된 것은 모델이 2026년 11월 18일에 나왔다는 사실뿐이고, 설정 파일의 효과는 검증되지 않았습니다.
 - 탈옥 설정은 계정 정지와 보안 위험을 부르고, 효과도 금방 사라집니다!
-![Image](<https://cybecho.github.io/covers/post425-diagram.webp>)
+![Image](image_72894ab6ee0ec143b8d94a19.webp)
 
 최신 모델이 나왔는데, 설정 파일 하나면 제한이 풀린다는 글이 돌고 있다면 어떨까요? 좋아요 수백 개가 붙어 있고, 댓글에는 성공했다는 말이 이어집니다. 그런데 그 글에 적힌 방법의 효과는 아무도 제대로 검증하지 않았습니다. 소문이 퍼지는 속도와 검증 속도는 다릅니다!
 

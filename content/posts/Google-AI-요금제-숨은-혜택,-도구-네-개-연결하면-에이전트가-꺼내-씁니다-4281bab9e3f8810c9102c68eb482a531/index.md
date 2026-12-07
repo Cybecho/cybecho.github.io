@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "Google AI Pro와 Ultra에는 Colab 컴퓨팅 단위, 클라우드 크레딧, Flow 크레딧, 대용량 저장소가 포함되어 있으며, 관련 도구 네 개를 에이전트에 연결하면 필요할 때 명령어로 활용할 수 있습니다. GPU 종류와 지역별 제공 여부, 크레딧 만료일은 계정에서 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post448-diagram.webp"
+featured_image: "image_ac9380bc9aa7c4f3cdb3669e.webp"
 notion_id: "4281bab9-e3f8-810c-9102-c68eb482a531"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-810c-9102-c68eb482a531"
 - Google AI Pro와 Ultra 요금제에는 Colab 컴퓨팅 단위, 클라우드 크레딧, Flow 크레딧, 대용량 저장소가 함께 들어 있습니다.
 - 도구 네 개를 에이전트 대화창에 연결하면 이 혜택들을 명령어로 꺼내 쓸 수 있습니다.
 - 다만 GPU 종류와 지역 제공 여부는 계정마다 다르므로, 내 계정 화면에서 먼저 확인해야 합니다.
-![Image](<https://cybecho.github.io/covers/post448-diagram.webp>)
+![Image](image_ac9380bc9aa7c4f3cdb3669e.webp)
 
 구독료는 매달 나가는데 혜택은 절반도 못 쓰고 있는 기분, 익숙하시죠? Google AI 요금제가 그렇습니다. 채팅과 코딩 한도만 보고 가입했는데, 안을 열어 보면 Colab 컴퓨팅 단위, Google Cloud 크레딧, Flow 크레딧, 수십 TB 저장소가 한 묶음으로 들어 있습니다. 문제는 이 혜택들이 각자 다른 화면에 흩어져 있어, 연결하지 않으면 그냥 사라진다는 점입니다!
 

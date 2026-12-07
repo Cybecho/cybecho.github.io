@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","ProxMox"]
 series: ["Let's Homelab!"]
 description: "집 서버에 프로젝트별 VM과 Claude Code 에이전트를 상시 실행하는 개발 공장 구축 사례를 정리했습니다. VLAN 격리, 비밀정보 프록시, 이슈 기반 작업과 정기 작업 권한 설계까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post453-diagram.webp"
+featured_image: "image_842fb2d42b7a07bf10e808ae.webp"
 notion_id: "4291bab9-e3f8-8105-9819-c01b63223640"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4291bab9-e3f8-8105-9819-c01b63223640"
 - 집 서버에 프로젝트별 VM을 만들고 Claude Code 에이전트를 상시 실행하는 개발 공장을 구축한 사례입니다.
 - VLAN 분리와 비밀정보 프록시로 에이전트를 격리하고, 배포 키는 에이전트가 닿을 수 없는 곳에 뒀습니다.
 - 작업 지시와 검토는 이슈 단위로 처리하고, VM은 망가지면 버리고 다시 만드는 소모품으로 취급합니다.
-![Image](<https://cybecho.github.io/covers/post453-diagram.webp>)
+![Image](image_842fb2d42b7a07bf10e808ae.webp)
 
 노트북에서 에이전트를 여러 개 돌리면 발열과 배터리부터 먼저 지치죠? 이 사례는 그 작업을 집의 상시 가동 머신으로 옮긴 기록입니다. 리퍼비시 Dell Optiplex Micro 7010에 13세대 i5와 RAM 32GB를 얹고 Proxmox를 깔았습니다. 프로젝트마다 별도 VM을 주고, VPN으로 어디서든 접속해 에이전트에게 일을 맡기는 구조입니다!
 
@@ -44,7 +44,7 @@ flowchart LR
 
 ## 일은 어떻게 시키고 검토합니까?
 
-![Image](<https://cybecho.github.io/covers/post453-prefixj.webp>)
+![Image](image_22c2636c895589aa29869072.webp)
 
 제어 도구는 직접 만들었습니다. VM 생성부터 저장소 권한, 비밀정보, 개발 도구 설치까지 한 번에 구성해, 망가진 환경은 수작업 없이 재생성합니다. 작업은 이슈에 라벨을 붙여 시작합니다. 조사, 계획, 구현 단계가 라벨로 구분되고, 각 작업은 독립 세션으로 돌아갑니다. VM이 재부팅돼도 이슈 번호를 기준으로 세션을 이어받습니다!
 

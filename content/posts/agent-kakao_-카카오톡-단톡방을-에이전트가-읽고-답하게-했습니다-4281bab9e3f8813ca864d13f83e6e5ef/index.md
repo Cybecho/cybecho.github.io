@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","mcp"]
 series: ["AI Harness"]
 description: "agent-kakao는 접근성 API를 통해 AI 에이전트가 허용된 카카오톡 방의 대화를 읽고 검색·요약하거나 메시지를 보내도록 하는 CLI·MCP 도구입니다. 방별 권한, 전송 검증, 반복 전송 제한 등 안전장치를 갖췄지만, 공식 도구가 아니며 이용약관과 계정 제한 가능성을 고려해 신중하게 사용해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post444-diagram.webp"
+featured_image: "image_c7019f42df91b6e31e6168fb.webp"
 notion_id: "4281bab9-e3f8-813c-a864-d13f83e6e5ef"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-813c-a864-d13f83e6e5ef"
 - agent-kakao는 AI 에이전트가 카카오톡 데스크톱 앱의 허용된 방을 읽고 메시지를 보낼 수 있게 하는 CLI·MCP 서버입니다.
 - 화면 좌표를 누르는 방식이 아니라 접근성 API를 쓰며, 읽기와 검색부터 예약 전송과 자동 답장까지 JSON으로 다룹니다.
 - 핵심은 기능보다 권한 경계입니다. 등록한 방만 접근하고, 전송 상태와 검증 실패를 여러 겹으로 막았습니다.
-![Image](<https://cybecho.github.io/covers/post444-diagram.webp>)
+![Image](image_c7019f42df91b6e31e6168fb.webp)
 
 단톡방을 하루만 비워도 대화가 수백 줄씩 쌓이는 경험, 다들 있으시지 않습니까? 중요한 공지는 잡담 사이에 묻히고, 답장해야 할 말은 스크롤 위로 사라졌습니다. agent-kakao는 Claude Code 같은 AI 에이전트에게 그 밀린 대화를 읽히고, 찾고, 필요하면 답장까지 맡기려는 도구입니다! Windows와 macOS의 카카오톡 데스크톱 앱을 대상으로 하며, 현재 소개된 버전은 v1.2.2이고 MIT 라이선스로 공개됐습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["Self-Hosted AI"]
 description: "Heretic은 프롬프트 우회 대신 모델 가중치에서 거절 행동을 담당하는 방향을 찾아 제거하고, 성능 저하를 최소화하면서 모델의 응답 성격을 조정하는 오픈소스 도구입니다. 다만 악성 모델 파일에 주의해야 하며, 저장소는 2026년 11월 28일 아카이브됐지만 코드는 공개돼 있습니다."
-featured_image: "https://cybecho.github.io/covers/post451-diagram.webp"
+featured_image: "image_b155f4c24f8c0dd9b1f9c28d.webp"
 notion_id: "4281bab9-e3f8-81b8-8ea0-d8d161dd2000"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-81b8-8ea0-d8d161dd2000"
 - Heretic은 프롬프트가 아니라 모델 가중치를 고쳐 거절 행동 자체를 줄이는 오픈소스 도구입니다.
 - 거절 방향을 찾아 지우는 원리를 자동 탐색으로 다듬어, 성능 저하를 최소화하면서 거절만 줄입니다.
 - 2026년 11월 28일 저장소가 아카이브됐지만 코드는 공개돼 있어 지금도 쓸 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post451-diagram.webp>)
+![Image](image_b155f4c24f8c0dd9b1f9c28d.webp)
 
 AI에게 거절당해 본 적 있으시죠? 보통은 프롬프트를 바꿔 가며 우회하는데, Heretic은 접근 자체가 다릅니다. 모델 안에서 거절을 담당하는 방향을 찾아 가중치에서 지워 버립니다. 재학습이 아니라 수술에 가깝습니다. 별이 4만 개를 넘겼고, 이 도구로 만든 모델이 수천 개 공개됐을 만큼 반향이 컸습니다!
 

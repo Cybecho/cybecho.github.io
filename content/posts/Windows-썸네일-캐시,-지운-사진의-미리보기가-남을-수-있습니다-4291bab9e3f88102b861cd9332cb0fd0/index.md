@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","보안","인사이트"]
 series: ["Don't Hate Windows!"]
 description: "Windows는 파일 탐색기에서 생성한 썸네일을 캐시에 별도로 저장하므로 원본 사진을 삭제해도 미리보기가 남을 수 있습니다. 다만 썸네일이 한 번도 생성되지 않은 파일은 흔적이 없으며, 삭제를 마무리하려면 디스크 정리로 캐시를 비우고 필요하면 썸네일 캐싱을 제한해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post457-diagram.webp"
+featured_image: "image_3cb1e23e0e31a315159578a7.webp"
 notion_id: "4291bab9-e3f8-8102-b861-cd9332cb0fd0"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4291bab9-e3f8-8102-b861-cd9332cb0fd0"
 - Windows는 파일 탐색기에서 미리보기를 만든 사진의 썸네일을 별도 데이터베이스에 보관합니다.
 - 원본을 지워도 썸네일은 자동으로 지워지지 않아, 작은 미리보기가 남을 수 있습니다.
 - 다만 모든 삭제 사진이 남는 것은 아니며, 미리보기가 생성된 적 없는 파일은 흔적도 없습니다.
-![Image](<https://cybecho.github.io/covers/post457-diagram.webp>)
+![Image](image_3cb1e23e0e31a315159578a7.webp)
 
 사진을 지웠으니 끝이라고 생각했는데, 미리보기가 어딘가에 남아 있다면 어떨까요? Windows의 썸네일 캐시가 바로 그 구조입니다. 파일 탐색기는 사진과 영상, 일부 문서의 미리보기를 매번 만들지 않으려고 크기별 데이터베이스에 저장합니다. `thumbcache_256.db` 같은 파일이 사용자 프로필의 Explorer 폴더 안에 들어 있습니다!
 

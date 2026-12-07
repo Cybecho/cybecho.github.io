@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "Grok은 시스템 프롬프트 공개, Claude Code 설정을 읽는 자체 코딩 에이전트, 경쟁 도구 안에서 리뷰와 작업 위임을 지원하는 플러그인 등 공식·커뮤니티 도구 생태계를 무료로 개방했습니다. 다만 공개된 프롬프트는 특정 시점의 기록일 수 있어 현재 운영 중인 프롬프트와 같다고 보장할 수 없습니다."
-featured_image: "https://cybecho.github.io/covers/post442-diagram.webp"
+featured_image: "image_fd56e2868ee0af2c87ede35e.webp"
 notion_id: "4271bab9-e3f8-810b-9014-c6f75721a8c6"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-810b-9014-c6f75721a8c6"
 - Grok 도구 생태계가 공식 저장소 7개와 커뮤니티 저장소까지 합쳐 14개 규모로 열렸고, 전부 무료로 쓸 수 있다고 소개됐습니다.
 - 핵심은 봇 뒤의 실제 시스템 프롬프트 공개, 자체 코딩 에이전트, 경쟁 에이전트 안에서 Grok을 리뷰어로 부르는 공식 플러그인입니다.
 - 판은 확실히 열렸습니다. 다만 프롬프트 공개는 투명성의 증거이지, 지금 운영 중인 프롬프트와 같다는 보장은 아닙니다.
-![Image](<https://cybecho.github.io/covers/post442-diagram.webp>)
+![Image](image_fd56e2868ee0af2c87ede35e.webp)
 
 AI 도구를 고를 때 늘 걸리는 지점이 있었습니다. 모델은 좋아 보이는데, 그 모델을 감싸는 도구가 닫혀 있으면 결국 그 회사 방식대로만 써야 했습니다. 프롬프트는 비밀이고, 에이전트는 자사 제품 안에서만 돌고, 다른 도구와 섞어 쓰려면 우회로를 직접 만들어야 했습니다.
 

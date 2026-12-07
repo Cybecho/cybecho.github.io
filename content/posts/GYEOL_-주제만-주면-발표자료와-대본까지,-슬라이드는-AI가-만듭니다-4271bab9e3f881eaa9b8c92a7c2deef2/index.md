@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","video-generation"]
 series: ["AI Harness"]
 description: "주제나 문서로 발표자료와 대본을 만드는 AI 프레젠테이션 도구를 정리했습니다. 216개 테마와 22개 스타일, 파일 입력, 내보내기 형식, API와 CLI 연결 방식까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post434-diagram.webp"
+featured_image: "image_bd6f0b0e89106067109dc8c9.webp"
 notion_id: "4271bab9-e3f8-81ea-a9b8-c92a7c2deef2"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81ea-a9b8-c92a7c2deef2"
 - 주제나 문서를 주면 웹 자료 조사부터 슬라이드와 발표 대본까지 만들어주는 AI 프레젠테이션 도구가 나왔습니다.
 - 216개 테마와 22개 디자인 스타일, PDF부터 HWPX까지 파일 입력, PPTX와 PDF, HTML, PNG, 1080p MP4 내보내기를 지원합니다.
 - MIT 라이선스 오픈소스로, API나 공식 CLI 구독으로 연결해 쓸 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post434-diagram.webp>)
+![Image](image_bd6f0b0e89106067109dc8c9.webp)
 
 발표자료를 만들어야 하는 밤이 있습니다. 주제는 정해졌는데 슬라이드는 백지입니다. 자료를 찾고, 목차를 짜고, 장표를 만들고, 대본까지 쓰려면 밤이 깊어집니다. 그런데 주제만 주면 조사부터 슬라이드와 대본까지 만들어주는 도구가 있다면 어떨까요? 발표 준비의 순서를 바꿔보는 것입니다!
 
@@ -31,7 +31,7 @@ notion_id: "4271bab9-e3f8-81ea-a9b8-c92a7c2deef2"
 
 슬라이드는 클릭해서 바로 편집할 수 있습니다. 텍스트와 개체를 직접 고치고, AI 검토로 레이아웃을 개선할 수도 있습니다. 만든 결과는 PPTX와 PDF, HTML, PNG, 1080p MP4로 내보낼 수 있습니다. 대본은 별도 파일로도 저장됩니다. 발표를 위한 준비물이 한 번에 나오는 구조입니다!
 
-![Image](<https://cybecho.github.io/covers/post434-gyeol.webp>)
+![Image](image_ac2f71b844d0d5d5a207b31b.webp)
 
 ```mermaid
 flowchart TD

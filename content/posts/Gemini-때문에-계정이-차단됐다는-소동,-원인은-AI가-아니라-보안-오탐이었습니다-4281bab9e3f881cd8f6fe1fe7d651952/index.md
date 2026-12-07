@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","보안"]
 series: ["Essays"]
 description: "Gemini 사용으로 Google 계정이 차단됐다는 소동의 경위와 Google 해명을 정리했습니다. 서비스별 정지 원칙, 문자 인증 확대, 계정 하나에 묶인 구조의 교훈까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post452-diagram.webp"
+featured_image: "image_0e947610ab25ce3075399cda.webp"
 notion_id: "4281bab9-e3f8-81cd-8f6f-e1fe7d651952"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-81cd-8f6f-e1fe7d651952"
 - Gemini를 쓰다 Google 계정 전체가 차단됐다는 글이 퍼졌지만, Google은 보안 시스템의 오탐이었다고 밝혔습니다.
 - Gemini나 Antigravity 규칙을 어기면 그 서비스만 경고 후 꺼지는 것이 원칙이라고 Google이 못 박았습니다.
 - 그래도 계정 하나에 메일과 사진과 생계가 묶인 구조 자체가 불안의 본체입니다.
-![Image](<https://cybecho.github.io/covers/post452-diagram.webp>)
+![Image](image_0e947610ab25ce3075399cda.webp)
 
 어느 날 아침 로그인했는데 계정이 비활성화됐다는 화면이 뜬다면 어떨까요? 2026년 11월 말, 한 개발자가 Google 계정이 차단됐다는 스크린샷을 올리면서 소동이 시작됐습니다. AI 코딩 도구의 본인 확인 과정에서 벌어진 일이라, Gemini를 쓰면 계정 전체가 날아가는 것 아니냐는 공포가 번졌습니다. Gmail을 약 20년 쓴 사용자는 가족 공유 요금제까지 걸려 있어 차단이 일상과 생계에 치명적일 수 있다고 토로했습니다!
 

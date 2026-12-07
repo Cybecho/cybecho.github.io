@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","prompt-engineering"]
 series: ["Self-Hosted AI"]
 description: "Gemini 4 Neon usa un prompt per verificarne le specifiche, selezionare e installare un modello AI locale adatto al dispositivo, con approvazione dell’utente a ogni passaggio. Verifica il funzionamento offline e la velocità, conserva le conversazioni sul disco e propone aggiornamenti settimanali senza installarli automaticamente, privilegiando privacy e controllo dell’utente."
-featured_image: "https://cybecho.github.io/covers/post441-diagram.webp"
+featured_image: "image_b54f8cb35b68a1cde863e919.webp"
 notion_id: "4271bab9-e3f8-8148-ac13-da6bb19662bd"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-8148-ac13-da6bb19662bd"
 - Gemini 4 Neon은 프롬프트 하나로 내 기기에 맞는 로컬 AI를 골라 설치까지 안내하는 패키지입니다.
 - 사양 확인부터 모델 비교, 승인, 속도 조정, 주간 업그레이드 제안까지 단계마다 사용자가 결정합니다.
 - 설치가 끝나면 인터넷을 끊어도 동작하고, 대화 기록은 서버가 아니라 내 디스크에 남습니다.
-![Image](<https://cybecho.github.io/covers/post441-diagram.webp>)
+![Image](image_b54f8cb35b68a1cde863e919.webp)
 
 로컬 AI를 써 보고 싶은데, 내 노트북에 어떤 모델이 돌아갈지부터 막막하지 않으셨습니까? 모델 이름은 수백 개이고, 양자화니 VRAM이니 하는 말부터 벽처럼 느껴졌습니다. Gemini 4 Neon은 그 벽을 프롬프트 하나로 넘자는 시도입니다! 코딩 에이전트 Antigravity에 프롬프트를 넣으면, 에이전트가 기기 사양을 확인하고 감당할 수 있는 가장 강한 모델을 골라 설치까지 진행했습니다.
 
@@ -44,7 +44,7 @@ flowchart TD
 
 결정은 끝까지 사용자 몫이었습니다. 설치 단계마다 승인을 받고, Ollama를 설치한 뒤 모델을 내려받았습니다. 컨텍스트 길이는 기본 8192로 잡고, 메모리가 24GB 이상이면 16384까지 늘렸습니다. 속도를 재서 초당 5토큰보다 느리면 양자화 단계를 한 칸 낮춰 가벼운 빌드로 교체했습니다. 속도감이 품질 숫자보다 먼저라는 판단입니다!
 
-![Image](<https://cybecho.github.io/covers/post441-prompt.webp>)
+![Image](image_f33880db2c5b48a13f176f49.webp)
 
 검증 방식도 분명했습니다. Wi-Fi를 끄고 오프라인에서 답이 나오는지 확인했습니다. 인터넷이 끊겨도 동작하고, 서버로 기록이 가지 않으며, 파일이 내 디스크에 남는다는 주장을 그 자리에서 시험하는 셈입니다. GPU가 허용하면 이미지와 영상 생성도 붙였습니다. VRAM 8GB 이상이거나 Apple Silicon 메모리가 16GB 이상이면 ComfyUI를 추가하는 식입니다. 폰에서는 RAM의 40% 미만인 양자화를 고르고, PocketPal AI로 네 번의 탭 안에 설치한 뒤 비행기 모드에서 검증했습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Security","AI","이론"]
 series: ["Security"]
 description: "암호학 전문가 21명은 AI 연구소의 격자 암호 공격이 현재 NIST 표준을 깨기에는 계산 규모가 지나치게 크다고 평가했습니다. 양자내성암호 전환을 계속하고, 최고 보안 수준과 하이브리드·민첩한 설계를 채택하며, AI 연구소와 암호학계가 연구 결과를 공유할 것을 권고했습니다."
-featured_image: "https://cybecho.github.io/covers/post437-diagram.webp"
+featured_image: "image_9c303a0486f371729741c47b.webp"
 notion_id: "4271bab9-e3f8-81c0-9b84-c8b0347dc84c"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4271bab9-e3f8-81c0-9b84-c8b0347dc84c"
 - 세계 암호학 전문가 21명이 모인 그룹이 첫 성명을 냈습니다.
 - AI 연구소가 공유한 격자 암호 공격법은, 현재 표준을 깨기에는 규모가 너무 크다고 평가했습니다.
 - 결론은 전환을 멈추지 말고, 최고 보안 수준과 하이브리드, 민첩한 설계를 택하라는 것입니다.
-![Image](<https://cybecho.github.io/covers/post437-diagram.webp>)
+![Image](image_9c303a0486f371729741c47b.webp)
 
 AI가 현대 암호 체계를 무력화했다는 소문이 돌았습니다. 사실이라면 금융 시스템부터 암호화폐, 국가 안보, 인터넷 보안 체계까지 전면 재설계가 필요할 수 있습니다. 소문이 퍼지는 속도는 빠릅니다. 그런데 소문의 진위를 가리는 전문가 그룹이 등장했습니다!
 

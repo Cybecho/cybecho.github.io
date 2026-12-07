@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "TinyAgent부터 Pi, OpenCode, Hermes, OpenClaw까지 에이전트 하네스를 비교했습니다. 공통 루프와 세션 저장, 문맥 관리, 기억 방식의 차이까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post458-diagram.webp"
+featured_image: "image_5a7478fac0893c3355ef1466.webp"
 notion_id: "4291bab9-e3f8-8125-a2c6-c31ac4e3b681"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4291bab9-e3f8-8125-a2c6-c31ac4e3b681"
 - 에이전트 하네스는 모델이 요청한 도구를 실행하고 결과를 돌려주며 작업 기록을 저장하는 실행 환경입니다.
 - TinyAgent부터 OpenClaw까지 핵심 루프는 같고, 차이는 세션 저장과 문맥 관리와 기억 방식에 있습니다.
 - 같은 모델도 하네스가 다르면 전혀 다른 에이전트가 되므로, 선택 기준은 도구와 기억의 설계입니다.
-![Image](<https://cybecho.github.io/covers/post458-diagram.webp>)
+![Image](image_5a7478fac0893c3355ef1466.webp)
 
 같은 모델을 쓰는데 어떤 에이전트는 일을 끝내고, 어떤 에이전트는 중간에 길을 잃는 경험 있으시죠? 차이는 모델 바깥에 있습니다. LLM은 토큰을 받아 토큰을 만들 뿐, 파일을 직접 보지도 도구를 실행하지도 못합니다. 그 일을 대신하는 코드 전체가 하네스입니다. 모델이 두뇌라면 하네스는 몸입니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","이론"]
 series: ["Essays"]
 description: "컴퓨팅을 늘릴수록 지능이 오르는 예측 가능성과 강화학습의 세 가지 약점을 정리했습니다. 1비트 보상의 정보 효율, 콜드스타트, 리워드 해킹과 제조업 벤치마크 사례까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post445-diagram.webp"
+featured_image: "image_f877bf327615fe5e1d62aa85.webp"
 notion_id: "4281bab9-e3f8-8113-97d0-d1f23db8eaf2"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "4281bab9-e3f8-8113-97d0-d1f23db8eaf2"
 - AI 업계가 대규모 연산에 돈을 쓴 이유는 성능 향상을 미리 계산할 수 있다는 예측 가능성 때문이었습니다.
 - 강화학습은 검증 가능한 수학과 코드에서 강했지만, 1비트 보상만으로는 실패 원인과 새 풀이를 배우기 어렵습니다.
 - 다음 병목은 연산량 자체보다 보상의 정보 효율과 검증기를 얼마나 정확히 설계하느냐에 있습니다.
-![Image](<https://cybecho.github.io/covers/post445-diagram.webp>)
+![Image](image_f877bf327615fe5e1d62aa85.webp)
 
 연산을 두 배로 늘리면 모델이 얼마나 좋아질지 미리 알 수 있다면, 투자는 훨씬 쉬워지지 않겠습니까? 지난 몇 년간 AI 업계가 거대한 데이터센터와 학습 예산을 밀어붙인 배경에는 바로 그 계산 가능성이 있었습니다. 모델이 갑자기 똑똑해지기를 바라는 도박이 아니라, 투입량과 성능 사이의 곡선을 믿고 자본을 배치한 것입니다!
 
