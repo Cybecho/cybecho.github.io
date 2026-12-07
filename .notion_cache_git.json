@@ -11965,10 +11965,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "25db41d7706a52c0aec66e25884d13549e2c922f797a860f17692fb8fc1790f6",
+    "content_hash": "10ccc78e16ac04b8aa673a7f170c8d9689b929c9d485141ed78636ff92f78cce",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "42a1bab9-e3f8-8193-b096-f6c9c4909bf7": {
     "last_edited_time": "2026-12-07T00:26:00.000Z",
