@@ -11952,6 +11952,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "42a1bab9-e3f8-8139-abf2-c70afe0a4282": {
+    "last_edited_time": "2026-12-08T00:32:00.000Z",
+    "title": "HyperFrames: 바이럴 편집 효과를 골라 내 영상에 입힙니다",
+    "slug": "HyperFrames_-바이럴-편집-효과를-골라-내-영상에-입힙니다-42a1bab9e3f88139abf2c70afe0a4282",
+    "tags": [
+      "AI",
+      "video-generation",
+      "agent"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "bfcd85fd3611c01ee59b5ac82dd098b92dbb4727b336576b2bb3296585db496f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "42a1bab9-e3f8-814c-b4ff-f38a12d53df6": {
     "last_edited_time": "2026-12-07T09:28:00.000Z",
     "title": "OBLITERATUS: 재학습 없이 거부 방향만 가중치에서 덜어내는 도구입니다",
@@ -11969,6 +11987,42 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "42a1bab9-e3f8-8152-9b89-c56b4a7381a9": {
+    "last_edited_time": "2026-12-08T00:32:00.000Z",
+    "title": "Antigravity: 다른 에이전트가 agy를 불러도 되는 경계가 정해졌습니다",
+    "slug": "Antigravity_-다른-에이전트가-agy를-불러도-되는-경계가-정해졌습니다-42a1bab9e3f881529b89c56b4a7381a9",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "08a0e22b0dd7b02d367ef3f4ebcc8fdf8efecc3058ee198ffdcd0e26f3a7b195",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42a1bab9-e3f8-816b-8633-eba88823c56d": {
+    "last_edited_time": "2026-12-08T00:32:00.000Z",
+    "title": "Gemini 4 Neon: 성능의 3분의 1만 쓰는 이유가 있습니다",
+    "slug": "Gemini-4-Neon_-성능의-3분의-1만-쓰는-이유가-있습니다-42a1bab9e3f8816b8633eba88823c56d",
+    "tags": [
+      "AI",
+      "agent",
+      "prompt-engineering"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "374df1185f963d40c571725a89aaad6120c9eb64dee8f1c458def67f4cb4731b",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "42a1bab9-e3f8-8193-b096-f6c9c4909bf7": {
     "last_edited_time": "2026-12-07T00:26:00.000Z",
@@ -12003,6 +12057,78 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "42a1bab9-e3f8-81a4-a28a-ee2ae728bcc7": {
+    "last_edited_time": "2026-12-08T00:32:00.000Z",
+    "title": "전화 받는 AI를 직접 만들면 통화 한 건이 10원입니다",
+    "slug": "전화-받는-AI를-직접-만들면-통화-한-건이-10원입니다-42a1bab9e3f881a4a28aee2ae728bcc7",
+    "tags": [
+      "AI",
+      "phone-automation",
+      "agent"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "789fb23a83a369e5643aa858967bbde2a5109267feba20b62382ac7790eeb9c2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42b1bab9-e3f8-8113-99d3-c3e8ceab136f": {
+    "last_edited_time": "2026-12-08T00:33:00.000Z",
+    "title": "AI 알파 리서치: 자동화가 빠를수록 검증이 본업이 됩니다",
+    "slug": "AI-알파-리서치_-자동화가-빠를수록-검증이-본업이-됩니다-42b1bab9e3f8811399d3c3e8ceab136f",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "6f40fffcc5eb0bf78337d75ffc138a58c6a3af1e0cc335d1978c51a57e28fec7",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42b1bab9-e3f8-817c-8023-c6df383fdd0e": {
+    "last_edited_time": "2026-12-08T00:33:00.000Z",
+    "title": "AI 에이전트 회사를 만들다 공황이 온 이유, 기술보다 철학이 먼저입니다",
+    "slug": "AI-에이전트-회사를-만들다-공황이-온-이유,-기술보다-철학이-먼저입니다-42b1bab9e3f8817c8023c6df383fdd0e",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "d4e54cc1dea202bd498ad8fe3a013375867a4d0dbd0f4ffee91869e2eb3815b6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "42b1bab9-e3f8-81d5-b01a-cc06ad50aad2": {
+    "last_edited_time": "2026-12-08T00:33:00.000Z",
+    "title": "GTA 6와 저작권의 무기화, 포크 한 번에 저장소 1만 개가 사라졌습니다",
+    "slug": "GTA-6와-저작권의-무기화,-포크-한-번에-저장소-1만-개가-사라졌습니다-42b1bab9e3f881d5b01acc06ad50aad2",
+    "tags": [
+      "인사이트",
+      "보안",
+      "Git"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "18c6c521221c99a75a84e2ddecc25b3510d971ffdd350c9d790de7a7f72cbdec",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "43146a4f-fc38-4d90-b111-5f0714c131f0": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
