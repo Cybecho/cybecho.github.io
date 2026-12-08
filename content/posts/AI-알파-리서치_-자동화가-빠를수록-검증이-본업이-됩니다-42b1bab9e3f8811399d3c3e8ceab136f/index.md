@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","이론"]
 series: ["Essays"]
 description: "AI 자동화 알파 리서치를 1년 넘게 실운용한 회고의 핵심을 정리했습니다. 과최적화, 보상 해킹, 시장 구조 변화 같은 취약성과 북을 잠시 접은 이유까지 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post468-diagram.webp"
+featured_image: "image_888e1524a0d061619f958e54.webp"
 notion_id: "42b1bab9-e3f8-8113-99d3-c3e8ceab136f"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42b1bab9-e3f8-8113-99d3-c3e8ceab136f"
 - AI 자동화 알파 리서치는 아이디어 생성과 백테스트 반복 속도를 비약적으로 높입니다.
 - 후보를 많이 만들수록 우연히 좋아 보이는 전략이 늘어나, 과최적화와 데이터 스누핑이 커집니다.
 - 1년 넘게 실운용한 뒤 북을 잠시 접은 이유는 실패가 아니라 검증 체계를 다시 설계하기 위해서였습니다.
-![Image](<https://cybecho.github.io/covers/post468-diagram.webp>)
+![Image](image_888e1524a0d061619f958e54.webp)
 
 전략 후보를 하루에 수백 개 만들 수 있다면 수익도 그만큼 늘까요? 실운용 1년을 넘긴 회고의 답은 반대에 가깝습니다. 자동화는 강력하지만 동시에 취약합니다. 빨라진 것은 탐색이고, 어려워진 것은 검증입니다!
 

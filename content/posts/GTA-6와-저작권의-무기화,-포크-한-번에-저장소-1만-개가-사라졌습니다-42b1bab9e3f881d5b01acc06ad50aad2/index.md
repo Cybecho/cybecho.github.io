@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","보안","Git"]
 series: ["Essays"]
 description: "GTA 6 재컴파일 프로젝트를 둘러싼 DMCA 통지로 약 1만 100개 저장소가 비활성화된 사건을 정리했습니다. 유출 빌드 차단의 정당성과 신고, 이의 제기의 비용 비대칭을 나눠 봤습니다."
-featured_image: "https://cybecho.github.io/covers/post467-diagram.webp"
+featured_image: "image_4079e409a25017c3cf90195c.webp"
 notion_id: "42b1bab9-e3f8-81d5-b01a-cc06ad50aad2"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42b1bab9-e3f8-81d5-b01a-cc06ad50aad2"
 - Take-Two의 DMCA 통지로 GTA 6 재컴파일 프로젝트와 포크를 합쳐 약 1만 100개 저장소가 비활성화됐습니다.
 - 통지는 유출 빌드 배포를 막는 데서 나아가, 별도로 작성된 재컴파일 도구에까지 닿았습니다.
 - 신고와 이의 제기의 비용 비대칭이 핵심 쟁점입니다. 신고는 한 번에 수천 개, 복구는 소송 위험을 감수해야 합니다.
-![Image](<https://cybecho.github.io/covers/post467-diagram.webp>)
+![Image](image_4079e409a25017c3cf90195c.webp)
 
 코드를 한 줄도 쓰지 않고 포크만 눌렀는데 저장소가 사라졌습니다. 이런 일이 가능할까요? GTA 6 콘솔 빌드를 PC에서 실행하려는 재컴파일 프로젝트를 둘러싸고 실제로 벌어진 일입니다. 11월 24일 한 네트워크에서 3,007개, 12월 1일 다른 네트워크들에서 약 7,100개가 비활성화됐습니다!
 

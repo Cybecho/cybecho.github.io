@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","agent"]
 series: ["AI Media"]
 description: "Hyper Effects는 바이럴 영상 스타일을 고르고 영상을 올리면 AI 에이전트가 컷, 자막, 타이포와 움직임을 적용해 숏폼을 빠르게 제작합니다. 편집 기술의 부담을 줄이고 완성된 스타일에서 시작할 수 있지만, 콘텐츠의 차별화와 효과의 적절한 선택은 여전히 창작자의 몫입니다."
-featured_image: "https://cybecho.github.io/covers/post465-diagram.webp"
+featured_image: "image_9a0d8191579bf363b8c53b29.webp"
 notion_id: "42a1bab9-e3f8-8139-abf2-c70afe0a4282"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-8139-abf2-c70afe0a4282"
 - HyperFrames의 새 기능 Hyper Effects는 인기 숏폼 영상의 편집 스타일을 골라 내 영상에 적용합니다.
 - 수백 개 바이럴 영상을 분석해 효과로 재구현했고, 공개된 효과만 100개를 넘습니다.
 - 편집 기술을 배우지 않아도 수준 높은 숏폼을 만들 수 있다는 것이 핵심 주장입니다.
-![Image](<https://cybecho.github.io/covers/post465-diagram.webp>)
+![Image](image_9a0d8191579bf363b8c53b29.webp)
 
 숏폼을 보다 보면 이런 생각이 들죠. 저 자막이랑 전환, 어떻게 만든 걸까요? 이제는 효과를 고르고 촬영 영상을 올리면 에이전트가 그 스타일로 편집합니다. HyperFrames가 공개한 Hyper Effects가 바로 그 기능입니다. 웹과 데스크톱 앱에서 쓸 수 있습니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "구글 안티그래비티 약관 변경으로 다른 AI 에이전트가 수정하지 않은 공식 agy를 도구나 서브에이전트로 호출할 수 있게 됐습니다. 단, 인증 토큰 추출, 모델 프록시화, 사용량 공유나 재판매는 여전히 금지되며, 위반 제재는 안티그래비티 접근 제한으로 한정됩니다."
-featured_image: "https://cybecho.github.io/covers/post463-diagram.webp"
+featured_image: "image_da074c90d2d9d02d34a79adb.webp"
 notion_id: "42a1bab9-e3f8-8152-9b89-c56b4a7381a9"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-8152-9b89-c56b4a7381a9"
 - 구글 안티그래비티 약관이 바뀌어, 다른 AI 에이전트가 공식 `agy`를 도구나 서브에이전트로 호출하는 사용이 허용됐습니다.
 - 핵심 조건은 수정하지 않은 공식 하네스를 그대로 쓰는 것입니다. 인증 토큰을 꺼내거나 모델 프록시로 쓰면 여전히 금지입니다.
 - 위반 시 제재도 안티그래비티 접근 제한으로 좁혀졌고, 구글 계정 전체로 번지지 않는다는 점이 달라졌습니다.
-![Image](<https://cybecho.github.io/covers/post463-diagram.webp>)
+![Image](image_da074c90d2d9d02d34a79adb.webp)
 
 클로드 코드나 코덱스에서 작업하다가, 다른 모델의 두 번째 의견이 필요했던 적 있으시죠? 예전에는 안티그래비티 로그인을 다른 도구에 연결하면 계정이 막힐 수 있다는 경고가 돌았습니다. 12월 1일 약관이 다시 쓰이면서 경계가 분명해졌습니다. 이제 `agy -p`를 다른 하네스에서 호출해 일을 맡길 수 있습니다!
 

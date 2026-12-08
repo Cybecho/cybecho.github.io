@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","phone-automation","agent"]
 series: ["On-Device AI"]
 description: "중고 안드로이드폰과 저렴한 유심, 받아쓰기·언어 모델·음성 합성을 연결하면 전화 응대 AI를 직접 만들 수 있으며, 통화 한 건당 약 10원(비용의 90%가 음성 비용)으로 운영할 수 있습니다. 다만 비용과 지연을 최적화하고 개인정보를 관리하려면 파이프라인 구조를 이해해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post464-diagram.webp"
+featured_image: "image_1d76ac6e00b01bb112c19118.webp"
 notion_id: "42a1bab9-e3f8-81a4-a28a-ee2ae728bcc7"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "42a1bab9-e3f8-81a4-a28a-ee2ae728bcc7"
 - 전화 받는 AI 서비스를 직접 만들면, 중고 안드로이드폰과 저렴한 유심으로 시작할 수 있습니다.
 - 한 달 운용해 보니 통화 한 건이 약 10원이었고, 그중 90퍼센트가 목소리 비용이었습니다.
 - 대신 받아쓰기, 목소리, 언어 모델이 어떻게 이어지는지 모르면 최적화에서 막힙니다.
-![Image](<https://cybecho.github.io/covers/post464-diagram.webp>)
+![Image](image_1d76ac6e00b01bb112c19118.webp)
 
 모르는 번호 전화를 대신 받아 주는 AI, 써 보고 싶지만 한도와 개인정보가 걸렸던 적 있으시죠? 직접 만드는 길도 있습니다. 핵심은 거창한 서버가 아니라 전화 한 대와 모델 세 개를 잇는 일입니다. 구성만 잡히면 통화 비용은 생각보다 훨씬 낮아집니다!
 
