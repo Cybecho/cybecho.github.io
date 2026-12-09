@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "애니메이션 문제 해결, Nav Mesh Agent 설정, BoxCollider와 충돌 오류 수정, 몬스터 타입별 기능 구현, 프리팹 생성 코드 포함. 공격 애니메이션이 정상 작동하도록 Has Exit Time 비활성화, 충돌 오류를 해결하기 위해 Bullet_Enemy 클래스를 새로 만들어 사용."
-featured_image: "image_eca983c4b8e5.png"
+featured_image: "image_eca983c4b8e5.webp"
 notion_id: "4824ce1e-9ddb-457c-8f92-6bbcb1deeaa5"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4824ce1e-9ddb-457c-8f92-6bbcb1deeaa5"
 > 🔥 **왜 공격 애니메이션이 한번만 작동할까…**
 > ## 단순했다.. Entry에 있는 모든 애니메이션에 Has Exit Time을 비활성화시키니까 애니메이션이 정상작동한다
 >
-> ![Image](image_eca983c4b8e5.png)
+> ![Image](image_eca983c4b8e5.webp)
 >
 >
 
@@ -57,7 +57,7 @@ notion_id: "4824ce1e-9ddb-457c-8f92-6bbcb1deeaa5"
 >
 
 > 🔥 **애니메이터를 그대로 복사해서 해당 애니메이터는 Enemy B의 Mesh Object 내부에 넣어준다**
-> ![Image](image_51b4e8a2c2f4.png)
+> ![Image](image_51b4e8a2c2f4.webp)
 >
 >
 

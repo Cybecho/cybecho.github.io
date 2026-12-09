@@ -24,9 +24,9 @@ apt upgrade를 실행했는데, 중간에 전원이 꺼진다면 어떻게 될�
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=ERVyBc_fElY)
 
-![Image](image_ea455974f9251626595cd775.png)
+![Image](image_ea455974f9251626595cd775.webp)
 
-![Image](image_1dd4571b9b181b29106b8300.png)
+![Image](image_1dd4571b9b181b29106b8300.webp)
 
 ## OSTree, 도대체 뭘까요?
 

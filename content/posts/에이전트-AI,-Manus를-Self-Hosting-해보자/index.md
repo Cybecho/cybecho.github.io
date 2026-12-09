@@ -5,7 +5,7 @@ draft: false
 tags: ["agent","local-llm"]
 series: ["Self-Hosted AI"]
 description: "OpenManus는 Manus AI의 무료 오픈소스 프로그램으로, 사용자가 가벼운 AI 모델부터 고성능 AI 모델까지 선택하여 설치할 수 있습니다. 설치는 간단하며, uv 프로그램을 설치하고 GitHub에서 파일을 다운로드한 후 Python 3.12 환경을 만들면 됩니다. 이를 통해 누구나 쉽게 시작하고 필요에 맞게 설정을 조정할 수 있습니다."
-featured_image: "image_930cd83af0f55a1437a8336d.png"
+featured_image: "image_930cd83af0f55a1437a8336d.webp"
 notion_id: "2011bab9-e3f8-8008-a94d-cc2d1f484bbf"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2011bab9-e3f8-8008-a94d-cc2d1f484bbf"
 
 ---
 
-![Image](image_930cd83af0f55a1437a8336d.png)
+![Image](image_930cd83af0f55a1437a8336d.webp)
 
 [https://www.perplexity.ai/search/manusna-gensparkceoreom-meolti-Ee6YjWA3RJyhD8lnbu0hjQ](https://www.perplexity.ai/search/manusna-gensparkceoreom-meolti-Ee6YjWA3RJyhD8lnbu0hjQ)
 

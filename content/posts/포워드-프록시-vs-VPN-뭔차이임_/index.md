@@ -42,7 +42,7 @@ notion_url: "https://www.notion.so/vs-VPN-1961bab9e3f88059a64cd479573ebe02"
 
 ## 핵심 차이 요약
 
-![Image](image_11c9fcb1012f.png)
+![Image](image_11c9fcb1012f.webp)
 
 
 포워드 프록시와 VPN의 차이는 "무엇을 숨기고", "어디까지 관여하며", "네트워크 계층에서 어떤 역할을 하는가"로 분해하면 즉시 정리된다.

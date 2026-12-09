@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/git-a4df124389ff4750ad90c679111dd1d0"
 ---
 
 
-![Image](image_49f5a6ca9beb.png)
+![Image](image_49f5a6ca9beb.webp)
 
 🔗 [https://velog.io/@joshuara7235/옵시디언-사용해-보실래요](https://velog.io/@joshuara7235/옵시디언-사용해-보실래요)
 
@@ -80,7 +80,7 @@ notion_url: "https://www.notion.so/git-a4df124389ff4750ad90c679111dd1d0"
 
 그랬다.. 그리하였다.. `Obsidian-git` 을 통해 백업을 시도하고, 자동 실시간 `pull, push` 환경을 구축하기 전까지는..
 
-![Image](image_7bccd6545dbb.png)
+![Image](image_7bccd6545dbb.webp)
 
 *ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ*..🤬
 
@@ -127,20 +127,20 @@ notion_url: "https://www.notion.so/git-a4df124389ff4750ad90c679111dd1d0"
 >
 
 > 2. 본인 Github 계정에서 Private Repository 를 생성한다.
-> ![Image](image_f16ba875bdd9.png)
+> ![Image](image_f16ba875bdd9.webp)
 >
 > - Obsidian 문서 전용 Github Repository
 > - Private 으로 해놓아서 나만 조회가 가능하다.
 >
 
 > 3. 생성된 Repository 를 로컬 PC 에 연동시키고, 로컬 디렉토리에 (문서를 이미 작성했다면) 문서를 옮기고, commit, push 해준다.
-> ![Image](image_21154f954100.png)
+> ![Image](image_21154f954100.webp)
 >
 > - 나는 바탕화면 (Desktop) 에 Obsidian 이라는 폴더를 만들었고, 거기에 2.에서 생성한 repository 를 clone 하여 로컬과 연동했다.
 >
 
 > 4. PC 에서는 Obsidian-git 플러그인으로 자동 push, pull 이 되어 연동이 된다.
-> ![Image](image_921fe4c3e46d.png)
+> ![Image](image_921fe4c3e46d.webp)
 >
 > - 로컬 PC와 Github Repository 가 잘 연동되었다면, Obsidian-git 설치후 해줄 설정은 두가지 밖에 없다.
 > - **Vault backup interval** 설정 : 몇분 간격으로 commit, push 를 할 것인지에 대한 설정이다. 나는 10분으로 했다.
@@ -149,78 +149,78 @@ notion_url: "https://www.notion.so/git-a4df124389ff4750ad90c679111dd1d0"
 >
 
 > 5. Working Copy 를 실행하고, 2.에서 생성했던 Repository 를 clone 한다.
-> ![Image](image_78fe822dadd5.png)
+> ![Image](image_78fe822dadd5.webp)
 >
 > - `Clone repository` 클릭
 > - 나는 이미 Clone을 해놓아서, 좌측에 Documents 라는 Repository 가 이미 생성된것을 확인할 수 있다.
-> ![Image](image_5a0d893263c8.png)
+> ![Image](image_5a0d893263c8.webp)
 >
 > - 나는 이미 로그인을 해서 바로 Repository 가 뜨지만, 처음 Clone 을 하려면 로그인을 해야한다.
-> ![Image](image_dd44d27cc4a3.png)
+> ![Image](image_dd44d27cc4a3.webp)
 >
 > - https 를 선택하고, 우측 상단에 clone 클릭 !
 >
 
 > 6. Obsidian 에서 모바일 로컬 vault 를 생성한다.
-> ![Image](image_6cdef861d600.png)
+> ![Image](image_6cdef861d600.webp)
 >
 > - Create new vault 클릭
-> ![Image](image_d2ef0fcdb2cb.png)
+> ![Image](image_d2ef0fcdb2cb.webp)
 >
 > - 🚨 무조건 Store in iCloud 는 비활성화 해아한다.
 >
 
 > 7. Working Copy 를 통해 5. 에서 clone 했던 Repository 를 6.에서 생성한 로컬 vault 와 링크시킨다.
-> ![Image](image_ccb2b9a2c3a2.png)
+> ![Image](image_ccb2b9a2c3a2.webp)
 >
 > - 여기서 `Directory` 클릭
-> ![Image](image_e316cdb204cc.png)
+> ![Image](image_e316cdb204cc.webp)
 >
 > - 나의 iPad -> Obsidian 클릭
-> ![Image](image_412d1c58e11d.png)
+> ![Image](image_412d1c58e11d.webp)
 >
 > - 에서 생성했던 모바일 로컬 vault 를 클릭하고, 우측 상단의 열기를 클릭한다.
-> ![Image](image_fa072fe85cea.png)
+> ![Image](image_fa072fe85cea.webp)
 >
 > - 위의 과정을 통해, `Working Copy` 에서 Clone 한 Github Repository 와, 내 모바일 내부의 폴더가 Git으로 연결이 된것이다.
 >
 
 > 8. 모바일 환경에서 Working Copy 를 통해 직접 git pull 을 진행해준다.
-> ![Image](image_f4ecd5bb9d4a.png)
+> ![Image](image_f4ecd5bb9d4a.webp)
 >
 > - PC Obsidian 에서 문서가 수정되었고, Obsidian-git 을 통해 자동으로 push 된 것을, iPad 에서 Working Copy 를 통해 pull을 한 상황.
 > - 정상적으로 pull 이 진행된 것을 알 수 있다.
 >
 
 > 9. 모바일 환경에서 Working Copy 를 통해 직접 git commit, push 을 진행해준다.
-> ![Image](image_11a2b8ec5d38.png)
+> ![Image](image_11a2b8ec5d38.webp)
 >
 > - iPad 에서 글을 수정해본다.
-> ![Image](image_ba764763f002.png)
+> ![Image](image_ba764763f002.webp)
 >
 > - `Working Copy` 를 통해 commit 을 진행한다.
 > - 빨간 네모를 보면 해당 Repository 가 commit 할 file 이 있다고 알려준다.
 > - 파란네모는 Git 명령을 수행할 수 있다. 말풍선 같은 모양이 commit 버튼이다. 클릭하자.
-> ![Image](image_b069a87bc4e2.png)
+> ![Image](image_b069a87bc4e2.webp)
 >
 > - commit 할 파일을 아래에서 체크해준다.
 > - commit 메세지를 작성하고 우측 Commit 을 누르면 commit 이 진행된다.
 > - 나는 push도 한번에 하기위해 push 버튼을 활성화 했다.
-> ![Image](image_5128014c4a3a.png)
+> ![Image](image_5128014c4a3a.webp)
 >
 > - 성공적으로 commit 과 push가 이루어진것을 확인할 수 있다.
 > - 아래에 보이는 Commits Today 를 통해 정상적으로 잘 된것을 확인할 수 있다.
-> ![Image](image_9a40087d71fd.png)
+> ![Image](image_9a40087d71fd.webp)
 >
 > - `Working Copy` 는 Repository 의 커밋 히스토리도 조회 가능하다.
-> ![Image](image_9ca4c82aaf92.png)
+> ![Image](image_9ca4c82aaf92.webp)
 >
 > - 방금 push 한 커밋 메세지를 클릭하면, 어떤 파일이 변경되었는지 확인 가능하다.
 > - Git 으로 할 수 있는 대부분의 명령을 제공해주고 있다.
-> ![Image](image_3e1e052de76a.png)
+> ![Image](image_3e1e052de76a.webp)
 >
 > - 실제로 PC 에서 확인해보아도 동일하게 잘 push 가 된것을 확인 할 수 있다.
-> ![Image](image_260d1cd43d23.png)
+> ![Image](image_260d1cd43d23.webp)
 >
 > - PC Obsidian 은 Obsidian-git 을 통해 자동으로 pull 받아와서 동기화를 한다.
 > - 파란 네모를 통해, iPad로 작성한 파일이 잘 반영된걸 확인가능하다.
@@ -231,7 +231,7 @@ notion_url: "https://www.notion.so/git-a4df124389ff4750ad90c679111dd1d0"
 
 ### Working Copy 도 사실 유료랍니다 허허허허
 
-![Image](image_c20372dd79cc.png)
+![Image](image_c20372dd79cc.webp)
 
 > 무료버전에서는 git commit과 pull 까지만 가능하고, push 는 하지 못한다.즉, 무료로 사용해도 PC로 작업한 Obsidian 문서는 실시간으로 동기화하여 확인이 가능하다는 것이다. 💡
 

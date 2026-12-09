@@ -5,7 +5,7 @@ draft: false
 tags: ["Python"]
 series: ["Let's Macro"]
 description: "서버 시간 동기화 방법과 특정 색 클릭 매크로 개발을 위한 Python 코드 예시를 제공하며, 클릭 범위를 비율로 계산하는 방법과 RGB 인식 클릭 구현 방법을 설명합니다."
-featured_image: "image_8746692dfaefb6c048bafa3e.png"
+featured_image: "image_8746692dfaefb6c048bafa3e.webp"
 notion_id: "f146239f-6f7b-4006-b085-ea3833d6a76a"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "f146239f-6f7b-4006-b085-ea3833d6a76a"
 
 ---
 
-![Image](image_8746692dfaefb6c048bafa3e.png)
+![Image](image_8746692dfaefb6c048bafa3e.webp)
 
 > 🔥 **MBX 서버위치 확인**
 > 🔗 [https://sitereport.netcraft.com/?url=https://playone.marblex.io](https://sitereport.netcraft.com/?url=https://playone.marblex.io)

@@ -19,7 +19,7 @@ notion_url: "https://www.notion.so/NexPhone-PC-2f31bab9e3f8800db63bd4f1e672baa8"
 
 [https://share.google/zqIPlnGlcVslJmSM7](https://share.google/zqIPlnGlcVslJmSM7)
 
-![Image](image_6cc0387cd006.png)
+![Image](image_6cc0387cd006.webp)
 
 ## [주제 1: 넥스폰의 하드웨어 전략 및 장기 지원 체계]
 

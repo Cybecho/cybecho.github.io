@@ -83,11 +83,11 @@ notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 > >
 > >
 > > - > 유니티 에디터의 Inspector에는 사용자가 정의한 클래스(Class) 또는 구조체(Stucture)의 정보가 Inspector에 노출되지 않는다. System에서 제공하는*** "[Serializable]" 키워드를 지정하여 Inspector에 노출시킬 수 있다.***
-> > ![Image](image_e79cd3a98fe7.png)
+> > ![Image](image_e79cd3a98fe7.webp)
 > >
 > > 위와 같이 사용자 정의 클래스의 윗줄에 "[Serializable]" 키워드를 붙이고, Monobehaviour를 상속받고 있는 C# 스크립트의메인 클래스에서 해당 클래스의 객체를 생성하면, 아래와 같이 Inspector에 노출되어 값을 지정 할 수 있게 된다.
 > >
-> > ![Image](image_9aba1c229b17.png)
+> > ![Image](image_9aba1c229b17.webp)
 > >
 > > ---
 > >

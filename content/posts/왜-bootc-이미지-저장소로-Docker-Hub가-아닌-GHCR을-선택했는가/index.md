@@ -5,7 +5,7 @@ draft: false
 tags: ["Docker"]
 series: ["Infra & Network"]
 description: "bootc는 컨테이너 이미지를 OS로 부팅하는 기술로, Docker Hub의 한계로 인해 GHCR로 마이그레이션을 결정했다. Docker Hub는 대용량 이미지 전송에 적합하지 않으며, 반복적인 \"Access Denied\" 오류가 발생했다. 반면 GHCR은 무제한 저장 용량과 안정적인 대용량 전송을 제공하며, GitHub 생태계와 통합되어 있다. 결론적으로, GHCR은 bootc와 같은 대용량 이미지에 더 적합하다."
-featured_image: "image_e70a038269f3e0efd5466417.png"
+featured_image: "image_e70a038269f3e0efd5466417.webp"
 notion_id: "2ec1bab9-e3f8-8018-b375-dacb5a22e952"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2ec1bab9-e3f8-8018-b375-dacb5a22e952"
 
 ---
 
-![Image](image_e70a038269f3e0efd5466417.png)
+![Image](image_e70a038269f3e0efd5466417.webp)
 
 # **배경: bootc와 컨테이너 기반 OS**
 

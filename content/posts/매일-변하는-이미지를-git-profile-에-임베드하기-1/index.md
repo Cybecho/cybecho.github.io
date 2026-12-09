@@ -5,7 +5,7 @@ draft: false
 tags: ["Git","ubuntu","Python"]
 series: ["Let's Git"]
 description: "서버에서 랜덤 이미지를 불러와 git 프로필에 자동으로 커밋하는 방법을 설명합니다. 여러 이미지 소스와 API를 활용하여 이미지를 가져오고, Node.js와 Puppeteer를 사용하여 웹 페이지에서 이미지를 선택하는 스크립트를 작성합니다. 또한, crontab을 통해 주기적으로 커밋을 자동화하는 방법과 while 문을 활용한 스케줄링 방법도 다룹니다."
-featured_image: "image_7694b81670ff.png"
+featured_image: "image_7694b81670ff.webp"
 notion_id: "c2f950c7-41a8-429b-9d7b-dfc4cc470d67"
 ---
 
@@ -16,9 +16,9 @@ notion_id: "c2f950c7-41a8-429b-9d7b-dfc4cc470d67"
 
 ---
 
-![Image](image_7694b81670ff.png)
+![Image](image_7694b81670ff.webp)
 
-![Image](image_053396a9b06b5c1709d63b7f.png)
+![Image](image_053396a9b06b5c1709d63b7f.webp)
 
 > 📚 **목차**
 >
@@ -48,13 +48,13 @@ notion_id: "c2f950c7-41a8-429b-9d7b-dfc4cc470d67"
 Random art gallery의 작품들이 뭔가 있어보여서 해당 링크 기준으로 작업할겁니다.
 
 
-![Image](image_9163dbf23d9b410d2fa43373.png)
+![Image](image_9163dbf23d9b410d2fa43373.webp)
 
 
 다음과 같은 사이트화면이 보일겁니다. make yout own 부분에서 직접 작품을 제작해 업로드할수도 있습니다. 재미있는 사이트네요
 
 
-![Image](image_b71018c304bbee9116c8d771.png)
+![Image](image_b71018c304bbee9116c8d771.webp)
 
 아무 이미지나 클릭해서 들어가면 규칙이 일관된 이미지 URL 정보를 확인할 수 있습니다.
 
@@ -222,7 +222,7 @@ crontab -e
 * */2 * * * **/input/your/dir**/commit_profile.sh
 ```
 
-![Image](image_3c755f2cde9e5a7fc2ffa406.png)
+![Image](image_3c755f2cde9e5a7fc2ffa406.webp)
 
 `ctrl + x` → `y` → `enter` 를 순로 입력하여 저장하고 `crontab -e` 에서 나옵시다
 
@@ -241,7 +241,7 @@ nano README_origin.md
 
 README_origin.md 내부엔 자신의 기존 README.md 를 그대로 복사해주면 됩니다.
 
-![Image](image_b55dd5080ee3661af0930dd5.png)
+![Image](image_b55dd5080ee3661af0930dd5.webp)
 
 마찬가지로 `ctrl + x` → `y` → `enter` 를 순로 입력하여 저장하고 나옵시다.
 
@@ -328,7 +328,7 @@ ps aux | grep randomImgWhileVer.sh
 
 이제 while문으로 설정한 시간에 따라 이미지를 새롭게 로드하고, crontab -e 에서 스케듈링한 commit에 따라 일정주기마다 이미지가 변할것입니다.
 
-![Image](image_053396a9b06b5c1709d63b7f.png)
+![Image](image_053396a9b06b5c1709d63b7f.webp)
 
 [http://www.lomando.com/pimg/bettyeye.gif](http://www.lomando.com/pimg/bettyeye.gif)
 

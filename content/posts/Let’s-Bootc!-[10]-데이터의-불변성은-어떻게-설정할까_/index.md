@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-10-2f31bab9e3f8808eb985eb9c65e8b3
 
 ---
 
-![Image](image_46cd8b1027f5.png)
+![Image](image_46cd8b1027f5.webp)
 
-![Image](image_54b7745d4ac8.png)
+![Image](image_54b7745d4ac8.webp)
 
 ## [9] 데이터의 불변성은 어떻게 설정할까?
 

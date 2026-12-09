@@ -143,7 +143,7 @@ echo 'export MANPATH="${HOME}/.linuxbrew/share/man:$MANPATH"' >>~/.bash_profile
 echo 'export INFOPATH="${HOME}/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile
 ```
 
-![Image](image_c335ccce17bb.png)
+![Image](image_c335ccce17bb.webp)
 
 
 초기화 파일을 새롭게 읽음

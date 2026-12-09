@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "카메라 쉐이크 기능을 구현하고, 탄피와 몬스터 충돌 시 발생하던 에러를 해결했으며, 미사일 피격 시 폭발 효과를 구현했습니다. 카메라 흔들림은 플레이어가 데미지를 입었을 때 발생하고, 특정 조건에서 객체를 삭제하는 코드의 중복 문제를 수정했습니다."
-featured_image: "image_6d5d2e529ab8.png"
+featured_image: "image_6d5d2e529ab8.webp"
 notion_id: "56f24504-34fb-4ec5-bafc-b29ddb4258ba"
 ---
 
@@ -123,7 +123,7 @@ notion_id: "56f24504-34fb-4ec5-bafc-b29ddb4258ba"
 >
 
 > 🔥 **미사일 피격시 폭발구현**
-> ![Image](image_6d5d2e529ab8.png)
+> ![Image](image_6d5d2e529ab8.webp)
 >
 > Grenade에서 사용했던 파티클을 그대로 사용했고 Simulation Space를  Local에서 Word로 바꿨고 Emission의 Rate Over Distance를 조절해서 폭발을 구현했다
 >

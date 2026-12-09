@@ -27,15 +27,15 @@ gmail에는 여러 용도로 사용할 수 있게 아이디 뒤에 +{something}�
 
 이렇게 말이다. 물론 숫자뿐만이 아니라 영어도 되므로 특정 메일을 리스팅하거나 라벨링할 때 쓰기 좋은 기능이지만 이 기능을 aws계정가입과 함께 활용하면 같은 gmail계정으로 여러개의 프리티어계정을 계속 생성할 수 있다. 프리티어계정은 1년 후에 종료되기 때문에 나 같은 경우에는 뒤에 해당년도를 붙여 새로운 계정을 만들어 사용하고 있다.
 
-![Image](image_fa53a0850cbd.png)
+![Image](image_fa53a0850cbd.webp)
 
 이렇게 가입시도를 하면
 
-![Image](image_3efa480b33b5.png)
+![Image](image_3efa480b33b5.webp)
 
 멀쩡히 잘 진행된다.
 
-![Image](image_ba9ee654cd3a.png)
+![Image](image_ba9ee654cd3a.webp)
 
 프리티어 기능을 정상적으로 사용할 수 있다는 확인메일이 온다.
 

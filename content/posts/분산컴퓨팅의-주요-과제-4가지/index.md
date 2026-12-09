@@ -5,7 +5,7 @@ draft: false
 tags: ["Distributed Computing","Infra"]
 series: ["Infra & Network"]
 description: "분산 시스템은 강력한 성능과 안정성을 제공하지만, 동시성 문제, 부분 장애, 성능 저하, 데이터 일관성 유지 등의 도전 과제가 존재한다. 각 시스템 간의 작업 순서 설정, 장애 발생 시 대처, 네트워크 병목 문제 해결, 그리고 여러 컴퓨터 간의 데이터 일관성 유지가 중요한 이슈로 다뤄진다."
-featured_image: "image_e9b74f22f626d4a06da55545.png"
+featured_image: "image_e9b74f22f626d4a06da55545.webp"
 notion_id: "1d01bab9-e3f8-807c-a320-dc9bc859bb14"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1d01bab9-e3f8-807c-a320-dc9bc859bb14"
 
 ---
 
-![Image](image_e9b74f22f626d4a06da55545.png)
+![Image](image_e9b74f22f626d4a06da55545.webp)
 
 ## 분산컴퓨팅은 생각보다 골때린 문제들이 있음
 

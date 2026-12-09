@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","ubuntu","Debian"]
 series: ["Let's Linux!"]
 description: "Vim에서 Copilot을 사용하는 방법에 대한 정보와 관련 GitHub 링크가 포함되어 있습니다."
-featured_image: "image_c75cf456034e.png"
+featured_image: "image_c75cf456034e.webp"
 notion_id: "7b4ad31f-50d7-4e20-a89e-b7361b4762d7"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "7b4ad31f-50d7-4e20-a89e-b7361b4762d7"
 
 ---
 
-![Image](image_c75cf456034e.png)
+![Image](image_c75cf456034e.webp)
 
 🔗 [https://github.com/CopilotC-Nvim/CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim)
 

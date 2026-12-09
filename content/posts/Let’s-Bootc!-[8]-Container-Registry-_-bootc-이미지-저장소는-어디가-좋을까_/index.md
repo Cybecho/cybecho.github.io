@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-8-Container-Registry-bootc-2f31ba
 
 ---
 
-![Image](image_44499f00f082.png)
+![Image](image_44499f00f082.webp)
 
-![Image](image_ee83fc48adac.png)
+![Image](image_ee83fc48adac.webp)
 
 ## [7] bootc 이미지 저장소는 어디가 좋을까?
 

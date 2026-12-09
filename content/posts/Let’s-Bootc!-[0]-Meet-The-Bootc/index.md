@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-0-Meet-The-Bootc-2f31bab9e3f88013
 
 ---
 
-![Image](image_8f7e6a9529da.png)
+![Image](image_8f7e6a9529da.webp)
 
-![Image](image_71d94db73849.png)
+![Image](image_71d94db73849.webp)
 
 
 # [0] Meet The Bootc
@@ -49,13 +49,13 @@ bootc(Bootable Container)는 컨테이너를 부팅 가능한 형태인 ISO로 �
 
 그런데 시간이 흘러, 현재 프리세일즈 엔지니어(Pre-sales Engineer)로 일하게 되면서 OS와 솔루션을 관리할 일이 많아졌습니다. 그때나 지금이나, 대규모 엣지 디바이스를 직접 다룰 일은 여전히 많지 않지만, 나름의 엣지 디바이스 도메인 으로서? 고객사 환경에 맞게 POC를 진행하다 보면, 굉장히 레거시한 OS와 솔루션들을 다뤄야 할 때가 종종 있습니다. 이 과정에서 OS 위에서 무거운 윈도우 서버와 솔루션들을 매번 올리고 내리는 과정이 상당히 번거로웠습니다.
 
-![Image](image_13a3fe5f2c97.png)
+![Image](image_13a3fe5f2c97.webp)
 
 물론 Ansible이나 Vagrant, Terraform 같은 프로비저닝 도구들이 굉장히 많지만, 도구의 업데이트를 기다리는 것도 번거롭고 진행 도중 네트워크 상황 등 다양한 환경 변수로 인해 발생하는 대기 시간과 트러블슈팅 과정을 견뎌야 한다는 단점이 있었습니다. 무엇보다 이러한 과정 자체가 너무나도 귀찮게 느껴졌습니다.
 
 무엇보다 설정을 변경한 뒤 이전 상태로 되돌리려면 매번 스냅샷을 찍어야 하는데, 이는 용량 부담이 클 뿐만 아니라 여러 VM을 관리하다 보면 스냅샷이 섞여서 관리가 복잡해지는 문제가 있었습니다.
 
-![Image](image_9d61c950436c.png)
+![Image](image_9d61c950436c.webp)
 
 이러한 배경에서, 저의 페인 포인트(Pain Point)가 발생하게 되었습니다.
 

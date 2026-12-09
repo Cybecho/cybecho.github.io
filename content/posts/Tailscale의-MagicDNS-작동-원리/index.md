@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Tailscale-MagicDNS-1bf1bab9e3f88004b4cdfb120b
 
 ---
 
-![Image](image_65edbaa8c5ff.png)
+![Image](image_65edbaa8c5ff.webp)
 
 # TailScale 설치 후에, tailscale DNS는 어디에 먼저 질의하는가?
 

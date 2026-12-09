@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/MAC-FAT32-USB-4GB-a61b9f8d76b54d1f82edbcda10e
 
 ---
 
-![Image](image_a483d214079e.png)
+![Image](image_a483d214079e.webp)
 
 
 중고로 싸게 들여온 MAC MINI 2018에 Ubunut를 설치하려고 파일을 설치하고 쿠팡에서 적당히 구매한 USB에 파일을 복사하려 했는데 4GB 이상 파일은 복사가 안되는상황발생…
@@ -44,6 +44,6 @@ FAT32 로 포맷된 USB를 4GB를복사할 수있게 NTFS로 포맷하면 윈도
 
 
 
-![Image](image_a483d214079e.png)
+![Image](image_a483d214079e.webp)
 
 

@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/komorebi-b1afaf9416b54e6bac82c395dc0f7047"
 
 ---
 
-![Image](image_e835c467ba9b.png)
+![Image](image_e835c467ba9b.webp)
 
 # 설치 방법
 

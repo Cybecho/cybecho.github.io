@@ -83,16 +83,16 @@ sudo nano /etc/ssh/sshd_config
 
 #Port 22 아래에 `Port 12345` 를 작성해줍니다.
 
-![Image](image_5e5d62c53b0105530d779827.png)
+![Image](image_5e5d62c53b0105530d779827.webp)
 
-![Image](image_fdf72b1bf5a67130d01fd849.png)
+![Image](image_fdf72b1bf5a67130d01fd849.webp)
 
 
 ```shell
 systemctl restart sshd
 ```
 
-![Image](image_6b7a7f138f4a.png)
+![Image](image_6b7a7f138f4a.webp)
 
 
 ```shell
@@ -103,7 +103,7 @@ ssh -p 12345 당신계정이름@당신의IPv4
 ssh -p 12345 sbu@10.0.2.15
 ```
 
-![Image](image_643afba3cc90.png)
+![Image](image_643afba3cc90.webp)
 
 
 **SSH 키 비밀번호 없이 이용하기**

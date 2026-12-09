@@ -104,7 +104,7 @@ notion_id: "324a28ab-6122-422d-ae6e-e989ed1148c0"
 >
 
 > 🔥 ****애니메이션 재활용하는 애니메이터 오버라이드를 알아보자****
-> ![Image](image_5aff64f99563.png)
+> ![Image](image_5aff64f99563.webp)
 >
 > ![Image](image_d8df4215446a.png)
 >
@@ -115,7 +115,7 @@ notion_id: "324a28ab-6122-422d-ae6e-e989ed1148c0"
 >
 > ![Image](image_5d65791bb693.png)
 >
-> ![Image](image_02f0718e3966.png)
+> ![Image](image_02f0718e3966.webp)
 >
 > ![Image](image_190ed48028bc.png)
 >

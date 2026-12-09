@@ -18,7 +18,7 @@ notion_id: "f526e9b0-513a-4cd0-a43b-9631c4c0304f"
 
 ![Image](image_c58816a31b1a.png)
 
-![Image](image_770a1387227d.png)
+![Image](image_770a1387227d.webp)
 
 🔗 [https://velog.io/@mythos/Linux-Lunar-Vim-설치](https://velog.io/@mythos/Linux-Lunar-Vim-설치)
 

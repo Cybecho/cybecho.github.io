@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/systemd-2ef1bab9e3f880819050ec55470c31c3"
 
 ---
 
-![Image](image_b62b63936902.png)
+![Image](image_b62b63936902.webp)
 
 
 ## [주제 1: 윈도우 서비스의 정의 및 운용 메커니즘]

@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Cilium-eBPF-1ad1bab9e3f8801eae18c2c7baf2b9db"
 
 ---
 
-![Image](image_9d0280414c64.png)
+![Image](image_9d0280414c64.webp)
 
 ```bash
 쿠버네티스에서 eBPF때문에 cilium? 이 많이 쓰인다는데, 

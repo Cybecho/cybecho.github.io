@@ -20,7 +20,7 @@ notion_url: "https://www.notion.so/ProxMox-1ad1bab9e3f88097b72cf26d7149316e"
 
 🔗 [https://github.com/pimox/pimox7](https://github.com/pimox/pimox7)
 
-![Image](image_af073d9d6105.png)
+![Image](image_af073d9d6105.webp)
 
 ![Image](image_6421697f7ea3.png)
 

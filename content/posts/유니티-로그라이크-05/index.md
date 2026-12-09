@@ -31,7 +31,7 @@ notion_id: "4262fa2a-444d-4d13-b1a6-08a8da0b762c"
 >
 > ![Image](image_e00fa9e9b079.png)
 >
-> ![Image](image_348ef839914a.png)
+> ![Image](image_348ef839914a.webp)
 >
 > ## Tile Palette에 RanTile 적용시켜서 랜덤타일 생성될 틀을 만들어준다
 >
@@ -173,7 +173,7 @@ notion_id: "4262fa2a-444d-4d13-b1a6-08a8da0b762c"
 >
 > 해당코드와 같은 수평적으로 벗어난 상태이니 그에 해당되는 코드가 시작된다는 뜻
 >
-> ![Image](image_64bd3dc68aa7.png)
+> ![Image](image_64bd3dc68aa7.webp)
 >
 >
 > 이 4개의 타일이 계속해서 재활용되며 이동되는 로직인데, 그림으로 설명하면 다음과 같다

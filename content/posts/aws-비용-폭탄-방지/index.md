@@ -102,7 +102,7 @@ AWS는  1년간  일정 용량만 무료이다.
 
 ### 가서 지워라 ~
 
-![Image](image_6c1a8293ced8.png)
+![Image](image_6c1a8293ced8.webp)
 
 ### EBS스냅셧으로 비용이 나오는 것이다.
 
@@ -233,7 +233,7 @@ AWS는  1년간  일정 용량만 무료이다.
 
 ### 어떤 서비스에서 ENI를 쓰고 있는지 확인하라.
 
-![Image](image_6c88652ab415.png)
+![Image](image_6c88652ab415.webp)
 
 ### 2
 
@@ -442,7 +442,7 @@ EC2에서 스냅숏도 삭제하라.
 [Cloud 전문가 카페 : 네이버 카페](https://cafe.naver.com/dnspro)[Cloud 전문가가 되기 위한 사람들의 모임입니다.](https://cafe.naver.com/dnspro)[
 ](https://cafe.naver.com/dnspro)[cafe.naver.com](https://cafe.naver.com/dnspro)
 
-![Image](image_7a33886f5452.png)
+![Image](image_7a33886f5452.webp)
 
 ### 감사합니다.
 

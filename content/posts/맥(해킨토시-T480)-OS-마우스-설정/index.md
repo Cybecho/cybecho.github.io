@@ -19,7 +19,7 @@ notion_id: "1b27ab31-817e-4495-9d80-75990db369b7"
 
 ![Image](image_3abe50505713.png)
 
-![Image](image_25bd6f8ff5f0.png)
+![Image](image_25bd6f8ff5f0.webp)
 
 ### 스크롤 리버서 앱 설정 (아래 ScrollReverser 깔아야함)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
 description: "슈퍼클로드와 제미나이 CLI의 결합으로 강력한 AI 코딩 환경이 구축되었다. 슈퍼클로드는 16개의 슬래시 커맨드와 11개의 전문가 페르소나를 통해 개발 과정을 지원하며, 제미나이는 방대한 컨텍스트를 제공하여 토큰 소모 문제를 해결한다. 이 조합은 개발자에게 새로운 경험을 선사하며, 설치 및 설정 방법도 자세히 설명되어 있다."
-featured_image: "image_b0ae52eb0568.png"
+featured_image: "image_b0ae52eb0568.webp"
 notion_id: "2481bab9-e3f8-808a-9c76-ed03d482aaba"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2481bab9-e3f8-808a-9c76-ed03d482aaba"
 
 ---
 
-![Image](image_b0ae52eb0568.png)
+![Image](image_b0ae52eb0568.webp)
 
 ## 슈퍼클로드의 정교함과 제미나이의 광활함을 한 곳에 담다
 
@@ -268,14 +268,14 @@ npm install -g @google/gemini-cli
 제미나이 CLI가 설치되면 사용자 폴더에 `.gemini`라는 새 폴더가 생성된다. 이제 슈퍼클로드의 시스템 파일을 이곳으로 옮겨야 한다.
 
 1. **지침 파일 복사**: 기존의 `.claude` 폴더에서 `CLAUDE.md`, `COMMANDS.md`, `FLAGS.md`, `MCP.md`, `MODES.md`, `ORCHESTRATOR.md`, `PERSONAS.md`, `PRINCIPLES.md`, `RULES.md` 총 9개의 파일을 복사하여 `.gemini` 폴더에 붙여넣는다.
-![Image](image_05033d654de7b847c0cfc753.png)
+![Image](image_05033d654de7b847c0cfc753.webp)
 
 1. **커맨드 파일 복사**:
   - `.gemini` 폴더 안에 `commands`라는 이름의 새 폴더를 만든다.
-![Image](image_64eb5c875c629613186c8e7d.png)
+![Image](image_64eb5c875c629613186c8e7d.webp)
 
   - `.claude/commands` 폴더 안에 있는 `sc` 폴더 전체를 복사하여 방금 만든 `.gemini/commands` 폴더에 붙여넣는다.
-![Image](image_d8fa7c411975.png)
+![Image](image_d8fa7c411975.webp)
 
 ---
 

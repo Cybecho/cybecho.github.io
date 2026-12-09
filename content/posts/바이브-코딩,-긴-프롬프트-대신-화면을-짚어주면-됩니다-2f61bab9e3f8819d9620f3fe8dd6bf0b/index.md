@@ -60,7 +60,7 @@ flowchart LR
 
 게다가 화면을 통째로 찍는 대신 접근성 스냅샷(5~20KB)으로 파악해서, 토큰도 훨씬 적게 씁니다. 영상 녹화도 기존 방식보다 100배 효율적이라고 합니다.
 
-![Image](image_35d0caf60d12d535a3d62438.png)
+![Image](image_35d0caf60d12d535a3d62438.webp)
 
 ```mermaid
 flowchart TD

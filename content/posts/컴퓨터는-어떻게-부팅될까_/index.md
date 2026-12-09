@@ -4,7 +4,7 @@ date: 2025-05-12T12:31:00.000Z
 draft: false
 series: ["HW"]
 description: "컴퓨터 부팅 과정에서 CPU는 전원이 켜지면 ROM에서 '최초의 지침서'를 읽어 RAM에 OS를 불러오는 부트 로더를 실행합니다. ROM은 비휘발성 메모리로, OS의 위치 정보를 제공하는 것이 아니라 부트 로더를 찾아 실행하는 지침을 담고 있습니다. 현대의 ROM은 NOR Flash로 대체되어 데이터 보존력과 내구성이 뛰어나며, 제한적으로 데이터를 쓸 수 있는 특징이 있습니다."
-featured_image: "image_18fdb2bc0982b08402cefaf7.png"
+featured_image: "image_18fdb2bc0982b08402cefaf7.webp"
 notion_id: "1f11bab9-e3f8-80ff-aca1-fb94d94bcb50"
 ---
 
@@ -15,7 +15,7 @@ notion_id: "1f11bab9-e3f8-80ff-aca1-fb94d94bcb50"
 
 ---
 
-![Image](image_18fdb2bc0982b08402cefaf7.png)
+![Image](image_18fdb2bc0982b08402cefaf7.webp)
 
 [https://www.perplexity.ai/search/ige-mweonddeusinji-swibgejom-p-2zJGHuMxTxqp6BU7n1cKWA](https://www.perplexity.ai/search/ige-mweonddeusinji-swibgejom-p-2zJGHuMxTxqp6BU7n1cKWA)
 

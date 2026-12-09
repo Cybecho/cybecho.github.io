@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/Podman-bootC-centOS-GUI-2dd1bab9e3f880c7874bf
 ---
 
 
-![Image](image_94c8d1858166.png)
+![Image](image_94c8d1858166.webp)
 
 # bootC로 centOS GUI 굽는 과정…
 

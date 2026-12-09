@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/C-215c36943dee4a40af5fcac1d481c903"
 
 ---
 
-![Image](image_c18976455a35.png)
+![Image](image_c18976455a35.webp)
 
 ```c#
 컴퓨터\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System

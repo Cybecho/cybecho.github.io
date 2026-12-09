@@ -17,9 +17,9 @@ notion_url: "https://www.notion.so/c8a48fa23277408ebeb540aa68f57076"
 ---
 
 
-![Image](image_ee6fb80146a0.png)
+![Image](image_ee6fb80146a0.webp)
 
-![Image](image_ffe7cb53d174.png)
+![Image](image_ffe7cb53d174.webp)
 
-![Image](image_2d99aa410087.png)
+![Image](image_2d99aa410087.webp)
 

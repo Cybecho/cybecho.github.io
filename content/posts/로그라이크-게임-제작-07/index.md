@@ -35,11 +35,11 @@ notion_id: "eaeb1169-7c03-4682-91a6-e17c748f7710"
 
 ## 박스 콜라이더를 카메라에 추가하여 카메라와 닿는 특정 태그의 콜라이더의 MeshRender를 잠시 비활성화 할겁니다
 
-![Image](image_0339a9ad42c2.png)
+![Image](image_0339a9ad42c2.webp)
 
 ![Image](image_7c15c76957fd.jpeg)
 
-![Image](image_f2844ea2c700.png)
+![Image](image_f2844ea2c700.webp)
 
 ```c#
 **void OnTriggerEnter(Collider other)**

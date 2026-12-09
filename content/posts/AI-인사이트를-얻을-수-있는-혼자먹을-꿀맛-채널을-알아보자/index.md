@@ -5,7 +5,7 @@ draft: false
 tags: ["agent"]
 series: ["AI Harness"]
 description: "AI 관련 유용한 채널을 소개하며, 해외에서는 Anthropic 공식 채널, AI Engineer 유튜브, Lenny's Podcast, Dwarkesh Podcast를 추천하고, 국내에서는 노정석 유튜브, sudoremove, 백색나무, 조쉬의 프로덕트 레터를 추천한다. 각 채널은 AI 기술, 비즈니스 인사이트, 최신 연구 등을 다룬다."
-featured_image: "image_930cd83af0f55a1437a8336d.png"
+featured_image: "image_930cd83af0f55a1437a8336d.webp"
 notion_id: "2d61bab9-e3f8-8047-80fc-e5133bcee276"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2d61bab9-e3f8-8047-80fc-e5133bcee276"
 
 ---
 
-![Image](image_930cd83af0f55a1437a8336d.png)
+![Image](image_930cd83af0f55a1437a8336d.webp)
 
 ### 해외 필수 채널
 

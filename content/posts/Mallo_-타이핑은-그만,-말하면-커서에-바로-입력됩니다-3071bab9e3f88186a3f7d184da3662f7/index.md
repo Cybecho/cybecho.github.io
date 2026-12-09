@@ -45,7 +45,7 @@ ChatGPT, Claude Code, Codex, Gemini 같은 AI 도구는 물론이고, 문서, �
 
 두 번째는 딕테이션 토글입니다. `Fn` + `Space`를 한 번 누르면 시작하고, 다시 누르면 멈춥니다. 긴 초안이나 브레인스토밍처럼 계속 말해야 할 때 씁니다.
 
-![Image](image_e2b4709b53caf59f6dbf5b1d.png)
+![Image](image_e2b4709b53caf59f6dbf5b1d.webp)
 
 ```mermaid
 flowchart LR

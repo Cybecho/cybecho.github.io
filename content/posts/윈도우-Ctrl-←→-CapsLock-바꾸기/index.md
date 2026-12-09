@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Ctrl-CapsLock-7db001a3cb4248009f9440327f19552
 
 ---
 
-![Image](image_fe72076bb2de.png)
+![Image](image_fe72076bb2de.webp)
 
 🔗 [https://m.blog.naver.com/minhyupp/222211206474](https://m.blog.naver.com/minhyupp/222211206474)
 
@@ -57,6 +57,6 @@ CapsLock 조차 Ctrl 키로 바꿔버리기
 ![Image](image_afe9608b6ce5.png)
 
 
-![Image](image_c009b6f0039e.png)
+![Image](image_c009b6f0039e.webp)
 
 

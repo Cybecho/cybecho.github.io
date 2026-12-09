@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/vs-2d0fb3dc33b4432aa094fa3d195b22b6"
 
 ---
 
-![Image](image_413bee7716da.png)
+![Image](image_413bee7716da.webp)
 
 # 개요
 

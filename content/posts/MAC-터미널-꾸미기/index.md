@@ -45,7 +45,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 
 그럼 몇초 뒤 **설치 완료** ✨
 
-![Image](image_1156edc0e5cd.png)
+![Image](image_1156edc0e5cd.webp)
 
 ## 1-2. clear 입력
 
@@ -70,13 +70,13 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 
 → 그러면 새로운 **텍스트창**이 열린다.
 
-![Image](image_33cb354b507b.png)
+![Image](image_33cb354b507b.webp)
 
 ### ② ZSH_THEME="agnoster"
 
 ZSH_THEME="`이부분`" 을 **변경**해준다.
 
-![Image](image_cc311e38956d.png)
+![Image](image_cc311e38956d.webp)
 
 - "robbyrrussell" → **"agnoster"**
 ### ③ iTerms 다시 열기
@@ -91,13 +91,13 @@ ZSH_THEME="`이부분`" 을 **변경**해준다.
 
 ## 2-2. 폰트패치하기
 
-![Image](image_143a99b5311a.png)
+![Image](image_143a99b5311a.webp)
 
 ### ① 폰트다운 및 설치
 
 [Source Code Pro](https://github.com/powerline/fonts/blob/master/SourceCodePro/Source%20Code%20Pro%20for%20Powerline.otf) 에서 폰트를 다운받고 설치한다.
 
-![Image](image_bce60ada466d.png)
+![Image](image_bce60ada466d.webp)
 
 ### ② 원한다면 다른 폰트도 설치
 
@@ -111,7 +111,7 @@ ZSH_THEME="`이부분`" 을 **변경**해준다.
 
 ✨ 저는 Mac OS 이기때문에 `**On other environments**` 부분으로 진행했습니다.
 
-![Image](image_1ce9da169832.png)
+![Image](image_1ce9da169832.webp)
 
 1️⃣ `#clone` 부분 진행하기 (아래 코드를 터미널에 붙여넣습니다.)
 
@@ -137,27 +137,27 @@ git clone https://github.com/powerline/fonts.git --depth=1
 
 설치한 폰트를 적용시키기 위해 `iTrem2` > `Preferences...` 로 들어간다.
 
-![Image](image_0ed11d894e39.png)
+![Image](image_0ed11d894e39.webp)
 
-![Image](image_3fd778852a3c.png)
+![Image](image_3fd778852a3c.webp)
 
 `iTerm` → `Preferences` → `Profiles` → `Text` → `Font` 로 이동한다!
 
 - Font 를 **Source Code Pro for Powerline** 로 설정해준다!
-![Image](image_7503536d9a05.png)
+![Image](image_7503536d9a05.webp)
 
 - 그럼이제 물음표 박스도 사라지고, 모양도 조금 비슷해진다.
-![Image](image_c5731ab98cce.png)
+![Image](image_c5731ab98cce.webp)
 
 ### ⑤ 색상 테마 변경
 
 - 이번에는 다시 `iTerm` → `Preferences` → `Profiles` → `Colors` 로 이동한다.
 - 그리고 하단의 `**Color Presets...**` 를 변경해주거나, 색상을 변경시켜준다.
-![Image](image_0dcd1cd37aa5.png)
+![Image](image_0dcd1cd37aa5.webp)
 
 # 3. 완성 🥳
 
-![Image](image_c4d508d9fe9b.png)
+![Image](image_c4d508d9fe9b.webp)
 
 # 4. (추가) VSC 에서도 설정
 

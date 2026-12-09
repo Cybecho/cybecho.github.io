@@ -70,7 +70,7 @@ print(ts.list_post(page_number),"+++++++++++++++++++++++++++++++ 2 \n\n")
 
 ## 1. 노션 페이지에서 개발자모드 접근
 
-![Image](image_040106bd8a50.png)
+![Image](image_040106bd8a50.webp)
 
 ## 2. Application - Cookies로 이동
 

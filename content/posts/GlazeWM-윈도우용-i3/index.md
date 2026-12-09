@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS"]
 series: ["Dev Environment"]
 description: "GlazeWM은 Windows에서 i3와 유사한 윈도우 관리자로, Scoop을 통해 설치할 수 있다. 사용자는 GlazeWM과 Komorebi를 비교하며, GlazeWM이 더 쉽게 시작할 수 있다고 언급한다. 사용자 설정에 대한 정보와 함께 다양한 단축키 및 작업 공간 관리 방법이 제공된다."
-featured_image: "image_100cff961912.png"
+featured_image: "image_100cff961912.webp"
 notion_id: "e197a8a3-1658-4a1c-9fbe-25f3c16f1317"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "e197a8a3-1658-4a1c-9fbe-25f3c16f1317"
 
 ---
 
-![Image](image_100cff961912.png)
+![Image](image_100cff961912.webp)
 
 🔗 [https://github.com/glzr-io/glazewm](https://github.com/glzr-io/glazewm)
 

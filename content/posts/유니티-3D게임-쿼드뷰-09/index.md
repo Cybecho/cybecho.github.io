@@ -70,14 +70,14 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >
 > ![Image](image_d704baeac719.png)
 >
-> ![Image](image_02fd60a51466.png)
+> ![Image](image_02fd60a51466.webp)
 >
 > > 🔥 **NavMesh는 Static 오브젝트에서만 Bake가 가능함**
 > > ![Image](image_54b5e355a53f.png)
 > >
 > >
 >
-> ![Image](image_29fdb8c4988f.png)
+> ![Image](image_29fdb8c4988f.webp)
 >
 >
 

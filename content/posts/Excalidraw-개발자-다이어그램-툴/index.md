@@ -33,7 +33,7 @@ notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 
 우선 예시로 Docker 공식 페이지에 나와있는 그림을 제가 다시 그려봤는데요, 어렵지않게 아래와같은 이미지를 만들어 낼 수 있습니다.
 
-![Image](image_1b18779d24a1.png)
+![Image](image_1b18779d24a1.webp)
 
 이미지들은 Excalidraw의 라이브러리에서 가져와서 사용하였습니다.
 

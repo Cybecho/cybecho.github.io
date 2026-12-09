@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/1a81bab9e3f8809db2dede64a6cff294"
 
 ---
 
-![Image](image_9a8edbbb374d.png)
+![Image](image_9a8edbbb374d.webp)
 
 # 자동화의 본질은 크게 2가지다
 

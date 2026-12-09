@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/AMD-92873ece602c4607ae9f61290ab6230d"
 
 ---
 
-![Image](image_95e325a19c58.png)
+![Image](image_95e325a19c58.webp)
 
 🔗 [https://brokyy.tistory.com/52](https://brokyy.tistory.com/52)
 

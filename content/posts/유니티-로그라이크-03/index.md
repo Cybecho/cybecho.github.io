@@ -34,7 +34,7 @@ notion_id: "d531dc12-ab05-40a2-b2f4-0136913bd252"
 >
 > Create Actions 를 해주면
 >
-> ![Image](image_64ae3a926569.png)
+> ![Image](image_64ae3a926569.webp)
 >
 >
 

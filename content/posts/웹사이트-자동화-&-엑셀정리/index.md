@@ -5,7 +5,7 @@ draft: false
 tags: ["Python"]
 series: ["Let's Macro"]
 description: "외부에서 파이썬 스크립트를 실행하는 방법에 대한 내용으로, 매크로 개발과 관련된 예제 코드가 포함되어 있으며, 파이썬 PATH 설정이 올바르게 되어 있어야 한다고 언급하고 있다."
-featured_image: "image_2ac45e5c97055d8bdd52b293.png"
+featured_image: "image_2ac45e5c97055d8bdd52b293.webp"
 notion_id: "b7e3749b-e09d-4eb6-b0a9-02969fced665"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "b7e3749b-e09d-4eb6-b0a9-02969fced665"
 
 ---
 
-![Image](image_2ac45e5c97055d8bdd52b293.png)
+![Image](image_2ac45e5c97055d8bdd52b293.webp)
 
 ```python
 import subprocess

@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/mac-ssh-1ab1bab9e3f880c99e87d5c097f63c36"
 
 ---
 
-![Image](image_1adb0eac7a7c.png)
+![Image](image_1adb0eac7a7c.webp)
 
 🔗 [https://github.com/maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
 

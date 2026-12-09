@@ -18,7 +18,7 @@ notion_id: "769bc582-1e7c-4c1b-b2d7-d6754b7fe6b5"
 
 ![Image](image_31a5e22101b1.png)
 
-![Image](image_711035db1089.png)
+![Image](image_711035db1089.webp)
 
 
 🔗 [https://gigglehd.com/gg/soft/12015825](https://gigglehd.com/gg/soft/12015825)

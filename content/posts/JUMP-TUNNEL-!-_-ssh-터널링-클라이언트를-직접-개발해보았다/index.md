@@ -18,7 +18,7 @@ notion_url: "https://www.notion.so/JUMP-TUNNEL-ssh-1b71bab9e3f88022849fce52c62d7
 
 ![Image](image_d3355a9b1e44.png)
 
-![Image](image_2c44a47cf29f.png)
+![Image](image_2c44a47cf29f.webp)
 
 🔗 [https://github.com/Cybecho/JumpTunnel](https://github.com/Cybecho/JumpTunnel)
 

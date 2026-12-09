@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Synology-NAS-2ee1bab9e3f880edb5f0fd70cc13d170
 
 ---
 
-![Image](image_a1564eb42c46.png)
+![Image](image_a1564eb42c46.webp)
 
 
 ## [주제 1: RAID 레벨에서의 물리적 초기화 및 패리티 계산]

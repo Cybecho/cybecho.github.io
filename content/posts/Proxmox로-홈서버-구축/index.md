@@ -105,5 +105,5 @@ notion_id: "029d1e14-3d55-4abc-8b9a-6e5da8468f09"
 
 [https://it-svr.com/proxmoxe-henolroji-seolcihagi-dsm-7-2/](https://it-svr.com/proxmoxe-henolroji-seolcihagi-dsm-7-2/)
 
-![Image](image_92c76fe4fb9c.png)
+![Image](image_92c76fe4fb9c.webp)
 

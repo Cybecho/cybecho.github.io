@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Bocker-Bash100-Docker-1ac1bab9e3f8806d909ce15
 
 ---
 
-![Image](image_a9c7d04d9317.png)
+![Image](image_a9c7d04d9317.webp)
 
 🔗 [https://github.com/Cybecho/bocker](https://github.com/Cybecho/bocker)
 

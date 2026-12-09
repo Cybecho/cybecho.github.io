@@ -18,7 +18,7 @@ notion_id: "1302b435-80ac-4e1b-8512-ef23e7e5a0f8"
 
 ![Image](image_00de77dc3ca6b38747760b79.gif)
 
-![Image](image_4bf77eeb5035.png)
+![Image](image_4bf77eeb5035.webp)
 
 
 ## Raycast가 True인 상황에서도 True가 반환이 안되어 머리를 싸매고 그 이유를 알았다

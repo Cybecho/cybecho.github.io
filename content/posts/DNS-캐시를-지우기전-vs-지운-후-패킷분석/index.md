@@ -18,7 +18,7 @@ notion_url: "https://www.notion.so/DNS-vs-1a71bab9e3f8807fba7cf36368903ced"
 
  
 
-![Image](image_a9edba4b6af5.png)
+![Image](image_a9edba4b6af5.webp)
 
 > 💡 **[@February 27, 2025 - 컨테이너를 활용한 백업 및 공유환경 구축](https://www.notion.so/1a71bab9e3f880fb9b9fc22d32de0e67) **
 

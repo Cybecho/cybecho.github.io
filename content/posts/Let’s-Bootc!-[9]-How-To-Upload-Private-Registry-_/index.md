@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-9-How-To-Upload-Private-Registry-
 
 ---
 
-![Image](image_b521c8e67e24.png)
+![Image](image_b521c8e67e24.webp)
 
-![Image](image_c3dfd207fe6f.png)
+![Image](image_c3dfd207fe6f.webp)
 
 ## [8] 프라이빗 레지스트리와 인증 설정
 

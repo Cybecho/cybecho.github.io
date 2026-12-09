@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
 description: "VirtualBox에서 DHCP 캐시 문제를 해결하기 위해 MAC 주소를 변경하는 방법을 설명합니다. DHCP 서버가 클라이언트의 MAC 주소를 기억하여 이전 IP를 재할당하는 문제를 피하기 위해, VM 종료 후 VirtualBox에서 네트워크 어댑터의 MAC 주소를 새로 생성하고 VM을 재시작해야 합니다. 추가로, Rocky Linux에서 새로운 MAC 주소를 인식시키기 위해 sudo nmcli device connect enp0s8 명령어를 실행해야 합니다."
-featured_image: "image_3a1e5971499c1dbb444ecf4b.png"
+featured_image: "image_3a1e5971499c1dbb444ecf4b.webp"
 notion_id: "2121bab9-e3f8-8030-8218-c7854078f965"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2121bab9-e3f8-8030-8218-c7854078f965"
 
 ---
 
-![Image](image_3a1e5971499c1dbb444ecf4b.png)
+![Image](image_3a1e5971499c1dbb444ecf4b.webp)
 
 ### 3. MAC 주소 변경 (확실한 방법)
 

@@ -48,7 +48,7 @@ Debian 컨테이너 이미지를 예로 들어보겠습니다. 컨테이너 내�
 
 bootc 이미지는 컨테이너 내부에 Linux 커널이 들어 있습니다. 정확히 말하면 `/usr/lib/modules/$kver/vmlinuz`에 커널이, 같은 디렉토리의 `initramfs.img`에 초기 램디스크가 위치합니다. 이 파일들이 이미지의 일부로 포함됩니다.
 
-![Image](image_7296e332c4e14d445803db49.png)
+![Image](image_7296e332c4e14d445803db49.webp)
 
 베이스 이미지가 핵심입니다. `quay.io/centos-bootc/centos-bootc:stream10` 같은 베이스 이미지에는 부팅에 필요한 것이 미리 들어 있습니다. 커널, initramfs, 부트로더 설정(bootupd가 관리), OSTree 또는 composefs 구성, SELinux 레이블 메타데이터까지요. 베이스 이미지만 제대로 된 것을 쓰면, 나머지는 일반 컨테이너 빌드와 똑같습니다. `RUN dnf install`도 되고, `COPY`도 되고, 멀티스테이지 빌드도 됩니다!
 

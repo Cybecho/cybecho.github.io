@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/VMware-EXSi-OpenStack-VM-22b1bab9e3f880a3a573
 
 ---
 
-![Image](image_2252adb2989b.png)
+![Image](image_2252adb2989b.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=0GEtiWCAO0g)
 

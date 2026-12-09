@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Penpot-Figma-11a0bd60c97c4318af87a4714d3c5e4c
 
 ---
 
-![Image](image_a1f92a35993b.png)
+![Image](image_a1f92a35993b.webp)
 
 [https://youtu.be/rFsD5KYHJxc?si=WKXOjBliw4lQZJuD](https://youtu.be/rFsD5KYHJxc?si=WKXOjBliw4lQZJuD)
 

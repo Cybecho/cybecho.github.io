@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/2ef1bab9e3f88096a65adf1b726e919b"
 
 ---
 
-![Image](image_527bd963c7d5.png)
+![Image](image_527bd963c7d5.webp)
 
 
 ## [주제 1: 홈 네트워크의 개념적 정의와 범주적 구분]

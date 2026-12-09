@@ -5,7 +5,7 @@ draft: false
 tags: ["Git","ubuntu","Python"]
 series: ["Let's Git"]
 description: "파이썬을 사용하여 웹사이트에서 이미지 URL을 크롤링하고, 이를 README.md 파일에 임베드하는 방법을 설명합니다. Ubuntu에 파이썬과 pip를 설치하는 과정과 beautifulsoup4 라이브러리를 이용한 이미지 크롤링 코드 작성법, 그리고 crontab을 이용한 스케줄링 방법을 다룹니다. 또한, 이미지 URL을 저장할 때 'small'을 'large'로 변경하는 방법도 포함되어 있습니다."
-featured_image: "image_7694b81670ff.png"
+featured_image: "image_7694b81670ff.webp"
 notion_id: "89a99397-fa52-4970-a8db-c161bfaaa5a9"
 ---
 
@@ -17,7 +17,7 @@ notion_id: "89a99397-fa52-4970-a8db-c161bfaaa5a9"
 ---
 
 
-![Image](image_7694b81670ff.png)
+![Image](image_7694b81670ff.webp)
 
 > 📚 **목차**
 >
@@ -214,7 +214,7 @@ notion_id: "89a99397-fa52-4970-a8db-c161bfaaa5a9"
 >
 > ![Image](image_c306a3ff52373e3829cba3e9.png)
 >
-> ![Image](image_005c96b97b281b0ea683a896.png)
+> ![Image](image_005c96b97b281b0ea683a896.webp)
 >
 >
 > > 💡 **`chmod +x` 권한부여 항상 잊지말아요**

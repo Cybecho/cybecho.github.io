@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/NAS-f270ca5caee84ea1a6bc20f5303e5c96"
 
 ---
 
-![Image](image_5661895acb99.png)
+![Image](image_5661895acb99.webp)
 
 # NAS로 할 수 있는것들
 
@@ -243,7 +243,7 @@ notion_url: "https://www.notion.so/NAS-f270ca5caee84ea1a6bc20f5303e5c96"
 <details>
 <summary>[**Antec VP500P V2 A-PFC**](https://prod.danawa.com/info/?pcode=2529647)** **(지금 내 파워) ATX 규격임…</summary>
 
-![Image](image_de261e383d7c.png)
+![Image](image_de261e383d7c.webp)
 
 ![Image](image_ba9b7929bf5b.jpeg)
 

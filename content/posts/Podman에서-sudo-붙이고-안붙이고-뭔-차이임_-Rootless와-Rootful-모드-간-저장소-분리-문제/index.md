@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Podman-sudo-Rootless-Rootful-2ee1bab9e3f880df
 
 ---
 
-![Image](image_282eb5d2bb9d.png)
+![Image](image_282eb5d2bb9d.webp)
 
 ## [주제 1: Podman의 Rootless와 Rootful 모드 간 저장소 분리 문제]
 
@@ -26,7 +26,7 @@ notion_url: "https://www.notion.so/Podman-sudo-Rootless-Rootful-2ee1bab9e3f880df
 
 따라서 사용자가 `sudo` 없이 빌드를 수행하면 이미지는 사용자 저장소에만 존재하게 된다. 이후 `sudo podman push`를 실행하면, 이 명령은 root 저장소만을 탐색하므로 방금 빌드한 이미지를 찾지 못한다. root 저장소에 동일한 태그의 과거 이미지가 남아있다면 그것이 대신 푸시되고, 아무것도 없다면 "image not known" 오류가 발생하는 것이다.
 
-![Image](image_f13a4eb653b8.png)
+![Image](image_f13a4eb653b8.webp)
 
 ## [주제 2: 기존 문서의 한계와 개선 방향]
 

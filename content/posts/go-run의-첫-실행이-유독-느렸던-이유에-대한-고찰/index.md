@@ -4,7 +4,7 @@ date: 2025-07-31T02:21:00.000Z
 draft: false
 series: ["Tips"]
 description: "go run 명령어는 소스 코드를 컴파일하고 임시 바이너리를 생성한 후 실행하며, 첫 실행이 느린 이유는 전체 컴파일 과정 때문입니다. 이후 실행은 빌드 캐시 덕분에 빠르게 진행됩니다. go run은 개발 편의를 위해 임시 공간에서 작업을 처리하고 결과물을 남기지 않지만, go build는 실행 파일을 현재 디렉터리에 생성하여 지속적인 사용을 위한 명령어입니다. 이러한 설계는 개발자의 편의를 고려한 자동화 시스템을 반영합니다."
-featured_image: "image_a783a6e4ed2acea2750656f3.png"
+featured_image: "image_a783a6e4ed2acea2750656f3.webp"
 notion_id: "2411bab9-e3f8-8028-82cf-d5481ea15fd4"
 ---
 
@@ -15,7 +15,7 @@ notion_id: "2411bab9-e3f8-8028-82cf-d5481ea15fd4"
 
 ---
 
-![Image](image_a783a6e4ed2acea2750656f3.png)
+![Image](image_a783a6e4ed2acea2750656f3.webp)
 
 > **요약**
 > - **go run**: 소스 컴파일 → 임시 바이너리 생성($TMPDIR/go-build*) → 실행 → 삭제

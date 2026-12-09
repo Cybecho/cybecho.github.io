@@ -18,7 +18,7 @@ notion_url: "https://www.notion.so/Podman-sudo-2f81bab9e3f88068a215e982f06ccd66"
 
 ![Image](image_9759c35cc327.png)
 
-![Image](image_fd11f25a26e5.png)
+![Image](image_fd11f25a26e5.webp)
 
 
 ## [주제 1: Podman의 권한 모드에 따른 이미지 저장소 분리 구조]

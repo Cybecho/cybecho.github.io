@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","RHEL/Fedora/Rocky","MAC"]
 series: ["Let's Linux!"]
 description: "Hyprland에 대한 정보와 리소스를 모은 내용으로, 다양한 리눅스 배포판에서의 설치 스크립트와 데스크탑 설정을 공유하며, 관련 링크와 비디오도 포함되어 있습니다."
-featured_image: "image_667bd5b878fb.png"
+featured_image: "image_667bd5b878fb.webp"
 notion_id: "6e42bc67-48a1-4689-b2e5-ebf6dd52e3f5"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "6e42bc67-48a1-4689-b2e5-ebf6dd52e3f5"
 
 ---
 
-![Image](image_667bd5b878fb.png)
+![Image](image_667bd5b878fb.webp)
 
 # Hyprland
 

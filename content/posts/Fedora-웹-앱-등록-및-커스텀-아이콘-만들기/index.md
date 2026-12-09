@@ -28,12 +28,12 @@ notion_url: "https://www.notion.so/Fedora-0684031da50e43aebb8ac8d826bc025e"
 >
 
 > 💡 **웹 앱 화 시켜버릴 목적의 웹사이트 방문**
-> ![Image](image_f4d785aeb020.png)
+> ![Image](image_f4d785aeb020.webp)
 >
 >
 
 > 💡 **우측상단 점 세개 → 저장 및 공유 → 웹 앱 설치… (바로가기 만들기도 상관없음)**
-> ![Image](image_034c9566b769.png)
+> ![Image](image_034c9566b769.webp)
 >
 > ![Image](image_b7f3409582dc.png)
 >

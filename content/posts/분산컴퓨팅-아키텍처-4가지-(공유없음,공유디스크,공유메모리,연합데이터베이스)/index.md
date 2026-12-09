@@ -5,7 +5,7 @@ draft: false
 tags: ["Distributed Computing"]
 series: ["Infra & Network"]
 description: "분산컴퓨팅 아키텍처에는 네 가지 방식이 있다: 공유 없음(각 노드가 독립적으로 작업), 공유 디스크(공통 저장공간 사용), 공유 메모리(복잡한 동기화 문제), 연합 데이터베이스(여러 데이터베이스를 하나처럼 보이게 하는 미들웨어). 각 방식은 데이터 공유와 일관성 문제를 다루는 설계 철학을 반영한다."
-featured_image: "image_e9b74f22f626d4a06da55545.png"
+featured_image: "image_e9b74f22f626d4a06da55545.webp"
 notion_id: "1d01bab9-e3f8-80dc-8252-e2907f9e25c4"
 ---
 
@@ -16,11 +16,11 @@ notion_id: "1d01bab9-e3f8-80dc-8252-e2907f9e25c4"
 
 ---
 
-![Image](image_e9b74f22f626d4a06da55545.png)
+![Image](image_e9b74f22f626d4a06da55545.webp)
 
 ## 여러 노드가 데이터를 어떻게 공유할까에 대한 설계 철학임
 
-![Image](image_232e8b44a7f0ebdd908853f8.png)
+![Image](image_232e8b44a7f0ebdd908853f8.webp)
 
 ### 공유 없음 (Shared Nothing) 방식: 각자도생허셈
 

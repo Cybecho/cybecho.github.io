@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/MAC-82c31900393a43f7a172aa9d3bfa0644"
 
 ---
 
-![Image](image_521fc9b9ce79.png)
+![Image](image_521fc9b9ce79.webp)
 
 # 윈도우 커서 MAC처럼
 
@@ -64,7 +64,7 @@ notion_url: "https://www.notion.so/MAC-82c31900393a43f7a172aa9d3bfa0644"
 ](https://blog.naver.com/minidexon/222079790460)[맥 OS 마우스커서 스킨입니다.적용 방법 및 사용방법은 아래 링크로 걸어두었습니다 :)다운...](https://blog.naver.com/minidexon/222079790460)[
 ](https://blog.naver.com/minidexon/222079790460)[blog.naver.com](https://blog.naver.com/minidexon/222079790460)
 
-![Image](image_312f4e71ebfa.png)
+![Image](image_312f4e71ebfa.webp)
 
 
 
@@ -81,7 +81,7 @@ notion_url: "https://www.notion.so/MAC-82c31900393a43f7a172aa9d3bfa0644"
 
 
 
-![Image](image_dd3892fdd48f.png)
+![Image](image_dd3892fdd48f.webp)
 
 
 이제 Mac 커서를 설치 했으므로 새로 설치된 커서를 선택할 차례입니다.

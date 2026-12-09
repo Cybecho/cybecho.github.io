@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS"]
 series: ["Dev Environment"]
 description: "유용한 Visual Studio 익스텐션으로는 CodeMaid, GhostDoc Community, Viasfora, Image Optimizer, SonarLint, Output Enhancer, AWS Toolkit, MarkDown Editor v2, Rainbow Braces, IndentRainbow 등이 있으며, 각각 코드 정리, XML 주석 생성, 텍스트 편집기 색상 추가, 이미지 최적화, 코드 문제 감지, 출력 창 색상 추가, AWS 개발 지원, Markdown 편집 기능, 중괄호 색상화, 들여쓰기 구분 기능을 제공합니다."
-featured_image: "image_dc92af95646b.png"
+featured_image: "image_dc92af95646b.webp"
 notion_id: "c7e398ff-2886-4baf-9841-1efe858b3a07"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "c7e398ff-2886-4baf-9841-1efe858b3a07"
 
 ---
 
-![Image](image_dc92af95646b.png)
+![Image](image_dc92af95646b.webp)
 
 > 💡 ****Code Made****
 > 🔗 [https://marketplace.visualstudio.com/items?itemName=SteveCadwallader.CodeMaidVS2022](https://marketplace.visualstudio.com/items?itemName=SteveCadwallader.CodeMaidVS2022)

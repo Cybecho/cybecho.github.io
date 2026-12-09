@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/0b98ec4d25164c4485b1962094710534"
 
 ---
 
-![Image](image_f68dd1f6fcc3.png)
+![Image](image_f68dd1f6fcc3.webp)
 
 
 ## 윈도우 터미널 투명 설정

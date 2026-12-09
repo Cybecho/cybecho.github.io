@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/AWS-Log-S3-Glue-Athena-Classfier-2021bab9e3f8
 
 ---
 
-![Image](image_628b1186ad04.png)
+![Image](image_628b1186ad04.webp)
 
 <details>
 <summary>원본글</summary>
@@ -29,7 +29,7 @@ notion_url: "https://www.notion.so/AWS-Log-S3-Glue-Athena-Classfier-2021bab9e3f8
 
 ![Image](image_49220b733a48.jpg)
 
-![Image](image_a4d2f74f80e0.png)
+![Image](image_a4d2f74f80e0.webp)
 
 <details>
 <summary>**1. VPC 플로우 로그 활성화 및 CloudWatch Logs로 전송**</summary>

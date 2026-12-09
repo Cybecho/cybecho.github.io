@@ -5,7 +5,7 @@ draft: false
 tags: ["Python"]
 series: ["Let's Macro"]
 description: "URL Co-Pilot Ver2에 키별 URL 적용 버튼과 Shift+Alt 입력 기능이 추가되었으며, F4 실행 시 발생하던 오류를 막기 위해 상속 클래스로 딜레이를 적용했다. tkinter 버튼 텍스트 우측 정렬도 시도했지만 적용하지 않기로 했다."
-featured_image: "image_244ffb713e5853a61b0312aa.png"
+featured_image: "image_244ffb713e5853a61b0312aa.webp"
 notion_id: "a1a7f4a9-f9df-442b-9a46-39a02363c57b"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "a1a7f4a9-f9df-442b-9a46-39a02363c57b"
 - ver2 업데이트 내용 *
 - 이제 키마다 URL적용 버튼을 가지게 되었습니다
 - shift + alt 를 눌렀을 때 '12121212' 가 입력됩니다 (버튼이 눌렸을때만 활성화)
-![Image](image_244ffb713e5853a61b0312aa.png)
+![Image](image_244ffb713e5853a61b0312aa.webp)
 
 > 🔥 **파이썬에서 클래스를 상속받는방법은 다음과같다**
 > # `class 함수명(상속받을함수):`

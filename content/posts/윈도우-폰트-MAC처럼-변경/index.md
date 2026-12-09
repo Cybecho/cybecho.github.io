@@ -20,13 +20,13 @@ notion_url: "https://www.notion.so/MAC-00cfa92b360245c6a08e5821c08f82ba"
 
 | 참고/링크 | [https://gigglehd.com/gg/bbs/12043933](https://gigglehd.com/gg/bbs/12043933) |
 
-![Image](image_ff2c75d7ee5d.png)
+![Image](image_ff2c75d7ee5d.webp)
 
 이전부터 윈도우에서 맥과 리눅스와 같은 FreeType 렌더링을 사용하는 폰트로 바꾸기 위한 노력들은 계속해서 이루어졌습니다. 그중에서 제일 유명한 것이라면 아무래도 MacType이겠지요.
 
 다만, MacType은 폰트의 렌더링 엔진을 기존의 윈도우의 ClearType에서 FreeType으로 바꾸어 줄 뿐 폰트를 제대로 바꿔주진 않습니다. 폰트는 noMeiryoUI를 이용해 바꿔야 합니다.
 
-![Image](image_af2f29a1b52c.png)
+![Image](image_af2f29a1b52c.webp)
 
 그런데 이 내용들을 한꺼번에 정리해놓은 글을 찾기가 생각보다 쉽지 않았습니다.
 
@@ -223,7 +223,7 @@ ClearTypeLevel=1
 >
 >
 
-![Image](image_063a3368cf90.png)
+![Image](image_063a3368cf90.webp)
 
 간혹 시작메뉴 부분이 폰트가 바뀌질 않고 기존 윈도우 폰트들로 돌아오는 경우가 있습니다. 아마도 MacType보다 explorer.exe가 먼저 실행되면서 생기는 문제가 아닐까 추정되는데 이런 경우 작업관리자에서 용량 큰 explorer.exe를 강제 종료합니다.
 

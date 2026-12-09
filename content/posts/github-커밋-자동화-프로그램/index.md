@@ -5,7 +5,7 @@ draft: false
 tags: ["Git","ubuntu","GCP"]
 series: ["Let's Git"]
 description: "구글 클라우드를 이용한 커밋 자동화 API 제작 방법을 설명하며, 무료 계정 생성, 서버 구축, git 설치 및 자동 커밋 스크립트 작성, 스케줄링 방법을 포함합니다. 또한, 토큰 인증 방식을 통해 깃허브에 로그인하고, 특정 주기마다 파일을 생성하여 자동으로 커밋하는 방법도 안내합니다."
-featured_image: "image_7694b81670ff.png"
+featured_image: "image_7694b81670ff.webp"
 notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 
 ---
 
-![Image](image_7694b81670ff.png)
+![Image](image_7694b81670ff.webp)
 
 > 📚 **목차**
 >
@@ -51,12 +51,12 @@ VM인스턴스 이동 후 인스턴스 만들기를 해준다
 
 그 후 리전을 서울로 맞춰주시고 시리즈를 E2 머신유형을 e2 micro(vCPU 2개,1GB 메모리로 설정)
 
-![Image](image_039db24c4b3561da940a0dea.png)
+![Image](image_039db24c4b3561da940a0dea.webp)
 
 
 부팅디스크는 무료 최대인 30G용량으로 제한하고 **표준 영구 디스크로 반드시 선택해야 과금이 발생되지 않는다. **그리고 http,https 트래픽을허용해줍니다.
 
-![Image](image_a8b8d431c1d81a0e470c2d68.png)
+![Image](image_a8b8d431c1d81a0e470c2d68.webp)
 
 
 > 💡 **방화벽까지 설정이 완료되면 `만들기`를 눌러주고 잠시 기다리면 인스턴스가 생성 완료된다. **
@@ -64,7 +64,7 @@ VM인스턴스 이동 후 인스턴스 만들기를 해준다
 
 가상 머신 생성 후 [해당 링크](https://console.cloud.google.com/home/dashboard?hl=ko&project=xenon-antonym-379603) 에서 결제상태가 매월 0원인지 확인하기
 
-![Image](image_e25029727ac08219b940f5b6.png)
+![Image](image_e25029727ac08219b940f5b6.webp)
 
 ## 3.서버에 git 설치 후 로그인 
 
@@ -80,14 +80,14 @@ Google Cloud에서 (GCD 라고 부른다) Ubuntu 20.04 LTS Minimal 버전에서 
 
 약간의 로딩 후 아래와같은 창이 뜬다면 성공입니다
 
-![Image](image_268b9cc3d52151c3f8328939.png)
+![Image](image_268b9cc3d52151c3f8328939.webp)
 
 
 > 💡 **그럼 본격적으로 SSH를 통해 콘솔을 입력하기 전에, github에서 저장소를 생성해봅시다**
 
 ![Image](image_81824d4ca13bf776cba73a7b.png)
 
-![Image](image_de2cd41414a8fa81d782fa31.png)
+![Image](image_de2cd41414a8fa81d782fa31.webp)
 
 
 이제 다시 VM 인스턴스로 돌아와 Git이 설치되어 있는지 확인합니다.  SSH터미널에서 다음 명령을 실행하여 이를 수행할 수 있습니다.
@@ -98,7 +98,7 @@ sudo apt-get install git
 ```
 
 
-![Image](image_0d1b9eaa7e22ca4a963cf07c.png)
+![Image](image_0d1b9eaa7e22ca4a963cf07c.webp)
 
 
 이제 방금전에 만든 git 저장소를 불러옵니다. 저는 따로 폴더를 새로 만들고 그 안에 git 레포토지를 클론하겠습니다
@@ -120,7 +120,7 @@ cd autoCommit
 git clone https://github.com/HelloZOOO/TestRepo.git 
 ```
 
-![Image](image_c236f993344e98f1a832010f.png)
+![Image](image_c236f993344e98f1a832010f.webp)
 
 
 ## 4. 자동 commit 스크립트 작성 및 git 토큰 발급

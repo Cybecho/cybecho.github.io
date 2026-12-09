@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","skill"]
 series: ["AI Harness"]
 description: "고성능 AI 에이전트의 활용이 증가함에 따라, SkillsMP 플랫폼은 65,000개 이상의 스킬을 제공하여 개발자들이 효율적으로 기능을 구현할 수 있도록 돕는다. 이 플랫폼은 천문학, 물리학 등 다양한 전문 분야의 스킬 라이브러리를 갖추고 있으며, 사용자는 필요한 스킬을 검색하여 다운로드 후 설치할 수 있다. 또한, AI를 통한 자동 설치 기능을 제공하는 대안 플랫폼도 등장하고 있으며, 향후 에이전트 스킬 시장은 기존 스킬의 조합과 관리에 중점을 두게 될 전망이다."
-featured_image: "image_b3580e1a3f3e.png"
+featured_image: "image_b3580e1a3f3e.webp"
 notion_id: "2ec1bab9-e3f8-8051-b71a-caa8350f6a7a"
 ---
 
@@ -16,13 +16,13 @@ notion_id: "2ec1bab9-e3f8-8051-b71a-caa8350f6a7a"
 
 ---
 
-![Image](image_b3580e1a3f3e.png)
+![Image](image_b3580e1a3f3e.webp)
 
 [https://www.threads.com/@choi.openai/post/DTochmuDcf7?xmt=AQF05-OUiXJGzCHvYt3KPPApsagQ6WqkpHgz2r3vLX-T1A](https://www.threads.com/@choi.openai/post/DTochmuDcf7?xmt=AQF05-OUiXJGzCHvYt3KPPApsagQ6WqkpHgz2r3vLX-T1A)
 
 🔗 [https://skillsmp.com/categories/astronomy-physics](https://skillsmp.com/categories/astronomy-physics)
 
-![Image](image_566603bf8a83.png)
+![Image](image_566603bf8a83.webp)
 
 ## [주제 1: 에이전트 스킬 플랫폼의 등장 배경과 필요성]
 

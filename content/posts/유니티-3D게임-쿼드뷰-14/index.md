@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "UI 구성 및 EventSystem 사용법, RectTransform의 스크린 좌표 이해, 글자 크기 문제 해결 방법, 선명한 글자 얻는 방법, HP 구현 방법에 대한 설명이 포함되어 있습니다. 게임 UI는 여러 판넬을 만들고 필요할 때 불러오는 방식으로 작업합니다."
-featured_image: "image_f2c34ef3c18b.png"
+featured_image: "image_f2c34ef3c18b.webp"
 notion_id: "1326f328-573e-4360-8b0e-060a3f305b1a"
 ---
 
@@ -22,7 +22,7 @@ notion_id: "1326f328-573e-4360-8b0e-060a3f305b1a"
 
 EX)인게임 플란넬, 게임오버 플란넬, 게임스타트 플란넬**
 
-![Image](image_f2c34ef3c18b.png)
+![Image](image_f2c34ef3c18b.webp)
 
 > 🔥 **우클릭 - UI - canvas 클릭하면 등장하는 EventSystem은 입력키를받는 컴포넌트라 생각하면 된다**
 > ![Image](image_98f6421fe245.png)

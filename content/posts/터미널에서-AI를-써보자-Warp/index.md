@@ -18,7 +18,7 @@ notion_id: "2ef1bab9-e3f8-8050-8c7e-ce7c3207cc5e"
 
 ![Image](image_db053b1dcab5f6896697a930.png)
 
-![Image](image_6dfd7e1f1e65.png)
+![Image](image_6dfd7e1f1e65.webp)
 
 
 ## [주제 1: Warp 터미널의 현대적 기능과 플랫폼 확장 배경]

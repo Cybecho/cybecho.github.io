@@ -16,14 +16,14 @@ notion_url: "https://www.notion.so/VirtualBox-NAT-NAT-network-Bridge-HostOnly-1a
 
 ---
 
-![Image](image_c3f828080412.png)
+![Image](image_c3f828080412.webp)
 
 > 교장님이 칠수에게 크게 노했습니다!!
 하지만.. 도대체 어떤 칠수에게 노하신거죠?
 
 # VM 포트포워딩
 
-![Image](image_208fa2b39522.png)
+![Image](image_208fa2b39522.webp)
 
 실습을 시작하기 전에, VirtualBox에서 제공하는 네트워크 모드(NAT, 브리지, 내부 네트워크 등)에 대해 충분히 숙지하고, 호스트와 게스트 간 통신을 설정하기 위해 필요한 포트 포워딩의 개념을 이해한 후 본문으로 넘어가는 것이 좋습니다.
 
@@ -197,7 +197,7 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 
 이름이 같은 3명의 철수는 동시에 “나를 부른 건가?” 하고 헷갈릴 수밖에 없습니다.
 
-![Image](image_65d6c29d8e2a.png)
+![Image](image_65d6c29d8e2a.webp)
 
 > 왜 헷갈릴까?
 
@@ -222,11 +222,11 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 1. 그 ‘A반(호스트 포트)’ 안에 있는 ‘1번 철수(사설 IP: 10.0.2.15, 사설 포트: 22번)’에게 전달하도록 설정합니다.
 ---
 
-![Image](image_f28c67a15762.png)
+![Image](image_f28c67a15762.webp)
 
 # Virtual Machine을 이용한 인프라 구성을 직접 해볼까요?!
 
-![Image](image_c72348f86fbc.png)
+![Image](image_c72348f86fbc.webp)
 
 ### 각 단계별 점검사항
 
@@ -240,7 +240,7 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 <details>
 <summary>O O O</summary>
 
-![Image](image_bd9bdb6701e2.png)
+![Image](image_bd9bdb6701e2.webp)
 
 </details>
 
@@ -248,9 +248,9 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 <details>
 <summary>O O X</summary>
 
-![Image](image_8276c6c870b6.png)
+![Image](image_8276c6c870b6.webp)
 
-![Image](image_5b35bb1d31a5.png)
+![Image](image_5b35bb1d31a5.webp)
 
 ![Image](image_758121d9bb66.png)
 
@@ -272,11 +272,11 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 <details>
 <summary>O O X</summary>
 
-![Image](image_b95ab00fe59d.png)
+![Image](image_b95ab00fe59d.webp)
 
-![Image](image_194c80bb3ab2.png)
+![Image](image_194c80bb3ab2.webp)
 
-![Image](image_393114d6595d.png)
+![Image](image_393114d6595d.webp)
 
 </details>
 
@@ -284,18 +284,18 @@ NAT 모드에서는 게스트 VM이 가상 NAT를 통해 외부로 통신하기 
 <details>
 <summary>🔺 X O</summary>
 
-![Image](image_43546dc3160b.png)
+![Image](image_43546dc3160b.webp)
 
-![Image](image_127d9949419c.png)
+![Image](image_127d9949419c.webp)
 
-![Image](image_cf71e94a6b49.png)
+![Image](image_cf71e94a6b49.webp)
 
 </details>
 
 <details>
 <summary>APT는 잘 됨</summary>
 
-![Image](image_a3bd27d359c7.png)
+![Image](image_a3bd27d359c7.webp)
 
 </details>
 
@@ -637,14 +637,14 @@ Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 <details>
 <summary>10.234.41.47:2222 → ubuntu desktop 10.0.2.15:22</summary>
 
-![Image](image_87aae61e7fc6.png)
+![Image](image_87aae61e7fc6.webp)
 
 </details>
 
 <details>
 <summary>10.234.41.47:2223 → ubuntu server 10.0.2.15:22</summary>
 
-![Image](image_05f781a9cb9e.png)
+![Image](image_05f781a9cb9e.webp)
 
 </details>
 

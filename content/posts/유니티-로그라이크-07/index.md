@@ -189,7 +189,7 @@ notion_id: "e15763de-9751-499c-9c7a-76f2845abfab"
 >
 > ## 이제 주변에 자동으로 몬스터가 스폰되는 코드를 생성시켜볼까요
 >
-> ![Image](image_46dd2537398d.png)
+> ![Image](image_46dd2537398d.webp)
 >
 > ```c#
 > //Spawner.cs

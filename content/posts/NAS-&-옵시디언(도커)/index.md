@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/NAS-4d542bc360064b0f80b11738bcb274b0"
 ---
 
 
-![Image](image_49f5a6ca9beb.png)
+![Image](image_49f5a6ca9beb.webp)
 
 # Web 버전
 

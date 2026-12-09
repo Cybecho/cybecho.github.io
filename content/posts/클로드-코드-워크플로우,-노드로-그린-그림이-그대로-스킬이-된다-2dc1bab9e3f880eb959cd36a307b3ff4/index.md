@@ -37,7 +37,7 @@ flowchart LR
     B --> G[MCP 서버로 외부 읽기]
 ```
 
-![Image](image_ded574f1892ffc5393e2292b.png)
+![Image](image_ded574f1892ffc5393e2292b.webp)
 
 CC Workflow Studio는 VSCode 확장입니다. 그런데 확장이 전부가 아닙니다. 같은 `workflow.json` 파일을 CLI(`ccwf`)와 MCP 서버(`ccwf-mcp`)가 함께 다룹니다. 캔버스에서 그린 워크플로우를 터미널에서 실행하고, 외부 AI 클라이언트가 MCP로 읽고 고칠 수도 있습니다.
 

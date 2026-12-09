@@ -41,7 +41,7 @@ notion_id: "1a28f3ae-da11-4b03-8043-5ba02c83e9e1"
 1. [Android Platform Tools](https://developer.android.com/studio/releases/platform-tools) 다운로드 및 설치
 ![Image](image_41924a79b126.png)
 
-![Image](image_6f903952782f.png)
+![Image](image_6f903952782f.webp)
 
 1. 폰과 PC를 USB로 연결
 1. 폰에서 USB 디버깅 허용

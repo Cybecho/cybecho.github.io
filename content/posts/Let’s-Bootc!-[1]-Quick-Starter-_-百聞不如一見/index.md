@@ -17,9 +17,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-1-Quick-Starter-2f31bab9e3f880029
 ---
 
 
-![Image](image_42d1146a06a3.png)
+![Image](image_42d1146a06a3.webp)
 
-![Image](image_a26d375c08af.png)
+![Image](image_a26d375c08af.webp)
 
 # [1] Quick Starter
 
@@ -40,7 +40,7 @@ notion_url: "https://www.notion.so/Let-s-Bootc-1-Quick-Starter-2f31bab9e3f880029
 
 ## 오늘 만들 것
 
-![Image](image_2822b087aacb.png)
+![Image](image_2822b087aacb.webp)
 
 오늘 실습에서는 CentOS Stream 10 기반의 GUI 환경을 구축해보려 합니다. 저는 개인적으로는 KDE를 선호하기 때문에 KDE Plasma 데스크톱 환경을 올릴 예정입니다. GNOME이 더 익숙한 분들도 있겠지만, 패키지 그룹만 바꾸면 되니 큰 차이는 없습니다.
 
@@ -67,7 +67,7 @@ notion_url: "https://www.notion.so/Let-s-Bootc-1-Quick-Starter-2f31bab9e3f880029
 - 다섯째, 롤백을 테스트한다. 업데이트에 문제가 생겼을 때 이전 버전으로 돌아갈 수 있는지 확인한다.
 이 다섯 단계를 모두 거쳐야 bootc의 기본적인 워크플로우를 체험했다고 할 수 있습니다.
 
-![Image](image_2e7f26000755.png)
+![Image](image_2e7f26000755.webp)
 
 ---
 
@@ -220,7 +220,7 @@ python3 -c 'import crypt; print(crypt.crypt("내비밀번호", crypt.mksalt(cryp
 
 </details>
 
-![Image](image_eb20de7755de.png)
+![Image](image_eb20de7755de.webp)
 
 일단 저는 임의대로 비밀번호를 `0000` 으로 입력했을때 발생하는 해시값을 확인할 수 있습니다…^^
 
@@ -389,7 +389,7 @@ sudo podman build -t my-centos10-kde:v1 .
 >
 >
 
-![Image](image_f552ed54b8ed.png)
+![Image](image_f552ed54b8ed.webp)
 
 빌드에는 시간이 다소 소요됩니다. KDE 패키지 그룹의 크기가 상당하기 때문입니다.
 
@@ -399,7 +399,7 @@ sudo podman build -t my-centos10-kde:v1 .
 sudo podman images my-centos10-kde
 ```
 
-![Image](image_6bfff2922c28.png)
+![Image](image_6bfff2922c28.webp)
 
 일반적으로 5GB에서 10GB 사이의 크기로 빌드됩니다. 추가 패키지를 설치할 경우 15GB를 초과할 수 있습니다.
 
@@ -417,7 +417,7 @@ sudo podman tag my-centos10-kde:v1 docker.io/${USERNAME}/centos10-kde-bootc:v1
 sudo podman push docker.io/${USERNAME}/centos10-kde-bootc:v1
 ```
 
-![Image](image_5ebbe3f48b6b.png)
+![Image](image_5ebbe3f48b6b.webp)
 
 ### 6-1. 태그 작성 시 주의사항
 
@@ -429,7 +429,7 @@ sudo podman push docker.io/${USERNAME}/centos10-kde-bootc:v1
 
 업로드한 저장소로 접속하여 정상적으로 업로드가 된 것을 확인해 보도록 합시다.
 
-![Image](image_1d407ea57cc9.png)
+![Image](image_1d407ea57cc9.webp)
 
 ---
 
@@ -489,7 +489,7 @@ ls -lh output/bootiso/
 
 `install.iso` 또는 비슷한 이름의 파일이 보일 것입니다.
 
-![Image](image_02149953bfe2.png)
+![Image](image_02149953bfe2.webp)
 
 ---
 
@@ -503,25 +503,25 @@ Ventoy 다운로드 및 사용법은 아래 링크들을 참고해주세요.
 
 🔗 [https://devpro.kr/posts/Ventoy%EB%A1%9C-%EB%B6%80%ED%8C%85-USB-%EB%A7%8C%EB%93%A4%EA%B8%B0/](https://devpro.kr/posts/Ventoy%EB%A1%9C-%EB%B6%80%ED%8C%85-USB-%EB%A7%8C%EB%93%A4%EA%B8%B0/)
 
-![Image](image_04ad37c38737.png)
+![Image](image_04ad37c38737.webp)
 
 부팅 가능한 USB를 제작하셨다면, 이제 USB를 대상 컴퓨터에 꽂고 부팅해주세요. 
 
-![Image](image_0fba5d86d540.png)
+![Image](image_0fba5d86d540.webp)
 
 (BIOS에서 USB 부팅 우선순위를 높여야 할 수도 있습니다.)
 
-![Image](image_6655eb458a7e.png)
+![Image](image_6655eb458a7e.webp)
 
 부팅하면 익숙한 화면이 나타납니다. 
 
-![Image](image_bfbdf973030a.png)
+![Image](image_bfbdf973030a.webp)
 
 RHEL이나 Fedora를 설치할때볼 수 있는 바로 anaconda 설치 프레임워크입니다.
 
 이 튜토리얼에서 저와 동일하게 config.toml 예시에 `graphical`을 사용했다면, 설치 시에 anaconda GUI가 표시됩니다. 디스크 파티셔닝을 수동으로 설정하거나, 듀얼 부트 환경을 구성할 때 유용합니다.
 
-![Image](image_d4afe6f80542.png)
+![Image](image_d4afe6f80542.webp)
 
 설치 과정은 일반적인 RHEL 계열 설치와 동일합니다. 디스크 파티션을 설정하고, 시간대를 선택하고, 설치를 진행합니다. config.toml에서 정의한 사용자 계정은 자동으로 생성됩니다.
 
@@ -535,11 +535,11 @@ RHEL이나 Fedora를 설치할때볼 수 있는 바로 anaconda 설치 프레임
 
 config.toml에서 설정한 사용자 이름과 비밀번호로 로그인합니다.
 
-![Image](image_ee22eff9cda0.png)
+![Image](image_ee22eff9cda0.webp)
 
 이제 익숙한 KDE화면이 우리를 반겨줍니다.
 
-![Image](image_e35ad19ba372.png)
+![Image](image_e35ad19ba372.webp)
 
 터미널을 열어 몇 가지 사항을 확인해보겠습니다.
 
@@ -573,7 +573,7 @@ sudo whoami
 
 `root`가 출력되면 wheel 그룹 설정이 올바르게 적용된 것입니다.
 
-![Image](image_7892647acf54.png)
+![Image](image_7892647acf54.webp)
 
 ---
 
@@ -613,7 +613,7 @@ sudo bootc switch docker.io/${USERNAME}/centos10-kde-bootc:v2
 # sudo bootc upgrade
 ```
 
-![Image](image_39cb8ea5c968.png)
+![Image](image_39cb8ea5c968.webp)
 
 업그레이드가 완료되면 시스템을 재부팅합니다.
 
@@ -623,7 +623,7 @@ sudo reboot
 
 재부팅 후 `fastfetch`를 실행해봅니다. 정상적으로 실행된다면 업데이트가 성공적으로 적용된 것입니다.
 
-![Image](image_4105b057614b.png)
+![Image](image_4105b057614b.webp)
 
 ---
 
@@ -631,7 +631,7 @@ sudo reboot
 
 OS가 fastfetch가 설치된 상태로 업데이트 되었습니다.
 
-![Image](image_c063962520f7.png)
+![Image](image_c063962520f7.webp)
 
 업데이트가 되었다는건? 문제가 생겼을 때 이전 버전으로 돌아가는 것도 가능하다는 소리겠지요.
 
@@ -649,7 +649,7 @@ bootc status
 
 롤백 이미지와 부팅된 이미지가 표시됩니다.
 
-![Image](image_b41003e038a9.png)
+![Image](image_b41003e038a9.webp)
 
 이 롤백 기능은 bootc의 핵심 가치 중 하나입니다. 업데이트 실패나 문제 발생 시 즉시 이전 상태로 복구할 수 있습니다. 기존 패키지 매니저로는 이러한 원자적 롤백이 어렵습니다.
 

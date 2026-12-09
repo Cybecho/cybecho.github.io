@@ -4,7 +4,7 @@ date: 2025-10-09T11:57:00.000Z
 draft: false
 series: ["Let's Open Source"]
 description: "'모두의 프린터'는 가상 프린터 프로그램으로, 인쇄 명령을 PDF 파일이나 이미지 파일로 변환해줍니다. OPIc 성적표와 같은 특정 사이트에서 보안상의 이유로 인쇄가 불가능할 때, IP 대역을 변경하여 문제를 해결할 수 있는 방법을 제공합니다. 이 프로그램을 통해 프린터 없이도 문서 작업을 자유롭게 할 수 있습니다."
-featured_image: "image_851b48866e33.png"
+featured_image: "image_851b48866e33.webp"
 notion_id: "2871bab9-e3f8-80db-be5b-ea0a8e463d6f"
 ---
 
@@ -15,7 +15,7 @@ notion_id: "2871bab9-e3f8-80db-be5b-ea0a8e463d6f"
 
 ---
 
-![Image](image_851b48866e33.png)
+![Image](image_851b48866e33.webp)
 
 [https://modu-print.com/%eb%aa%a8%eb%91%90%ec%9d%98-%ed%94%84%eb%a6%b0%ed%84%b0-%eb%8b%a4%ec%9a%b4%eb%a1%9c%eb%93%9c/](https://modu-print.com/%eb%aa%a8%eb%91%90%ec%9d%98-%ed%94%84%eb%a6%b0%ed%84%b0-%eb%8b%a4%ec%9a%b4%eb%a1%9c%eb%93%9c/)
 

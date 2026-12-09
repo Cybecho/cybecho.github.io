@@ -16,11 +16,11 @@ notion_url: "https://www.notion.so/f8e5ce5861ba481dafe8312f1dfd58f0"
 
 ---
 
-![Image](image_14c5a8cf5a42.png)
+![Image](image_14c5a8cf5a42.webp)
 
 ### 1. ctrl + shift + p 누르고 설정 열기
 
-![Image](image_b2a4f3f2e377.png)
+![Image](image_b2a4f3f2e377.webp)
 
 ### 2. 기본값 → 모양
 

@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-11-2f31bab9e3f880539c62fcc5ece55c
 
 ---
 
-![Image](image_cc5b7658f96d.png)
+![Image](image_cc5b7658f96d.webp)
 
-![Image](image_d27c92f59ca4.png)
+![Image](image_d27c92f59ca4.webp)
 
 ## [10] 전체 흐름 정리: 이미지에서 부팅까지
 

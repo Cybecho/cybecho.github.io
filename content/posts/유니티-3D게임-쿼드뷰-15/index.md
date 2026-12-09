@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "고리모양 파티클 시스템 생성, UI에서 이미지 컴포넌트 추가 및 버튼 클릭 시 함수 실행 방법, NPC 대화 구현을 포함한 유니티 3D 쿼터뷰 게임 클론 개발에 대한 내용입니다. 파티클 시스템의 속성 조정, UI 코드 생성, 외부 코드 호출 방법, 구매 및 대화 생성 스크립트 작성 방법이 설명됩니다."
-featured_image: "image_ab20ff883af8.png"
+featured_image: "image_ab20ff883af8.webp"
 notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 ---
 
@@ -18,7 +18,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=r27DFyivQCY&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=15)
 
-![Image](image_ab20ff883af8.png)
+![Image](image_ab20ff883af8.webp)
 
 > 🔥 **도넛모양으로 회전하는 파티클시스템**
 > 1. 파티클시스템생성
@@ -27,7 +27,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 > 1. Shpae에서 Radius와 Donut Radius 조절
 > 1. Shape - Mode - Loop 로 변경하여 빙글빙글 돌게
 > 1. 그 다음에 시간에따른 크기변화와 색상변화를 주다보면 예쁜 파티클시스템이 완성된다UI
-> ![Image](image_118971604062.png)
+> ![Image](image_118971604062.webp)
 >
 >
 
@@ -65,7 +65,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 > }
 > ```
 >
-> ![Image](image_93cdd27c55af.png)
+> ![Image](image_93cdd27c55af.webp)
 >
 >
 
@@ -148,7 +148,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 >     }
 > ```
 >
-> ![Image](image_844020a22290.png)
+> ![Image](image_844020a22290.webp)
 >
 >
 

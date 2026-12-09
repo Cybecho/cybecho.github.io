@@ -24,7 +24,7 @@ notion_id: "7ea9930a-e740-4a2c-9055-ef447a04cf8a"
 >
 
 > 🔥 **프리팹 만들고 나서 꼭 포지션을 000 으로 바꿔주세요**
-> ![Image](image_d17864aa0738.png)
+> ![Image](image_d17864aa0738.webp)
 >
 >
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
 description: "Claude Code에서 GLM 모델과 Claude 모델을 동시에 사용하기 위해서는 래퍼 스크립트와 프록시 도구를 활용하여 환경변수를 설정하고, 여러 세션을 동시에 열어 사용할 수 있다. 기본적으로는 각 모델에 대해 별도의 터미널을 열어 독립적으로 작업하며, ccx 프록시를 사용하면 한 세션 내에서 모델을 자유롭게 전환할 수 있다. 이를 통해 사용자는 Anthropic Claude와 Z.AI GLM을 효율적으로 병행하여 활용할 수 있다."
-featured_image: "image_8bf071d880f3.png"
+featured_image: "image_8bf071d880f3.webp"
 notion_id: "2dc1bab9-e3f8-802a-bb8b-e1f94fbbc87b"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2dc1bab9-e3f8-802a-bb8b-e1f94fbbc87b"
 
 ---
 
-![Image](image_8bf071d880f3.png)
+![Image](image_8bf071d880f3.webp)
 
 [https://www.reddit.com/r/ClaudeCode/comments/1o8yst9/how_do_i_use_glm_46_and_claude_on_claude_code/](https://www.reddit.com/r/ClaudeCode/comments/1o8yst9/how_do_i_use_glm_46_and_claude_on_claude_code/)
 

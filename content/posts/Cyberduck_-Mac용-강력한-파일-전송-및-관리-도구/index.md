@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Cyberduck-Mac-1681bab9e3f880849f5ef988bb8f354
 
 ---
 
-![Image](image_21f67fae7fb5.png)
+![Image](image_21f67fae7fb5.webp)
 
 [https://codegear.tistory.com/64](https://codegear.tistory.com/64)
 

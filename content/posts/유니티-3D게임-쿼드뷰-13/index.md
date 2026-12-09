@@ -221,7 +221,7 @@ notion_id: "fad748f6-bb6f-458e-8989-81b1bbf80599"
 >
 
 > 🔥 **MeleeArea와 충돌했을때 버그나는 이유는 MeleeArea에 Bullet을 넣지 않았기 때문…**
-> ![Image](image_550b6b951af5.png)
+> ![Image](image_550b6b951af5.webp)
 >
 > ![Image](image_63ce45f47b85.png)
 >

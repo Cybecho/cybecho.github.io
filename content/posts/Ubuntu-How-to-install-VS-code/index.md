@@ -56,7 +56,7 @@ $ sudo apt update && sudo apt upgrade -y
 $ sudo apt install software-properties-common apt-transport-https wget -y
 ```
 
-![Image](image_14cd70645122.png)
+![Image](image_14cd70645122.webp)
 
 ## Step 3: 저장소 가져오기
 
@@ -84,7 +84,7 @@ echo deb [arch=amd64 signed-by=/usr/share/keyrings/vscode.gpg] https://packages.
 
 Visual Studio Code를 설치한다.
 
-![Image](image_5b2d9bf0e66c.png)
+![Image](image_5b2d9bf0e66c.webp)
 
 설치가 완료되었으면, 검색창에 code를 입력하여 Visual Studio Code가 install 되어 있는지 확인한다.
 

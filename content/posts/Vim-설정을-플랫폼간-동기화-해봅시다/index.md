@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","ubuntu","Debian"]
 series: ["Let's Linux!"]
 description: "git을 이용해 플랫폼 간에 Vim 설정 파일을 동기화하는 방법에 대해 설명합니다."
-featured_image: "image_6ba27758996e.png"
+featured_image: "image_6ba27758996e.webp"
 notion_id: "dedf8d44-2e9a-45ff-aadd-6e6c1fbd01d6"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "dedf8d44-2e9a-45ff-aadd-6e6c1fbd01d6"
 
 ---
 
-![Image](image_6ba27758996e.png)
+![Image](image_6ba27758996e.webp)
 
 🔗 [https://dev.to/kaiwalter/share-neovim-configuration-between-linux-and-windows-4gh8](https://dev.to/kaiwalter/share-neovim-configuration-between-linux-and-windows-4gh8)
 

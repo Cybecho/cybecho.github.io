@@ -25,7 +25,7 @@ notion_id: "1a51bab9-e3f8-8044-b427-df204a35b49a"
 
 # 그리고 실제로 했음
 
-![Image](image_5e6511383c3b1b0710131819.png)
+![Image](image_5e6511383c3b1b0710131819.webp)
 
 난 써멀패드에 구리판까지 넣어 붙였음
 

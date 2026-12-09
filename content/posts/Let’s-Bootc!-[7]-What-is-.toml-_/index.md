@@ -16,9 +16,9 @@ notion_url: "https://www.notion.so/Let-s-Bootc-7-What-is-toml-2f31bab9e3f88075b1
 
 ---
 
-![Image](image_db0687bcec1a.png)
+![Image](image_db0687bcec1a.webp)
 
-![Image](image_74faa2d4e391.png)
+![Image](image_74faa2d4e391.webp)
 
 # toml 파일은 무엇을 설정하는가?
 

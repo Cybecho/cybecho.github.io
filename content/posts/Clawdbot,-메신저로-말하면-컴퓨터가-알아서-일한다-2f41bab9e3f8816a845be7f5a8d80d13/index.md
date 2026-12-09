@@ -42,7 +42,7 @@ Clawdbot은 사용자 컴퓨터에서 실행되는 LLM 기반 에이전트입니
 
 중심에는 Gateway가 있습니다. 세션, 채널, 도구, 이벤트를 한곳에서 관리하는 중앙 제어 역할입니다. Gateway 하나가 Clawdbot의 본부라고 보면 됩니다.
 
-![Image](image_cfb6a9a37f0b8610bd3e116b.png)
+![Image](image_cfb6a9a37f0b8610bd3e116b.webp)
 
 ## 앱 없이, 쓰는 메신저에서 부린다?
 

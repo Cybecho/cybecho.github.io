@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/scoop-85c8c41652704cfc9b25a72a32ce190b"
 
 ---
 
-![Image](image_1ca5991f0923.png)
+![Image](image_1ca5991f0923.webp)
 
 ## scoop설치
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC"]
 series: ["Dev Environment"]
 description: "키보드로 마우스를 조작하는 방법에 대한 안내로, Karabiner를 사용하여 Mac에서 마우스 없이 키보드만으로 작업할 수 있는 설정을 설명합니다. JSON 파일을 특정 디렉토리에 복사하여 사용하며, T480 및 Rainy75 모델에 대한 수정된 코드 예시도 포함되어 있습니다. 마우스 이동 및 스크롤을 위한 키 조합도 안내합니다."
-featured_image: "image_d83f2287adc2472007fd264e.png"
+featured_image: "image_d83f2287adc2472007fd264e.webp"
 notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 
 ---
 
-![Image](image_d83f2287adc2472007fd264e.png)
+![Image](image_d83f2287adc2472007fd264e.webp)
 
 ![Image](image_078bb6f40d81.png)
 
@@ -28,7 +28,7 @@ notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 ~/.config/karabiner/assets/complex_modifications
 ```
 
-![Image](image_b23b652db7b9.png)
+![Image](image_b23b652db7b9.webp)
 
 ![Image](image_6aa18eaadf01.png)
 

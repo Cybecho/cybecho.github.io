@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
 description: "가성비 좋은 KVM 장비로 Synergy, Nano KVM, JetKVM을 소개하며, 각 장비에 대한 링크가 포함되어 있습니다."
-featured_image: "image_3a1e5971499c1dbb444ecf4b.png"
+featured_image: "image_3a1e5971499c1dbb444ecf4b.webp"
 notion_id: "1951bab9-e3f8-801d-9e28-c01d67d46790"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1951bab9-e3f8-801d-9e28-c01d67d46790"
 
 ---
 
-![Image](image_3a1e5971499c1dbb444ecf4b.png)
+![Image](image_3a1e5971499c1dbb444ecf4b.webp)
 
 # 1. Synergy
 

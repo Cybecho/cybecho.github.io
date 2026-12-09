@@ -5,7 +5,7 @@ draft: false
 tags: ["coding"]
 series: ["AI Harness"]
 description: "AI 시대의 개발에서 즉흥적 접근 방식의 위험성을 지적하며, 구글의 Conductor는 개발 맥락을 코드베이스와 통합하여 지속 가능한 문서화와 팀 협업을 촉진하는 구조적 접근법을 제안한다. 이 시스템은 프로젝트의 정체성을 정의하고, 명세 및 계획 단계를 통해 작업을 구체화하며, 구현 단계에서 AI가 계획을 실행하도록 한다. 또한, 기존 프로젝트에 적용할 때의 복잡성을 해결하고, 팀의 일관성을 높이며, 개발자의 역할을 재정의하는 데 중점을 둔다. 그러나 오버헤드 문제, 문서의 최신성 유지, 창의성 제약 등의 도전 과제가 존재한다."
-featured_image: "image_08163063c0ed5a7d0046b118.png"
+featured_image: "image_08163063c0ed5a7d0046b118.webp"
 notion_id: "2d01bab9-e3f8-8085-b209-d1d8d17d14d4"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2d01bab9-e3f8-8085-b209-d1d8d17d14d4"
 
 ---
 
-![Image](image_08163063c0ed5a7d0046b118.png)
+![Image](image_08163063c0ed5a7d0046b118.webp)
 
 🔗 [https://developers.googleblog.com/conductor-introducing-context-driven-development-for-gemini-cli/](https://developers.googleblog.com/conductor-introducing-context-driven-development-for-gemini-cli/)
 
@@ -38,7 +38,7 @@ notion_id: "2d01bab9-e3f8-8085-b209-d1d8d17d14d4"
 
 ## 작동 메커니즘의 다층성
 
-![Image](image_8ab0f66d5b8c.png)
+![Image](image_8ab0f66d5b8c.webp)
 
 Conductor의 워크플로는 세 개의 상호연결된 단계로 구성된다. 각 단계는 서로 다른 차원의 맥락을 다룬다.
 

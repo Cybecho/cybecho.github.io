@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Kubernetes-1d71bab9e3f8803d925cd4fe59cd5a06"
 
 ---
 
-![Image](image_15143179dfa7.png)
+![Image](image_15143179dfa7.webp)
 
 ## [주제 1: 쿠버네티스 클러스터의 구조적 정의]
 

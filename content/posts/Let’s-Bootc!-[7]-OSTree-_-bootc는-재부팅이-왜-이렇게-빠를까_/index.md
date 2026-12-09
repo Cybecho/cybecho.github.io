@@ -16,7 +16,7 @@ notion_id: "2f31bab9-e3f8-8015-b890-ff96bf889269"
 
 ---
 
-![Image](image_c6c58b73ee09.png)
+![Image](image_c6c58b73ee09.webp)
 
 ## [6] 재부팅이 왜 이렇게 빠른가? - OSTree의 원자적 전환
 

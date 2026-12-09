@@ -39,7 +39,7 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 >
 
 > 🔥 **근접공격 잔상효과를 만들기 위해서 웨폰포인트에 Effect Empty를 설정해두고 Trail Renderer 컴포넌트를 추가해준다**
-> ![Image](image_daf69a5e3726.png)
+> ![Image](image_daf69a5e3726.webp)
 >
 > ![Image](image_eb696c8ea4e8.png)
 >
@@ -340,7 +340,7 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 >     }
 > ```
 >
-> ![Image](image_e0f35127869c.png)
+> ![Image](image_e0f35127869c.webp)
 >
 > ```c#
 > bool isBorder; //벽과 닿았나 안닿았나?

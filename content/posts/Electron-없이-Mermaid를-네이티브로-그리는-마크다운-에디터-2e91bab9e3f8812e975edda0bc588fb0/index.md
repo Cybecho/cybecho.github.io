@@ -70,7 +70,7 @@ flowchart TD
 
 v0.3.0 계획이 이미 나와 있습니다. 약 7천 줄짜리 Mermaid 렌더러를 독립 crate로 떼어냅니다. 그러면 빠른 CLI 도구로 SVG, PNG를 뽑을 수 있게 됩니다. egui의 `TextEdit`은 코드 에디터용이 아니라서, 멀티 커서와 코드 폴딩이 안 됩니다. 그래서 커스텀 위젯으로 교체합니다. Windows에서 주로 개발됐고, Linux와 macOS에서도 돕니다.
 
-![Image](image_f35db81b584f8e9601237ac7.png)
+![Image](image_f35db81b584f8e9601237ac7.webp)
 
 ## 그래서, 써볼 만할까요?
 

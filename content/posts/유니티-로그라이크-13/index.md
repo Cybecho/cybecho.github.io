@@ -28,9 +28,9 @@ notion_id: "0637370b-b32e-49d3-821d-ba6c24de5279"
 >
 > 어떤 해상도든 같은 스케일을 가지는 옵션은 다음과 같습니다
 >
-> ![Image](image_8fe253149e80.png)
+> ![Image](image_8fe253149e80.webp)
 >
-> ![Image](image_dc7f49102ec5.png)
+> ![Image](image_dc7f49102ec5.webp)
 >
 >
 

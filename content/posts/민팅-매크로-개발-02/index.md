@@ -5,7 +5,7 @@ draft: false
 tags: ["Python"]
 series: ["Let's Macro"]
 description: "xpath를 사용하여 클릭 기능을 구현하려 했으나, 로그인 계정마다 xpath가 달라져 클릭이 실패했다. pyautogui와 RGB_CLICK 함수를 활용하여 팝업을 인식하고 클릭하는 방법으로 문제를 해결했으며, 최종적으로는 잘못된 URL로 인해 실제 코드를 잘못 실행한 결과를 겪었다."
-featured_image: "image_491751c2868d.png"
+featured_image: "image_491751c2868d.webp"
 notion_id: "c2294260-e7cb-45d5-bdde-56cb7f503298"
 ---
 
@@ -18,7 +18,7 @@ notion_id: "c2294260-e7cb-45d5-bdde-56cb7f503298"
 
 # HTML에서 바로 xpath 뽑을걸… able하니까 클릭가능하게 바뀌네…
 
-![Image](image_491751c2868d.png)
+![Image](image_491751c2868d.webp)
 
 //*[@id="headlessui-tabs-panel-:r1a:"]/div/div[1]/ul/li/div[2]/div/button
 

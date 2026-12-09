@@ -28,6 +28,6 @@ notion_id: "c807bfda-4256-432f-a6e0-add51b1010af"
 
 ![Image](image_5e8672fb3940.png)
 
-![Image](image_79f47cb97bb4.png)
+![Image](image_79f47cb97bb4.webp)
 
 

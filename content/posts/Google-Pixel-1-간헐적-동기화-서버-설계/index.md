@@ -58,18 +58,18 @@ Pixel 1 이 켜졌을때, 그동안 저장되었었던 Windows에 있던 사진 
 ---
 
 > 서버 개설
-> ![Image](image_98116c34bc5244e1508be73d.png)
+> ![Image](image_98116c34bc5244e1508be73d.webp)
 >
 > ![Image](image_f1b30bddc1fcc605b8d8a1f7.png)
 >
-> ![Image](image_c8c389c34651eff574e79564.png)
+> ![Image](image_c8c389c34651eff574e79564.webp)
 >
 >
 
 > 윈도우에서 ftp 서버 마운트
-> ![Image](image_24a8cdcabd0106d9b4b052fb.png)
+> ![Image](image_24a8cdcabd0106d9b4b052fb.webp)
 >
-> ![Image](image_c29c002cf05d6aae34e75a58.png)
+> ![Image](image_c29c002cf05d6aae34e75a58.webp)
 >
 >
 
@@ -101,14 +101,14 @@ Pixel 1 이 켜졌을때, 그동안 저장되었었던 Windows에 있던 사진 
 
 1. 안드로이드 홈 화면 중앙에 'Photos - 여유 공간' 아이콘 배치
   - Photos 앱 아이콘을 길게 눌러 '여유 공간' 옵션을 홈 화면으로 드래그
-![Image](image_426e8e744aa4a8354aae56a9.png)
+![Image](image_426e8e744aa4a8354aae56a9.webp)
 
 ### → MacroDroid 설정 방법
 
 1. MacroDroid 앱 실행 후 'Add macro' 선택
-![Image](image_8847eea1c99b.png)
+![Image](image_8847eea1c99b.webp)
 
-![Image](image_d54f17ef77d4.png)
+![Image](image_d54f17ef77d4.webp)
 
 1. 다음 단계를 반복하여 매크로 생성 (Pixel 1 기준 클릭 좌표 사용):
   - 트리거, 동작, 제약 설정

@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/8-8-8-8-IP-2e71bab9e3f880a79c6cc235925fa338"
 ---
 
 
-![Image](image_5dfb2bce5cbe.png)
+![Image](image_5dfb2bce5cbe.webp)
 
 ## [주제 1: IP-애니캐스트 기술을 통한 IP 주소의 중복 할당]
 

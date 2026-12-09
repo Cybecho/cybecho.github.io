@@ -66,7 +66,7 @@ notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 >     }
 > ```
 >
-> ![Image](image_06f2fa8a7b34.png)
+> ![Image](image_06f2fa8a7b34.webp)
 >
 > ```c#
 > bool isBorder; //벽과 닿았나 안닿았나?

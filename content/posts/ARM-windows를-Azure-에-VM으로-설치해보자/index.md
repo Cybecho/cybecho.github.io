@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS"]
 series: ["Don't Hate Windows!"]
 description: "ARM Windows를 Azure에 VM으로 설치하는 방법에 대한 안내로, 동아시아 지역을 설정하여 적절한 저장 크기를 지정하고 RDP로 연결하여 사용할 수 있다는 점을 강조합니다."
-featured_image: "image_054111b8836473f89b8171d3.png"
+featured_image: "image_054111b8836473f89b8171d3.webp"
 notion_id: "1121bab9-e3f8-803c-82b3-cd70fe6f4d92"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1121bab9-e3f8-803c-82b3-cd70fe6f4d92"
 
 ---
 
-![Image](image_054111b8836473f89b8171d3.png)
+![Image](image_054111b8836473f89b8171d3.webp)
 
 > 💡 **[https://learn.microsoft.com/en-us/windows/arm/create-arm-vm](https://learn.microsoft.com/en-us/windows/arm/create-arm-vm)**
 

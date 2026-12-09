@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","리버스엔지니어링"]
 series: ["Dev Environment"]
 description: "게임핵 개발에 관한 내용으로, 포인터 찾기, 연산자 변경 함수, 피타고라스 정리 함수를 다루고 있다. 치트엔진을 활용하여 적 캐릭터의 HP를 추적하고, C#에서 double을 float으로 변환하는 함수와 2D 및 3D 거리 계산을 위한 피타고라스 법칙을 적용한 수학 함수를 구현하는 방법이 설명되어 있다."
-featured_image: "image_e93c93241141.png"
+featured_image: "image_e93c93241141.webp"
 notion_id: "1f0a0f57-48cb-46fa-8a79-4a300f8e907d"
 ---
 
@@ -28,9 +28,9 @@ notion_id: "1f0a0f57-48cb-46fa-8a79-4a300f8e907d"
 >
 > 해당 포인트를 더블클릭하면
 >
-> ![Image](image_e93c93241141.png)
+> ![Image](image_e93c93241141.webp)
 >
-> ![Image](image_ee72b2074d0f.png)
+> ![Image](image_ee72b2074d0f.webp)
 >
 > 해당 과정으로 클래스를 호출하는 포인터를 찾을 수 있다
 >

@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/Fedora-f67e4b6f23714817943259168ec7b953"
 ---
 
 > 💡 **gnome tweaks (기능개선)**
-> ![Image](image_5d775e480bb7.png)
+> ![Image](image_5d775e480bb7.webp)
 >
 >
 

@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Let-s-Bootc-6-Anaconda-Kickstart-2f31bab9e3f8
 
 ---
 
-![Image](image_e135c9089db3.png)
+![Image](image_e135c9089db3.webp)
 
 # 설치할 때 anaconda는 왜 나타나는가?
 

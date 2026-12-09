@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/Pod-Container-1ad1bab9e3f880f2bccac8246aecb2e
 
 ---
 
-![Image](image_a26e3efa50d7.png)
+![Image](image_a26e3efa50d7.webp)
 
 # 실생활의 비유
 
