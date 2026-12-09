@@ -4,22 +4,22 @@ date: 2025-12-29T00:00:00.000Z
 draft: false
 tags: ["Gadget","WINDOWS","Util"]
 series: ["HW"]
-description: "저장 당시 기대는 Galaxy S25·S25 Ultra의 PC·노트북 무선 DeX 연결이었지만, Samsung 공식 안내 기준 DeX on PC는 Galaxy S25 시리즈와 Android 15·One UI 7 이상에서 지원되지 않고 Link to Windows가 대안입니다. TV·모니터 무선 DeX와 케이블 DeX는 별개 경로로 구분해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post479-diagram.webp"
+description: "Galaxy S25 시리즈는 Android 15 및 One UI 7 이상에서 PC용 DeX를 공식 지원하지 않으며, PC 연결에는 Link to Windows를 대안으로 사용할 수 있습니다. TV·모니터 무선 DeX와 케이블 DeX는 별도 경로이므로 연결 대상과 운영체제 버전을 확인해야 합니다."
+featured_image: "image_559ac82072a27aa6c200e560.webp"
 notion_id: "2d81bab9-e3f8-8132-8375-c1a6594c1c87"
 ---
 
 # Samsung DeX: S25의 PC 무선 연결은 공식 지원 경계부터 확인해야 합니다
 
 > **Summary**
-> 저장 당시 기대는 Galaxy S25·S25 Ultra의 PC·노트북 무선 DeX 연결이었지만, Samsung 공식 안내 기준 DeX on PC는 Galaxy S25 시리즈와 Android 15·One UI 7 이상에서 지원되지 않고 Link to Windows가 대안입니다. TV·모니터 무선 DeX와 케이블 DeX는 별개 경로로 구분해야 합니다.
+> Galaxy S25 시리즈는 Android 15 및 One UI 7 이상에서 PC용 DeX를 공식 지원하지 않으며, PC 연결에는 Link to Windows를 대안으로 사용할 수 있습니다. TV·모니터 무선 DeX와 케이블 DeX는 별도 경로이므로 연결 대상과 운영체제 버전을 확인해야 합니다.
 
 ---
 
 - 저장 당시 기대는 Galaxy S25와 S25 Ultra를 PC나 노트북에 무선 DeX로 연결하는 방법이었습니다.
 - 그러나 Samsung 공식 안내 기준 DeX on PC는 Galaxy S25 시리즈와 Android 15, One UI 7 이상에서 지원되지 않습니다.
 - PC 연결은 Link to Windows를 대안으로 보고, TV·모니터 무선 DeX와 케이블 DeX는 별개로 구분해야 합니다.
-![Image](<https://cybecho.github.io/covers/post479-diagram.webp>)
+![Image](image_559ac82072a27aa6c200e560.webp)
 
 휴대폰 화면을 노트북의 큰 화면으로 옮겨 문서와 앱을 나란히 쓰고 싶었던 적 있으시죠? 저장한 영상 제목은 Galaxy S25와 S25 Ultra를 PC나 노트북에 무선 DeX로 연결하는 방법을 약속하는 것처럼 보입니다. 기대가 생기는 것도 당연합니다! 그런데 제목만 보고 된다고 단정하면 곤란합니다.
 

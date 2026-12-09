@@ -5,7 +5,7 @@ draft: false
 tags: ["ProxMox","Infra","Util"]
 series: ["Let's Homelab!"]
 description: "Proxmox 웹 UI 노드 상태에 CPU와 저장장치 온도, 팬 속도, RAM 온도, UPS와 메인보드 정보를 표시하는 센서 모드입니다. lm-sensors, drivetemp, dmidecode를 쓰고 Nodes.pm과 pvemanagerlib.js를 패치하므로 백업과 복구 경로가 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post482-diagram.webp"
+featured_image: "image_88e0c45a91fe1a658cf37855.webp"
 notion_id: "2da1bab9-e3f8-81ef-b7a9-caea018cb6ac"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2da1bab9-e3f8-81ef-b7a9-caea018cb6ac"
 - Proxmox 웹 UI 노드 상태 화면에 CPU와 저장장치 온도, 팬 속도까지 표시하는 센서 모드입니다.
 - `lm-sensors`와 `drivetemp`, `dmidecode`를 이용해 RAM 온도와 UPS, 메인보드 정보도 함께 보여 줍니다.
 - 시스템 파일을 패치하는 방식이라 백업과 복구 경로를 먼저 확보하는 일이 설치만큼 중요합니다.
-![Image](<https://cybecho.github.io/covers/post482-diagram.webp>)
+![Image](image_88e0c45a91fe1a658cf37855.webp)
 
 홈서버 팬 소리가 갑자기 커지면 웹 UI부터 열게 됩니다. 그런데 CPU 사용률은 보여도 정작 온도는 보이지 않죠. 터미널로 들어가 센서 값을 따로 확인해야 한다면, 상태 화면이 반쪽처럼 느껴지지 않을까요?
 

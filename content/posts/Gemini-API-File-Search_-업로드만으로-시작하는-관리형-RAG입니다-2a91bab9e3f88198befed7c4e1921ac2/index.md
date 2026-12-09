@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","rag","agent"]
 series: ["AI Harness"]
 description: "Gemini API File Search의 청킹과 임베딩과 벡터 DB 대행, 근거와 인용, 저장과 쿼리 임베딩 무료, 최초 인덱싱 비용과 무료 총량 및 파일 상한을 구분했습니다."
-featured_image: "https://cybecho.github.io/covers/post473-diagram.webp"
+featured_image: "image_139766dadd4a941a6a064172.webp"
 notion_id: "2a91bab9-e3f8-8198-befe-d7c4e1921ac2"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2a91bab9-e3f8-8198-befe-d7c4e1921ac2"
 - Gemini API File Search는 청킹과 임베딩과 벡터 DB를 대신 처리하는 완전 관리형 RAG입니다.
 - 파일 업로드 뒤 검색해 근거와 인용을 붙인 답을 만들며 저장과 쿼리 임베딩은 무료입니다.
 - 최초 인덱싱은 100만 토큰당 0.15달러이고 검색된 청크는 일반 입력 토큰으로 과금됩니다.
-![Image](<https://cybecho.github.io/covers/post473-diagram.webp>)
+![Image](image_139766dadd4a941a6a064172.webp)
 
 문서 기반 챗봇을 만들 때마다 같은 벽을 만납니다. 파일을 자르고, 임베딩하고, 벡터 DB를 세우고, 검색 품질을 맞추는 일이 본 기능보다 먼저 커집니다. 업로드만으로 검색이 준비되면 개발 순서가 어떻게 달라질까요?
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","prompt-engineering"]
 series: ["AI Harness"]
 description: "Gemini 3 Pro의 에이전트 시스템 지침은 행동 전에 의존성·제약·위험을 분석하고, 가설과 정보 출처를 확인한 뒤 실행·검증하도록 구성해 여러 벤치마크 성능을 약 5% 높였습니다. 명확한 재시도 규칙과 구조화된 출력 형식은 일관성을 높이지만, 계획의 깊이와 지연·토큰 비용 사이의 균형이 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post474-diagram.webp"
+featured_image: "image_94df294d3beefddd0e1f6a4b.webp"
 notion_id: "2be1bab9-e3f8-809f-b763-fadab3aeebab"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2be1bab9-e3f8-809f-b763-fadab3aeebab"
 - Gemini 3 Pro용 시스템 지침이 여러 에이전트 벤치마크 성능을 약 5% 개선했다는 소개가 나왔습니다.
 - 핵심은 행동 전에 계획하게 만드는 것입니다. 의존성, 위험, 가설, 정보 출처를 먼저 따지게 합니다.
 - 공식 문서 템플릿은 역할과 제약, 출력 형식을 나눠 적고 계획, 실행, 검증, 형식화 순서로 고정합니다.
-![Image](<https://cybecho.github.io/covers/post474-diagram.webp>)
+![Image](image_94df294d3beefddd0e1f6a4b.webp)
 
 에이전트에게 긴 규칙집을 주고 일을 맡겼는데, 순서를 건너뛰거나 확인 없이 쓰기 작업부터 하는 장면이 있습니다. 모델이 약해서만은 아닙니다. 언제 멈추고, 무엇을 먼저 확인하고, 실패하면 어떻게 다시 시도할지가 지침에 없으면 판단이 매번 흔들립니다. 이런 장면, 익숙하시죠?
 

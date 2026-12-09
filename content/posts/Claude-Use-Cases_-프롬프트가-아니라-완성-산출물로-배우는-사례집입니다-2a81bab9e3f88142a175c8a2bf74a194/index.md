@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Claude","인사이트"]
 series: ["AI Harness"]
 description: "Claude Use Cases는 연구·글쓰기·코딩·분석부터 일상 업무까지 다양한 완성 산출물 사례를 보여 줍니다. 원하는 결과물의 형식과 필요한 재료를 먼저 정한 뒤, 사례를 참고해 내 상황에 맞게 요청하면 더 구체적인 결과를 얻을 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post471-diagram.webp"
+featured_image: "image_580b2468fb0b996e48412bcd.webp"
 notion_id: "2a81bab9-e3f8-8142-a175-c8a2bf74a194"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2a81bab9-e3f8-8142-a175-c8a2bf74a194"
 - Claude Use Cases는 연구, 글쓰기, 코딩, 분석, 일상 업무의 공식 사례 모음입니다.
 - 브랜드 자산, 계약 검토, 발표자료, 영업과 재무 보고까지 완성 산출물 단위로 보여 줍니다.
 - 핵심은 프롬프트 예시가 아니라 결과물 형태를 먼저 보고 역으로 요청을 설계하는 법입니다.
-![Image](<https://cybecho.github.io/covers/post471-diagram.webp>)
+![Image](image_580b2468fb0b996e48412bcd.webp)
 
 Claude를 켜 놓고도 막상 무엇을 시켜야 할지 떠오르지 않는 날이 있습니다. 기능 설명은 읽었는데 내 업무 장면으로 번역이 안 됩니다. 완성된 결과물을 먼저 보면 요청 문장이 달라지지 않을까요?
 

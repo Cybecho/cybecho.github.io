@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","agent"]
 series: ["AI Harness"]
 description: "컨텍스트 엔지니어링은 에이전트의 제한된 주의 예산을 고려해 필요한 정보를 선별·압축하고, 불필요하거나 충돌하는 내용을 줄이는 기술입니다. 관련 스킬은 컨텍스트 큐레이션부터 메모리, 도구 설계, 에이전트 운영과 평가까지 다루며, 필요한 스킬만 선택적으로 활성화해 에이전트의 판단과 품질을 높입니다."
-featured_image: "https://cybecho.github.io/covers/post476-diagram.webp"
+featured_image: "image_ced9a7ba484527a9a73f3e71.webp"
 notion_id: "2d41bab9-e3f8-81cf-8329-fcc72340f381"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2d41bab9-e3f8-81cf-8329-fcc72340f381"
 - 프롬프트 엔지니어링이 지시사항을 잘 쓰는 기술이라면, 컨텍스트 엔지니어링은 무엇을 보여줄지 정하는 기술입니다.
 - Agent Skills for Context Engineering은 컨텍스트 큐레이션과 에이전트 루프, 평가를 가르치는 스킬 모음입니다.
 - 스킬은 이름과 설명만 먼저 로드되고, 필요한 순간에 전체 내용이 열립니다.
-![Image](<https://cybecho.github.io/covers/post476-diagram.webp>)
+![Image](image_ced9a7ba484527a9a73f3e71.webp)
 
 에이전트에게 자료를 잔뜩 넣어줬는데 오히려 답이 흐려지는 경우가 있습니다. 오래된 문서와 새 규칙이 섞이고, 도구 출력이 쌓이고, 정작 중요한 지시는 긴 맥락 중간에 묻힙니다. 많이 보여주는 것이 항상 좋은 것은 아닙니다. 그렇다면 무엇을 빼야 할까요?
 

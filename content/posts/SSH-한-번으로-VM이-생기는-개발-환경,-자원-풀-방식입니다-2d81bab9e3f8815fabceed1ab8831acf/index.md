@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","agent","shell"]
 series: ["Dev Environment"]
 description: "exe.dev는 SSH 접속 자체를 API처럼 써서 웹 콘솔 없이 Ubuntu VM을 만들고, CPU와 RAM 총량 풀을 여러 VM이 공유합니다. 지속 디스크와 sudo, 기본 비공개와 공유 링크로 에이전트 샌드박스에 적합합니다. 현재 Personal 조건과 저장 당시 프리뷰 조건은 구분해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post481-diagram.webp"
+featured_image: "image_476fccb5fbd072a15229cf89.webp"
 notion_id: "2d81bab9-e3f8-815f-abce-ed1ab8831acf"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2d81bab9-e3f8-815f-abce-ed1ab8831acf"
 - `exe.dev`는 SSH 접속 자체를 API처럼 써서 별도 웹 콘솔 없이 개발용 VM을 만드는 서비스입니다.
 - CPU와 RAM 총량을 여러 VM이 공유하는 풀 방식이라, VM을 늘릴 때마다 비용이 붙는 구조와 다릅니다.
 - 실제 Ubuntu VM에 지속 디스크와 sudo 권한을 주고, 기본 비공개와 공유 링크로 에이전트 샌드박스까지 노렸습니다.
-![Image](<https://cybecho.github.io/covers/post481-diagram.webp>)
+![Image](image_476fccb5fbd072a15229cf89.webp)
 
 작은 도구 하나를 띄우려는데 VM 생성 화면부터 열어야 했던 적 있으시죠? 실험용 서버가 늘어날수록 만드는 일보다 관리하는 일이 더 귀찮아집니다. `exe.dev`는 그 순서를 뒤집었습니다. 터미널에서 접속하는 행위 자체가 시작점입니다!
 

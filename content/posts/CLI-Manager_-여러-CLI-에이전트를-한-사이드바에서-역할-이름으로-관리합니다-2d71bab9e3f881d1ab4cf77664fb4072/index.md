@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Util"]
 series: ["Dev Environment"]
 description: "CLI Manager는 Claude Code, Codex CLI, Gemini CLI와 일반 셸을 프로젝트와 역할별 세션으로 정리하고, Git worktree·에디터 전환·터미널 템플릿을 지원하는 macOS 앱입니다. 로컬 AI Control API는 기본적으로 꺼져 있으며, 켜면 다른 에이전트나 스크립트가 보이는 터미널 세션을 열고 프롬프트를 보내거나 화면을 읽을 수 있습니다. 여러 CLI 에이전트의 세션 관리가 주된 장점이며, macOS 전용이고 라이선스 조건은 공식 배포처에서 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post477-diagram.webp"
+featured_image: "image_e4ea810f704922a9eb807db2.webp"
 notion_id: "2d71bab9-e3f8-81d1-ab4c-f77664fb4072"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2d71bab9-e3f8-81d1-ab4c-f77664fb4072"
 - CLI Manager는 Claude Code, Codex CLI, Gemini CLI와 일반 셸을 한 사이드바에서 관리하는 macOS 앱입니다.
 - 프로젝트 폴더와 역할 이름으로 세션을 나누고, Git worktree와 에디터 전환, 터미널 템플릿을 다룹니다.
 - 로컬 AI Control API를 켜면 다른 에이전트나 스크립트가 보이는 터미널 세션을 열고 화면을 읽을 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post477-diagram.webp>)
+![Image](image_e4ea810f704922a9eb807db2.webp)
 
 코딩 에이전트를 두세 개 번갈아 쓰다 보면 터미널 창이 프로젝트마다 흩어집니다. 어느 창이 어느 폴더에서 무슨 역할을 맡았는지 찾는 데 시간이 새고, worktree를 바꿀 때마다 세션을 다시 여는 일도 반복됩니다. CLI Manager는 이 흩어짐을 한 화면으로 모으려는 도구입니다. 창을 찾는 시간이 작업 시간보다 길어진 적 있으시죠?
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","prompt-engineering","coding"]
 series: ["AI Harness"]
 description: "KingMode 프롬프트가 Gemini 3 Pro의 게으름과 라이브러리 환각을 막고 지정 라이브러리 준수와 군더더기 없는 출력을 강제하는 방식, Ultrathink 심층 분석, 영화 트래커 앱과 10,000개 이상 데이터 추천 엔진 사례를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post475-diagram.webp"
+featured_image: "image_c53c58c1592139b839c522c1.webp"
 notion_id: "2d41bab9-e3f8-8117-bb0a-cba982a900dd"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2d41bab9-e3f8-8117-bb0a-cba982a900dd"
 - KingMode는 Gemini 3 Pro를 완벽주의적인 시니어 프런트엔드 아키텍트로 고정하는 프롬프트입니다.
 - 게으른 코드, 없는 라이브러리 환각, 지정 라이브러리 무시를 막고 군더더기 없이 코드부터 내게 합니다.
 - Ultrathink를 입력하면 데이터 구조와 성능까지 깊게 분석한 뒤 작성하는 심층 모드로 들어갑니다.
-![Image](<https://cybecho.github.io/covers/post475-diagram.webp>)
+![Image](image_c53c58c1592139b839c522c1.webp)
 
 프런트엔드 코드를 맡겼더니 설명만 길고, 정작 지정한 UI 라이브러리는 무시한 채 커스텀 CSS가 잔뜩 생긴 경험이 있습니다. 복잡한 작업에서는 코드를 대충 줄이거나 존재하지 않는 라이브러리를 지어내기도 합니다. KingMode는 이 습관을 프롬프트 규칙으로 눌러보자는 시도입니다. 프롬프트 하나로 태도가 바뀔까요?
 

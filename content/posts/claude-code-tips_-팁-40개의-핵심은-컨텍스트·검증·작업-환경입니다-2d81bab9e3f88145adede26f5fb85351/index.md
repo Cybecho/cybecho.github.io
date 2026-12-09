@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","harness","agent"]
 series: ["AI Harness"]
 description: "Claude Code 팁 모음을 컨텍스트 관리·검증·작업 환경 세 축으로 압축했습니다. 신선하고 작은 컨텍스트, 큰 문제 분해, 단순한 CLAUDE.md, write-test cycle과 PR 리뷰, 상태줄·음성 입력·Git worktree·컨테이너 같은 작업 환경이 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post480-diagram.webp"
+featured_image: "image_0762dea760448405a8910c2e.webp"
 notion_id: "2d81bab9-e3f8-8145-aded-e26f5fb85351"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2d81bab9-e3f8-8145-aded-e26f5fb85351"
 - claude-code-tips의 수많은 팁은 컨텍스트 관리, 검증, 작업 환경이라는 세 축으로 압축됩니다.
 - 컨텍스트는 신선하고 작게 유지하고, 큰 문제는 쪼개며, 지침 파일은 단순하게 두는 것이 핵심입니다.
 - 검증은 테스트와 리뷰로 닫고, 작업 환경은 상태줄, 음성 입력, Git worktree, 컨테이너로 받쳐 줍니다.
-![Image](<https://cybecho.github.io/covers/post480-diagram.webp>)
+![Image](image_0762dea760448405a8910c2e.webp)
 
 Claude Code를 오래 쓰다 보면 답이 점점 흐려지고, 같은 설명을 반복하게 되는 순간이 오죠? 이 팁 모음은 기능 자랑이 아니라 그 순간을 줄이는 운영법에 가깝습니다. 상태줄 커스텀부터 음성 입력, Git과 GitHub CLI, 대화 기록 검색까지 넓지만, 축은 세 개로 모입니다!
 

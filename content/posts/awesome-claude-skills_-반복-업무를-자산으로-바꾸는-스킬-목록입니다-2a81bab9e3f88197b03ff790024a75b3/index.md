@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","Claude"]
 series: ["AI Harness"]
 description: "Claude Skills 큐레이션 목록을 비즈니스와 커뮤니케이션과 창작과 개발과 생산성 범주로 정리하고, 조합과 휴대와 필요할 때 로드와 코드 실행이라는 스킬 구조를 설명했습니다."
-featured_image: "https://cybecho.github.io/covers/post472-diagram.webp"
+featured_image: "image_4468f772c31cc08057e496d0.webp"
 notion_id: "2a81bab9-e3f8-8197-b03f-f790024a75b3"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "2a81bab9-e3f8-8197-b03f-f790024a75b3"
 - awesome-claude-skills는 실무에 바로 쓰는 Claude Skills를 모은 큐레이션 목록입니다.
 - 스킬은 조합 가능하고 휴대 가능하며 필요한 것만 로드되고 코드 실행도 담을 수 있습니다.
 - 비즈니스부터 개발과 생산성까지 범주별로 골라 [Claude.ai](http://claude.ai/)와 Code와 API에서 재사용합니다.
-![Image](<https://cybecho.github.io/covers/post472-diagram.webp>)
+![Image](image_4468f772c31cc08057e496d0.webp)
 
 같은 지시를 매번 길게 붙여 넣다 보면 어느 순간 지칩니다. 브랜드 규칙, 보고서 형식, 테스트 절차가 대화마다 흩어져 있기 때문입니다. 반복되는 업무 방식을 파일 하나로 묶어 두면 어떨까요?
 
