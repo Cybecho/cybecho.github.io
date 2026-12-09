@@ -1,0 +1,106 @@
+# Convert body PNGs to WebP (one-time fix, re-runnable)
+#
+# Why: Pages output reached 991,974,477 bytes against the 1,000,000,000
+# byte deployment gate, and pngquant had nothing left to give (the last
+# compress run freed only 6.7MB). Body PNGs under content/posts are the
+# bulk: 657 files over 100KB = 392,932,757 bytes. WebP q80 stores the same
+# screenshots at roughly 10-20% of that size, so this frees hundreds of MB.
+#
+# How: scripts/convert-images-to-webp.js converts each PNG over the
+# threshold to WebP with the same stem (image_<hash>.png ->
+# image_<hash>.webp), rewrites bundle markdown references (body and
+# featured_image), verifies no reference points at a deleted file, then
+# deletes the original. New downloads are already converted at sync time
+# by scripts/notion-renderer.js, so this only needs re-running if old
+# posts are edited in Notion and their images come back as PNG.
+#
+# Safety: planning and reference validation complete before anything is
+# written; an ambiguous cross-bundle reference aborts untouched. Files
+# whose conversion is not smaller, is animated, or whose .webp already
+# exists are skipped. static/covers is never touched (already WebP).
+# Run with dry_run first to see the plan and expected savings.
+#
+# Note: the commit is pushed with GITHUB_TOKEN, which does not trigger
+# other workflows. Run "Hugo with Direct Notion API" manually afterwards
+# to deploy and confirm the new Pages output size.
+
+name: Convert PNGs to WebP
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_size_kb:
+        description: "Convert PNGs larger than this (KB, 1KB = 1000 bytes) under content/posts"
+        required: false
+        default: "100"
+      quality:
+        description: "WebP quality (1-100)"
+        required: false
+        default: "80"
+      include_jpeg:
+        description: "Also convert JPEGs over the threshold"
+        required: false
+        type: boolean
+        default: false
+      dry_run:
+        description: "Plan only: report conversions and expected savings without changing files"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: convert-png-to-webp
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run regression tests
+        run: npm test
+
+      - name: Convert body images to WebP
+        env:
+          MIN_SIZE_KB: ${{ inputs.min_size_kb }}
+          QUALITY: ${{ inputs.quality }}
+          INCLUDE_JPEG: ${{ inputs.include_jpeg }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          case "$MIN_SIZE_KB" in (*[!0-9]*|'') echo "::error::min_size_kb must be a non-negative integer"; exit 1;; esac
+          case "$QUALITY" in (*[!0-9]*|'') echo "::error::quality must be an integer"; exit 1;; esac
+          args=(--root content/posts --min-bytes $((MIN_SIZE_KB * 1000)) --quality "$QUALITY")
+          if [ "$INCLUDE_JPEG" = "true" ]; then args+=(--include-jpeg); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          echo "Running: node scripts/convert-images-to-webp.js ${args[*]}"
+          node scripts/convert-images-to-webp.js "${args[@]}" | tee "$RUNNER_TEMP/convert.log"
+          grep -E '^(dry-run )?summary:' "$RUNNER_TEMP/convert.log" >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Commit converted images
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- content/posts
+          if git diff --cached --quiet; then
+            echo "nothing to commit (no file converted)"
+          else
+            git commit -m "convert: body PNGs to WebP in content/posts (references rewritten)"
+            git push
+            echo "Pushed. Run the Hugo workflow manually to deploy; GITHUB_TOKEN pushes do not trigger it." >> "$GITHUB_STEP_SUMMARY"
+          fi
