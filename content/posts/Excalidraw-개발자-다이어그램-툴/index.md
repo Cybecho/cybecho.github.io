@@ -5,7 +5,7 @@ draft: false
 tags: ["obsidian"]
 series: ["Tips"]
 description: "Excalidraw는 개발자들이 쉽게 다이어그램을 그릴 수 있는 도구로, 직관적인 UI와 다양한 라이브러리를 제공하며, 오픈소스 프로젝트로도 활용 가능하다. 그러나 폰트 변경이 불가능하다는 단점이 있다."
-featured_image: "image_b5598c674515.png"
+featured_image: "image_8ae200f7b84cf46e240ae3b6.webp"
 notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 
 ---
 
-![Image](image_b5598c674515.png)
+![Image](image_8ae200f7b84cf46e240ae3b6.webp)
 
 🔗 [https://hattbatt.tistory.com/entry/개발자-다이어그램-툴-추천-Excalidraw](https://hattbatt.tistory.com/entry/개발자-다이어그램-툴-추천-Excalidraw)
 
@@ -33,7 +33,7 @@ notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 
 우선 예시로 Docker 공식 페이지에 나와있는 그림을 제가 다시 그려봤는데요, 어렵지않게 아래와같은 이미지를 만들어 낼 수 있습니다.
 
-![Image](image_1b18779d24a1.webp)
+![Image](image_6c145d371d33abead8d8c7ad.webp)
 
 이미지들은 Excalidraw의 라이브러리에서 가져와서 사용하였습니다.
 

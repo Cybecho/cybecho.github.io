@@ -5,7 +5,7 @@ draft: false
 tags: ["Git","ubuntu","Python"]
 series: ["Let's Git"]
 description: "서버에서 랜덤 이미지를 불러와 git 프로필에 자동으로 커밋하는 방법을 설명합니다. 여러 이미지 소스와 API를 활용하여 이미지를 가져오고, Node.js와 Puppeteer를 사용하여 웹 페이지에서 이미지를 선택하는 스크립트를 작성합니다. 또한, crontab을 통해 주기적으로 커밋을 자동화하는 방법과 while 문을 활용한 스케줄링 방법도 다룹니다."
-featured_image: "image_7694b81670ff.webp"
+featured_image: "image_689a39f3657d251692843d45.webp"
 notion_id: "c2f950c7-41a8-429b-9d7b-dfc4cc470d67"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "c2f950c7-41a8-429b-9d7b-dfc4cc470d67"
 
 ---
 
-![Image](image_7694b81670ff.webp)
+![Image](image_689a39f3657d251692843d45.webp)
 
 ![Image](image_053396a9b06b5c1709d63b7f.webp)
 

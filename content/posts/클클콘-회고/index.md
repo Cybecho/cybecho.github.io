@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Essays"]
 description: "클라우드클럽에서 Proxmox를 주제로 한 발표를 통해, 개인의 경험과 '삽질 저장소'를 공유하며 주니어들에게 Type1 하이퍼바이저의 활용 가능성을 소개했다. 발표는 청중의 관심을 끌었고, 커뮤니티의 힘과 경험 공유의 중요성을 강조하며, 앞으로도 열정적인 활동을 이어가겠다는 다짐을 밝혔다."
-featured_image: "image_0426a422bd7c.webp"
+featured_image: "image_797a1da8db81fa4563e45919.webp"
 notion_id: "22b1bab9-e3f8-8069-b8cb-fada0f526e59"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "22b1bab9-e3f8-8069-b8cb-fada0f526e59"
 
 ---
 
-![Image](image_0426a422bd7c.webp)
+![Image](image_797a1da8db81fa4563e45919.webp)
 
 🔗 [https://www.linkedin.com/pulse/%25EC%2597%25B4%25EC%25A0%2595%25EC%259D%2584-%25EB%2588%2584%25EA%25B5%25B0%25EA%25B0%2580%25EC%2599%2580-%25EA%25B3%25B5%25EC%259C%25A0%25ED%2595%25A0-%25EC%2588%2598-%25EC%259E%2588%25EB%258B%25A4%25EB%258A%2594-%25EA%25B2%2583-%25EC%259D%25B4%25EB%25B3%25B4%25EB%258B%25A4-%25EB%258D%2594-%25ED%2581%25B0-%25ED%2596%2589%25EC%259A%25B4%25EC%259D%25B4-%25EC%259E%2588%25EC%259D%2584%25EA%25B9%258C%25EC%259A%2594-any-greater-pleasure-so-uv0vc/?trackingId=Cfte8GDhRPqCvCrdtaQS9A%3D%3D](https://www.linkedin.com/pulse/%25EC%2597%25B4%25EC%25A0%2595%25EC%259D%2584-%25EB%2588%2584%25EA%25B5%25B0%25EA%25B0%2580%25EC%2599%2580-%25EA%25B3%25B5%25EC%259C%25A0%25ED%2595%25A0-%25EC%2588%2598-%25EC%259E%2588%25EB%258B%25A4%25EB%258A%2594-%25EA%25B2%2583-%25EC%259D%25B4%25EB%25B3%25B4%25EB%258B%25A4-%25EB%258D%2594-%25ED%2581%25B0-%25ED%2596%2589%25EC%259A%25B4%25EC%259D%25B4-%25EC%259E%2588%25EC%259D%2584%25EA%25B9%258C%25EC%259A%2594-any-greater-pleasure-so-uv0vc/?trackingId=Cfte8GDhRPqCvCrdtaQS9A%3D%3D)
 

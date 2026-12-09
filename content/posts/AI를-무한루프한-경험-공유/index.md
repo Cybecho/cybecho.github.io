@@ -5,7 +5,7 @@ draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
 description: "‘RepoMirror’ 팀은 코딩 에이전트를 무한 루프에서 실행하여 여러 코드베이스를 자동으로 포팅하는 실험을 진행했습니다. 이 과정에서 1,000개 이상의 커밋과 6개의 포팅된 코드베이스가 생성되었으며, 간단한 지시로 에이전트가 작업을 수행하도록 했습니다. 프롬프트의 길이가 짧을수록 성능이 향상되었고, 새로운 도구인 RepoMirror를 통해 다양한 소스와 타깃 레포를 설정할 수 있게 되었습니다."
-featured_image: "image_e9f981d32006.webp"
+featured_image: "image_f9b4a1cb310850dd3111bc24.webp"
 notion_id: "2e51bab9-e3f8-80ca-865a-c8f7266e108f"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2e51bab9-e3f8-80ca-865a-c8f7266e108f"
 
 ---
 
-![Image](image_e9f981d32006.webp)
+![Image](image_f9b4a1cb310850dd3111bc24.webp)
 
 🔗 [https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com](https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com)
 

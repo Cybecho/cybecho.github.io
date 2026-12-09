@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "유니티 3D 게임 개발에 있어 적 AI 구현을 위해 GetComponentInChildren<>();와 NavMeshAgent를 사용하며, NavMesh 베이킹을 통해 적이 플레이어를 잘 따라오도록 설정합니다. 애니메이터 컨트롤러를 통해 적의 애니메이션을 관리하고, 공격 범위를 설정하기 위해 SphereCastAll을 활용하여 플레이어를 타겟팅하는 코드를 작성합니다."
-featured_image: "image_ac44dec23ece.png"
+featured_image: "image_046aa57de07d0a4e282900de.webp"
 notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 🎥 [동영상 보기](https://www.youtube.com/watch?v=FBY_cmtCNHw&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=11)
 
 > 🔥 **Enemy A에 Enemy.cs 를 넣으면 다음과같은 에러가뜨는데,  자식들의 컴포넌트값까지 받아온다는 의미로 InChildren을 추가하면 정상적으로 meshRender를 불러옵니다**
-> ![Image](image_ac44dec23ece.png)
+> ![Image](image_046aa57de07d0a4e282900de.webp)
 >
 > ```c#
 > private void Awake()
@@ -33,7 +33,7 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >
 
 > 🔥 **Nav Mesh Agent = 네비게이션을 사용하는 인공지능 컴포넌트**
-> ![Image](image_62134e275392.png)
+> ![Image](image_88f1db59c26f85955e3f5257.webp)
 >
 > ```c#
 > //Enermy.cs
@@ -57,7 +57,7 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >     }
 > ```
 >
-> ![Image](image_54123d4be55e.png)
+> ![Image](image_38b94d5b3d64ea8113722007.webp)
 >
 >
 
@@ -68,25 +68,25 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >
 > 클릭하면 창이 뜨는데
 >
-> ![Image](image_d704baeac719.png)
+> ![Image](image_3111c097c4cc7944084ed5dc.webp)
 >
-> ![Image](image_02fd60a51466.webp)
+> ![Image](image_dc3218233576edcf21f0c1fe.webp)
 >
 > > 🔥 **NavMesh는 Static 오브젝트에서만 Bake가 가능함**
-> > ![Image](image_54b5e355a53f.png)
+> > ![Image](image_35a66c757f780a4341c562ce.webp)
 > >
 > >
 >
-> ![Image](image_29fdb8c4988f.webp)
+> ![Image](image_078c5cd2dc10bbb24d78f185.webp)
 >
 >
 
 > 🔥 **적 애니메이션 제작**
-> ![Image](image_656e108d16ae.png)
+> ![Image](image_9cc05afaf50fe9899af04342.webp)
 >
-> ![Image](image_b7f2f4aeaea7.png)
+> ![Image](image_243cf7a51b6a267151cad5f3.webp)
 >
-> ![Image](image_385a045d1c55.png)
+> ![Image](image_774d8aa159dd2ebb5d069d99.webp)
 >
 > 애니메이터 컨트롤러 제작하여 메쉬오브젝트 내부에 넣기
 >
@@ -108,9 +108,9 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >
 
 > 🔥 **버그발생.. 코드 다 똑같은데 왜 몬스터 상태 이따구냐**
-> ![Image](image_6bef4cd86bcb.png)
+> ![Image](image_e5ad54a62abf0b89b125f39c.webp)
 >
-> ![Image](image_f5a7f1f23b91.png)
+> ![Image](image_e6faf199d015d8372caada9a.webp)
 >
 > ## 해결 : MeshObject에만 애니메이터가 있어야했는데 내가 둘 다 넣어서 충돌문제다
 >
@@ -172,7 +172,7 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 >     }
 > ```
 >
-> ![Image](image_26ad30001379.png)
+> ![Image](image_aa99f08c8256464d57940a29.webp)
 >
 >
 

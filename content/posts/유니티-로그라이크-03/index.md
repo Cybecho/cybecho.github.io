@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "유니티의 새로운 Player Input 시스템을 설치하여 플레이어의 움직임 로직을 개선하는 방법을 설명합니다. Input System 설치 후, Player Input 컴포넌트를 추가하고, 입력 값에 따라 이동 벡터를 설정하는 방법을 코드 예제와 함께 안내합니다. 기존 방법보다 더 나은 성능을 제공하며, 대각선 이동 시 상대적 길이를 자동으로 계산합니다."
-featured_image: "image_149d00bbe00b.png"
+featured_image: "image_b730f0814bef63b5059ed62b.webp"
 notion_id: "d531dc12-ab05-40a2-b2f4-0136913bd252"
 ---
 
@@ -21,35 +21,35 @@ notion_id: "d531dc12-ab05-40a2-b2f4-0136913bd252"
 > 🔥 ****기존에 유니티에서 제공하던 Input System 은 구식 방법으로. 새롭게 유니티에서 배포하는 Input 패키지를 설치하여 더 나은 방법으로 플레이어의 움직임 로직을 구현합니다****
 
 > 🔥 **Window - Package Manager 에서 Unity Registriy 이동하여 Input System 설치**
-> ![Image](image_149d00bbe00b.png)
+> ![Image](image_b730f0814bef63b5059ed62b.webp)
 >
-> ![Image](image_1ef2b3e00111.png)
+> ![Image](image_2e98a7a73783f5d837838b55.webp)
 >
 >
 
 > 🔥 **설치 후에 컴포넌트 Player Input을 검색하면 새롭게 컴포넌트가 추가된것을 확인할 수 있습니다 **
 >
-> ![Image](image_2ba197631528.png)
+> ![Image](image_724c44500e82cb6a027328e9.webp)
 >
 >
 > Create Actions 를 해주면
 >
-> ![Image](image_64ae3a926569.webp)
+> ![Image](image_7ac28283c72c0821a39b60d5.webp)
 >
 >
 
 > 🔥 **Interactions에서 Input이 어떻게 눌렸을때 Move값이 변할지 설정할 수 있습니다. 기본적으로 Press 즉 버튼이 눌리자마자 값이 변하는 형태입니다**
-> ![Image](image_adc7755175ca.png)
+> ![Image](image_2330cf248bda36b3408ba16b.webp)
 >
 >
 
 > 🔥 **아 그리고 저장도 잊지 마세요 전 오토세이브를 켜뒀습니다**
-> ![Image](image_610ecf0ebf0f.png)
+> ![Image](image_198655121578fc113c21cee1.webp)
 >
 >
 
 > 🔥 **그리고 Player Input에서 제공하는 함수를 참고해봅시다. Vs Code에서 자동완성 기능을 지원하지 않아서 참고해야해요**
-> ![Image](image_e95cefbdc8c6.png)
+> ![Image](image_7357bf6e4026ebc69f0b31fc.webp)
 >
 >
 
@@ -97,7 +97,7 @@ public class Player : MonoBehaviour
 ```
 
 > 🔥 **해당 라이브러리의 함수를 이용하면 기존 방법에서 사용하던  노말라이즈를 자동으로 적용해줍니다 아래 사진을 보면 대각선 이동중인데 가로1 세로1의 상대적 길이를 계산하여 (2루트) 대각선 길이를 상대적으로 계산해줬습니다**
-> ![Image](image_00df7f79b502.png)
+> ![Image](image_f9976d5d6b58d692f6ff8bc5.webp)
 >
 >
 

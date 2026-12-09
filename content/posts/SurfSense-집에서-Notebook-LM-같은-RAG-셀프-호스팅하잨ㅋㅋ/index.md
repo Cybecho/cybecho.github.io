@@ -4,7 +4,7 @@ date: 2025-12-27T15:07:00.000Z
 draft: false
 series: ["Let's Open Source"]
 description: "SurfSense는 개인 지식을 통합하는 오픈소스 AI 연구 비서로, 내부 문서와 인증이 필요한 자료를 처리할 수 있습니다. 20초 만에 팟캐스트를 생성하고, 하이브리드 검색 기능으로 정확한 정보를 찾으며, 다양한 파일 형식을 지원합니다. Ollama와 통합하여 모든 처리를 로컬에서 실행하며, 빠르게 성장하는 커뮤니티와 함께 다양한 설치 방법을 제공합니다."
-featured_image: "image_fa427b4a6d48.webp"
+featured_image: "image_4bd52468392d2faaf5d5b435.webp"
 notion_id: "2d61bab9-e3f8-802f-8cf7-f3dbafd17712"
 ---
 
@@ -15,7 +15,7 @@ notion_id: "2d61bab9-e3f8-802f-8cf7-f3dbafd17712"
 
 ---
 
-![Image](image_fa427b4a6d48.webp)
+![Image](image_4bd52468392d2faaf5d5b435.webp)
 
 # SurfSense: 당신만의 AI 연구 비서를 로컬에서 구축하다
 

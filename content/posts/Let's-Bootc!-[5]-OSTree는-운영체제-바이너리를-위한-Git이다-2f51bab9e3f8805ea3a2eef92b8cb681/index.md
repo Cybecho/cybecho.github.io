@@ -5,6 +5,7 @@ draft: false
 tags: ["Docker","Infra"]
 series: ["Let's Bootc!"]
 description: "OSTree는 운영체제 파일시스템 전체를 Git처럼 버전 관리하며, 하드링크 기반 체크아웃과 원자적 전환으로 안전한 업데이트와 간편한 롤백을 제공합니다. bootc는 OCI 컨테이너 이미지를 OSTree 배포로 연결해 컨테이너처럼 빌드하고 운영체제처럼 배포하도록 합니다."
+featured_image: "image_d731ce79482296b9ad29ee67.webp"
 notion_id: "2f51bab9-e3f8-805e-a3a2-eef92b8cb681"
 ---
 

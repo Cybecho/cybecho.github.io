@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC"]
 series: ["Dev Environment"]
 description: "Yabai는 Mac에서 타일링 창 관리자를 사용하는 방법에 대한 가이드를 제공하며, 관련 링크와 리소스가 포함되어 있습니다."
-featured_image: "image_9a92de0ef05d.webp"
+featured_image: "image_2348f6791e052030ef2225a8.webp"
 notion_id: "8cb7c4ce-b63f-4193-b5b3-ff9863070628"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "8cb7c4ce-b63f-4193-b5b3-ff9863070628"
 
 ---
 
-![Image](image_9a92de0ef05d.webp)
+![Image](image_2348f6791e052030ef2225a8.webp)
 
 
 

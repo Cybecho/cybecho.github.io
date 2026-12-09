@@ -32,19 +32,19 @@ notion_id: "877b6f3e-0e2f-4285-bc5d-c174ff5e5110"
 > 💡 **헤더파일 포함 방법**
 > ---
 >
-> ![Image](image_dfac7836dbc5.png)
+> ![Image](image_97c810d13237ec0c930ac787.webp)
 >
 > 일단 이건 제 폴더 화면이구요 ch1.cpp가 메인함수이고, 리소스에 add함수(헤더파일 및 바디)를 넣었습니다.
 >
 > # add.cpp
 >
-> ![Image](image_b05ef3695479.png)
+> ![Image](image_a6176a8a560a26507862b675.webp)
 >
-> ![Image](image_d9ec70d9b93b.png)
+> ![Image](image_0c52a219dd606d69f50a896d.webp)
 >
 > # add.h
 >
-> ![Image](image_d9ed844725fe.png)
+> ![Image](image_268e34eed404dc113d34d524.webp)
 >
 >
 > ---

@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
 description: "Super Claude는 개발 과정을 효율화하는 16개의 전문 명령어를 제공하며, 각 명령어는 특정 개발 업무에 특화되어 있습니다. 주요 명령어로는 코드 분석, 아이디어 탐색, 프로젝트 구축, 문서 생성, 기능 구현, 코드 개선, 세션 데이터 불러오기, 진행 상황 평가, 상태 저장, 도구 선택, 요구사항 검토, 테스트 수행, 문제 진단, 구현 계획 생성 등이 있습니다. 추가적으로 프로젝트 관리, Git 작업, 복잡한 작업 실행, 비즈니스 분석, 웹 리서치 수행 등의 명령어도 포함되어 있습니다."
-featured_image: "image_004ec897097e.webp"
+featured_image: "image_e31d700a9e86f64fbcc98a6d.webp"
 notion_id: "2481bab9-e3f8-80e8-a0e0-e71ad303e705"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2481bab9-e3f8-80e8-a0e0-e71ad303e705"
 
 ---
 
-![Image](image_004ec897097e.webp)
+![Image](image_e31d700a9e86f64fbcc98a6d.webp)
 
 🔗 [https://github.com/SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework)
 

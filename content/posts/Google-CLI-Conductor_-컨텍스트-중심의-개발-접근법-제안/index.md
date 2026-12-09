@@ -38,7 +38,7 @@ notion_id: "2d01bab9-e3f8-8085-b209-d1d8d17d14d4"
 
 ## 작동 메커니즘의 다층성
 
-![Image](image_8ab0f66d5b8c.webp)
+![Image](image_7bfb3fad268a5b9e2e991693.webp)
 
 Conductor의 워크플로는 세 개의 상호연결된 단계로 구성된다. 각 단계는 서로 다른 차원의 맥락을 다룬다.
 

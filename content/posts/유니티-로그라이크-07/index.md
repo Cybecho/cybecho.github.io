@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "무한으로 생성되는 몬스터를 제작하기 위해 PoolManager를 사용하여 프리팹을 관리하고, Spawner를 통해 몬스터를 소환하는 방법을 설명합니다. OnEnable 이벤트를 사용하여 인스턴스된 적이 플레이어를 타겟으로 설정하는 과정도 포함되어 있습니다. 타이머를 이용해 주기적으로 몬스터를 생성하는 코드도 제공됩니다."
-featured_image: "image_70be9b900116.png"
+featured_image: "image_f502121b7a35f2cdd7bfd897.webp"
 notion_id: "e15763de-9751-499c-9c7a-76f2845abfab"
 ---
 
@@ -16,12 +16,12 @@ notion_id: "e15763de-9751-499c-9c7a-76f2845abfab"
 
 ---
 
-![Image](image_70be9b900116.png)
+![Image](image_f502121b7a35f2cdd7bfd897.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=A7mfPH8jyBE&list=PLO-mt5Iu5TeZF8xMHqtT_DhAPKmjF6i3x&index=8)
 
 > 🔥 ****일단 만들어진 적 오브젝트를 프리팹으로 만들어준다 (위치 초기화도 잊지마요)****
-> ![Image](image_8549fb900357.png)
+> ![Image](image_373de5d2562ad4fdec2c3c93.webp)
 >
 >
 
@@ -116,7 +116,7 @@ notion_id: "e15763de-9751-499c-9c7a-76f2845abfab"
 >
 
 > 🔥 ****몬스터 스포너를 만들어보자****
-> ![Image](image_cd0344598b6d.png)
+> ![Image](image_2351bd0c4626b95d12a43ff3.webp)
 >
 >
 > 외부에서 PoolManager의 변수와 함수를 이용하기 위해 게임매니저 스크립트에 PoolManager를 생성하여 초기화해준다
@@ -184,12 +184,12 @@ notion_id: "e15763de-9751-499c-9c7a-76f2845abfab"
 > >
 > >
 >
-> ![Image](image_d942f7f29aaf.png)
+> ![Image](image_87916877cf612c2a9fe5caff.webp)
 >
 >
 > ## 이제 주변에 자동으로 몬스터가 스폰되는 코드를 생성시켜볼까요
 >
-> ![Image](image_46dd2537398d.webp)
+> ![Image](image_ba86861358a2deebef73529a.webp)
 >
 > ```c#
 > //Spawner.cs

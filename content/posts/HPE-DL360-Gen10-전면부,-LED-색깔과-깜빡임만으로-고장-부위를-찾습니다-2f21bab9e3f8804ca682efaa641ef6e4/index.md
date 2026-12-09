@@ -5,6 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
 description: "HPE DL360 Gen10 전면부의 LED 색상과 깜빡임으로 드라이브와 서버 상태, 고장 부위를 확인할 수 있습니다. iLO 서비스 포트는 AC 전원만 연결돼 있으면 서버가 꺼져 있어도 원격 관리가 가능하며, UID·전원·Health·NIC LED와 USB 포트는 서버 위치 확인과 상태 점검에 활용됩니다."
+featured_image: "image_885cd062e469eae986b431d9.webp"
 notion_id: "2f21bab9-e3f8-804c-a682-efaa641ef6e4"
 ---
 

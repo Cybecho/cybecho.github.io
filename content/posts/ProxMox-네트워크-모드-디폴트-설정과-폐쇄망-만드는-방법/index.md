@@ -5,7 +5,7 @@ draft: false
 tags: ["ProxMox"]
 series: ["Infra & Network"]
 description: "Proxmox에서 VM을 생성하면 기본적으로 Bridge 모드로 설정되며, vmbr0이라는 기본 브리지가 자동으로 만들어집니다. 특정 VM들끼리만 통신할 수 있는 독립된 네트워크를 만들기 위해서는 새로운 브리지를 만들거나 VLAN을 사용하거나 Open vSwitch를 활용할 수 있습니다. 이를 통해 VM들이 서로 통신할 수 있는 환경을 설정할 수 있습니다."
-featured_image: "image_d6afbd9f21d1.webp"
+featured_image: "image_3cd43b7e7b5a9164fa727f86.webp"
 notion_id: "1ad1bab9-e3f8-80a3-9495-f8ed670086fa"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1ad1bab9-e3f8-80a3-9495-f8ed670086fa"
 
 ---
 
-![Image](image_d6afbd9f21d1.webp)
+![Image](image_3cd43b7e7b5a9164fa727f86.webp)
 
 [https://pve.proxmox.com/wiki/Network_Configuration](https://pve.proxmox.com/wiki/Network_Configuration)
 

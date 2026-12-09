@@ -51,7 +51,7 @@ flowchart LR
 
 최신 인스톨러(1.12.7 이상)로 업데이트합니다. 설정에서 일반으로 가서 Command line interface를 켜고, 안내에 따라 등록합니다. 터미널을 다시 열면 `obsidian` 명령이 됩니다. 확인은 `obsidian version` 한 줄이면 됩니다.
 
-![Image](image_49f5a6ca9beb.webp)
+![Image](image_b70947849c92e51d0c1c58fe.webp)
 
 ## 한 줄 명령, 아니면 TUI?
 

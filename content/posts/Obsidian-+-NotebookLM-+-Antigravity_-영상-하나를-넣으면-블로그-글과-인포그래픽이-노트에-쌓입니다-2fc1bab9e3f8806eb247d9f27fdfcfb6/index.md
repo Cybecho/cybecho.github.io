@@ -35,7 +35,7 @@ notion_id: "2fc1bab9-e3f8-806e-b247-d9f27fdfcfb6"
 
 먼저 `Obsidian` 쪽입니다. 커뮤니티 플러그인에서 `Local REST API`를 설치하고, API 키와 호스트를 확인합니다. `Antigravity`에 `Obsidian MCP`를 연결하면 메모를 읽고 쓰는 통로가 열립니다.
 
-![Image](image_49f5a6ca9beb.webp)
+![Image](image_b70947849c92e51d0c1c58fe.webp)
 
 다음은 `NotebookLM MCP`입니다. 설치는 직접 하지 않습니다. `MCP` 인스톨러 서브 에이전트를 불러서 GitHub 주소만 넘기면 됩니다. 설치 스크립트부터 관리 도구, 빠른 시작 안내까지 한 번에 만들어줍니다. 구글 계정으로 로그인만 하면 돌아가서, 별도 API 키는 필요 없습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "게임의 난이도를 시간에 따라 조절하는 코드 구현, C#에서 실수형과 정수형 변환, 직렬화 기법을 사용하여 사용자 정의 클래스를 인스펙터에 노출시키는 방법, 몬스터 스폰 데이터 관리 및 초기화 방법에 대해 설명합니다."
-featured_image: "image_275c37cf8fa9.png"
+featured_image: "image_98d6829c7f4609aaf88e96c1.webp"
 notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 
 ---
 
-![Image](image_275c37cf8fa9.png)
+![Image](image_98d6829c7f4609aaf88e96c1.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=SSg_9q-8h-A&list=PLO-mt5Iu5TeZF8xMHqtT_DhAPKmjF6i3x&index=9)
 
@@ -83,11 +83,11 @@ notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 > >
 > >
 > > - > 유니티 에디터의 Inspector에는 사용자가 정의한 클래스(Class) 또는 구조체(Stucture)의 정보가 Inspector에 노출되지 않는다. System에서 제공하는*** "[Serializable]" 키워드를 지정하여 Inspector에 노출시킬 수 있다.***
-> > ![Image](image_e79cd3a98fe7.webp)
+> > ![Image](image_2547da1ef196268d2f673e29.webp)
 > >
 > > 위와 같이 사용자 정의 클래스의 윗줄에 "[Serializable]" 키워드를 붙이고, Monobehaviour를 상속받고 있는 C# 스크립트의메인 클래스에서 해당 클래스의 객체를 생성하면, 아래와 같이 Inspector에 노출되어 값을 지정 할 수 있게 된다.
 > >
-> > ![Image](image_9aba1c229b17.webp)
+> > ![Image](image_c46f55934a4be524b43d216a.webp)
 > >
 > > ---
 > >
@@ -119,9 +119,9 @@ notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 > }
 > ```
 >
-> ![Image](image_620f0a65067b.png)
+> ![Image](image_15e80d3e47bfb880006c3e68.webp)
 >
-> ![Image](image_5fdea0703f56.png)
+> ![Image](image_299cbff37bd8978bd644a1a5.webp)
 >
 >
 
@@ -134,7 +134,7 @@ notion_id: "874bd934-c25c-4293-83cd-d6c4a7a0d086"
 > public RuntimeAnimatorController[] animCon; //애니메이션 컨트롤러를 각 몬스터 타입에 맞게 넣기위해 배열로 선언
 > ```
 >
-> ![Image](image_100548268800.png)
+> ![Image](image_d8f963083b7b179f1c249a07.webp)
 >
 > ```c#
 > **//Enemy.cs**

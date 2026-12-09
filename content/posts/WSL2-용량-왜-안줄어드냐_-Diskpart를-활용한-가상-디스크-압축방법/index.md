@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","ubuntu"]
 series: ["Don't Hate Windows!"]
 description: "WSL2의 가상 디스크는 동적 확장 방식으로 설계되어 있어, 리눅스에서 데이터를 삭제해도 윈도우에서 물리적 용량이 줄어들지 않는 문제가 발생한다. 이를 해결하기 위해서는 가상 디스크 내부 정리, TRIM 명령 실행, WSL 종료 후 VHDX 압축 단계를 거쳐야 한다. Podman의 컨테이너 이미지가 큰 용량을 차지하므로, 이를 정리하고 최종적으로 압축을 수행해야 실제 용량 회수가 가능하다."
-featured_image: "image_1e2d3e97c9fb.webp"
+featured_image: "image_316815b41d263490596fb26b.webp"
 notion_id: "2ec1bab9-e3f8-80f7-a64d-e93eb1dcbfe1"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2ec1bab9-e3f8-80f7-a64d-e93eb1dcbfe1"
 
 ---
 
-![Image](image_1e2d3e97c9fb.webp)
+![Image](image_316815b41d263490596fb26b.webp)
 
 ## [주제 1: WSL2 아키텍처와 가상 디스크 도입 배경]
 

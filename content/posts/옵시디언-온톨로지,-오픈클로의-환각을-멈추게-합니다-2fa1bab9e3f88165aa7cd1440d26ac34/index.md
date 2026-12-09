@@ -5,6 +5,7 @@ draft: false
 tags: ["obsidian"]
 series: ["Tips"]
 description: "온톨로지는 메모 속 개념과 관계를 명확히 구조화해 AI가 추측 대신 사실에 근거해 답하도록 돕습니다. 옵시디언과 오픈클로에 적용하면 연락처 검색이나 타임라인 작성에 활용할 수 있으며, 사람·일정·개념의 종류와 관계를 정해 메모에 함께 기록하는 것부터 시작할 수 있습니다."
+featured_image: "image_3d3594144b6fa3945e9a25b3.webp"
 notion_id: "2fa1bab9-e3f8-8165-aa7c-d1440d26ac34"
 ---
 
@@ -30,7 +31,7 @@ AI 비서한테 어제 나눈 얘기를 물었는데, 처음 보는 것처럼 �
 
 링크만 있으면 에이전트는 관련 메모를 잔뜩 읽고도 무엇이 사실인지 가려내지 못합니다. 온톨로지가 있으면 답하기 전에 사실과 관계를 먼저 확인합니다. 그래서 추측이 아니라 사실에서 답합니다!
 
-![Image](image_49f5a6ca9beb.webp)
+![Image](image_b70947849c92e51d0c1c58fe.webp)
 
 ```mermaid
 flowchart TD

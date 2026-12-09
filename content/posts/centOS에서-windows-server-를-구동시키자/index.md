@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
 description: "CentOS Stream 9에서 Windows Server 2022를 가상화하는 방법을 다루며, KVM/QEMU와 libvirt를 사용한 최적의 설정을 제안한다. 세 가지 접근법을 비교하고, QCOW2 기반의 백킹 파일 전략을 통해 스토리지 효율성과 빠른 VM 생성을 강조한다. 또한, VirtIO 드라이버 설치, RDP 활성화, 및 PoC 환경 구축을 위한 스크립트 사용법을 제공하며, 성능 최적화 및 문제 해결 방법도 포함된다."
-featured_image: "image_8f9935a9dd8c.webp"
+featured_image: "image_85e82165aa572c6ef5da5a83.webp"
 notion_id: "2eb1bab9-e3f8-807a-b23d-dd971191cb62"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2eb1bab9-e3f8-807a-b23d-dd971191cb62"
 
 ---
 
-![Image](image_8f9935a9dd8c.webp)
+![Image](image_85e82165aa572c6ef5da5a83.webp)
 
 
 🎥 [동영상 보기](https://youtu.be/y1ic8lc8cn8?si=igkwOt2CiX6T3EpR)

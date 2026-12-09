@@ -45,7 +45,7 @@ notion_id: "e13d33b8-ddfa-4201-8b7e-72cad16ab217"
 
 기본 이메일 주소는 로컬 Git의 주소와 일치해야 합니다.
 
-![Image](image_94018f300f51.webp)
+![Image](image_ea4d821ca0fa4a67021cc6a5.webp)
 
 # "좋아, 그럼 내 로컬 Git 이메일 주소를 어떻게 알 수 있지?"
 

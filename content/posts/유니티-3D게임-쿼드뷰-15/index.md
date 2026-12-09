@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "고리모양 파티클 시스템 생성, UI에서 이미지 컴포넌트 추가 및 버튼 클릭 시 함수 실행 방법, NPC 대화 구현을 포함한 유니티 3D 쿼터뷰 게임 클론 개발에 대한 내용입니다. 파티클 시스템의 속성 조정, UI 코드 생성, 외부 코드 호출 방법, 구매 및 대화 생성 스크립트 작성 방법이 설명됩니다."
-featured_image: "image_ab20ff883af8.webp"
+featured_image: "image_1fdf6fcd21a484a4a397b452.webp"
 notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 ---
 
@@ -18,7 +18,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=r27DFyivQCY&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=15)
 
-![Image](image_ab20ff883af8.webp)
+![Image](image_1fdf6fcd21a484a4a397b452.webp)
 
 > 🔥 **도넛모양으로 회전하는 파티클시스템**
 > 1. 파티클시스템생성
@@ -27,12 +27,12 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 > 1. Shpae에서 Radius와 Donut Radius 조절
 > 1. Shape - Mode - Loop 로 변경하여 빙글빙글 돌게
 > 1. 그 다음에 시간에따른 크기변화와 색상변화를 주다보면 예쁜 파티클시스템이 완성된다UI
-> ![Image](image_118971604062.webp)
+> ![Image](image_3f5e482c5e9fd2cef78400ba.webp)
 >
 >
 
 > 🔥 **UI에서 Create Empty를 만들고Image 컴포넌트를 추가해서 버튼이나 특정이미지를 삽입할수도 있다 굳이 Image를 생성하지 않아도…**
-> ![Image](image_c06f52fa64b4.png)
+> ![Image](image_e5a23a7af7689c05615643f9.webp)
 >
 >
 
@@ -65,7 +65,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 > }
 > ```
 >
-> ![Image](image_93cdd27c55af.webp)
+> ![Image](image_dbd4f1cec7840a8c38312c5b.webp)
 >
 >
 
@@ -123,7 +123,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 > 🔥 **버튼에 특정 스크립트에 특정 함수 실행시키는 방법**
 > ## 해당 버튼에 들어가서 On Click 버튼에 + 버튼 눌러주고 스크립트가 담겨있는 오브젝트를 박스안에 넣어주고 public으로 설정된실행될 함수를 넣어준다
 >
-> ![Image](image_3708a870d48f.png)
+> ![Image](image_9271acbac1b19abda8bc176a.webp)
 >
 >
 
@@ -148,7 +148,7 @@ notion_id: "ea201c1a-c470-47d5-8f20-3173ded9577a"
 >     }
 > ```
 >
-> ![Image](image_844020a22290.webp)
+> ![Image](image_1a19f04fd27c610c1596d11d.webp)
 >
 >
 

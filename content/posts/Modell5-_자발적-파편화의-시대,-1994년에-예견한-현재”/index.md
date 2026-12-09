@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Essays"]
 description: "1994년에 제작된 'MODELL 5'는 일본 퍼포머 Akemi Takeya의 얼굴을 디지털 기술로 극단적으로 변형하여 인간과 기계의 관계를 탐구하는 미디어 아트 작품이다. 이 작품은 기술이 인간 정체성을 어떻게 파편화하는지를 보여주며, 30년이 지난 현재에도 여전히 유효한 질문을 던진다. 관객은 불쾌하면서도 매혹적인 체험을 통해 인간과 기계, 자연과 인공의 경계를 넘나드는 새로운 예술적 가능성을 경험하게 된다."
-featured_image: "image_574e85e2291c.webp"
+featured_image: "image_6bb5df26f00b1ebc610f7841.webp"
 notion_id: "2051bab9-e3f8-8008-8f53-c3d82731a42c"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2051bab9-e3f8-8008-8f53-c3d82731a42c"
 
 ---
 
-![Image](image_574e85e2291c.webp)
+![Image](image_6bb5df26f00b1ebc610f7841.webp)
 
 # Modell5
 

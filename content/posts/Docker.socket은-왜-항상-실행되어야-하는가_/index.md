@@ -5,7 +5,7 @@ draft: false
 tags: ["Docker","ubuntu"]
 series: ["Infra & Network"]
 description: "Docker 소켓은 Docker 명령이 실행될 수 있도록 항상 활성 상태여야 하며, 이를 통해 Docker 데몬이 필요할 때 자동으로 시작됩니다. 소켓이 활성화되면 사용자가 매번 수동으로 서비스를 시작할 필요 없이 Docker 명령을 신속하게 실행하고 컨테이너를 관리할 수 있습니다."
-featured_image: "image_66946725b7c4.webp"
+featured_image: "image_a2e3e9aed4b0591051ccb5a9.webp"
 notion_id: "82adb5e8-7378-4b12-a106-f80977c8ef72"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "82adb5e8-7378-4b12-a106-f80977c8ef72"
 
 ---
 
-![Image](image_66946725b7c4.webp)
+![Image](image_a2e3e9aed4b0591051ccb5a9.webp)
 
 ```shell
 sudo systemctl stop docker

@@ -5,7 +5,7 @@ draft: false
 tags: ["ubuntu","Arch","WINDOWS"]
 series: ["Dev Environment"]
 description: "연탄맥에 윈도우 설치 후 D300 활성화 방법, 우분투 네이티브 설치 과정, Fedora 기반의 Bazzite 설치 및 재설치 해결 방법에 대한 설명이 포함되어 있습니다. 각 OS 설치에 필요한 링크와 절차가 제공됩니다."
-featured_image: "image_831ee7a69f5b.webp"
+featured_image: "image_795ae0bd114128582c50462f.webp"
 notion_id: "acef8a38-d071-491f-89f2-f981070e9b7d"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "acef8a38-d071-491f-89f2-f981070e9b7d"
 
 ---
 
-![Image](image_831ee7a69f5b.webp)
+![Image](image_795ae0bd114128582c50462f.webp)
 
 # 연탄맥에 윈도우 설치 후 d300 활성화
 
@@ -26,7 +26,7 @@ notion_id: "acef8a38-d071-491f-89f2-f981070e9b7d"
 
 🔗 [https://www.amd.com/en/support/kb/release-notes/apple-boot-camp](https://www.amd.com/en/support/kb/release-notes/apple-boot-camp)
 
-![Image](image_ea9ffb98ed4b.png)
+![Image](image_760e36379f78180e778f96bb.webp)
 
 
 # 드라이브 날리고 우분투 네이티브 설치

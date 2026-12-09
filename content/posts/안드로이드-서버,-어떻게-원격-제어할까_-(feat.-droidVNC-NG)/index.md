@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Let's Homelab!"]
 description: "안드로이드 기기를 원격으로 제어하기 위해 droidVNC-NG 앱을 사용하면 루팅 없이도 접근성 서비스 API를 활용하여 간편하게 설정할 수 있다. 이 앱은 부팅 시 자동으로 VNC 서버를 시작하는 기능이 있어, 원격 서버로 활용하는 데 매우 유용하다. JumpDesktop과 함께 사용하면 반응 속도도 만족스럽고, 화면을 쉽게 제어할 수 있다."
-featured_image: "image_3ce217032547.png"
+featured_image: "image_a6d79adaf8b4095e25dc8ea9.webp"
 notion_id: "23a1bab9-e3f8-800c-9075-dcdae82dcbbf"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "23a1bab9-e3f8-800c-9075-dcdae82dcbbf"
 
 ---
 
-![Image](image_3ce217032547.png)
+![Image](image_a6d79adaf8b4095e25dc8ea9.webp)
 
 ## 안드로이드 원격 제어, 더 가볍고 편리한 방법을 찾아서
 
@@ -24,13 +24,13 @@ notion_id: "23a1bab9-e3f8-800c-9075-dcdae82dcbbf"
 
 그래서 더 가볍고 본질에 충실한 방법을 찾아 헤맸고, 마침내 `droidVNC-NG`라는 완벽한 해답을 찾았다.
 
-![Image](image_5750c012c810.webp)
+![Image](image_ff6b3f603f69f66d1fd5e2bc.webp)
 
 내가 이 앱을 선택한 이유는 명확했다. **루팅(root) 권한이 필요 없다.** 안드로이드의 '접근성 서비스' API를 활용하는 방식인데, 이는 매우 영리한 접근이다. 루팅 없이도 화면을 제어할 수 있게 해주므로 보안 걱정을 덜 수 있었다.
 
 설정은 놀라울 만큼 간단했다. 구글 플레이스토어에서 앱을 설치하고, 앱이 요구하는 대로 '접근성 서비스' 권한만 허용해 주면 준비는 끝난다. 앱을 켜고 서버 시작 버튼을 누르니, 화면에 접속할 IP 주소와 포트 번호가 바로 나타났다. 이제 내 PC에서 접속할 일만 남았다.
 
-![Image](image_dc09569e84ae.webp)
+![Image](image_6876cf93c776c876fd171341.webp)
 
 VNC 클라이언트는 여러 가지가 있지만, 나는 평소 애용하는 `JumpDesktop`을 사용했다. `JumpDesktop`에 `droidVNC-NG`가 알려준 주소를 그대로 입력하니, 지체 없이 안드로이드 화면이 내 PC 모니터에 나타났다. 반응 속도도 만족스러웠고, 마우스로 기본적인 조작을 하기에 전혀 무리가 없었다.
 

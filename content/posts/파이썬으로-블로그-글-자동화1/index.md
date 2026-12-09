@@ -5,7 +5,7 @@ draft: false
 tags: ["Python","AI","Notion"]
 series: ["Dev Environment"]
 description: "파이썬과 노션 AI를 활용하여 블로그 글을 자동으로 생성하고 티스토리에 업로드하는 방법을 설명합니다. 노션 AI를 통해 주제에 대한 블로그 글을 작성하고, 티스토리 API를 사용하여 자동으로 게시하는 과정과 필요한 설정을 안내합니다."
-featured_image: "image_8375e17952c2.png"
+featured_image: "image_2d8ed9d4b995a66213157b97.webp"
 notion_id: "13eab0d8-2881-4494-8c2a-5433567082ca"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "13eab0d8-2881-4494-8c2a-5433567082ca"
 
 ---
 
-![Image](image_8375e17952c2.png)
+![Image](image_2d8ed9d4b995a66213157b97.webp)
 
 > 🔥 **강의영상**
 > 🔗 [https://youtu.be/cnhZuV91fXM](https://youtu.be/cnhZuV91fXM)
@@ -70,11 +70,11 @@ print(ts.list_post(page_number),"+++++++++++++++++++++++++++++++ 2 \n\n")
 
 ## 1. 노션 페이지에서 개발자모드 접근
 
-![Image](image_040106bd8a50.webp)
+![Image](image_e65450ee038e2ad776395791.webp)
 
 ## 2. Application - Cookies로 이동
 
-![Image](image_c261fc3352e3.png)
+![Image](image_78e0b8bc2acd1c8f701380d8.webp)
 
 ```python
 8b04bb8b1c1732ab220f8f76677efebdc1dd3451e175737efee4fded151e2f8bf8d899b3ea7e1ebe6bd8ee363f5d80a587dead1a2d80b3f42b36268b532bb4503c5a7347ad92aacf35dce010dde3
@@ -82,13 +82,13 @@ print(ts.list_post(page_number),"+++++++++++++++++++++++++++++++ 2 \n\n")
 
 ## 3.필터창에 token을 치고 값을 얻어옴
 
-![Image](image_29aca59eee3e.png)
+![Image](image_48a29292e8c08b98079d4d3f.webp)
 
 ## 4. Local Storage에서 글이 적힐 PublicSpaceData공간을 할당해준다
 
-![Image](image_9dfe0b533571.png)
+![Image](image_4bfc7ebec12de591cf95a482.webp)
 
-![Image](image_e84e527e7959.png)
+![Image](image_3b0ccd82e30b6dc091f1bd07.webp)
 
 PublicSpaceData를 찾아서 우측에 데이터를 사용할것임
 
@@ -98,7 +98,7 @@ PublicSpaceData를 찾아서 우측에 데이터를 사용할것임
 
 ## 5.근데 선생님.. 노션 횟수 차감 되는디요???
 
-![Image](image_da8f00cdb1bc.png)
+![Image](image_a187b15d343af3f216cf8616.webp)
 
 # 티스토리 자동업로드 기본 세팅
 
@@ -106,11 +106,11 @@ PublicSpaceData를 찾아서 우측에 데이터를 사용할것임
 
 여기서 티스토리 API를 신청해야함
 
-![Image](image_3d5747c75b29.png)
+![Image](image_70b4afee3abb4df93331320f.webp)
 
 서비스 URL과 콜백은 내 블로그 주소로
 
-![Image](image_73a00cb00db8.png)
+![Image](image_73deb8e2e041fced99431c37.webp)
 
 키를 받을 수 있음
 
@@ -124,14 +124,14 @@ PublicSpaceData를 찾아서 우측에 데이터를 사용할것임
 https://www.tistory.com/oauth/authorize?client_id=[APPID]&redirect_uri=[SERVICEURL]&response_type=code
 ```
 
-![Image](image_0dc01559dfcc.png)
+![Image](image_b94dbb20079621dba4c6a274.webp)
 
-![Image](image_48f78faeb91f.png)
+![Image](image_f8a64661cf0121e9fba96a9e.webp)
 
 그럼 이제부터 뒤에 액세스 토큰이 뜸
 
 
-![Image](image_ef110d68f105.png)
+![Image](image_043d27e48504dad80edb58b0.webp)
 
  네트워크 들어가서 아래 정보를 ‘한줄로’ 넣어준다
 
@@ -144,9 +144,9 @@ code=[Authorize Code]&
 grant_type=authorization_code
 ```
 
-![Image](image_af6c1c7a81f8.png)
+![Image](image_8682e9c0168f56a58c4bdbf3.webp)
 
-![Image](image_3a96cb4b0936.png)
+![Image](image_cf3df29b1895b1fe7199bf49.webp)
 
 발급받은 토큰은 Preview에서 확인이 가능하다
 

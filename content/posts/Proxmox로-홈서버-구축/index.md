@@ -5,7 +5,7 @@ draft: false
 tags: ["ProxMox"]
 series: ["Let's Homelab!"]
 description: "Proxmox를 이용한 홈서버 구축에 대한 가이드를 제공하며, 도메인, 방화벽, 프록시 설정 및 다양한 튜토리얼 링크를 포함하고 있습니다. 또한, Proxmox에서의 Docker 활용 아이디어와 Synology 설치 방법에 대한 자료도 제시됩니다."
-featured_image: "image_34a37f9a4327.png"
+featured_image: "image_b78ec1a19538bd7a470d670e.webp"
 notion_id: "029d1e14-3d55-4abc-8b9a-6e5da8468f09"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "029d1e14-3d55-4abc-8b9a-6e5da8468f09"
 
 ---
 
-![Image](image_34a37f9a4327.png)
+![Image](image_b78ec1a19538bd7a470d670e.webp)
 
 
 # 정리문서
@@ -105,5 +105,5 @@ notion_id: "029d1e14-3d55-4abc-8b9a-6e5da8468f09"
 
 [https://it-svr.com/proxmoxe-henolroji-seolcihagi-dsm-7-2/](https://it-svr.com/proxmoxe-henolroji-seolcihagi-dsm-7-2/)
 
-![Image](image_92c76fe4fb9c.webp)
+![Image](image_cff97cb420aef02e68a27841.webp)
 

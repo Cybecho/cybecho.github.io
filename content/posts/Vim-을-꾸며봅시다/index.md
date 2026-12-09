@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","ubuntu","Debian"]
 series: ["Let's Linux!"]
 description: "Vim을 설치하고 설정하는 방법에 대한 안내로, Windows와 Debian 계열에서 init.vim 파일을 설정하는 방법, 추천 플러그인, 그리고 자동완성 기능을 위한 CoC 설치 방법을 포함하고 있습니다. 플러그인은 vimrc 파일이나 init.vim 파일을 통해 관리할 수 있습니다."
-featured_image: "image_a45b11e45978.webp"
+featured_image: "image_a96fd063a11c35e805cf7b11.webp"
 notion_id: "8cfdb875-ba1f-4b0c-bd55-d2d5f1f4d9db"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "8cfdb875-ba1f-4b0c-bd55-d2d5f1f4d9db"
 
 ---
 
-![Image](image_a45b11e45978.webp)
+![Image](image_a96fd063a11c35e805cf7b11.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=ONcFKXoJ7uQ&t=323s)
 

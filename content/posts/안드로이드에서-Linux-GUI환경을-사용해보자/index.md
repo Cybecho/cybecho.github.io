@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
 description: "Termux와 proot-distro를 이용해 Android에서 루팅 없이 Debian XFCE 데스크톱 환경을 구축하는 방법을 설명하며, 한글 입력을 지원한다. 설치 과정, 시스템 설정, 환경 구성, 실행 및 종료 스크립트 작성, 문제 해결 방법 등을 포함하여 완전한 Linux GUI 환경을 사용할 수 있도록 안내한다."
-featured_image: "image_09226bc2270f.webp"
+featured_image: "image_9d0e39c2d131d3aa845394a4.webp"
 notion_id: "2e01bab9-e3f8-800f-a707-efb81b953afb"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2e01bab9-e3f8-800f-a707-efb81b953afb"
 
 ---
 
-![Image](image_09226bc2270f.webp)
+![Image](image_9d0e39c2d131d3aa845394a4.webp)
 
 # Android에서 Linux GUI 환경 구축 완전 가이드
 

@@ -18,7 +18,7 @@ notion_id: "1d01bab9-e3f8-80f9-af00-c0a2aac6bc44"
 
 ![Image](image_e9b74f22f626d4a06da55545.webp)
 
-![Image](image_5108464e2ef2.webp)
+![Image](image_fca43141ba723fb999e375f7.webp)
 
 # 분산컴퓨팅 - Distributed Computing
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Let's Open Source"]
 description: "EXO Labs는 다양한 개인 기기를 하나의 AI 클러스터로 통합하는 오픈소스 프레임워크를 개발하고 있으며, 이를 통해 대규모 언어 모델을 효율적으로 실행할 수 있는 솔루션을 제공합니다. 핵심 기술로는 파이프라인 병렬 추론, 동적 모델 파티셔닝, P2P 구조가 있으며, Apple Silicon의 특성을 활용하여 메모리 효율성을 극대화하고 있습니다. EXO는 사용자 경험을 단순화하고, 다양한 모델을 지원하며, AI 민주화를 실현하는 데 기여하고 있습니다. 향후 네트워크 지연시간 극복과 iOS 구현의 고도화가 과제로 남아 있습니다."
-featured_image: "image_2c6fe8f191a1.png"
+featured_image: "image_b02e3e7d6bc4205c044a5474.webp"
 notion_id: "2d01bab9-e3f8-8075-8c69-dceda6820d2f"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2d01bab9-e3f8-8075-8c69-dceda6820d2f"
 
 ---
 
-![Image](image_2c6fe8f191a1.png)
+![Image](image_b02e3e7d6bc4205c044a5474.webp)
 
 > EXO Labs는 EXO라는 오픈소스 프레임워크로, 여러 종류의 장비(GPU 서버, 워크스테이션, 노트북, 심지어 스마트폰까지)를 하나의 AI 추론 클러스터처럼 묶어 쓰는 것을 목표로 합니다.
 
@@ -30,7 +30,7 @@ notion_id: "2d01bab9-e3f8-8075-8c69-dceda6820d2f"
 
 ### 1. 탄생 배경과 핵심 목표: 인프라의 오케스트레이션
 
-![Image](image_46dc4b2de29f.webp)
+![Image](image_3fb9d72c86af46b6905a9709.webp)
 
 EXO Labs는 대학생들이 보유한 개인 기기들을 활용해 고사양 LLM 연구를 더 빠르게 수행하고자 하는 실용적인 욕구에서 시작되었습니다. 단일 기기의 메모리와 계산 능력(FLOPS) 한계로 인해 대형 모델 실행이 불가능했던 상황을 해결하는 것이 초기 과제였습니다.
 

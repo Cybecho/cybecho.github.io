@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
 description: "라즈베리파이에 Lineage OS를 설치하는 과정에서 SD카드에 이미지 쓰기 오류가 발생했으나, SD 협회에서 제공하는 SD Card Formatter를 사용하여 포맷한 후 오류가 해결되었다. 일반 포맷 도구와 달리 SD Card Formatter는 SD 카드의 내부 구조를 최적화하여 정확한 파티션 정렬과 FAT 파일 시스템 구성을 수행함으로써 임베디드 장치에서의 신뢰성을 높인다."
-featured_image: "image_b9d7c4ac1e67.webp"
+featured_image: "image_8baf889ff71ee8ae68180854.webp"
 notion_id: "2331bab9-e3f8-8019-a0b2-f53b1d89c0af"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2331bab9-e3f8-8019-a0b2-f53b1d89c0af"
 
 ---
 
-![Image](image_b9d7c4ac1e67.webp)
+![Image](image_8baf889ff71ee8ae68180854.webp)
 
 라즈베리파이 4b에 Lineage OS 22를 설치하기 위해 Raspberry Pi Imager를 사용하여 이미지 쓰기를 진행하는 과정에서 “디스크에 파일을 쓰는 동안 액세스 거부 오류가 발생했습니다”라는 메시지가 지속적으로 나타났다.
 

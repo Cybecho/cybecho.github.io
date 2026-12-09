@@ -5,7 +5,7 @@ draft: false
 tags: ["Git","ubuntu","GCP"]
 series: ["Let's Git"]
 description: "구글 클라우드를 이용한 커밋 자동화 API 제작 방법을 설명하며, 무료 계정 생성, 서버 구축, git 설치 및 자동 커밋 스크립트 작성, 스케줄링 방법을 포함합니다. 또한, 토큰 인증 방식을 통해 깃허브에 로그인하고, 특정 주기마다 파일을 생성하여 자동으로 커밋하는 방법도 안내합니다."
-featured_image: "image_7694b81670ff.webp"
+featured_image: "image_689a39f3657d251692843d45.webp"
 notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 
 ---
 
-![Image](image_7694b81670ff.webp)
+![Image](image_689a39f3657d251692843d45.webp)
 
 > 📚 **목차**
 >

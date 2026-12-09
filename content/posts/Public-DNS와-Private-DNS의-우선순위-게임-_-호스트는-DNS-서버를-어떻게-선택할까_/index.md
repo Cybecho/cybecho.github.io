@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Infra & Network"]
 description: "DNS의 기본 원리와 Public DNS 및 Private DNS의 상호작용을 이해하는 실습을 통해, 호스트가 어떤 DNS 서버를 참조하는지 확인하는 것이 핵심입니다. Windows VM에서 Ubuntu 서버를 통해 DNS 요청이 처리되는 흐름을 설명하며, 각 서버의 역할과 DNS 쿼리 처리 과정을 정리합니다. 실습을 통해 DNS 동작 방식, Public과 Private DNS의 차이점, 네트워크 문제 해결 능력을 향상시킬 수 있습니다."
-featured_image: "image_2d3efcd7fe36.webp"
+featured_image: "image_999199234e79df813dcf5c15.webp"
 notion_id: "1bf1bab9-e3f8-805c-ae61-ea18890f5d6f"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1bf1bab9-e3f8-805c-ae61-ea18890f5d6f"
 
 ---
 
-![Image](image_2d3efcd7fe36.webp)
+![Image](image_999199234e79df813dcf5c15.webp)
 
 > 💡 **목차**
 > ---
@@ -116,7 +116,7 @@ flowchart LR
 >
 >
 
-![Image](image_5e9231bd80d8.webp)
+![Image](image_48b2ad2603c4ffd674d59b5f.webp)
 
 ```mermaid
 flowchart TD
@@ -542,11 +542,11 @@ dig BABO1.com
 
 정상적인 IP 주소가 반환되면 설정이 완료된 것입니다.
 
-![Image](image_750c199f2c73.webp)
+![Image](image_9ca254a302025d1ba166eec6.webp)
 
-![Image](image_1b535e033199.webp)
+![Image](image_5090dae42e824ae9d071e0ea.webp)
 
-![Image](image_011183e482f4.png)
+![Image](image_43337a490069e52396786bda.webp)
 
 
 
@@ -848,7 +848,7 @@ Address: 10.0.2.17
 
 ```
 
-![Image](image_a6edb5cb7559.webp)
+![Image](image_05e9b62db1dcca3f7db872c2.webp)
 
 
 

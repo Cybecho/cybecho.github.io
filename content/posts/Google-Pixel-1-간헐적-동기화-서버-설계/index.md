@@ -106,9 +106,9 @@ Pixel 1 이 켜졌을때, 그동안 저장되었었던 Windows에 있던 사진 
 ### → MacroDroid 설정 방법
 
 1. MacroDroid 앱 실행 후 'Add macro' 선택
-![Image](image_8847eea1c99b.webp)
+![Image](image_6d682402f0d58dcd3a5c445e.webp)
 
-![Image](image_d54f17ef77d4.webp)
+![Image](image_dff4bb7ca5fe6af266617e34.webp)
 
 1. 다음 단계를 반복하여 매크로 생성 (Pixel 1 기준 클릭 좌표 사용):
   - 트리거, 동작, 제약 설정

@@ -5,7 +5,7 @@ draft: false
 tags: ["ProxMox"]
 series: ["Infra & Network"]
 description: "ProxMox의 네트워크 모드는 브리지, 라우팅, NAT, 본딩으로 나뉘며, 각 방식은 가상 머신의 인터넷 연결 방식에 따라 다릅니다. 브리지는 가상 스위치를 통해 직접 연결을 제공하고, 라우팅은 서버가 모든 네트워크 신호를 처리합니다. NAT는 내부 IP를 사용하여 외부 인터넷에 접속하며, 본딩은 여러 네트워크 포트를 결합하여 안정성과 속도를 향상시킵니다."
-featured_image: "image_558d68cfc8aa.webp"
+featured_image: "image_826bddc40c92752b66b122e7.webp"
 notion_id: "1ad1bab9-e3f8-80d8-b1f7-e01b801ed27c"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "1ad1bab9-e3f8-80d8-b1f7-e01b801ed27c"
 
 ---
 
-![Image](image_558d68cfc8aa.webp)
+![Image](image_826bddc40c92752b66b122e7.webp)
 
 [https://pve.proxmox.com/wiki/Network_Configuration](https://pve.proxmox.com/wiki/Network_Configuration)
 
@@ -24,7 +24,7 @@ notion_id: "1ad1bab9-e3f8-80d8-b1f7-e01b801ed27c"
 
 ### 브리지 구성
 
-![Image](image_3b51172d7152.webp)
+![Image](image_2ec48e96b446309289400e66.webp)
 
 > 첫 번째는 '브리지' 방식입니다. 이건 마치 가상 컴퓨터들이 실제 네트워크에 직접 연결된 것처럼 작동해요. 여러 컴퓨터를 하나의 인터넷 선에 연결하는 것과 비슷하죠.
 
@@ -37,7 +37,7 @@ notion_id: "1ad1bab9-e3f8-80d8-b1f7-e01b801ed27c"
 
 ### 라우팅 구성
 
-![Image](image_6611b0c2bffa.webp)
+![Image](image_b10d5045e6e922452b29e184.webp)
 
 > 하지만 때로는 브리지 방식을 쓸 수 없을 때가 있어요. 일부 서비스에서는 하나의 네트워크 연결에 여러 IP 주소를 사용하는 것을 막기 때문이죠.
 
@@ -53,7 +53,7 @@ notion_id: "1ad1bab9-e3f8-80d8-b1f7-e01b801ed27c"
 
 ### NAT 구성
 
-![Image](image_3df703a7d665.png)
+![Image](image_50cb1af6756609b7439d81ca.webp)
 
 - NAT를 사용하면 가상 머신이 내부 IP 주소를 써도 호스트 컴퓨터의 IP를 통해 외부 인터넷을 사용할 수 있습니다.
 - 방화벽 설정에 따라 추가로 conntrack 설정이 필요할 수 있습니다.
@@ -80,7 +80,7 @@ NAT는 내부 IP를 사용하면서 호스트 컴퓨터의 IP를 통해 인터�
 
 ## Linux Bond
 
-![Image](image_791b031f4a81.webp)
+![Image](image_3dd5ad6f471513d010eb4b4a.webp)
 
 > “결론적으로, 본딩은 여러 네트워크 포트를 묶어서 속도도 올리고, 하나가 고장 나도 통신이 끊기지 않도록 해주는 기술이다.”
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
 description: "Ralph 플러그인은 Anthropic의 Claude를 위한 도구로, 과업이 완료될 때까지 동일한 프롬프트를 반복 실행하여 조기 포기를 방지합니다. 사용자는 /ralph 명령어를 통해 작업을 설정하고, 완료 신호를 지정하여 자동 반복을 제어할 수 있습니다. 상태 파일과 스탑 훅 기술을 활용하여 작업의 진행 상황을 관리하며, 비용 리스크를 줄이기 위해 최대 반복 횟수를 설정할 수 있습니다. 효율적인 과업 수행을 위해서는 명확하고 검증 가능한 프롬프트 전략이 필요합니다."
-featured_image: "image_0650f82c5dfd.webp"
+featured_image: "image_84fb1917f3b008a76e6b1519.webp"
 notion_id: "2e51bab9-e3f8-806d-b12b-f05b64df2efe"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "2e51bab9-e3f8-806d-b12b-f05b64df2efe"
 
 ---
 
-![Image](image_0650f82c5dfd.webp)
+![Image](image_84fb1917f3b008a76e6b1519.webp)
 
 ## [주제 1: Ralph 플러그인의 기원과 핵심 개념]
 
@@ -32,7 +32,7 @@ Anthropic 팀은 단순히 한 줄의 배시 스크립트를 사용하는 대신
 
 Claude Code 인터페이스 내에서 Ralph 기능을 활성화하기 위해서는 `/ralph` 슬래시 명령어를 사용해야 합니다. 이 명령어는 크게 세 가지 구성 요소로 이루어지는데, 수행할 과업을 명시한 프롬프트, 작업 완료를 인식할 지표인 '완료 신호(Completion Promise)', 그리고 선택 사항인 반복 횟수 제한입니다. 사용자는 'done'이나 'complete'와 같은 특정 단어를 완료 신호로 설정함으로써, 에이전트가 해당 단어를 출력할 때까지 작업을 멈추지 않고 지속하도록 제어할 수 있습니다.
 
-![Image](image_a6d5b7660d61.webp)
+![Image](image_f0071b77a6dd526ca6f7c03e.webp)
 
 ## [주제 4: 자동 반복을 위한 스탑 훅(Stop Hook) 및 상태 관리]
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC"]
 series: ["Dev Environment"]
 description: "트랙패드와 빨콩 방향을 조정하고, 자연스러운 스크롤을 꺼야 하며, ScrollReverser 앱을 설치하여 쾌적한 환경을 설정할 수 있습니다."
-featured_image: "image_3abe50505713.png"
+featured_image: "image_2e67326ea37228fbce0c5bb9.webp"
 notion_id: "1b27ab31-817e-4495-9d80-75990db369b7"
 ---
 
@@ -17,9 +17,9 @@ notion_id: "1b27ab31-817e-4495-9d80-75990db369b7"
 ---
 
 
-![Image](image_3abe50505713.png)
+![Image](image_2e67326ea37228fbce0c5bb9.webp)
 
-![Image](image_25bd6f8ff5f0.webp)
+![Image](image_6cf28400d4bf354a3fb687fb.webp)
 
 ### 스크롤 리버서 앱 설정 (아래 ScrollReverser 깔아야함)
 
@@ -27,7 +27,7 @@ notion_id: "1b27ab31-817e-4495-9d80-75990db369b7"
 brew install scrollReverser
 ```
 
-![Image](image_6c1915aa185f.png)
+![Image](image_25a5db355cdba44b23d0b90c.webp)
 
 
 이제 쾌적한 환경 사용 가능~

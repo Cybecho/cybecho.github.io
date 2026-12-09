@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "자동회전 오류를 수정하고 레이캐스트를 시각적으로 표시하며 아이템과 플레이어 간의 충돌을 방지하는 방법을 설명합니다. Rigidbody를 제어하기 위해 FreezeRotation 함수를 사용하고, Ray를 활용하여 벽 관통 문제를 해결합니다. 아이템의 물리적 상호작용을 조정하기 위해 콜라이더의 순서를 변경하는 방법도 포함되어 있습니다."
-featured_image: "image_9a23aafa38db.png"
+featured_image: "image_834fbf319e0009d61f1f7658.webp"
 notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 ---
 
@@ -40,14 +40,14 @@ notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 >
 > 또한, 충돌 레이어 또한 설정해줘야한다 다른 리지드바디와 충돌했기 때문이기에 레이어를 다르게한다
 >
-> ![Image](image_9a23aafa38db.png)
+> ![Image](image_834fbf319e0009d61f1f7658.webp)
 >
-> ![Image](image_9067965dfc9f.png)
+> ![Image](image_39c82edcd4250131a080a179.webp)
 >
 >
 > Edit - ProjectSettings - Physics - Layer Collision Matrix
 >
-> ![Image](image_fe62ded7b17c.png)
+> ![Image](image_9b0b8ed45544f9e21b36c4a7.webp)
 >
 >
 
@@ -66,7 +66,7 @@ notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 >     }
 > ```
 >
-> ![Image](image_06f2fa8a7b34.webp)
+> ![Image](image_9e7e2f7ee5533936773d803a.webp)
 >
 > ```c#
 > bool isBorder; //벽과 닿았나 안닿았나?
@@ -77,7 +77,7 @@ notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 >
 
 > 🔥 **아… Layer 가 아니라 Tag 설정을 해서 코드가 실행이 안된거구나**
-> ![Image](image_132ab28f398d.png)
+> ![Image](image_dad0ba818753f302bb501538.webp)
 >
 >
 
@@ -107,16 +107,16 @@ notion_id: "22cc513f-82e6-4ca7-8cf9-052009c4663e"
 > # “근데 아이템에 스피어 콜라이더는 두갠데예?”
 >
 > > 🔥 **GetCompnent() 쓰면 첫번째 컴포넌트만 가져온다 고로 첫번째에있는(위에있는) 콜라이더 정보를 가져온다 그래서 <u>**물리를 담당하는 콜라이더가 상위에 있어야하고**</u>, 아이템 충돌을 감지하는 콜라이더가 아래있어야한다**
-> > ![Image](image_97396495d2e6.png)
+> > ![Image](image_cba61973605b74f801da2c2c.webp)
 > >
 > >
 >
 > # “Is Trigger가 상위에 있는데, 이거 어케내림?”
 >
 > > 🔥 **우클릭 눌러서 Move Up 시켜주면 Open Prefab 뜨는데 거기서 Move Up 시켜주면 된다**
-> > ![Image](image_69de89b910be.png)
+> > ![Image](image_3f0368dbc2e789d211b35adf.webp)
 > >
-> > ![Image](image_6e30d6651781.png)
+> > ![Image](image_5a3a52216e0e9558babc9e14.webp)
 > >
 > > 오픈 프리팹 들어가서 다시 Move up
 > >

@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "프리팹 태그 설정과 무기 선택 후 애니메이션 작업에 대한 설명. 아이템 종류에 맞춰 플레이어 변수 설정, 무기 스왑 및 선택 코드 작성, 애니메이션 실행 시 무기 유무 체크를 포함한 코드 예시 제공."
-featured_image: "image_5edd6ddc4281.png"
+featured_image: "image_1ee82d7193c86ad16f85957f.webp"
 notion_id: "7ea9930a-e740-4a2c-9055-ef447a04cf8a"
 ---
 
@@ -19,12 +19,12 @@ notion_id: "7ea9930a-e740-4a2c-9055-ef447a04cf8a"
 🎥 [동영상 보기](https://youtu.be/u2DLOay5oO8)
 
 > 🔥 **프리팹 만들고 나서 태그를 추가해서 enum으로 지정한 값과 Tag값을 둘 다 설정해줘야합니다 굳이 따지자면 Tag가 더 상위의 개념이 아닐까**
-> ![Image](image_5edd6ddc4281.png)
+> ![Image](image_1ee82d7193c86ad16f85957f.webp)
 >
 >
 
 > 🔥 **프리팹 만들고 나서 꼭 포지션을 000 으로 바꿔주세요**
-> ![Image](image_d17864aa0738.webp)
+> ![Image](image_96f0686ba5ed41542d2a5bc1.webp)
 >
 >
 
@@ -35,9 +35,9 @@ notion_id: "7ea9930a-e740-4a2c-9055-ef447a04cf8a"
 > public GameObject[] Weapons; //player.cs 에 public변수 설정
 > ```
 >
-> ![Image](image_4255893c73e2.png)
+> ![Image](image_cd6d29811ab48eee29c225e0.webp)
 >
-> ![Image](image_40fd717a582f.png)
+> ![Image](image_81498aabdeb39b62307c2a44.webp)
 >
 >
 

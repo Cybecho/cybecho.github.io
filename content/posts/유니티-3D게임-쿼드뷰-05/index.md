@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "UI 크기 조정, 무기 잔상 효과, 코루틴 함수와 IEnumerator 사용법, 마우스 방향 공격 및 Raycast 활용법에 대한 설명이 포함되어 있으며, 무기 설정, 공격 및 재장전 코드와 관련된 다양한 예시가 제공된다."
-featured_image: "image_8a726c64b389.png"
+featured_image: "image_e42892b29dab70ef8afd5736.webp"
 notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 ---
 
@@ -32,20 +32,20 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 >     public TrailRenderer trailEffect; //무기 휘두르는 효과
 > ```
 >
-> ![Image](image_8a726c64b389.png)
+> ![Image](image_e42892b29dab70ef8afd5736.webp)
 >
-> ![Image](image_fa14148cad08.png)
+> ![Image](image_345b587f683b7e1dce993aff.webp)
 >
 >
 
 > 🔥 **근접공격 잔상효과를 만들기 위해서 웨폰포인트에 Effect Empty를 설정해두고 Trail Renderer 컴포넌트를 추가해준다**
-> ![Image](image_daf69a5e3726.webp)
+> ![Image](image_0aedaff896bec6ddd527987d.webp)
 >
-> ![Image](image_eb696c8ea4e8.png)
+> ![Image](image_7b6537c6298d4bdfbf0a2c8d.webp)
 >
-> ![Image](image_ca72897b7060.png)
+> ![Image](image_35306b272aae004cdf67a620.webp)
 >
-> ![Image](image_b3b5a061c1c2.png)
+> ![Image](image_8d026ff2ecdc0b4ba1c08d77.webp)
 >
 > 그리고 Trail 렌더하고 Box 콜라이더도 Off 시켜준다
 >
@@ -255,7 +255,7 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 > public Camera followCamera;
 > ```
 >
-> ![Image](image_e4a5f80a44c9.png)
+> ![Image](image_7a3a4cd48848f852260112db.webp)
 >
 > > 🔥 **What is Raycast?**
 > > > 레이캐스트는 광선을 쏘는 것을 의미합니다. 여기서는
@@ -267,7 +267,7 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 > > >
 > > >
 > >
-> > ![Image](image_e5627564a5b1.png)
+> > ![Image](image_801ec4d88a5f371899343dde.webp)
 > >
 > > ```c#
 > > //player.cs
@@ -314,14 +314,14 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 >
 > 또한, 충돌 레이어 또한 설정해줘야한다 다른 리지드바디와 충돌했기 때문이기에 레이어를 다르게한다
 >
-> ![Image](image_a15271387554.png)
+> ![Image](image_834fbf319e0009d61f1f7658.webp)
 >
-> ![Image](image_d4f21f35b17b.png)
+> ![Image](image_39c82edcd4250131a080a179.webp)
 >
 >
 > Edit - ProjectSettings - Physics - Layer Collision Matrix
 >
-> ![Image](image_495278de1b67.png)
+> ![Image](image_9b0b8ed45544f9e21b36c4a7.webp)
 >
 >
 
@@ -340,7 +340,7 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 >     }
 > ```
 >
-> ![Image](image_e0f35127869c.webp)
+> ![Image](image_9e7e2f7ee5533936773d803a.webp)
 >
 > ```c#
 > bool isBorder; //벽과 닿았나 안닿았나?

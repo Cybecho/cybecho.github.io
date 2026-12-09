@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
 description: "Dell XPS 13 9365에서 Windows 10과 Ubuntu의 듀얼 부팅을 설정하는 과정에서 Intel RST 모드로 인한 문제를 해결하기 위한 경험을 공유한다. AHCI 모드로 변경하기 위해 BIOS 설정을 조정하고, Windows 안전 모드를 활성화한 후 Ubuntu 설치를 진행하는 정확한 절차를 설명하며, 이 과정에서의 시행착오와 배운 점을 기록한다."
-featured_image: "image_0b823c979f37.webp"
+featured_image: "image_38af2c05476713acd8118c45.webp"
 notion_id: "23f1bab9-e3f8-8052-9fe3-d7b6c9ce2761"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "23f1bab9-e3f8-8052-9fe3-d7b6c9ce2761"
 
 ---
 
-![Image](image_0b823c979f37.webp)
+![Image](image_38af2c05476713acd8118c45.webp)
 
 [https://www.perplexity.ai/search/dell-xps-9365eseo-biosyi-sata-tMMr3dGITjOAuTTjQedoYQ](https://www.perplexity.ai/search/dell-xps-9365eseo-biosyi-sata-tMMr3dGITjOAuTTjQedoYQ)
 
@@ -52,7 +52,7 @@ notion_id: "23f1bab9-e3f8-8052-9fe3-d7b6c9ce2761"
 
 ## **Dell XPS 13 9365 2-in-1: Windows 10 + Ubuntu 듀얼 부팅 가이드**
 
-![Image](image_b713d36678b9.webp)
+![Image](image_667c6672f552e2cf3de19656.webp)
 
 > 내 경험을 바탕으로, 바로 따라할 수 있도록 가이드를 남겨두도록 하겠다.
 
@@ -104,9 +104,9 @@ bcdedit /deletevalue {current} safeboot
 
 ## **그래서, 어떤 결과를 얻었나?**
 
-![Image](image_52308b6f6efb.webp)
+![Image](image_7852c124f558c559ba6d8dbe.webp)
 
-![Image](image_18ffb030fb6d.webp)
+![Image](image_e3e2a64987e35197e6061abc.webp)
 
 이 과정을 따라 마침내 나는 Dell XPS 13 9365에서 Windows 10과 Ubuntu의 완벽한 듀얼 부팅 환경을 구축했다. 이전의 실패에서 배운 중요한 포인트는 다음과 같다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["ubuntu","Debian","Arch"]
 series: ["Let's Linux!"]
 description: "윈도우 앱 설치를 위해 wine과 playonlinux를 사용하며, 카카오톡, 반디집, 노션 등의 프로그램 설치 방법을 설명한다. 글꼴 설치와 exe 파일 다운로드도 안내한다."
-featured_image: "image_6c7243b4bba3.webp"
+featured_image: "image_c03ff8f271c6aba88cca76ce.webp"
 notion_id: "6d0d0331-75ee-4c73-8707-0be5d3d992f4"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "6d0d0331-75ee-4c73-8707-0be5d3d992f4"
 
 ---
 
-![Image](image_6c7243b4bba3.webp)
+![Image](image_c03ff8f271c6aba88cca76ce.webp)
 
 ![Image](image_db053b1dcab5f6896697a930.png)
 
@@ -39,9 +39,9 @@ sudo dnf install playonlinux
 > 💡 **버전관리**
 > ---
 >
-> ![Image](image_a6ab1ec77eea.webp)
+> ![Image](image_2141a8a456e45f5c9e54a42e.webp)
 >
-> ![Image](image_903b50e6ad77.png)
+> ![Image](image_1e35cb1391af461ce05ab185.webp)
 >
 >
 

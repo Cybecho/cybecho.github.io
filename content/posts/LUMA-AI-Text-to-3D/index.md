@@ -5,7 +5,7 @@ draft: false
 tags: ["image-generation"]
 series: ["AI Media"]
 description: "텍스트만으로 3D 모델링을 해주는 AI인 Luma AI는 혼자 게임 개발이 가능할 정도로 유용하며, 그래픽에 대한 부담을 덜어줍니다."
-featured_image: "image_cea8725f8caf.webp"
+featured_image: "image_6afc3a2e4faf1da650a34dd6.webp"
 notion_id: "880fd83e-2a6d-467c-a3ef-fea80d02c6c4"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "880fd83e-2a6d-467c-a3ef-fea80d02c6c4"
 
 ---
 
-![Image](image_cea8725f8caf.webp)
+![Image](image_6afc3a2e4faf1da650a34dd6.webp)
 
 🔗 [https://www.youtube.com/watch?v=jGHDA25ukBw](https://www.youtube.com/watch?v=jGHDA25ukBw)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["RHEL/Fedora/Rocky","ubuntu","Debian"]
 series: ["Let's Linux!"]
 description: "GNOME 확장 프로그램 설치 방법과 다양한 유용한 확장 목록을 소개합니다. 주요 확장으로는 popShell, gTile, GSConnect, Bluetooth 빠른 연결, 사용자 테마 등이 있으며, 각 확장에 대한 링크와 설명이 포함되어 있습니다. 사용자는 자신에게 맞는 확장을 선택하여 GNOME 환경을 개선할 수 있습니다."
-featured_image: "image_c2f32daf33e3.webp"
+featured_image: "image_96df8ed187931255578f0764.webp"
 notion_id: "b38fe92a-7425-4ac1-8d3a-f074fd5a354d"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "b38fe92a-7425-4ac1-8d3a-f074fd5a354d"
 
 ---
 
-![Image](image_c2f32daf33e3.webp)
+![Image](image_96df8ed187931255578f0764.webp)
 
 # 설치방법
 
@@ -43,7 +43,7 @@ sudo dnf install gnome-browser-connector
 
 🔗 [https://extensions.gnome.org/extension/3193/blur-my-shell/](https://extensions.gnome.org/extension/3193/blur-my-shell/)
 
-![Image](image_a6fb769ba3f2.png)
+![Image](image_287aa3432076cd4ae2258756.webp)
 
 
 

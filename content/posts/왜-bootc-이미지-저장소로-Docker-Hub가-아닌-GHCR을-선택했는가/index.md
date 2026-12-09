@@ -131,7 +131,7 @@ sudo reboot
 
 ## **결론**
 
-![Image](image_658c056cc1bb.png)
+![Image](image_117b2e35649fbcd469c2d941.webp)
 
 Docker Hub가 나쁜 서비스는 아니다. 단지 **21GB짜리 OS 이미지**를 다루기엔 적합하지 않았을 뿐이다.
 

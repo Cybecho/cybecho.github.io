@@ -5,7 +5,7 @@ draft: false
 tags: ["ubuntu","MAC"]
 series: ["Let's Linux!"]
 description: "아이패드에서 우분투 서버에 SSH 원격 접속을 위해 SSH 서버를 설치하고, 포트를 설정한 후, 비밀번호 없이 SSH 키를 이용해 접속하는 방법을 설명합니다. 필요한 명령어와 설정 파일 편집 방법도 포함되어 있습니다."
-featured_image: "image_9b7d3eb09b01.png"
+featured_image: "image_a197aee0f3bf1741024d9eb5.webp"
 notion_id: "4b5fa5b2-8703-4745-b0cb-cc3a59b5f4cf"
 ---
 
@@ -41,14 +41,14 @@ notion_id: "4b5fa5b2-8703-4745-b0cb-cc3a59b5f4cf"
 sudo apt update
 ```
 
-![Image](image_9b7d3eb09b01.png)
+![Image](image_a197aee0f3bf1741024d9eb5.webp)
 
 
 ```shell
 sudo apt install openssh-server
 ```
 
-![Image](image_767a8d016007.png)
+![Image](image_ee87b6acc1c027043ff772fc.webp)
 
 
 # 서버 IP 확인
@@ -64,7 +64,7 @@ ifconfig
 >
 >
 
-![Image](image_aaa60c9aaf6b.png)
+![Image](image_557600a86c8173a14fee6135.webp)
 
 
 # **SSH 서버의 포트 설정하기**
@@ -92,7 +92,7 @@ sudo nano /etc/ssh/sshd_config
 systemctl restart sshd
 ```
 
-![Image](image_6b7a7f138f4a.webp)
+![Image](image_fb6ee849678d4a64593086f9.webp)
 
 
 ```shell
@@ -103,7 +103,7 @@ ssh -p 12345 당신계정이름@당신의IPv4
 ssh -p 12345 sbu@10.0.2.15
 ```
 
-![Image](image_643afba3cc90.webp)
+![Image](image_665a5f217eee8afd3a5bab33.webp)
 
 
 **SSH 키 비밀번호 없이 이용하기**

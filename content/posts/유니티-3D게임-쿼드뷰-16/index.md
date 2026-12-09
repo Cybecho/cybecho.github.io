@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "유니티 3D 게임 개발에 관한 내용으로, UI 로직 구성, 타이틀 카메라 제작, PlayerPrefs를 통한 저장 기능, GameManager 생성 및 변수 설정, 점수 및 플레이 시간 포맷 구현, 보스 체력 표시 방법 등을 다루고 있습니다. 또한, 애니메이션 추가 및 메뉴 관리에 대한 코드 예시도 포함되어 있습니다."
-featured_image: "image_e971d1c9b715.webp"
+featured_image: "image_19a538ed3a5a8b31ef263f23.webp"
 notion_id: "1aab9cfe-6a86-49ca-b7a8-1e1bc9d689ea"
 ---
 
@@ -19,11 +19,11 @@ notion_id: "1aab9cfe-6a86-49ca-b7a8-1e1bc9d689ea"
 🎥 [동영상 보기](https://www.youtube.com/watch?v=7B9BsVnG8D8&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=16)
 
 > 🔥 **메뉴용 카메라를 따로 생성하고 애니메이션을 제작하여 메뉴 카메라에 삽입**
-> ![Image](image_e971d1c9b715.webp)
+> ![Image](image_19a538ed3a5a8b31ef263f23.webp)
 >
-> ![Image](image_395e1fb30973.png)
+> ![Image](image_2f603530fc2bdea4b267d0ba.webp)
 >
-> ![Image](image_3d303e4d2d35.png)
+> ![Image](image_3b0ee4db4ab3519fa7644d75.webp)
 >
 >
 
@@ -44,7 +44,7 @@ notion_id: "1aab9cfe-6a86-49ca-b7a8-1e1bc9d689ea"
 >
 
 > 🔥 **GameManager.cs 생성하여 메뉴 관리**
-> ![Image](image_c5e2b16f2204.png)
+> ![Image](image_efe295115da23b55299611f1.webp)
 >
 > ## 인게임에 쓰이는 요소들을 변수들로 설정
 >
@@ -92,7 +92,7 @@ notion_id: "1aab9cfe-6a86-49ca-b7a8-1e1bc9d689ea"
 > }
 > ```
 >
-> ![Image](image_e4527d1cba97.webp)
+> ![Image](image_8a2e0987c225d4c4ba2450a1.webp)
 >
 >
 
@@ -166,7 +166,7 @@ notion_id: "1aab9cfe-6a86-49ca-b7a8-1e1bc9d689ea"
 > >     }
 > > ```
 > >
-> > ![Image](image_0323eb075a0c.png)
+> > ![Image](image_7b40dd4658d483343e9ed95a.webp)
 > >
 > >
 >

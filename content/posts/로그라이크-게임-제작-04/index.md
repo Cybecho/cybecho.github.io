@@ -18,7 +18,7 @@ notion_id: "1302b435-80ac-4e1b-8512-ef23e7e5a0f8"
 
 ![Image](image_00de77dc3ca6b38747760b79.gif)
 
-![Image](image_4bf77eeb5035.webp)
+![Image](image_3d9f2d30250586e54c8031f7.webp)
 
 
 ## Raycast가 True인 상황에서도 True가 반환이 안되어 머리를 싸매고 그 이유를 알았다
@@ -26,7 +26,7 @@ notion_id: "1302b435-80ac-4e1b-8512-ef23e7e5a0f8"
 
 ## 바로 Rigidbody도 추가되어야 Raycast가 제대로 충돌을 감지할 수 있다는걸…
 
-![Image](image_0b0323f27054.png)
+![Image](image_637518477e82d65689fb2847.webp)
 
 
 그리고 Player.cs에 다음과 같은 코드를 추가해줍니다 (고마워요 GPT맨)

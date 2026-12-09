@@ -4,7 +4,7 @@ date: 2025-07-30T02:38:00.000Z
 draft: false
 series: ["Let's Open Source"]
 description: "Copyparty는 파이썬 파일 하나로 다양한 기기를 파일 서버로 변환하는 오픈소스 프로젝트로, 복잡한 설정 없이 즉시 실행할 수 있는 실용성을 제공합니다. HTTP, WebDAV, FTP 등 다양한 프로토콜을 지원하며, 사용자 계정 관리와 임시 공유 링크 생성 기능도 포함되어 있습니다. 이 프로젝트는 안정적인 파일 전송과 함께 미디어 스트리밍, 파일 탐색 및 문서 편집 기능을 제공하여 개인 로컬 네트워크의 핵심 인프라로 자리 잡을 수 있습니다."
-featured_image: "image_93ec8ec17104.webp"
+featured_image: "image_c9dd46cdca53ee4e9d62dc2d.webp"
 notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 ---
 
@@ -15,7 +15,7 @@ notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 
 ---
 
-![Image](image_93ec8ec17104.webp)
+![Image](image_c9dd46cdca53ee4e9d62dc2d.webp)
 
 > 두근거리는 윤태님의 오전 알람…
 > [https://news.hada.io/topic?id=22224&utm_source=slack&utm_medium=bot&utm_campaign=T03RSCWHMT6](https://news.hada.io/topic?id=22224&utm_source=slack&utm_medium=bot&utm_campaign=T03RSCWHMT6)
@@ -24,7 +24,7 @@ notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 >
 >
 
-![Image](image_8aaa12f900cc.webp)
+![Image](image_b90399308f9becba3ed5200e.webp)
 
 ### Copyparty: 파이썬 파일 하나로 거의 모든 기기를 만능 파일 서버로 만드는 법
 
@@ -36,7 +36,7 @@ notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 
 기기 간 파일 전송은 생각보다 번거로운 작업입니다. 특히 스마트폰과 PC 사이에서, 혹은 인터넷이 불안정한 환경에서 대용량 파일을 옮겨야 할 때, 우리는 종종 적절한 도구가 없어 곤란을 겪습니다. 클라우드 서비스는 편리하지만 용량 제한이나 개인정보에 대한 우려가 있고, NAS 같은 전문 장비는 초기 비용과 설정의 부담이 있습니다. FTP나 SMB는 특정 상황에서는 훌륭하지만, 웹 브라우저만 있는 환경에서는 무용지물일 때가 많습니다.
 
-![Image](image_93ec8ec17104.webp)
+![Image](image_c9dd46cdca53ee4e9d62dc2d.webp)
 
 `copyparty`는 바로 이 지점에서 출발합니다. 프로젝트의 철학은 "설정이나 빌드 과정 없이, 최대한 다양한 환경에서 바로 쓸 수 있는 실용성"을 추구하는 것입니다. 복잡한 의존성이나 설정 파일 없이, 단일 실행 파일 하나로 언제 어디서든 파일 서버를 즉시 가동할 수 있다는 점은 이 프로젝트의 가장 큰 미덕입니다. 임시로 파일을 공유해야 하는 긴급한 상황이든, 가정이나 사무실에서 쓸 가벼운 로컬 파일 서버가 필요하든, `copyparty`는 압도적인 유연성과 편의성을 제공합니다.
 
@@ -66,7 +66,7 @@ notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 
 ### 불안정한 안드로이드 파일 서버 CX탐색기에게 작별을 고하며…
 
-![Image](image_f9d5ebc0e968.webp)
+![Image](image_49b48bac86927899a4ac5f6a.webp)
 
 PC와 스마트폰 사이에서 파일을 주고받는 것은 아주 흔한 일입니다. 저 역시 로컬 네트워크 안에서 두 기기 간의 파일 전송을 위해 여러 방법을 사용해왔습니다. 그중 가장 오래 사용한 방법은 안드로이드 파일 탐색기 앱인 'CX 파일탐색기'에 내장된 FTP 서버 기능이었습니다. 별도의 설정 없이 버튼 한 번으로 FTP 서버를 열 수 있어 간편했기 때문입니다.
 
@@ -749,7 +749,7 @@ mkdir -p ~/.config
 
 ```
 
-![Image](image_ade97c46f332.webp)
+![Image](image_ba1e8dd6ec04a0d18e8a7955.webp)
 
 - **HTTPS (보안 접속) 경고:**
 ```plain text
@@ -861,7 +861,7 @@ cd ~
 
 ```
 
-![Image](image_ade97c46f332.webp)
+![Image](image_ba1e8dd6ec04a0d18e8a7955.webp)
 
 1. **설정 디렉토리 생성:**`copyparty`는 기본적으로 `~/.config` 디렉토리에서 설정을 찾으려 시도합니다. 관련 경고 메시지를 방지하고 깔끔한 관리를 위해 이 디렉토리를 미리 만들어 줍니다.
 ```shell
@@ -960,7 +960,7 @@ copyparty -c my-server.conf
 
 ### 그래서, Copyparty는 무엇을 바꾸었나?
 
-![Image](image_baa53ee2593d.webp)
+![Image](image_8e27f26da986f810ad179b60.webp)
 
 Copyparty는 저의 오랜 골칫거리였던 '불안정한 모바일 파일 서버' 문제를 완벽하게 해결해주었습니다. 이제는 파일 전송 중 연결이 끊길까 걱정할 필요가 없어졌습니다. 하지만 Copyparty가 가져다준 변화는 단순히 안정성 확보에 그치지 않았습니다.
 

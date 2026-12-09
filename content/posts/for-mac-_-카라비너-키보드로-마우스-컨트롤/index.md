@@ -18,7 +18,7 @@ notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 
 ![Image](image_d83f2287adc2472007fd264e.webp)
 
-![Image](image_078bb6f40d81.png)
+![Image](image_3cb0177bf3d132345cf640aa.webp)
 
 🔗 [https://www.youtube.com/watch?v=U2gMzPqkrCI&t=11s](https://www.youtube.com/watch?v=U2gMzPqkrCI&t=11s)
 
@@ -28,9 +28,9 @@ notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 ~/.config/karabiner/assets/complex_modifications
 ```
 
-![Image](image_b23b652db7b9.webp)
+![Image](image_c00b739a2d209b3aa4a38397.webp)
 
-![Image](image_6aa18eaadf01.png)
+![Image](image_dd6121f7efcd2657aa122ec1.webp)
 
 
 # T480 용 (opt → cmd input) 수정한 버전
