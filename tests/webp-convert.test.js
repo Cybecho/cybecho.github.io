@@ -66,6 +66,62 @@ test('convertLargePngs converts >100KB PNG, rewrites references, verifies', asyn
   assert.equal(md.includes('image_bbbbbbbbbbbb.png'), true);
 });
 
+test('convertLargePngs handles duplicate basenames in different directories', async t => {
+  const dir = temp(t);
+  const content = path.join(dir, 'content');
+  const bundleA = path.join(content, 'posts', 'post-a');
+  const bundleB = path.join(content, 'posts', 'post-b');
+  const bundleC = path.join(content, 'posts', 'post-c');
+  for (const bundle of [bundleA, bundleB, bundleC]) fs.mkdirSync(bundle, { recursive: true });
+  const name = 'image_930cd83af0f55a1437a8336d.png';
+  // Same basename, large in A and B (both convert), small in C (stays).
+  await noisyPng(path.join(bundleA, name));
+  await noisyPng(path.join(bundleB, name));
+  await sharp({ create: { width: 4, height: 4, channels: 3, background: '#123456' } })
+    .png().toFile(path.join(bundleC, name));
+  fs.writeFileSync(path.join(bundleA, 'index.md'), `![x](${name})\n![y](../post-c/${name})\n`);
+  fs.writeFileSync(path.join(bundleB, 'index.md'), `![x](./${name})\n![z](/posts/post-a/${name})\n`);
+  fs.writeFileSync(path.join(bundleC, 'index.md'), `![x](${name})\n`);
+
+  const result = await convertLargePngs(path.join(content, 'posts'), content);
+  assert.equal(result.converted, 2);
+  assert.equal(fs.existsSync(path.join(bundleA, name.replace('.png', '.webp'))), true);
+  assert.equal(fs.existsSync(path.join(bundleB, name.replace('.png', '.webp'))), true);
+  assert.equal(fs.existsSync(path.join(bundleA, name)), false);
+  assert.equal(fs.existsSync(path.join(bundleB, name)), false);
+  assert.equal(fs.existsSync(path.join(bundleC, name)), true);
+  // Bare sibling references rewritten in A and B, kept in C; path
+  // references follow the directory they point at.
+  assert.equal(fs.readFileSync(path.join(bundleA, 'index.md'), 'utf8'),
+    `![x](${name.replace('.png', '.webp')})\n![y](../post-c/${name})\n`);
+  assert.equal(fs.readFileSync(path.join(bundleB, 'index.md'), 'utf8'),
+    `![x](./${name.replace('.png', '.webp')})\n![z](/posts/post-a/${name.replace('.png', '.webp')})\n`);
+  assert.equal(fs.readFileSync(path.join(bundleC, 'index.md'), 'utf8'), `![x](${name})\n`);
+});
+
+test('convertLargePngs aborts on ambiguous bare duplicate reference, changing nothing', async t => {
+  const dir = temp(t);
+  const content = path.join(dir, 'content');
+  const bundleA = path.join(content, 'posts', 'post-a');
+  const bundleB = path.join(content, 'posts', 'post-b');
+  const bundleC = path.join(content, 'posts', 'post-c');
+  for (const bundle of [bundleA, bundleB, bundleC]) fs.mkdirSync(bundle, { recursive: true });
+  const name = 'image_930cd83af0f55a1437a8336d.png';
+  await noisyPng(path.join(bundleA, name));
+  await noisyPng(path.join(bundleB, name));
+  fs.writeFileSync(path.join(bundleA, 'index.md'), `![x](${name})\n`);
+  fs.writeFileSync(path.join(bundleB, 'index.md'), `![x](${name})\n`);
+  // Bare reference from a third directory: cannot tell A from B.
+  fs.writeFileSync(path.join(bundleC, 'index.md'), `![x](${name})\n`);
+
+  await assert.rejects(convertLargePngs(path.join(content, 'posts'), content), /Ambiguous bare reference/);
+  for (const bundle of [bundleA, bundleB]) {
+    assert.equal(fs.existsSync(path.join(bundle, name)), true);
+    assert.equal(fs.existsSync(path.join(bundle, name.replace('.png', '.webp'))), false);
+    assert.equal(fs.readFileSync(path.join(bundle, 'index.md'), 'utf8'), `![x](${name})\n`);
+  }
+});
+
 test('sync converts newly downloaded PNG to WebP and reuses it next time', async t => {
   const dir = temp(t);
   const source = path.join(dir, 'source.png');
