@@ -184,11 +184,28 @@ function createRenderer(notion, options = {}) {
     const filename = createImageFilename(url);
     const target = path.join(dir, filename);
     if (fs.existsSync(target) && fs.statSync(target).size > 0) return filename;
+    // A previous sync may have converted this asset to WebP.
+    const webpName = filename.replace(/\.(?:png|jpe?g)$/i, '.webp');
+    if (webpName !== filename) {
+      const webpTarget = path.join(dir, webpName);
+      if (fs.existsSync(webpTarget) && fs.statSync(webpTarget).size > 0) return webpName;
+    }
     const legacy = await reuseLegacyImage(url, dir);
     if (legacy) return legacy;
     try { await imageDownload(url, target); }
     catch (error) { error.asset_host ||= new URL(url).hostname; error.asset_download_failed = true; throw error; }
     if (!fs.existsSync(target) || !fs.statSync(target).size) throw new Error('Image download did not create a complete file');
+    // Convert newly downloaded PNG/JPEG to WebP q80 when smaller, so the
+    // Pages output stays under the 1GB gate. Failure or a larger result
+    // keeps the original file and reference unchanged.
+    if (/\.(?:png|jpe?g)$/i.test(filename)) {
+      const { convertToWebpIfSmaller } = require('./webp-convert');
+      const result = await convertToWebpIfSmaller(target);
+      if (result.converted) {
+        fs.unlinkSync(target); // only the newly downloaded original
+        return path.basename(result.output);
+      }
+    }
     // Keep all existing assets. Reuse an existing byte-identical legacy image
     // rather than adding a new copy when migrating from signed-URL filenames.
     const digest = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
