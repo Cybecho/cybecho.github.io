@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","blog-monetization","video-generation"]
 series: ["AI Media"]
 description: "AI 부업 도구 6가지는 API 키, GPU, 라이선스 조건이 서로 다르므로 사용 전 확인해야 합니다. AutoClip은 클라우드 모델 사용 시 API 키가 필요하고, PersonaLive에는 GPU가 필요합니다. RedInk는 비상업 라이선스라 수익형 부업에 쓰기 어렵고, Remotion은 직원 3명 이하 조직까지 상업적으로 무료입니다."
-featured_image: "https://cybecho.github.io/covers/post488-diagram.webp"
+featured_image: "image_fb09d64cfcf9fcfd52696bc8.webp"
 notion_id: "3e11bab9-e3f8-8118-9cc4-dc1c8964eb51"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "3e11bab9-e3f8-8118-9cc4-dc1c8964eb51"
 - AI 부업 도구 6가지는 화면 문구와 달리 API 키, GPU, 라이선스 조건이 도구마다 다릅니다.
 - RedInk는 비상업 라이선스라 허락 없이 수익형 부업에 쓰면 안 되고, PersonaLive는 GPU가 필요합니다.
 - Remotion은 직원 3명 이하 조직까지 상업 사용이 무료입니다. 조건을 읽으면 쓸 수 있는 도구가 갈립니다.
-![Image](<https://cybecho.github.io/covers/post488-diagram.webp>)
+![Image](image_fb09d64cfcf9fcfd52696bc8.webp)
 
 AI 부업 도구 소개 영상을 보면 API 키도 GPU도 필요 없다는 문구가 자주 보이죠? 그런데 저장소를 열어 보면 조건이 제각각입니다. 여섯 개를 하나씩 확인해 봤습니다. 결론부터 말하면, 문구만 믿고 시작하면 중간에 막힙니다!
 

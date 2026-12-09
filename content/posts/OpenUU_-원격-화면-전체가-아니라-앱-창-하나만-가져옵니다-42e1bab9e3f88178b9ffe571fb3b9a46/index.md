@@ -5,7 +5,7 @@ draft: false
 tags: ["Util","Infra","Other"]
 series: ["Let's Remote Life"]
 description: "OpenUU는 원격 화면 전체가 아니라 앱 창 하나만 실제 크기로 가져오는 무료 MIT 라이선스 원격 제어 도구입니다. 브라우저 클라이언트는 설치 없이 쓰고 Android는 루트 없이 제어합니다."
-featured_image: "https://cybecho.github.io/covers/post496-diagram.webp"
+featured_image: "image_300bd844af21adcb62760e3b.webp"
 notion_id: "42e1bab9-e3f8-8178-b9ff-e571fb3b9a46"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42e1bab9-e3f8-8178-b9ff-e571fb3b9a46"
 - OpenUU는 원격 화면 전체가 아니라 앱 창 하나만 내 화면으로 가져오는 원격 제어 도구입니다.
 - 가져온 창은 실제 크기로 로컬 앱 옆에 앉고, 전체 화면은 클릭 한 번으로 전환합니다.
 - 무료 MIT 라이선스이고, 브라우저 클라이언트는 설치 없이 쓸 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post496-diagram.webp>)
+![Image](image_300bd844af21adcb62760e3b.webp)
 
 원격 데스크톱을 열면 늘 같은 장면이 나옵니다. 4K 화면이 작은 상자 안에 눌려 들어가고, 메뉴바와 Dock이 두 개씩 겹치죠. 필요한 앱은 하나뿐인데 화면 전체를 데려오는 구조가 문제입니다.
 

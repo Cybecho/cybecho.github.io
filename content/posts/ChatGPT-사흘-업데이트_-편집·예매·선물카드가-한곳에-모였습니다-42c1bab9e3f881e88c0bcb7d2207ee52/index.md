@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "ChatGPT는 사흘 사이 영상 편집, 공연·영화 검색, 선물카드 구매, 브라우저 조작 기능을 추가하며 작업 공간으로 확장되고 있습니다. 티켓은 판매처로 연결해 결제하고 선물카드는 ChatGPT 안에서 구매하는 등 기능별 결제 경계가 다르며, 대부분 미국부터 단계적으로 제공되어 한국에서는 아직 보이지 않을 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post492-diagram.webp"
+featured_image: "image_d83931e7b780f59bc8e1abf8.webp"
 notion_id: "42c1bab9-e3f8-81e8-8c0b-cb7d2207ee52"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42c1bab9-e3f8-81e8-8c0b-cb7d2207ee52"
 - 사흘 사이에 ChatGPT에 영상 편집, 공연·영화 찾기, 선물카드가 들어왔습니다.
 - 티켓은 ChatGPT가 파는 것이 아니라 판매처로 넘기고, 선물카드만 안에서 삽니다.
 - 대부분 미국부터 단계적으로 열리고 있어, 한국 계정에서는 아직 안 보일 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post492-diagram.webp>)
+![Image](image_d83931e7b780f59bc8e1abf8.webp)
 
 아침에 앱을 열었는데 어제 없던 메뉴가 생긴 경험, 있으시죠? 2026년 11월 30일부터 12월 1일 사이 ChatGPT가 딱 그랬습니다. 기능이 하나씩이 아니라 묶음으로 쏟아졌습니다.
 

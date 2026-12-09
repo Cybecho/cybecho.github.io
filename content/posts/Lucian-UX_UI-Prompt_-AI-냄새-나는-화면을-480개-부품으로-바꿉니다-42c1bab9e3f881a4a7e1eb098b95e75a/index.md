@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","coding"]
 series: ["AI Harness"]
 description: "Lucian UX/UI Prompt는 실전 컴포넌트, 웹 섹션·애니메이션, 인터페이스 부품 등 480개 요소를 제공하는 MIT 라이선스 라이브러리입니다. 코딩 에이전트가 필요한 요소를 찾아 프로젝트 테마와 프레임워크에 맞게 적용할 수 있으며, 사용 시 샘플 문구를 교체하고 접근성·모바일·테마를 확인하며 라이선스 표시를 유지해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post493-diagram.webp"
+featured_image: "image_1b1a2af3d2aba0e7adadbc38.webp"
 notion_id: "42c1bab9-e3f8-81a4-a7e1-eb098b95e75a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42c1bab9-e3f8-81a4-a7e1-eb098b95e75a"
 - Lucian UX/UI Prompt는 인터랙티브 UI 요소 480개를 모은 MIT 라이선스 라이브러리입니다.
 - 실전 컴포넌트 80개, 섹션·애니메이션 200개, 인터페이스 부품 200개로 나뉩니다.
 - 에이전트 스킬로 붙이면 코딩 에이전트가 검색해서 프로젝트 테마에 맞게 옮겨 넣습니다!
-![Image](<https://cybecho.github.io/covers/post493-diagram.webp>)
+![Image](image_1b1a2af3d2aba0e7adadbc38.webp)
 
 바이브코딩으로 만든 화면은 왜 다 비슷해 보일까요? 모델이 매번 비슷한 버튼과 카드부터 다시 발명하기 때문입니다. 검증된 부품을 골라 쓰는 쪽이 빠르다면, 부품 창고부터 있어야 합니다.
 

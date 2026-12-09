@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","mcp"]
 series: ["AI Harness"]
 description: "Sculta는 Blender의 대규모 스택 대신 약 1.7MB의 Rust 기반 바이너리로 에이전트용 메시 모델링과 불리언 작업을 수행하는 도구입니다. 선언형 파이프와 MCP·CLI를 지원하고 GLB·STL·STEP으로 내보낼 수 있으며, 용량과 메모리 절감 주장은 제3자 검증이 필요합니다. 정확한 부품 제작에 적합하지만 자유 조형이나 애니메이션에는 기존 3D 도구가 더 알맞습니다."
-featured_image: "https://cybecho.github.io/covers/post491-diagram.webp"
+featured_image: "image_d519b82683dde7626dcb8a98.webp"
 notion_id: "42b1bab9-e3f8-81e6-a8e7-d48e44a3c529"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42b1bab9-e3f8-81e6-a8e7-d48e44a3c529"
 - Sculta는 에이전트용 헤드리스 3D 모델링 엔진으로, 네이티브 바이너리가 약 1.7MB입니다.
 - 953MB짜리 Blender 스택 대신 선언형 파이프 언어로 박스·베벨·불리언을 짭니다.
 - MCP 서버와 CLI로 붙고, GLB·STL·STEP으로 내보낼 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post491-diagram.webp>)
+![Image](image_d519b82683dde7626dcb8a98.webp)
 
 에이전트한테 3D 부품 하나 만들어 달라고 하면, 보통은 거대한 3D 프로그램을 뒤에서 띄우는 것부터 시작합니다. 화면도 필요 없는데 설치 용량과 메모리부터 먹는 구조죠. 그 낭비를 정면으로 겨냥한 프로젝트가 나왔습니다.
 

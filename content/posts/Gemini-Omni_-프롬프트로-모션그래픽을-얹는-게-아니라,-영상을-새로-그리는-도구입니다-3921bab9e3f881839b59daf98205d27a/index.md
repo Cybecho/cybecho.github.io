@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","prompt-engineering"]
 series: ["AI Media"]
 description: "Gemini Omni는 원본 영상에 그래픽을 덧씌우는 편집기가 아니라, 프롬프트를 바탕으로 최대 15초 길이의 새 영상을 생성하는 모델입니다. 자막과 모션그래픽 제작에 활용할 수 있지만, 텍스트 정확도 검수와 구간 연결, 최종 편집은 여전히 사람의 몫입니다."
-featured_image: "https://cybecho.github.io/covers/post483-diagram.webp"
+featured_image: "image_37692c9655fbbc7818ac82f3.webp"
 notion_id: "3921bab9-e3f8-8183-9b59-daf98205d27a"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "3921bab9-e3f8-8183-9b59-daf98205d27a"
 - Gemini Omni는 원본 영상 위에 그래픽을 얹는 편집기가 아닙니다. 입력 영상을 받아 새 영상을 다시 그리는 생성 모델입니다.
 - 프롬프트로 자막 애니메이션과 로어써드를 만드는 공식 예시가 있고, 한 번에 최대 15초까지 생성합니다.
 - 편집이 사라지는 게 아니라 구간을 나눠 만들고 마지막에 붙이는 일로 바뀝니다. 최종 편집은 여전히 사람 몫입니다.
-![Image](<https://cybecho.github.io/covers/post483-diagram.webp>)
+![Image](image_37692c9655fbbc7818ac82f3.webp)
 
 영상에 자막 애니메이션 하나 얹으려고 편집 프로그램을 켜 본 적 있으시죠? 키프레임 몇 개 찍는 데 한 시간이 훌쩍 갑니다. 그런데 프롬프트 한 줄 붙여넣으면 모션그래픽이 나온다는 얘기가 돕니다. 절반은 맞고 절반은 다릅니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","보안","local-llm"]
 series: ["Self-Hosted AI"]
 description: "Morse는 검열 없는 오픈 가중치 모델과 대화별 프라이버시 등급을 제공하며, 보호 수준이 높을수록 모델 선택과 웹 검색 기능이 제한됩니다. 가장 강한 등급은 종단간 암호화를 제공하지만 외부 감사는 아직 없어, 사용자는 프라이버시와 기능의 교환 조건을 이해하고 민감도에 따라 등급을 선택해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post494-diagram.webp"
+featured_image: "image_47c5a5ca4449fe4b11db8eb2.webp"
 notion_id: "42d1bab9-e3f8-817b-8e0a-e7200b7ce2c8"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42d1bab9-e3f8-817b-8e0a-e7200b7ce2c8"
 - Morse는 검열 없는 모델을 내세우지만, 핵심은 대화별 프라이버시 등급입니다.
 - 무료는 하루 15개 메시지, Pro는 월 19달러에 종단간 암호화와 검열 없는 모델이 열립니다.
 - 가장 강한 등급에서는 프런티어 모델과 웹 검색을 쓸 수 없다는 교환 조건이 있습니다!
-![Image](<https://cybecho.github.io/covers/post494-diagram.webp>)
+![Image](image_47c5a5ca4449fe4b11db8eb2.webp)
 
 거부하지 않는 AI라는 말은 강하게 들립니다. 그런데 질문이 어디를 거쳐 가는지 모르면, 그 자유가 누구에게 보이는지도 모르는 셈이죠. Morse를 볼 때는 모델 목록보다 이 경로를 먼저 봐야 합니다.
 

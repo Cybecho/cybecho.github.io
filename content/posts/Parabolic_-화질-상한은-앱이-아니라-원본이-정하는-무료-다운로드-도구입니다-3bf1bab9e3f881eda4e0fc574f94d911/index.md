@@ -5,7 +5,7 @@ draft: false
 tags: ["Util","Other"]
 series: ["Let's Open Source"]
 description: "Parabolic은 yt-dlp 기반의 무료 오픈소스 다운로드 도구로, 여러 사이트의 영상과 오디오를 다양한 포맷·화질로 내려받을 수 있습니다. 화질 상한은 원본 사이트가 제공하는 수준에 달려 있으며, Instagram도 지원하지만 로그인이나 쿠키 요구로 다운로드가 실패할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post487-diagram.webp"
+featured_image: "image_4b7c72c025b76724a9f3e0f1.webp"
 notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 - Parabolic은 yt-dlp를 GUI로 감싼 무료 오픈소스 영상 다운로드 도구입니다.
 - 화질 상한은 앱이 아니라 원본 사이트가 제공하는 화질이 정합니다. 4K가 끝이 아닙니다.
 - Instagram도 지원 범위에 들어갑니다. 다만 로그인 요구로 실제 다운로드는 실패할 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post487-diagram.webp>)
+![Image](image_4b7c72c025b76724a9f3e0f1.webp)
 
 영상 하나 내려받으려고 검색하면 광고투성이 다운로드 사이트가 먼저 나오죠? Parabolic은 그 과정을 앱 하나로 끝내는 무료 오픈소스 도구입니다. 링크를 붙여넣고 화질을 고르면 됩니다!
 
@@ -29,7 +29,7 @@ notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 
 엔진은 yt-dlp입니다. 수백 개 사이트를 지원하는 다운로드 엔진에 그래픽 화면을 씌운 구조라, 명령어를 몰라도 됩니다. 포맷은 mp4와 webm 영상부터 mp3, opus, flac, wav 오디오까지 고를 수 있고, 자막과 메타데이터도 함께 내려받습니다. 여러 개 동시 다운로드도 됩니다!
 
-![Image](<https://cybecho.github.io/covers/post487-home.webp>)
+![Image](image_53b04a3c90cee9ff49468166.webp)
 
 설치 파일은 운영체제별로 나뉩니다. Windows는 설치 파일과 포터블 zip, macOS는 인텔과 애플 실리콘용 zip, Linux는 Flatpak으로 받습니다. 라이선스는 MIT라 무료로 쓰고 고쳐 쓸 수 있습니다. 별이 7천9백 개를 넘었고 최근까지 유지보수가 이어지고 있습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC","WINDOWS","Arch"]
 series: ["Dev Environment"]
 description: "VS Code의 투명 배경 설정 방법에 대한 안내로, Windows와 Linux는 특정 링크를 통해 설정할 수 있으며, Mac에서는 추가 확장을 설치해야 합니다. 설치 후 경고 메시지가 나타날 수 있으나 무시해도 안전하며, 다양한 설정 옵션과 문제 해결 방법도 제공됩니다."
-featured_image: "image_4480dea891ac.png"
+featured_image: "image_dba14e7c56ec4bbc9b926a13.webp"
 notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 
 ---
 
-![Image](image_4480dea891ac.png)
+![Image](image_dba14e7c56ec4bbc9b926a13.webp)
 
 ## 윈도우,Linux는 아래 링크 따라하면 돼
 

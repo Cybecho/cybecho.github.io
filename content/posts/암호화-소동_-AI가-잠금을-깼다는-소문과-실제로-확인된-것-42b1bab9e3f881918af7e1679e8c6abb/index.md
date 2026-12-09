@@ -5,7 +5,7 @@ draft: false
 tags: ["보안","인사이트","이론"]
 series: ["Essays"]
 description: "AI가 암호를 깼다는 소문을 뒷받침하는 공개 증거는 없으며, 확인된 연구는 실제 키 크기에서 기존 공격보다 훨씬 느린 이론적 결과입니다. 당장 패닉을 일으킬 필요는 없지만, 미래의 위협에 대비해 ML-KEM·ML-DSA 같은 양자내성 암호로 전환하는 속도를 높여야 합니다."
-featured_image: "https://cybecho.github.io/covers/post490-diagram.webp"
+featured_image: "image_3fb5a5904c2840c4ba9d1880.webp"
 notion_id: "42b1bab9-e3f8-8191-8af7-e1679e8c6abb"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42b1bab9-e3f8-8191-8af7-e1679e8c6abb"
 - AI 연구실이 인터넷 암호를 깼다는 소문이 돌았지만, 공개된 증거는 실전 공격이 아닙니다.
 - 확인된 것은 격자 암호에 대한 이론 논문으로, 실제 키 크기에서는 기존 공격보다 훨씬 느립니다.
 - 그래서 결론은 패닉이 아니라 양자내성 암호로 갈아타는 속도를 높이는 것입니다!
-![Image](<https://cybecho.github.io/covers/post490-diagram.webp>)
+![Image](image_3fb5a5904c2840c4ba9d1880.webp)
 
 은행 앱을 열 때마다 뒤에서는 공개키 암호가 조용히 일하고 있습니다. 그런데 그 잠금을 AI가 이미 열었다는 이야기가 돌면 어떨까요? 2026년 11월 말, 양자컴퓨팅 권위자가 주요 AI 연구실이 암호 관련 결과를 공개하지 않고 들고 있을 가능성이 매우 높다고 말하면서 소문이 커졌습니다.
 

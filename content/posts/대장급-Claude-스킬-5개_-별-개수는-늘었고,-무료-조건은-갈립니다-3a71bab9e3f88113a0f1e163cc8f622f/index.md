@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","Claude"]
 series: ["AI Harness"]
 description: "Claude 스킬 5종은 개발, 영상 제작, 마케팅, UI/UX 작업을 돕는 인기 도구로, 별 수와 기능이 다양합니다. 대부분 기본 사용은 무료지만 라이선스, 대기업 이용, 유료 연동, 토큰 비용 등 조건이 다르므로 목적에 맞춰 하나씩 설치하고 비용과 효과를 확인하는 것이 좋습니다."
-featured_image: "https://cybecho.github.io/covers/post485-diagram.webp"
+featured_image: "image_4a92eccdd840f87457496cb2.webp"
 notion_id: "3a71bab9-e3f8-8113-a0f1-e163cc8f622f"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "3a71bab9-e3f8-8113-a0f1-e163cc8f622f"
 - 대장급으로 꼽힌 Claude 스킬 5개는 별 개수가 수만에서 33만까지, 실제로 검증된 묶음입니다.
 - 전부 무료라는 말은 스킬 파일 기준이고, 회사 라이선스와 압축 토큰 비용 같은 조건이 따로 있습니다.
 - 설치는 공식 마켓플레이스와 npx 명령으로 갈리며, 이름으로 검색해 붙이는 방식이 안전합니다.
-![Image](<https://cybecho.github.io/covers/post485-diagram.webp>)
+![Image](image_4a92eccdd840f87457496cb2.webp)
 
 스킬이 수만 개 공개돼 있으면 뭘 먼저 붙여야 할지 막막하죠? 별이 많이 붙은 다섯 개를 골라 저장소와 라이선스를 직접 확인해 봤습니다. 숫자는 소개 영상보다 더 커졌고, 무료 조건은 생각보다 갈립니다.
 
@@ -45,7 +45,7 @@ flowchart TD
 
 Remotion 공식 스킬은 14종으로, Claude가 React 컴포지션 코드를 써서 영상을 렌더링하는 구조입니다. 텍스트를 넣으면 영상이 나오는 생성 모델이 아닙니다! 본체 라이선스는 개인과 직원 3명 이하 조직까지 상업 사용이 무료이고, 그보다 큰 회사는 유료입니다. 릴스 비율은 컴포지션을 1080×1920으로 지정하면 됩니다.
 
-![Image](<https://cybecho.github.io/covers/post485-uiux.webp>)
+![Image](image_58dd66d7d84291c536c60f23.webp)
 
 Marketing Skills는 별 약 6만 5천 개, 카피라이팅과 SEO 감사, 랜딩페이지 전환 진단, 이메일 마케팅까지 약 56종입니다. MIT 라이선스지만 유료 파트너 도구 연동이 섞여 있어, 연동하면 그쪽 비용은 별도입니다. UI/UX Pro Max는 별 약 16만 1천 개로, UI 스타일 80종과 컬러 팔레트 194종, UX 가이드라인 141종을 검색해 디자인 시스템을 뽑아 줍니다. 기본판은 MIT 무료이고, 브랜드 확장 기능은 유료 티어가 따로 있습니다.
 

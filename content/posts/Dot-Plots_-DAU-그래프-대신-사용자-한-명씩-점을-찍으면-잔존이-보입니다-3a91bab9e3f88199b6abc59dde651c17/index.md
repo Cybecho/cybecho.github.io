@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","이론"]
 series: ["Business"]
 description: "Dot Plots visualizes each user’s key actions by day, revealing onboarding failures and retention patterns hidden by aggregate metrics like DAU. Teams can inspect all users at small scale or use samples at larger scale to spot behavioral differences and signs of churn."
-featured_image: "https://cybecho.github.io/covers/post486-diagram.webp"
+featured_image: "image_4248b237e848c7a48a94067f.webp"
 notion_id: "3a91bab9-e3f8-8199-b6ab-c59dde651c17"
 ---
 
@@ -19,7 +19,7 @@ notion_id: "3a91bab9-e3f8-8199-b6ab-c59dde651c17"
 - Dot Plots는 행에 사용자, 열에 날짜를 놓고 핵심 이벤트마다 점을 찍는 행동 분석 그림입니다.
 - DAU와 MAU 같은 집계 지표가 숨기는 온보딩 실패와 잔존 패턴이 한눈에 드러납니다.
 - 로그를 격자로 파싱하는 것뿐이라 AI 코딩 도구로 10분이면 그릴 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post486-diagram.webp>)
+![Image](image_4248b237e848c7a48a94067f.webp)
 
 DAU 그래프가 우상향하면 안심이 되죠? 그런데 그 안에 한 번 쓰고 안 돌아온 사용자가 몇 명인지, 그래프는 말해 주지 않습니다. Y Combinator가 공개한 Dot Plots는 집계 대신 사용자 한 명씩 점을 찍어 보는 방법입니다!
 

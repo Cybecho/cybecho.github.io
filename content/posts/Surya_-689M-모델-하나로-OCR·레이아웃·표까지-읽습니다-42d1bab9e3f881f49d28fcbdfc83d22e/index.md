@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","Python"]
 series: ["Self-Hosted AI"]
 description: "Surya 2.5는 689M 파라미터 문서 OCR·레이아웃 모델로 91개 언어를 다루고 H100 한 장에서 초당 4.5페이지를 읽습니다. 코드는 Apache 2.0이지만 모델 가중치는 별도 라이선스입니다."
-featured_image: "https://cybecho.github.io/covers/post495-diagram.webp"
+featured_image: "image_ec4adcd3a42b1cb59977a2c9.webp"
 notion_id: "42d1bab9-e3f8-81f4-9d28-fcbdfc83d22e"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42d1bab9-e3f8-81f4-9d28-fcbdfc83d22e"
 - Surya 2.5는 689M 파라미터 문서 OCR·레이아웃 모델로, 91개 언어를 다룹니다.
 - OmniParseBench 85.9점, olmOCR-bench 83.7퍼센트, H100 한 장에서 초당 4.5페이지입니다.
 - 코드는 Apache 2.0이지만 모델 가중치는 별도 라이선스라 상업 사용 조건을 봐야 합니다!
-![Image](<https://cybecho.github.io/covers/post495-diagram.webp>)
+![Image](image_ec4adcd3a42b1cb59977a2c9.webp)
 
 스캔한 문서를 텍스트로 바꾸는 일은 쉬워 보입니다. 그런데 표가 깨지고, 읽기 순서가 뒤섞이고, 제목과 본문이 섞이면 그때부터 진짜 일이 시작되죠. Surya는 그 구조까지 한 모델로 읽겠다는 접근입니다.
 
