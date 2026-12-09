@@ -141,3 +141,79 @@ test('image requests use descriptive agent and image accept without spoofed refe
  await downloadImage(`http://127.0.0.1:${server.address().port}/image.png`,path.join(dir,'image.png'));
  assert.match(headers['user-agent'],/CybechoBlog-NotionSync/);assert.match(headers.accept,/image\//);assert.equal(headers.referer,undefined);
 });
+
+const sharp = require('sharp');
+async function noisePng(width = 200, height = 200) {
+  const raw = require('node:crypto').randomBytes(width * height * 3);
+  return sharp(raw, { raw: { width, height, channels: 3 } }).png().toBuffer();
+}
+const downloadBytes = bytes => async (url, dest) => fs.writeFileSync(dest, bytes);
+
+test('PNG and JPEG downloads are stored as WebP under the same hash identity', async t => {
+  const dir = temp(t);
+  const png = await noisePng();
+  const url = 'https://example.com/screenshot.png';
+  const renderer = createRenderer(imagePage(url), { downloadImage: downloadBytes(png), delayMs: 0 });
+  const name = createImageFilename(url);
+  assert.match(name, /^image_[a-f0-9]{24}\.webp$/);
+  assert.equal(await renderer.convertBlocks('page', dir), `![Image](${name})\n\n`);
+  const stored = fs.readFileSync(path.join(dir, name));
+  assert.equal((await sharp(stored).metadata()).format, 'webp');
+  assert.ok(stored.length < png.length);
+  assert.deepEqual(fs.readdirSync(dir), [name]);
+  // The hash still comes from the URL identity; only the extension is normalized.
+  assert.match(createImageFilename('https://example.com/screenshot.jpg'), /^image_[a-f0-9]{24}\.webp$/);
+  assert.match(createImageFilename('https://example.com/anim.gif'), /^image_[a-f0-9]{24}\.gif$/);
+  const jpeg = await sharp(await noisePng()).jpeg({ quality: 95 }).toBuffer();
+  const jpegDir = temp(t);
+  const jpegRenderer = createRenderer(imagePage('https://example.com/photo.jpg'), { downloadImage: downloadBytes(jpeg), delayMs: 0 });
+  const jpegMarkdown = await jpegRenderer.convertBlocks('page', jpegDir);
+  assert.match(jpegMarkdown, /^!\[Image\]\(image_[a-f0-9]{24}\.webp\)\n\n$/);
+  assert.equal((await sharp(fs.readFileSync(path.join(jpegDir, fs.readdirSync(jpegDir)[0]))).metadata()).format, 'webp');
+});
+test('GIF and WebP downloads keep their original format and bytes', async t => {
+  const dir = temp(t);
+  const gif = await sharp({ create: { width: 4, height: 4, channels: 3, background: '#123456' } }).gif().toBuffer();
+  const gifRenderer = createRenderer(imagePage('https://example.com/anim.gif'), { downloadImage: downloadBytes(gif), delayMs: 0 });
+  assert.match(await gifRenderer.convertBlocks('page', dir), /\.gif\)\n\n$/);
+  assert.deepEqual(fs.readFileSync(path.join(dir, fs.readdirSync(dir)[0])), gif);
+  const webp = await sharp(await noisePng(50, 50)).webp({ quality: 80 }).toBuffer();
+  const webpDir = temp(t);
+  const webpRenderer = createRenderer(imagePage('https://example.com/already.webp'), { downloadImage: downloadBytes(webp), delayMs: 0 });
+  assert.match(await webpRenderer.convertBlocks('page', webpDir), /\.webp\)\n\n$/);
+  assert.deepEqual(fs.readFileSync(path.join(webpDir, fs.readdirSync(webpDir)[0])), webp);
+});
+test('conversion failure or larger result falls back to the original PNG', async t => {
+  const png = await noisePng();
+  for (const convertToWebp of [async () => { throw new Error('encode failed'); }, async () => Buffer.alloc(png.length + 1)]) {
+    const dir = temp(t);
+    const renderer = createRenderer(imagePage('https://example.com/a.png'), { downloadImage: downloadBytes(png), convertToWebp, delayMs: 0 });
+    assert.match(await renderer.convertBlocks('page', dir), /\.png\)\n\n$/);
+    assert.deepEqual(fs.readFileSync(path.join(dir, fs.readdirSync(dir)[0])), png);
+  }
+});
+test('existing WebP or same-identity original is reused without downloading', async t => {
+  const url = 'https://example.com/shot.png';
+  const name = createImageFilename(url);
+  const stem = name.replace(/\.webp$/, '');
+  for (const existing of [name, `${stem}.png`]) {
+    const dir = temp(t);
+    fs.writeFileSync(path.join(dir, existing), 'stored');
+    const renderer = createRenderer(imagePage(url), { downloadImage: async () => { throw new Error('must not download'); }, delayMs: 0 });
+    assert.equal(await renderer.convertBlocks('page', dir), `![Image](${existing})\n\n`);
+  }
+});
+test('legacy WebP variant is preferred over re-downloading the original', async t => {
+  const root = temp(t);
+  const legacyRoot = path.join(root, 'old');
+  const stage = path.join(root, 'stage');
+  fs.mkdirSync(path.join(legacyRoot, 'old-post'), { recursive: true });
+  fs.mkdirSync(stage);
+  const url = 'https://example.com/image.png?size=100';
+  const webpName = legacyName(url).replace(/\.png$/, '.webp');
+  const webp = await sharp({ create: { width: 2, height: 2, channels: 3, background: '#123456' } }).webp().toBuffer();
+  fs.writeFileSync(path.join(legacyRoot, 'old-post', webpName), webp);
+  const renderer = createRenderer(imagePage(url), { legacyAssetRoot: legacyRoot, downloadImage: async () => { throw new Error('must use converted legacy cache'); }, delayMs: 0 });
+  assert.equal(await renderer.convertBlocks('page', stage), `![Image](${webpName})\n\n`);
+  assert.deepEqual(fs.readFileSync(path.join(stage, webpName)), webp);
+});
