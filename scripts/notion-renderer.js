@@ -27,7 +27,26 @@ function createImageFilename(imageUrl) {
   const identity = stableImageIdentity(imageUrl);
   const hash = crypto.createHash('sha256').update(identity).digest('hex').slice(0, 24);
   const ext = path.extname(new URL(imageUrl).pathname).toLowerCase();
-  return `image_${hash}${/\.(png|jpe?g|gif|webp|svg|avif)$/i.test(ext) ? ext : '.png'}`;
+  // PNG/JPEG bodies are stored as WebP (see saveImage): the hash identity is
+  // unchanged, only the extension is normalized. GIF (possibly animated),
+  // SVG and AVIF keep their format. Unknown extensions default to WebP; the
+  // final name is corrected from the downloaded bytes in saveImage.
+  return `image_${hash}${/\.(gif|svg|avif)$/i.test(ext) ? ext : '.webp'}`;
+}
+
+// Convert PNG/JPEG bytes to WebP. Returns null for anything that must keep
+// its original format (animated images, WebP/GIF/SVG/AVIF, undecodable
+// bytes) so callers can fall back to storing the original.
+async function convertImageToWebp(input, { quality = 80 } = {}) {
+  const sharp = require('sharp');
+  const metadata = await sharp(input, { failOn: 'error', limitInputPixels: 40 * 1000 * 1000 }).metadata();
+  if (!['png', 'jpeg'].includes(metadata.format)) return null;
+  if ((metadata.pages || 1) > 1) return null; // animated PNG: keep every frame
+  // rotate() bakes in EXIF orientation, which WebP viewers may not apply.
+  return sharp(input, { failOn: 'error', limitInputPixels: 40 * 1000 * 1000 })
+    .rotate()
+    .webp({ quality })
+    .toBuffer();
 }
 
 function stableExternalImageUrl(value) {
@@ -116,6 +135,7 @@ async function downloadImage(imageUrl, imagePath, options = {}) {
 
 function createRenderer(notion, options = {}) {
   const imageDownload = options.downloadImage || downloadImage;
+  const convertToWebp = options.convertToWebp || convertImageToWebp;
   const delayMs = options.delayMs ?? 20;
   let legacyAssets;
   function legacyFilename(url) {
@@ -148,23 +168,31 @@ function createRenderer(notion, options = {}) {
   }
   async function reuseLegacyImage(url, dir) {
     const filename = legacyFilename(url);
-    const valid = [];
-    for (const file of legacyCandidates(filename, dir)) {
-      const stat = fs.lstatSync(file);
-      if (!stat.isFile() || stat.size === 0 || stat.size > 32 * 1024 * 1024) continue;
-      if (await validImageFile(file)) {
-        valid.push({ file, digest: crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex') });
+    // The one-time WebP conversion renames legacy PNG/JPEG files in place
+    // (same stem, .webp extension), so prefer that variant: reusing it keeps
+    // the original format from being downloaded back into the bundle.
+    const stem = filename.replace(/\.[^.]+$/, '');
+    const names = [...new Set([`${stem}.webp`, filename])];
+    for (const name of names) {
+      const valid = [];
+      for (const file of legacyCandidates(name, dir)) {
+        const stat = fs.lstatSync(file);
+        if (!stat.isFile() || stat.size === 0 || stat.size > 32 * 1024 * 1024) continue;
+        if (await validImageFile(file)) {
+          valid.push({ file, digest: crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex') });
+        }
       }
+      if (!valid.length) continue;
+      if (new Set(valid.map(item => item.digest)).size !== 1) {
+        const error = new Error('Conflicting validated legacy image cache entries');
+        error.code = 'IMAGE_CACHE_CONFLICT'; error.asset_host = new URL(url).hostname;
+        throw error;
+      }
+      const target = path.join(dir, name);
+      if (valid[0].file !== target) fs.copyFileSync(valid[0].file, target, fs.constants.COPYFILE_EXCL);
+      return name;
     }
-    if (!valid.length) return null;
-    if (new Set(valid.map(item => item.digest)).size !== 1) {
-      const error = new Error('Conflicting validated legacy image cache entries');
-      error.code = 'IMAGE_CACHE_CONFLICT'; error.asset_host = new URL(url).hostname;
-      throw error;
-    }
-    const target = path.join(dir, filename);
-    if (valid[0].file !== target) fs.copyFileSync(valid[0].file, target, fs.constants.COPYFILE_EXCL);
-    return filename;
+    return null;
   }
   async function listAllChildren(blockId) {
     const blocks = [];
@@ -182,43 +210,72 @@ function createRenderer(notion, options = {}) {
   }
   async function saveImage(url, dir) {
     const filename = createImageFilename(url);
+    const stem = filename.replace(/\.[^.]+$/, '');
     const target = path.join(dir, filename);
     if (fs.existsSync(target) && fs.statSync(target).size > 0) return filename;
-    // A previous sync may have converted this asset to WebP.
-    const webpName = filename.replace(/\.(?:png|jpe?g)$/i, '.webp');
-    if (webpName !== filename) {
-      const webpTarget = path.join(dir, webpName);
-      if (fs.existsSync(webpTarget) && fs.statSync(webpTarget).size > 0) return webpName;
+    // The same identity may already be stored in its original format (from
+    // before WebP conversion, or because conversion was not smaller). Reuse
+    // it instead of downloading again: sync only adds files to a bundle, so
+    // converting here would leave the original behind as a shipped orphan.
+    // The one-time convert workflow rewrites those files in place instead.
+    for (const ext of ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif']) {
+      const name = stem + ext;
+      if (name === filename) continue;
+      const existing = path.join(dir, name);
+      if (fs.existsSync(existing) && fs.statSync(existing).size > 0) return name;
     }
     const legacy = await reuseLegacyImage(url, dir);
     if (legacy) return legacy;
-    try { await imageDownload(url, target); }
-    catch (error) { error.asset_host ||= new URL(url).hostname; error.asset_download_failed = true; throw error; }
-    if (!fs.existsSync(target) || !fs.statSync(target).size) throw new Error('Image download did not create a complete file');
-    // Convert newly downloaded PNG/JPEG to WebP q80 when smaller, so the
-    // Pages output stays under the 1GB gate. Failure or a larger result
-    // keeps the original file and reference unchanged.
-    if (/\.(?:png|jpe?g)$/i.test(filename)) {
-      const { convertToWebpIfSmaller } = require('./webp-convert');
-      const result = await convertToWebpIfSmaller(target);
-      if (result.converted) {
-        fs.unlinkSync(target); // only the newly downloaded original
-        return path.basename(result.output);
+    // Download to a staging name first: the final extension depends on the
+    // actual bytes (PNG/JPEG become WebP), not on the URL.
+    const staging = path.join(dir, `${stem}.${crypto.randomUUID()}.download`);
+    try {
+      try { await imageDownload(url, staging); }
+      catch (error) { error.asset_host ||= new URL(url).hostname; error.asset_download_failed = true; throw error; }
+      if (!fs.existsSync(staging) || !fs.statSync(staging).size) throw new Error('Image download did not create a complete file');
+      const original = fs.readFileSync(staging);
+      let format = null;
+      try { format = (await require('sharp')(original).metadata()).format; } catch { /* keep original below */ }
+      let finalName = filename;
+      let finalBytes = original;
+      if (format === 'png' || format === 'jpeg') {
+        let converted = null;
+        try { converted = await convertToWebp(original); } catch { converted = null; }
+        if (converted && converted.length < original.length) {
+          finalName = `${stem}.webp`;
+          finalBytes = converted;
+        } else {
+          // Conversion failed, was not smaller, or the image is animated:
+          // keep the original bytes under their true extension.
+          finalName = stem + (format === 'png' ? '.png' : '.jpg');
+        }
+      } else if (format === 'gif' || format === 'webp' || format === 'svg' || format === 'avif') {
+        finalName = `${stem}.${format}`;
+      } else if (!format) {
+        // Undecodable or exotic bytes: fall back to the URL extension so the
+        // stored name still describes what was downloaded.
+        const ext = path.extname(new URL(url).pathname).toLowerCase();
+        finalName = stem + (/\.(png|jpe?g|gif|webp|svg|avif)$/.test(ext) ? ext : '.png');
       }
-    }
-    // Keep all existing assets. Reuse an existing byte-identical legacy image
-    // rather than adding a new copy when migrating from signed-URL filenames.
-    const digest = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
-    const hash = digest(target);
-    for (const name of fs.readdirSync(dir).sort()) {
-      if (name === filename || !/^image_[a-f0-9]+\.(?:png|jpe?g|gif|webp|svg|avif)$/i.test(name)) continue;
-      const existing = path.join(dir, name);
-      if (fs.statSync(existing).size === fs.statSync(target).size && digest(existing) === hash) {
-        fs.unlinkSync(target); // only the newly downloaded duplicate, never an existing asset
-        return name;
+      const finalPath = path.join(dir, finalName);
+      if (fs.existsSync(finalPath) && fs.statSync(finalPath).size > 0) return finalName;
+      fs.writeFileSync(finalPath, finalBytes);
+      // Keep all existing assets. Reuse an existing byte-identical legacy image
+      // rather than adding a new copy when migrating from signed-URL filenames.
+      const digest = buffer => crypto.createHash('sha256').update(buffer).digest('hex');
+      const hash = digest(finalBytes);
+      for (const name of fs.readdirSync(dir).sort()) {
+        if (name === finalName || !/^image_[a-f0-9]+\.(?:png|jpe?g|gif|webp|svg|avif)$/i.test(name)) continue;
+        const existing = path.join(dir, name);
+        if (fs.statSync(existing).size === finalBytes.length && digest(fs.readFileSync(existing)) === hash) {
+          fs.unlinkSync(finalPath); // only the newly downloaded duplicate, never an existing asset
+          return name;
+        }
       }
+      return finalName;
+    } finally {
+      fs.rmSync(staging, { force: true });
     }
-    return filename;
   }
 async function convertTableToMarkdown(tableBlock) {
   try {
@@ -676,4 +733,4 @@ function convertRichText(richTextArray) {
 }
 
 
-module.exports = { createRenderer, convertRichText, createImageFilename, stableImageIdentity, stableExternalImageUrl, downloadImage };
+module.exports = { createRenderer, convertRichText, createImageFilename, stableImageIdentity, stableExternalImageUrl, downloadImage, convertImageToWebp };
