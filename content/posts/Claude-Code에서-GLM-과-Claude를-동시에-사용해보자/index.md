@@ -4,7 +4,7 @@ date: 2026-01-02T04:20:00.000Z
 draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
-description: "Claude Code에서 GLM 모델과 Claude 모델을 동시에 사용하기 위해서는 래퍼 스크립트와 프록시 도구를 활용하여 환경변수를 설정하고, 여러 세션을 동시에 열어 사용할 수 있다. 기본적으로는 각 모델에 대해 별도의 터미널을 열어 독립적으로 작업하며, ccx 프록시를 사용하면 한 세션 내에서 모델을 자유롭게 전환할 수 있다. 이를 통해 사용자는 Anthropic Claude와 Z.AI GLM을 효율적으로 병행하여 활용할 수 있다."
+description: "Claude Code에서 Claude와 GLM을 함께 쓰려면 환경변수 기반 래퍼로 모델별 세션을 분리하거나 ccx 프록시를 사용해 한 세션에서 /model 명령으로 전환할 수 있다. 간단하고 안정적인 병행 사용에는 cc와 ccg 같은 전용 명령을 여러 터미널에서 실행하고, 세션 내 전환과 비교가 필요할 때는 ccx를 활용하는 방식이 적합하다."
 featured_image: "image_ee51e5cf86e68cbb0c8968c6.webp"
 notion_id: "2dc1bab9-e3f8-802a-bb8b-e1f94fbbc87b"
 ---
@@ -12,11 +12,13 @@ notion_id: "2dc1bab9-e3f8-802a-bb8b-e1f94fbbc87b"
 # Claude Code에서 GLM 과 Claude를 동시에 사용해보자
 
 > **Summary**
-> Claude Code에서 GLM 모델과 Claude 모델을 동시에 사용하기 위해서는 래퍼 스크립트와 프록시 도구를 활용하여 환경변수를 설정하고, 여러 세션을 동시에 열어 사용할 수 있다. 기본적으로는 각 모델에 대해 별도의 터미널을 열어 독립적으로 작업하며, ccx 프록시를 사용하면 한 세션 내에서 모델을 자유롭게 전환할 수 있다. 이를 통해 사용자는 Anthropic Claude와 Z.AI GLM을 효율적으로 병행하여 활용할 수 있다.
+> Claude Code에서 Claude와 GLM을 함께 쓰려면 환경변수 기반 래퍼로 모델별 세션을 분리하거나 ccx 프록시를 사용해 한 세션에서 /model 명령으로 전환할 수 있다. 간단하고 안정적인 병행 사용에는 cc와 ccg 같은 전용 명령을 여러 터미널에서 실행하고, 세션 내 전환과 비교가 필요할 때는 ccx를 활용하는 방식이 적합하다.
 
 ---
 
 ![Image](image_ee51e5cf86e68cbb0c8968c6.webp)
+
+GitHub 저장소: [https://github.com/JoeInnsp23/claude-glm-wrapper](https://github.com/JoeInnsp23/claude-glm-wrapper)
 
 [https://www.reddit.com/r/ClaudeCode/comments/1o8yst9/how_do_i_use_glm_46_and_claude_on_claude_code/](https://www.reddit.com/r/ClaudeCode/comments/1o8yst9/how_do_i_use_glm_46_and_claude_on_claude_code/)
 

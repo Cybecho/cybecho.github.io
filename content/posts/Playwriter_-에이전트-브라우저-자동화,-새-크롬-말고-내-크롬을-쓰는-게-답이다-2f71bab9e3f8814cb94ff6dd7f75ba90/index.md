@@ -4,7 +4,7 @@ date: 2026-01-29T00:00:00.000Z
 draft: false
 tags: ["agent","browser-automation"]
 series: ["AI Harness"]
-description: "Playwriter는 에이전트가 새 브라우저 대신 로그인과 확장 프로그램이 유지된 사용자의 크롬을 자동화하도록 돕습니다. 화면 좌표가 아니라 웹 요소를 정확히 선택하고, Playwright API를 execute 하나로 실행해 적은 컨텍스트로 다양한 작업과 디버깅을 지원합니다. 로컬에서 동작하며 접근성 스냅샷으로 페이지를 가볍게 읽고, 여러 에이전트의 세션 관리와 네트워크 분석도 가능합니다."
+description: "Playwriter는 에이전트가 로그인·쿠키·확장 프로그램이 있는 사용자의 실제 크롬을 로컬에서 제어하는 브라우저 자동화 도구다. 스크린샷 좌표 대신 웹 요소와 접근성 스냅샷을 활용해 정확하고 가볍게 작업하며, Playwright API를 execute 하나로 실행해 디버깅과 네트워크 분석도 지원한다."
 featured_image: "image_1a1d37a5ae67ee0e1b24dc0a.webp"
 notion_id: "2f71bab9-e3f8-814c-b94f-f6dd7f75ba90"
 ---
@@ -12,18 +12,18 @@ notion_id: "2f71bab9-e3f8-814c-b94f-f6dd7f75ba90"
 # Playwriter: 에이전트 브라우저 자동화, 새 크롬 말고 내 크롬을 쓰는 게 답이다
 
 > **Summary**
-> Playwriter는 에이전트가 새 브라우저 대신 로그인과 확장 프로그램이 유지된 사용자의 크롬을 자동화하도록 돕습니다. 화면 좌표가 아니라 웹 요소를 정확히 선택하고, Playwright API를 execute 하나로 실행해 적은 컨텍스트로 다양한 작업과 디버깅을 지원합니다. 로컬에서 동작하며 접근성 스냅샷으로 페이지를 가볍게 읽고, 여러 에이전트의 세션 관리와 네트워크 분석도 가능합니다.
+> Playwriter는 에이전트가 로그인·쿠키·확장 프로그램이 있는 사용자의 실제 크롬을 로컬에서 제어하는 브라우저 자동화 도구다. 스크린샷 좌표 대신 웹 요소와 접근성 스냅샷을 활용해 정확하고 가볍게 작업하며, Playwright API를 execute 하나로 실행해 디버깅과 네트워크 분석도 지원한다.
 
 ---
 
 - Playwriter는 에이전트에게 새 크롬을 띄우는 대신, 이미 로그인된 내 크롬을 그대로 넘겨주는 브라우저 자동화 도구입니다.
+GitHub 저장소: [https://github.com/remorses/playwriter](https://github.com/remorses/playwriter)
+
 - 핵심은 클릭 방식입니다. 스크린샷 좌표가 아니라 웹 내부 태그로 요소를 찾아서, 창이 조금 움직여도 정확하게 클릭합니다.
 - 도구도 하나입니다. 고정된 도구 수십 개가 아니라 Playwright API 전체를 `execute` 하나로 실행해서, 컨텍스트도 적게 쓰고 디버깅·네트워크 가로채기까지 됩니다.
 ![Image](image_1a1d37a5ae67ee0e1b24dc0a.webp)
 
 AI 에이전트에게 브라우저 일을 맡겼는데, 로그인 화면에서 멈추거나 엉뚱한 버튼을 누르는 걸 본 적 있으시죠? 창이 조금만 움직여도 클릭이 빗나가고, 반응형 웹에서는 아예 답이 없습니다. 왜 그럴까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=3aAK2Ifl9ys)
 
 ## 에이전트에게 진짜 크롬을 넘겨준다?
 
@@ -83,4 +83,6 @@ sequenceDiagram
 크롬 웹스토어 평점은 4.8점, 사용자는 1만 명입니다. 도구 수는 하나 대 수십 개. 고정 도구 12개 이상을 주는 도구도 있고, 50개가 넘는 명령을 주는 도구도 있습니다. Playwriter는 `execute` 하나로 끝냅니다. 스냅샷은 5~20KB, 스크린샷은 100KB 이상입니다. 숫자가 말해줍니다!
 
 브라우저 자동화의 승자는 도구가 많은 쪽이 아닙니다. 내 브라우저를 그대로 쓰고, 요소를 정확하게 찾고, 필요한 건 전부 할 수 있게 하는 쪽입니다. 에이전트에게 새 크롬을 주는 게 아니라, 내 크롬을 넘겨주는 것. 그 차이가 클릭 정확도와 로그인, 캡차까지 갈라놓습니다.
+
+원본 링크: [https://www.threads.com/@gyeol_hh/post/DUDvQcJkoSP?xmt=AQF0-ZeWu0W0S6897mIDQsuKPJ0-zmBdsBwY4nAZcvhFM8Gon8kIvsCbFRtSGrF2d-OnvZt3&slof=1](https://www.threads.com/@gyeol_hh/post/DUDvQcJkoSP?xmt=AQF0-ZeWu0W0S6897mIDQsuKPJ0-zmBdsBwY4nAZcvhFM8Gon8kIvsCbFRtSGrF2d-OnvZt3&slof=1)
 

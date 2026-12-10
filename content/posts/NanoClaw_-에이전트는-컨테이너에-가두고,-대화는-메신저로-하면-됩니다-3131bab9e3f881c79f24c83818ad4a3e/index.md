@@ -4,7 +4,7 @@ date: 2026-02-27T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "NanoClaw는 WhatsApp·Telegram 같은 메신저로 대화하는 개인용 AI 에이전트로, 각 세션을 OS 컨테이너에 격리해 접근을 제한합니다. 약 15개 파일과 3,900줄의 간결한 코드로 메시징, 메모리, 스케줄링, 웹 접근을 제공하며, 설정 파일 대신 스킬로 코드를 수정해 필요한 기능만 추가합니다. 사용자가 코드를 직접 읽고 관리하는 것을 전제로 한 오픈소스 프로젝트입니다."
+description: "NanoClaw은 메신저로 소통하는 개인용 AI 에이전트로, 각 세션을 OS 컨테이너에 격리해 호스트와 그룹 간 데이터에 접근하지 못하게 합니다. 약 3,900줄의 작은 코드베이스와 적은 의존성으로 핵심 기능을 제공하며, 설정 파일 대신 스킬을 통해 코드를 직접 확장·수정하는 방식을 택했습니다."
 featured_image: "image_c939281408733fc0ba8bac61.webp"
 notion_id: "3131bab9-e3f8-81c7-9f24-c83818ad4a3e"
 ---
@@ -12,7 +12,7 @@ notion_id: "3131bab9-e3f8-81c7-9f24-c83818ad4a3e"
 # NanoClaw: 에이전트는 컨테이너에 가두고, 대화는 메신저로 하면 됩니다
 
 > **Summary**
-> NanoClaw는 WhatsApp·Telegram 같은 메신저로 대화하는 개인용 AI 에이전트로, 각 세션을 OS 컨테이너에 격리해 접근을 제한합니다. 약 15개 파일과 3,900줄의 간결한 코드로 메시징, 메모리, 스케줄링, 웹 접근을 제공하며, 설정 파일 대신 스킬로 코드를 수정해 필요한 기능만 추가합니다. 사용자가 코드를 직접 읽고 관리하는 것을 전제로 한 오픈소스 프로젝트입니다.
+> NanoClaw은 메신저로 소통하는 개인용 AI 에이전트로, 각 세션을 OS 컨테이너에 격리해 호스트와 그룹 간 데이터에 접근하지 못하게 합니다. 약 3,900줄의 작은 코드베이스와 적은 의존성으로 핵심 기능을 제공하며, 설정 파일 대신 스킬을 통해 코드를 직접 확장·수정하는 방식을 택했습니다.
 
 ---
 
@@ -21,11 +21,13 @@ notion_id: "3131bab9-e3f8-81c7-9f24-c83818ad4a3e"
 - 설정 파일은 없습니다. 기능을 늘릴 땐 스킬을 실행해 코드 자체를 바꾸는 방식이라, 코드를 직접 읽고 고치는 게 전제입니다.
 ![Image](image_c939281408733fc0ba8bac61.webp)
 
+GitHub 저장소: [https://github.com/nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=0YT1UHMrUY8)
+
 ## AI 에이전트에게 내 컴퓨터를 맡기기, 망설여지시죠?
 
 AI 에이전트에게 "이메일 답장 좀 써줘"라고 맡기고 싶으셨던 적 있으시죠? 그런데 막상 설치하려고 보면, 에이전트가 내 컴퓨터 전체를 들여다본다는 사실이 먼저 걸립니다. 파일도, 일정도, 메시지 기록도 전부요. 편하고 싶은데, 불안한 게 먼저 옵니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=0YT1UHMrUY8)
 
 ## 에이전트가 무서운 이유, 코드 양 때문일까요?
 
@@ -116,4 +118,6 @@ Telegram을 추가하고 싶으면 `/add-telegram` 같은 스킬 파일을 실�
 핵심 소스 파일도 여섯 개면 파악됩니다. `src/index.ts`가 오케스트레이터, `src/container-runner.ts`가 컨테이너 생성과 출력 스트리밍, `src/group-queue.ts`가 그룹별 큐와 동시성 제한, `src/ipc.ts`가 권한 검사, `src/db.ts`가 SQLite 저장, `src/task-scheduler.ts`가 예약 작업을 맡습니다. MIT 라이선스 오픈소스라, 포크해서 자기 입맛대로 고치는 것도 자유롭습니다.
 
 에이전트를 믿어서 쓰는 게 아닙니다. 못 믿어도 안전한 구조를 만들어서 쓰는 겁니다. 코드가 짧아서 읽을 수 있고, 컨테이너가 있어서 닿을 수 없고, 스킬이 있어서 필요한 것만 붙이면 됩니다!
+
+원본 링크: [https://discuss.pytorch.kr/t/nanoclaw-ai-feat-anthropic-agents-sdk/9082](https://discuss.pytorch.kr/t/nanoclaw-ai-feat-anthropic-agents-sdk/9082)
 

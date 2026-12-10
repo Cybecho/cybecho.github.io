@@ -99,8 +99,6 @@ notion_id: "20d1bab9-e3f8-8063-9811-e610e65f8e64"
 
 ![Image](image_c97f5ca46679ad46dffb6ea0.webp)
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ALT3a7DAg98)
-
 ![Image](image_f442c2e080293f22256dee5f.webp)
 
 ![Image](image_2f220145e5c639b9bbf6cfcc.webp)

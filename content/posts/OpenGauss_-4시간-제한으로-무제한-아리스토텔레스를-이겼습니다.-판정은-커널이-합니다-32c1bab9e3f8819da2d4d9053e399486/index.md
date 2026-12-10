@@ -4,7 +4,7 @@ date: 2026-03-23T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "OpenGauss는 자연어 수학 문제를 Lean 증명으로 바꾸는 에이전트로, 박사 자격시험 수준 문제 23개 중 8개를 4시간과 약 25달러로 풀어 시간 제한이 없던 아리스토텔레스를 앞섰습니다. 핵심 기여는 Lean 커널이 증명을 판정하는 검증 가능한 벤치마크를 공개한 것이며, 다만 OpenGauss 하네스와 벤치마크만 공개됐고 Gauss 본체는 비공개입니다."
+description: "OpenGauss는 자연어 수학 문제를 Lean 증명 코드로 바꾸는 에이전트로, 박사 자격시험 수준 문제 23개 중 8개를 4시간과 약 25달러로 해결했다고 발표했습니다. 증명은 Lean 커널이 직접 검증해 결과의 신뢰성을 높였으며, 공개된 하네스와 벤치마크로 재현할 수 있습니다. 다만 OpenGauss 저장소는 현재 확인할 수 없고, Gauss 본체는 비공개이며 벤치마크 성적도 아직 개선의 여지가 있습니다."
 featured_image: "image_e962f6eba1bfa73211ab0aa1.webp"
 notion_id: "32c1bab9-e3f8-819d-a2d4-d9053e399486"
 ---
@@ -12,7 +12,7 @@ notion_id: "32c1bab9-e3f8-819d-a2d4-d9053e399486"
 # OpenGauss: 4시간 제한으로 무제한 아리스토텔레스를 이겼습니다. 판정은 커널이 합니다
 
 > **Summary**
-> OpenGauss는 자연어 수학 문제를 Lean 증명으로 바꾸는 에이전트로, 박사 자격시험 수준 문제 23개 중 8개를 4시간과 약 25달러로 풀어 시간 제한이 없던 아리스토텔레스를 앞섰습니다. 핵심 기여는 Lean 커널이 증명을 판정하는 검증 가능한 벤치마크를 공개한 것이며, 다만 OpenGauss 하네스와 벤치마크만 공개됐고 Gauss 본체는 비공개입니다.
+> OpenGauss는 자연어 수학 문제를 Lean 증명 코드로 바꾸는 에이전트로, 박사 자격시험 수준 문제 23개 중 8개를 4시간과 약 25달러로 해결했다고 발표했습니다. 증명은 Lean 커널이 직접 검증해 결과의 신뢰성을 높였으며, 공개된 하네스와 벤치마크로 재현할 수 있습니다. 다만 OpenGauss 저장소는 현재 확인할 수 없고, Gauss 본체는 비공개이며 벤치마크 성적도 아직 개선의 여지가 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "32c1bab9-e3f8-819d-a2d4-d9053e399486"
 ![Image](image_e962f6eba1bfa73211ab0aa1.webp)
 
 수학 증명 하나를 컴퓨터가 검증하는 코드로 옮기는 데 얼마나 걸릴까요? 종이에 적힌 증명을 기계가 읽는 형식으로 바꾸는 일은 전문가가 몇 년을 매달려도 끝내기 어려운 작업입니다. 그런데 DARPA 행사 무대에 오른 발표 하나가 이 상식을 흔들었습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=hh4cjZOddQA)
 
 ### DARPA 행사에서 공개된 건 무엇이었을까요?
 
@@ -86,4 +84,6 @@ flowchart TB
 ```
 
 증명의 승자는 누가 더 오래 돌렸느냐가 아니라, 누가 커널 앞에서 통과했느냐로 정해집니다. 그 판정 방식을 공개한 것, 그게 이번 발표의 진짜 내용입니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DWLGEOYCWQh](https://www.threads.com/@choi.openai/post/DWLGEOYCWQh)
 

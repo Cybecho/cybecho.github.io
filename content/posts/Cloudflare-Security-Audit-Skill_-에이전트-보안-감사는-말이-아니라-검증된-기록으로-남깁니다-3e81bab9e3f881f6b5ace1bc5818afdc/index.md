@@ -4,7 +4,7 @@ date: 2026-09-27T00:00:00.000Z
 draft: false
 tags: ["skill","agent"]
 series: ["AI Harness"]
-description: "Cloudflare Security Audit Skill은 발견과 검증을 서로 다른 에이전트에 맡기고, 감사를 여섯 단계로 나눠 결과를 confirmed, needs_validation, rejected로 기록해 검증 가능한 보고서를 만듭니다. 대상 코드는 샌드박스에서 실행해야 하며, 한 번의 실행으로 모든 취약점을 찾기 어려우므로 반복 감사로 지도를 보완하는 것이 중요합니다."
+description: "Cloudflare Security Audit Skill은 정찰부터 보고까지 여섯 단계로 보안 감사를 진행하며, 발견자와 검증자를 분리하고 결과를 confirmed, needs_validation, rejected로 기록해 검증 가능한 감사 결과를 만듭니다. 대규모 성과 수치는 스킬 자체가 아닌 확장 시스템의 결과이며, 한 번의 실행은 취약점의 일부만 찾을 수 있어 반복 감사가 중요합니다. 코드 실행에는 샌드박스가 필요합니다."
 featured_image: "image_50fce39a9cce5bbd379e4e4f.webp"
 notion_id: "3e81bab9-e3f8-81f6-b5ac-e1bc5818afdc"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e81bab9-e3f8-81f6-b5ac-e1bc5818afdc"
 # Cloudflare Security Audit Skill: 에이전트 보안 감사는 말이 아니라 검증된 기록으로 남깁니다
 
 > **Summary**
-> Cloudflare Security Audit Skill은 발견과 검증을 서로 다른 에이전트에 맡기고, 감사를 여섯 단계로 나눠 결과를 confirmed, needs_validation, rejected로 기록해 검증 가능한 보고서를 만듭니다. 대상 코드는 샌드박스에서 실행해야 하며, 한 번의 실행으로 모든 취약점을 찾기 어려우므로 반복 감사로 지도를 보완하는 것이 중요합니다.
+> Cloudflare Security Audit Skill은 정찰부터 보고까지 여섯 단계로 보안 감사를 진행하며, 발견자와 검증자를 분리하고 결과를 confirmed, needs_validation, rejected로 기록해 검증 가능한 감사 결과를 만듭니다. 대규모 성과 수치는 스킬 자체가 아닌 확장 시스템의 결과이며, 한 번의 실행은 취약점의 일부만 찾을 수 있어 반복 감사가 중요합니다. 코드 실행에는 샌드박스가 필요합니다.
 
 ---
 
@@ -88,4 +88,6 @@ flowchart TD
 에이전트 보안 감사의 가치는 발견 개수가 아니라, 그 발견을 얼마나 믿을 수 있느냐에 달려 있습니다. 이 스킬은 그 믿음을 구조로 만듭니다. 찾는 사람과 확인하는 사람을 분리하고, 판정을 세 가지로 고정하고, 기록을 기계와 에이전트 두 번으로 검증합니다.
 
 우리 코드에도 한 번 돌려볼 만합니다. 한 번의 실행으로 절반만 본다는 사실을 기억하고, 지도를 쌓아가는 마음으로 두 번, 세 번 돌려보는 것이 순서입니다. 보고서의 두께가 아니라 검증의 고리가 남는 감사가 진짜 감사입니다!
+
+원본 링크: [https://svrforum.com/itnews/3199467](https://svrforum.com/itnews/3199467)
 

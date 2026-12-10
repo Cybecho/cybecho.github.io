@@ -21,9 +21,8 @@ notion_id: "4281bab9-e3f8-8131-bc99-d6e7ae2c7e9a"
 - 버전마다 요청 프롬프트와 피드백이 쌓여, 에이전트가 작업하고 사람이 검토하는 편집 흐름을 만듭니다.
 ![Image](image_88831b6a7b621666bd1ab4ae.webp)
 
+GitHub 저장소: [https://github.com/agentnativeinc/v2](https://github.com/agentnativeinc/v2)
 코딩 에이전트에게 영상 편집을 맡기면 수정본은 빠르게 나오는데, 어제 마음에 들었던 컷으로 돌아가는 일은 왜 그렇게 어렵습니까? 파일 이름은 최종본과 진짜 최종본 사이에서 길을 잃고, 어떤 프롬프트로 그 장면이 나왔는지도 금방 잊혔습니다. v2는 이 문제를 영상 편집을 위한 GitHub라는 비유로 풀어낸 도구입니다! 무료 오픈소스이며 MIT 라이선스로 공개됐고, 확인 시점에는 별이 686개였습니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=S5mBIRdiPCk)
 
 ## 무엇을 어디에 저장합니까?
 
@@ -65,4 +64,6 @@ flowchart TD
 공개된 영상은 프롬프트 하나로 복제해 스타일을 바꿔 볼 수 있습니다. 잘 만든 편집 방식이 결과물만이 아니라 재사용 가능한 출발점으로 공유되는 것입니다. Claude Code, Codex, Antigravity 같은 코딩 에이전트와 연동되며, 편집 버전과 프롬프트와 파일과 피드백이 쌓일수록 에이전트가 사용자의 취향을 파악할 근거도 늘어납니다!
 
 사용 환경은 macOS와 Linux이며, git과 ffmpeg가 필요합니다. 업데이트할 때는 릴리스 서명을 확인한 뒤 교체하는 방식이라, 실행 파일을 받는 과정의 신뢰도 챙겼습니다. v2가 보여 주는 방향은 분명합니다. 영상 편집도 코딩처럼 에이전트가 빠르게 시도하고, 사람은 버전과 차이를 보며 판단하는 방식으로 이동하고 있습니다.
+
+원본 링크: [https://www.threads.com/share/BAT5A0DSZF](https://www.threads.com/share/BAT5A0DSZF)
 

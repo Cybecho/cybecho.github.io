@@ -4,7 +4,7 @@ date: 2026-12-01T00:00:00.000Z
 draft: false
 tags: ["AI","인사이트","보안"]
 series: ["Essays"]
-description: "Gemini 사용으로 Google 계정이 차단됐다는 소동의 경위와 Google 해명을 정리했습니다. 서비스별 정지 원칙, 문자 인증 확대, 계정 하나에 묶인 구조의 교훈까지 담았습니다."
+description: "Google은 Gemini 사용으로 계정 전체가 차단됐다는 소동이 보안 시스템의 오탐 때문이며, AI 정책 위반 시에는 해당 서비스만 정지된다고 밝혔습니다. 다만 하나의 계정에 메일·파일·결제 등이 묶여 있어 오탐이 큰 피해로 이어질 수 있으므로, 복구 정보를 등록하고 중요한 데이터를 별도로 백업하는 것이 중요합니다."
 featured_image: "image_0e947610ab25ce3075399cda.webp"
 notion_id: "4281bab9-e3f8-81cd-8f6f-e1fe7d651952"
 ---
@@ -12,7 +12,7 @@ notion_id: "4281bab9-e3f8-81cd-8f6f-e1fe7d651952"
 # Gemini 때문에 계정이 차단됐다는 소동, 원인은 AI가 아니라 보안 오탐이었습니다
 
 > **Summary**
-> Gemini 사용으로 Google 계정이 차단됐다는 소동의 경위와 Google 해명을 정리했습니다. 서비스별 정지 원칙, 문자 인증 확대, 계정 하나에 묶인 구조의 교훈까지 담았습니다.
+> Google은 Gemini 사용으로 계정 전체가 차단됐다는 소동이 보안 시스템의 오탐 때문이며, AI 정책 위반 시에는 해당 서비스만 정지된다고 밝혔습니다. 다만 하나의 계정에 메일·파일·결제 등이 묶여 있어 오탐이 큰 피해로 이어질 수 있으므로, 복구 정보를 등록하고 중요한 데이터를 별도로 백업하는 것이 중요합니다.
 
 ---
 
@@ -58,4 +58,6 @@ flowchart LR
 ```
 
 요구됐던 개선은 영향 범위 제한, 약관 정비, 탐지 민감도 조정 세 가지였습니다. 이번 해명으로 첫째와 둘째는 방향이 잡혔습니다. 남은 건 오탐이 났을 때 사람이 얼마나 빨리 돌아올 수 있느냐입니다. 계정 하나에 삶이 묶인 시대에는, 그 속도가 곧 신뢰입니다!
+
+원본 링크: [https://www.google.com/url?opi=89978449&q=https://news.hada.io/topic%3Fid%3D38067&sa=U&ved=2ahUKEwisndfL8LCYAxWgr1YBHVUxMvcQ3cgJegQIDBAP&usg=AOvVaw1Tb_Cp6KmV_IJaJTenSQHG](https://www.google.com/url?opi=89978449&q=https%3A%2F%2Fnews.hada.io%2Ftopic%3Fid%3D38067&sa=U&ved=2ahUKEwisndfL8LCYAxWgr1YBHVUxMvcQ3cgJegQIDBAP&usg=AOvVaw1Tb_Cp6KmV_IJaJTenSQHG)
 

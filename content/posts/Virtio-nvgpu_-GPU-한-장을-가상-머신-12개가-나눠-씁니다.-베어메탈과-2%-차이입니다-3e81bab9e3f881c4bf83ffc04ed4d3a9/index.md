@@ -20,9 +20,8 @@ notion_id: "3e81bab9-e3f8-81c4-bf83-ffc04ed4d3a9"
 - 다만 하드웨어 격리는 없습니다. 서로 못 믿는 사용자끼리 나눠 쓰려면 패스스루나 vGPU가 필요합니다.
 ![Image](image_7a60c2101790af981f4595a7.webp)
 
+GitHub 저장소: [https://github.com/nestrilabs/virtio-nvgpu](https://github.com/nestrilabs/virtio-nvgpu)
 집에 GPU 한 장 꽂힌 리눅스 서버가 있습니다. 게임용 가상 머신 하나, AI 실험용 하나, 인코딩용 하나를 띄우고 싶은데 GPU는 한 장뿐입니다. 어떻게 나누시겠습니까?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=KMNS_JoHFhg)
 
 ## GPU 한 장, 가상 머신은 여러 대인데요?
 
@@ -75,4 +74,6 @@ flowchart TB
 저장소 구조도 깔끔합니다. 게스트 커널 모듈은 GPL-2.0, 호스트 장치 크레이트는 Apache-2.0 러스트 코드, 양쪽이 공유하는 정의는 BSD-3-Clause와 GPL-2.0 이중 라이선스입니다. 참고한 출발점은 샌드박스 컨테이너의 NVIDIA `ioctl`을 호스트 드라이버로 전달하던 기존 프록시 구현입니다.
 
 GPU 한 장을 여러 가상 머신이 나눠 쓰는 길이, 이제 하나 더 열렸습니다. 패스스루의 독점도 아니고, API 번역의 느림도 아닌, 드라이버를 그대로 넘기는 길이 말입니다!
+
+원본 링크: [https://news.hada.io/topic?id=34274](https://news.hada.io/topic?id=34274)
 

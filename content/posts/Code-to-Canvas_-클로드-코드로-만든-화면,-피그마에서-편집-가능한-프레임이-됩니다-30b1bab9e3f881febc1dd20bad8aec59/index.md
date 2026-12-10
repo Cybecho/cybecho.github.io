@@ -4,7 +4,7 @@ date: 2026-02-18T00:00:00.000Z
 draft: false
 tags: ["mcp","coding"]
 series: ["AI Harness"]
-description: "Code to Canvas는 클로드 코드로 만든 화면을 편집 가능한 피그마 프레임으로 가져와 아이디어와 여러 화면을 빠르게 탐색하게 합니다. 피그마 MCP를 통해 디자인 변경 사항을 코드로 다시 반영할 수 있어, 코드와 디자인 캔버스 사이의 왕복 작업을 지원합니다."
+description: "Code to Canvas는 클로드 코드로 만든 실행 화면을 편집 가능한 피그마 프레임으로 가져와 아이디어와 여러 화면을 빠르게 탐색·비교하게 합니다. 피그마 MCP를 통해 디자인 변경을 다시 코드로 반영할 수 있어, 코드와 캔버스 사이의 왕복 작업이 가능해집니다."
 featured_image: "image_b1e781ca7edce4968188a4c1.webp"
 notion_id: "30b1bab9-e3f8-81fe-bc1d-d20bad8aec59"
 ---
@@ -12,7 +12,7 @@ notion_id: "30b1bab9-e3f8-81fe-bc1d-d20bad8aec59"
 # Code to Canvas: 클로드 코드로 만든 화면, 피그마에서 편집 가능한 프레임이 됩니다
 
 > **Summary**
-> Code to Canvas는 클로드 코드로 만든 화면을 편집 가능한 피그마 프레임으로 가져와 아이디어와 여러 화면을 빠르게 탐색하게 합니다. 피그마 MCP를 통해 디자인 변경 사항을 코드로 다시 반영할 수 있어, 코드와 디자인 캔버스 사이의 왕복 작업을 지원합니다.
+> Code to Canvas는 클로드 코드로 만든 실행 화면을 편집 가능한 피그마 프레임으로 가져와 아이디어와 여러 화면을 빠르게 탐색·비교하게 합니다. 피그마 MCP를 통해 디자인 변경을 다시 코드로 반영할 수 있어, 코드와 캔버스 사이의 왕복 작업이 가능해집니다.
 
 ---
 
@@ -72,4 +72,6 @@ claude mcp add --transport http figma https://mcp.figma.com/mcp
 ## 그래서 뭐가 바뀌나요?
 
 코드는 수렴하는 데 강하고, 캔버스는 발산하는 데 강합니다. 피그마의 표현을 빌리면 그렇습니다. 코드로는 하나의 동작하는 상태로 좁혀가고, 캔버스에서는 여러 가능성을 펼쳐놓고 비교합니다. 이제 그 둘이 왕복합니다. 클로드 코드에서 화면을 만들고, 피그마에서 방향을 정하고, 다시 코드로 돌아가서 구현합니다. 디자인과 개발의 경계가 흐려지는 게 아니라, 오가는 길이 생긴 겁니다!
+
+원본 링크: [https://www.threads.com/@aicoffeechat/post/DU4Mtugii2E?xmt=AQF0zq36v5dLlbt_6qaWGuoU0V_4P9vDbiouoo33Yiqcsj8wYsdlqkf053hX2MTOwL1rTZ43&slof=1](https://www.threads.com/@aicoffeechat/post/DU4Mtugii2E?xmt=AQF0zq36v5dLlbt_6qaWGuoU0V_4P9vDbiouoo33Yiqcsj8wYsdlqkf053hX2MTOwL1rTZ43&slof=1)
 

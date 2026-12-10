@@ -16,6 +16,9 @@ notion_id: "2ad1bab9-e3f8-8099-8351-f4ad02c0dbc2"
 
 ---
 
+GitHub 저장소: [https://github.com/CreepsoOff/GooglePhotosRevanced](https://github.com/CreepsoOff/GooglePhotosRevanced)
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+
 ![Image](image_db053b1dcab5f6896697a930.png)
 
 # Capslock을 레이어 키로 활용하여 i j k l을 방향키로 사용하는 설정입니다.

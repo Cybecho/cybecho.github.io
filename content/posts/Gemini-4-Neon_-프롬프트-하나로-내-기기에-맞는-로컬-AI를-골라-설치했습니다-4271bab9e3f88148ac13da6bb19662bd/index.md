@@ -4,7 +4,7 @@ date: 2026-11-30T00:00:00.000Z
 draft: false
 tags: ["AI","local-llm","prompt-engineering"]
 series: ["Self-Hosted AI"]
-description: "Gemini 4 Neon usa un prompt per verificarne le specifiche, selezionare e installare un modello AI locale adatto al dispositivo, con approvazione dell’utente a ogni passaggio. Verifica il funzionamento offline e la velocità, conserva le conversazioni sul disco e propone aggiornamenti settimanali senza installarli automaticamente, privilegiando privacy e controllo dell’utente."
+description: "Gemini 4 Neon은 기기 사양과 메모리에 맞는 로컬 AI 모델을 비교·선정하고, 사용자 승인 아래 설치와 속도 조정을 안내합니다. 오프라인 작동과 로컬 저장을 검증하고, 안전 규칙을 적용하며, 매주 업그레이드를 제안하되 최종 결정은 사용자에게 맡깁니다."
 featured_image: "image_b54f8cb35b68a1cde863e919.webp"
 notion_id: "4271bab9-e3f8-8148-ac13-da6bb19662bd"
 ---
@@ -12,7 +12,7 @@ notion_id: "4271bab9-e3f8-8148-ac13-da6bb19662bd"
 # Gemini 4 Neon: 프롬프트 하나로 내 기기에 맞는 로컬 AI를 골라 설치했습니다
 
 > **Summary**
-> Gemini 4 Neon usa un prompt per verificarne le specifiche, selezionare e installare un modello AI locale adatto al dispositivo, con approvazione dell’utente a ogni passaggio. Verifica il funzionamento offline e la velocità, conserva le conversazioni sul disco e propone aggiornamenti settimanali senza installarli automaticamente, privilegiando privacy e controllo dell’utente.
+> Gemini 4 Neon은 기기 사양과 메모리에 맞는 로컬 AI 모델을 비교·선정하고, 사용자 승인 아래 설치와 속도 조정을 안내합니다. 오프라인 작동과 로컬 저장을 검증하고, 안전 규칙을 적용하며, 매주 업그레이드를 제안하되 최종 결정은 사용자에게 맡깁니다.
 
 ---
 
@@ -65,4 +65,6 @@ flowchart LR
 ```
 
 균형도 필요합니다. 로컬 실행은 프라이버시에서 분명히 유리했습니다. 대화가 밖으로 나가지 않으니까요. 다만 거부 응답을 제거한 모델은 품질이 들쭉날쭉할 수 있고, 출력의 법과 정책 책임은 결국 사용자에게 남습니다. 프롬프트 하나가 설치의 수고를 덜어 주는 것은 맞습니다! 그래도 무엇을 돌리고 어떻게 쓸지는 여전히 사람이 정해야 합니다.
+
+원본 링크: [https://x.com/N01ennn/status/2127035475651084652](https://x.com/N01ennn/status/2127035475651084652)
 

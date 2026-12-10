@@ -4,7 +4,7 @@ date: 2026-11-30T00:00:00.000Z
 draft: false
 tags: ["AI","agent","browser-automation"]
 series: ["AI Harness"]
-description: "CloakBrowser는 크로미움 소스를 직접 수정해 브라우저 지문과 자동화 신호를 일반 브라우저처럼 보이게 하고, 50개 이상의 탐지 사이트 통과를 내세우는 스텔스 브라우저입니다. Playwright·Puppeteer와 호환되며, 탐지 회피 도구인 만큼 사이트 이용 규칙과 사용 목적을 고려해야 합니다."
+description: "CloakBrowser는 크로미움 C++ 소스를 수정해 캔버스, WebGL, 오디오, 네트워크 타이밍 등 브라우저 지문과 자동화 신호를 조정하고, 50개 이상의 탐지 시스템을 통과한다고 주장하는 스텔스 브라우저입니다. Playwright와 Puppeteer에서 기존 코드를 거의 그대로 사용할 수 있지만, 탐지 회피 도구인 만큼 사이트 이용 규칙과 사용 목적을 고려해야 합니다."
 featured_image: "image_740ffbb1053ebdc338846d3e.webp"
 notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 ---
@@ -12,7 +12,7 @@ notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 # CloakBrowser: 소스 수준 패치로 탐지 시스템을 통과하는 스텔스 브라우저
 
 > **Summary**
-> CloakBrowser는 크로미움 소스를 직접 수정해 브라우저 지문과 자동화 신호를 일반 브라우저처럼 보이게 하고, 50개 이상의 탐지 사이트 통과를 내세우는 스텔스 브라우저입니다. Playwright·Puppeteer와 호환되며, 탐지 회피 도구인 만큼 사이트 이용 규칙과 사용 목적을 고려해야 합니다.
+> CloakBrowser는 크로미움 C++ 소스를 수정해 캔버스, WebGL, 오디오, 네트워크 타이밍 등 브라우저 지문과 자동화 신호를 조정하고, 50개 이상의 탐지 시스템을 통과한다고 주장하는 스텔스 브라우저입니다. Playwright와 Puppeteer에서 기존 코드를 거의 그대로 사용할 수 있지만, 탐지 회피 도구인 만큼 사이트 이용 규칙과 사용 목적을 고려해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "4271bab9-e3f8-811e-962c-f694de7bb80a"
 - 플레이 라이트와 같은 코드로 바꿔 끼우면 되고, 50개 넘는 탐지 사이트 통과를 내세웁니다.
 ![Image](image_740ffbb1053ebdc338846d3e.webp)
 
+GitHub 저장소: [https://github.com/CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
 에이전트가 웹페이지를 열었는데 클라우드플레어 화면만 뜬 적 있으시죠? 캡차가 뜨고, 지문 이상이라는 말이 나옵니다. 자바스크립트를 넣어 위장해봐도 어딘가에서 들킵니다. 자동화 스크립트로는 문을 열기 어렵습니다. 문제는 설정이 아니라, 브라우저 자체에 있었습니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=YGSvDZr2Qms)
@@ -68,4 +69,6 @@ sequenceDiagram
 ```
 
 주의할 점도 있습니다. 탐지를 피하는 도구는 쓰는 목적에 따라 평가가 갈립니다. 사이트 이용 규칙을 어기는 수집에 쓰면 분쟁이 생길 수 있습니다. 공개 정보를 읽는 자동화와 규칙을 우회하는 수집은 다릅니다. 11월 말 기준으로 별을 누른 개발자는 3만 3천 명이 넘었습니다. 관심이 큰 만큼, 어디에 쓸지 먼저 정하는 것이 순서입니다!
+
+원본 링크: [https://x.com/mingzi206/status/2127007082595680260?a=WlUoLcPBt4Fq9lXyJi0&s=12](https://x.com/mingzi206/status/2127007082595680260?a=WlUoLcPBt4Fq9lXyJi0&s=12)
 

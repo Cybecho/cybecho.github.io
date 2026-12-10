@@ -4,15 +4,15 @@ date: 2023-09-16T00:00:00.000Z
 draft: false
 tags: ["WINDOWS"]
 series: ["Don't Hate Windows!"]
-description: "윈도우에서 폰트를 맥과 리눅스처럼 변경하기 위한 방법을 설명합니다. MacType을 사용하여 폰트 렌더링 엔진을 FreeType으로 바꾸고, noMeiryoUI를 통해 시스템 폰트를 변경합니다. Pretendard 폰트를 사용하면 더 나은 결과를 얻을 수 있으며, ini 파일을 설정하여 렌더링을 조정하는 방법도 포함되어 있습니다. 추가적으로, 특정 프로그램에서의 호환성 문제를 해결하는 방법과 브라우저에서의 폰트 적용 방법도 안내합니다."
+description: "Pretendard JP와 noMeiryoUI로 윈도우 시스템 글꼴을 바꾸고, MacType의 FreeType 렌더링을 적용해 macOS나 리눅스와 비슷한 글꼴 환경을 만드는 방법을 소개합니다. 설치와 설정 과정, 브라우저·시작 메뉴·Java 앱에서 발생할 수 있는 문제의 해결 방법도 안내합니다."
+featured_image: "image_8fc96bc9825610d3418320ca.webp"
 notion_id: "00cfa92b-3602-45c6-a08e-5821c08f82ba"
-notion_url: "https://www.notion.so/MAC-00cfa92b360245c6a08e5821c08f82ba"
 ---
 
 # 윈도우 폰트 MAC처럼 변경
 
 > **Summary**
-> 윈도우에서 폰트를 맥과 리눅스처럼 변경하기 위한 방법을 설명합니다. MacType을 사용하여 폰트 렌더링 엔진을 FreeType으로 바꾸고, noMeiryoUI를 통해 시스템 폰트를 변경합니다. Pretendard 폰트를 사용하면 더 나은 결과를 얻을 수 있으며, ini 파일을 설정하여 렌더링을 조정하는 방법도 포함되어 있습니다. 추가적으로, 특정 프로그램에서의 호환성 문제를 해결하는 방법과 브라우저에서의 폰트 적용 방법도 안내합니다.
+> Pretendard JP와 noMeiryoUI로 윈도우 시스템 글꼴을 바꾸고, MacType의 FreeType 렌더링을 적용해 macOS나 리눅스와 비슷한 글꼴 환경을 만드는 방법을 소개합니다. 설치와 설정 과정, 브라우저·시작 메뉴·Java 앱에서 발생할 수 있는 문제의 해결 방법도 안내합니다.
 
 ---
 
@@ -20,13 +20,14 @@ notion_url: "https://www.notion.so/MAC-00cfa92b360245c6a08e5821c08f82ba"
 
 | 참고/링크 | [https://gigglehd.com/gg/bbs/12043933](https://gigglehd.com/gg/bbs/12043933) |
 
-![Image](image_ff2c75d7ee5d.webp)
+![Image](image_8fc96bc9825610d3418320ca.webp)
 
+GitHub 저장소: [https://github.com/Tatsu-syo/noMeiryoUI](https://github.com/Tatsu-syo/noMeiryoUI)
 이전부터 윈도우에서 맥과 리눅스와 같은 FreeType 렌더링을 사용하는 폰트로 바꾸기 위한 노력들은 계속해서 이루어졌습니다. 그중에서 제일 유명한 것이라면 아무래도 MacType이겠지요.
 
 다만, MacType은 폰트의 렌더링 엔진을 기존의 윈도우의 ClearType에서 FreeType으로 바꾸어 줄 뿐 폰트를 제대로 바꿔주진 않습니다. 폰트는 noMeiryoUI를 이용해 바꿔야 합니다.
 
-![Image](image_af2f29a1b52c.webp)
+![Image](image_8bd54203796c9d497a9d51f5.webp)
 
 그런데 이 내용들을 한꺼번에 정리해놓은 글을 찾기가 생각보다 쉽지 않았습니다.
 
@@ -223,7 +224,7 @@ ClearTypeLevel=1
 >
 >
 
-![Image](image_063a3368cf90.webp)
+![Image](image_365510497a1ed0f27a76f198.webp)
 
 간혹 시작메뉴 부분이 폰트가 바뀌질 않고 기존 윈도우 폰트들로 돌아오는 경우가 있습니다. 아마도 MacType보다 explorer.exe가 먼저 실행되면서 생기는 문제가 아닐까 추정되는데 이런 경우 작업관리자에서 용량 큰 explorer.exe를 강제 종료합니다.
 

@@ -21,9 +21,8 @@ notion_id: "3b41bab9-e3f8-816c-b83d-ce244552687f"
 - 다섯 단계 루프가 돌고, 마지막에는 LLM 없이 돌아가는 매크로와 파이썬 클라이언트가 남습니다.
 ![Image](image_6e07327802b30cf5f632ac36.webp)
 
+GitHub 저장소: [https://github.com/greekr4/rever-browser](https://github.com/greekr4/rever-browser)
 공식 API가 없는 사이트에서 데이터를 가져와야 할 때, 어떻게 하시나요? 보통은 브라우저 개발자 도구를 열고 네트워크 탭을 뒤집니다. 어떤 요청이 가는지, 헤더는 뭘 붙이는지, 서명은 어떻게 만드는지 하나씩 따라가죠. 그런데 이 과정을 에이전트에게 통째로 맡기면 어떨까요? `rever-browser`는 바로 그 일을 하는 데스크톱 브라우저입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=k-kSgQ_7ukc)
 
 ## 웹 리버싱, 도대체 뭘까요?
 
@@ -90,4 +89,6 @@ cargo run -p rever -- <url>
 ```
 
 소스 빌드라 진입 장벽은 있지만, 방향은 분명합니다. 브라우저 에이전트의 다음 질문은 "화면을 어떻게 클릭할까"가 아니라 "뒤에서 무슨 요청이 오갈까"입니다. 내 사이트의 보안 검사를 해보고 싶다면, 이 도구가 그 질문에 답하는 가장 직접적인 방법입니다!
+
+원본 링크: [https://news.hada.io/topic?id=32167](https://news.hada.io/topic?id=32167)
 

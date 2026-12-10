@@ -4,7 +4,7 @@ date: 2026-11-13T00:00:00.000Z
 draft: false
 tags: ["agent","mcp"]
 series: ["AI Harness"]
-description: "estella는 2D와 3D를 한 엔진에 담은 빠른 게임 엔진입니다. TypeScript SDK로 게임 로직을 쓰고, C++ 코어가 WebAssembly로 빠르게 그립니다. 에디터 자체가 MCP 서버라서, 에이전트가 181개 도구를 직접 써서 게임을 만들고 확인하고 배포까지 돕습니다. 호출 한 번이 실행 취소 한 번이라 안전합니다. 프로젝트 하나가 웹·데스크톱·미니게임·플레이어블 광고·네이티브 모바일까지 나갑니다. 런타임과 SDK는 Apache-2.0이지만, 에디터 소스는 비공개이고 Spine은 별도 라이선스가 필요합니다."
+description: "estella unifica lo sviluppo di giochi 2D e 3D in un unico motore, con logica in TypeScript e un core C++ ad alte prestazioni. Il suo editor funge da server MCP, permettendo agli agenti di creare, testare e distribuire giochi tramite 181 strumenti, con controlli di sicurezza e annullamento delle modifiche. Da un solo progetto si può esportare su web, desktop, minigiochi, annunci giocabili e dispositivi mobili nativi; runtime e SDK sono open source con licenza Apache-2.0, mentre l’editor è un prodotto separato."
 featured_image: "image_8fff98a8b2e6827d027b0c6d.webp"
 notion_id: "4171bab9-e3f8-81e5-a256-df0d208a1cab"
 ---
@@ -12,7 +12,7 @@ notion_id: "4171bab9-e3f8-81e5-a256-df0d208a1cab"
 # estella: 2D와 3D를 한 엔진에 담고, 에이전트가 직접 게임을 만듭니다
 
 > **Summary**
-> estella는 2D와 3D를 한 엔진에 담은 빠른 게임 엔진입니다. TypeScript SDK로 게임 로직을 쓰고, C++ 코어가 WebAssembly로 빠르게 그립니다. 에디터 자체가 MCP 서버라서, 에이전트가 181개 도구를 직접 써서 게임을 만들고 확인하고 배포까지 돕습니다. 호출 한 번이 실행 취소 한 번이라 안전합니다. 프로젝트 하나가 웹·데스크톱·미니게임·플레이어블 광고·네이티브 모바일까지 나갑니다. 런타임과 SDK는 Apache-2.0이지만, 에디터 소스는 비공개이고 Spine은 별도 라이선스가 필요합니다.
+> estella unifica lo sviluppo di giochi 2D e 3D in un unico motore, con logica in TypeScript e un core C++ ad alte prestazioni. Il suo editor funge da server MCP, permettendo agli agenti di creare, testare e distribuire giochi tramite 181 strumenti, con controlli di sicurezza e annullamento delle modifiche. Da un solo progetto si può esportare su web, desktop, minigiochi, annunci giocabili e dispositivi mobili nativi; runtime e SDK sono open source con licenza Apache-2.0, mentre l’editor è un prodotto separato.
 
 ---
 
@@ -21,11 +21,10 @@ notion_id: "4171bab9-e3f8-81e5-a256-df0d208a1cab"
 - 프로젝트 하나가 웹·데스크톱·미니게임·플레이어블 광고·네이티브 모바일까지 나갑니다. 런타임과 SDK는 `Apache-2.0`입니다.
 ![Image](image_8fff98a8b2e6827d027b0c6d.webp)
 
+GitHub 저장소: [https://github.com/esengine/estella](https://github.com/esengine/estella)
 게임 하나 만들어보고 싶으시죠? 그런데 막상 엔진을 고르려 하면 질문이 끝없이 늘어납니다. 2D만 할까요, 3D까지 할까요? 웹으로 낼까요, 앱으로 낼까요? 에디터는 또 따로 배워야 할까요?
 
 estella는 이 질문을 줄이는 쪽을 택했습니다. 2D와 3D를 한 엔진에 담고, 한 프로젝트에서 다섯 갈래로 내보냅니다. 거기에 에이전트까지 에디터 안에서 일합니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=JxI3Eu5DPwE)
 
 ## 왜 엔진 고르기가 어려울까요?
 
@@ -105,4 +104,6 @@ flowchart TD
 답은 게임 그 자체입니다. 어떤 장면을 만들고, 어떤 재미를 줄지 정하는 일 말입니다. 엔진이 무거운 일을 덜어줄수록, 그 질문에 답할 시간이 늘어납니다!
 
 estella는 2026년 1월 25일에 처음 공개되었습니다. 2026년 11월 23일 기준으로 별 1,293개와 포크 312개를 받았습니다. 아직 젊은 엔진입니다. 그래서 지금 시작하면, 엔진이 크는 과정을 함께 볼 수 있습니다. 게임 하나, 지금 시작해 보시겠어요?
+
+원본 링크: [https://github.com/esengine/estella](https://github.com/esengine/estella)
 

@@ -23,9 +23,8 @@ notion_id: "42d1bab9-e3f8-81f4-9d28-fcbdfc83d22e"
 - 코드는 Apache 2.0이지만 모델 가중치는 별도 라이선스라 상업 사용 조건을 봐야 합니다!
 ![Image](image_ec4adcd3a42b1cb59977a2c9.webp)
 
+GitHub 저장소: [https://github.com/datalab-to/surya](https://github.com/datalab-to/surya)
 스캔한 문서를 텍스트로 바꾸는 일은 쉬워 보입니다. 그런데 표가 깨지고, 읽기 순서가 뒤섞이고, 제목과 본문이 섞이면 그때부터 진짜 일이 시작되죠. Surya는 그 구조까지 한 모델로 읽겠다는 접근입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=y2-43qylYVg)
 
 ## 한 모델이 무엇을 읽을까요?
 
@@ -57,4 +56,6 @@ flowchart TD
 상업 사용 전에는 가중치 라이선스를 꼭 확인해야 합니다. 연구·개인·소규모 스타트업은 무료지만, 그 이상은 별도 계약이 필요합니다. 성능과 조건을 같이 보는 것이 이 도구의 사용법입니다!
 
 실무에서는 샘플 문서로 먼저 재는 편이 좋습니다. 표가 많은 보고서, 다단 편집 논문, 오래된 스캔본처럼 성격이 다른 페이지를 섞어 보면 약점이 드러납니다. 오래된 스캔은 벤치마크에서도 가장 어려운 범주로 남았습니다. 평균 점수보다 내 문서에서의 실패 양상을 보는 것이 도입 판단에 더 가깝습니다. 어떤 문서부터 시험해 보시겠어요?
+
+원본 링크: [https://github.com/datalab-to/surya](https://github.com/datalab-to/surya)
 

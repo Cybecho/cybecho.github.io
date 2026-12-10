@@ -2,11 +2,10 @@
 title: "Arch Linux HDMI Monitor setting"
 date: 2024-01-09T00:00:00.000Z
 draft: false
-tags: ["Arch", "ubuntu"]
+tags: ["Arch","ubuntu"]
 series: ["Let's Linux!"]
 description: "Arch Linux에서 HDMI 모니터를 설정하는 방법에 대한 안내로, xorg-xrandr와 mons 패키지를 사용하여 모니터를 감지하고 설정하는 방법을 설명합니다. HDMI 모니터가 감지되지 않을 경우 그래픽 드라이버 설치 및 업데이트 방법도 포함되어 있으며, Mesa와 AMD GPU 드라이버 설치 방법이 자세히 설명되어 있습니다."
 notion_id: "09824508-16f4-4e87-8175-dd92d1385869"
-notion_url: "https://www.notion.so/Arch-Linux-HDMI-Monitor-setting-0982450816f44e878175dd92d1385869"
 ---
 
 # Arch Linux HDMI Monitor setting
@@ -23,7 +22,7 @@ notion_url: "https://www.notion.so/Arch-Linux-HDMI-Monitor-setting-0982450816f44
 >
 > ---
 >
-> [Arch Linux AUR 활성화 (pacaur)](https://www.notion.so/cb4ee06d30274b8598a0d84638fe1126) 
+> [Arch Linux AUR 활성화 (pacaur)](https://app.notion.com/p/cb4ee06d30274b8598a0d84638fe1126) 
 >
 >
 

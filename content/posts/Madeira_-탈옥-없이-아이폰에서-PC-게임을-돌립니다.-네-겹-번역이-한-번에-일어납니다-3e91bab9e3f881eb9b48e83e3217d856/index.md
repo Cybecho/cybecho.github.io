@@ -20,9 +20,8 @@ notion_id: "3e91bab9-e3f8-81eb-9b48-e83e3217d856"
 - 다만 연구 프로젝트라 게임마다 성능이 다르고, JIT 디버거 연결과 매주 사이드로드 갱신이 필요합니다.
 ![Image](image_63c5092a9e9d650f9a896696.webp)
 
+GitHub 저장소: [https://github.com/willfaust/Madeira](https://github.com/willfaust/Madeira)
 지하철에서 스팀 라이브러리를 열어본 적 있으시죠? 집 PC에 깔린 게임이 손안의 아이폰에서도 돌아가면 좋겠다는 생각이 들 때가 있습니다. 클라우드도, 원격 데스크톱도 아닙니다. 아이폰 안에서 게임이 직접 돌아갑니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=00sEsT_viD8)
 
 ## 네 겹 번역, 어떻게 돌아갈까요?
 
@@ -78,4 +77,6 @@ flowchart TD
 한 가지 주의할 점이 있습니다. 포크에 들어간 작업 중 상당수가 AI 도움을 받아 만들어졌습니다. 상류 프로젝트 중 일부는 AI로 만든 코드를 받지 않으므로, 이 포크의 변경분을 상류에 그대로 보내면 안 됩니다. 라이선스가 허용해도, 기여 정책은 따로 확인해야 합니다.
 
 연구 프로젝트의 매력은 끝이 열려 있다는 점입니다. 오늘은 두 개 게임이 돌아가지만, 내일은 어떤 게임이 돌아갈지 모릅니다. 아이폰이 PC 게임기가 되는 상상, 이제 번역 네 겹으로 현실이 되고 있습니다.
+
+원본 링크: [https://github.com/willfaust/Madeira](https://github.com/willfaust/Madeira)
 

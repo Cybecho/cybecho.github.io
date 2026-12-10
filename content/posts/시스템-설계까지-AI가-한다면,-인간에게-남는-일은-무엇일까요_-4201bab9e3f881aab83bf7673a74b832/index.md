@@ -3,7 +3,7 @@ title: "시스템 설계까지 AI가 한다면, 인간에게 남는 일은 무�
 date: 2026-11-22T00:00:00.000Z
 draft: false
 series: ["Essays"]
-description: "몇 달 전만 해도 \"시스템을 설계하는 사람이 AI 시대의 주역\"이라는 말이 당연하게 들렸습니다. 그런데 그 자리까지 AI가 올라오는 속도가 이미 예상을 뒤집고 있습니다. 단순 지식은 물론, 맥락을 꿰뚫어 구조화하는 일까지 한 단계 더 추상화되면 기술로 해결됩니다. 인간이 기여할 자리는 갈수록 좁아집니다. 생존의 문제가 사라진 뒤에는 각자가 존재의 의미를 스스로 정의해야 하는 시대가 옵니다. 희망은 혼자 찾는 게 아니라, 함께 머리를 맞대고 고민하는 데서 나옵니다."
+description: "AI가 단순 지식뿐 아니라 시스템 설계와 맥락을 엮는 일까지 빠르게 대신하면서 인간이 기여할 영역은 좁아지고 있다. 생존 문제가 해결된 뒤에는 각자가 삶의 의미를 정의해야 하며, 무엇을 위해 사는지 함께 고민하는 데서 희망을 찾아야 한다."
 featured_image: "image_1f2b8c5035702db6c5c19dc6.webp"
 notion_id: "4201bab9-e3f8-81aa-b83b-f7673a74b832"
 ---
@@ -11,7 +11,7 @@ notion_id: "4201bab9-e3f8-81aa-b83b-f7673a74b832"
 # 시스템 설계까지 AI가 한다면, 인간에게 남는 일은 무엇일까요?
 
 > **Summary**
-> 몇 달 전만 해도 "시스템을 설계하는 사람이 AI 시대의 주역"이라는 말이 당연하게 들렸습니다. 그런데 그 자리까지 AI가 올라오는 속도가 이미 예상을 뒤집고 있습니다. 단순 지식은 물론, 맥락을 꿰뚫어 구조화하는 일까지 한 단계 더 추상화되면 기술로 해결됩니다. 인간이 기여할 자리는 갈수록 좁아집니다. 생존의 문제가 사라진 뒤에는 각자가 존재의 의미를 스스로 정의해야 하는 시대가 옵니다. 희망은 혼자 찾는 게 아니라, 함께 머리를 맞대고 고민하는 데서 나옵니다.
+> AI가 단순 지식뿐 아니라 시스템 설계와 맥락을 엮는 일까지 빠르게 대신하면서 인간이 기여할 영역은 좁아지고 있다. 생존 문제가 해결된 뒤에는 각자가 삶의 의미를 정의해야 하며, 무엇을 위해 사는지 함께 고민하는 데서 희망을 찾아야 한다.
 
 ---
 
@@ -21,8 +21,6 @@ notion_id: "4201bab9-e3f8-81aa-b83b-f7673a74b832"
 ![Image](image_1f2b8c5035702db6c5c19dc6.webp)
 
 AI가 글을 쓰고, 코드를 짜고, 그림을 그리는 걸 보면서 "그래도 이건 인간만 할 수 있겠지"라고 생각해 본 적 있으시죠? 그런데 그 "이것"의 범위가 몇 달 사이에도 계속 줄고 있습니다. 이 글은 한 멘토와의 대화에서 나온 생각을 정리한 것입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=sL0R_xMVZlA)
 
 🔗 [https://youtube.com/post/UgkxH5-8dAp6tiqTcKLNYV7yIQ66hwBUy3Ph](https://youtube.com/post/UgkxH5-8dAp6tiqTcKLNYV7yIQ66hwBUy3Ph)
 
@@ -74,4 +72,6 @@ flowchart LR
 딱 3년만 지켜보라고 합니다. 지금 인간들이 하고 있는 일들이 대체되는 속도를요. "굳이 인간이 해야 돼?"라는 질문이 당연해질 거라고 합니다.
 
 그럼에도 우리는 희망을 찾아야 합니다. 이제는 정말 모두가 머리를 맞대고 고민해 봐야 합니다. 남는 질문은 "무엇을 할 수 있느냐"가 아니라 "무엇을 위해 사느냐"입니다. 그 답은 혼자 찾기보다, 함께 고민할 때 더 또렷해집니다!
+
+원본 링크: [https://youtube.com/post/UgkxH5-8dAp6tiqTcKLNYV7yIQ66hwBUy3Ph?surface=shorts&data=AUylCEuqxTHG3tvKsrCVZcBTjfV15xv8LHO2t9xZ7ZNQMljSSPXkcNfjhVvcyof0VIZ5n22PJYsRYJxO&si=TSFCyCMu84zWAKbf](https://youtube.com/post/UgkxH5-8dAp6tiqTcKLNYV7yIQ66hwBUy3Ph?surface=shorts&data=AUylCEuqxTHG3tvKsrCVZcBTjfV15xv8LHO2t9xZ7ZNQMljSSPXkcNfjhVvcyof0VIZ5n22PJYsRYJxO&si=TSFCyCMu84zWAKbf)
 

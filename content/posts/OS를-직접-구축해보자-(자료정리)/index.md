@@ -4,7 +4,7 @@ date: 2026-01-02T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["Dev Environment"]
-description: "운영체제 개발을 위한 필수 지식, 튜토리얼, 아키텍처별 학습 경로, 학습용 프로젝트, 개발 단계별 자료, 교재 및 강좌, 개발 환경과 디버깅, 커뮤니티 지원, 권장 학습 로드맵, 아키텍처 선택 가이드를 포함한 포괄적인 자료를 제공. 각 단계에서 필요한 리소스와 링크를 통해 운영체제 구축의 기초부터 고급 기능까지 체계적으로 학습할 수 있도록 안내."
+description: "OS를 직접 구축하는 데 필요한 사전 지식, 크로스 컴파일·에뮬레이터·디버깅 환경, 단계별 튜토리얼과 학습용 OS 자료를 폭넓게 소개한다. x86-64, ARM, RISC-V의 특징과 학습 경로를 비교하고, 부트로더부터 메모리 관리, 프로세스, 인터럽트, 파일 시스템, 유저 모드까지 이어지는 단계별 로드맵을 제안한다."
 featured_image: "image_c0f0ecc0fc0a99738196c603.webp"
 notion_id: "2dc1bab9-e3f8-81cd-a31c-d1b35bbf40e2"
 ---
@@ -12,11 +12,13 @@ notion_id: "2dc1bab9-e3f8-81cd-a31c-d1b35bbf40e2"
 # OS를 직접 구축해보자 (자료정리)
 
 > **Summary**
-> 운영체제 개발을 위한 필수 지식, 튜토리얼, 아키텍처별 학습 경로, 학습용 프로젝트, 개발 단계별 자료, 교재 및 강좌, 개발 환경과 디버깅, 커뮤니티 지원, 권장 학습 로드맵, 아키텍처 선택 가이드를 포함한 포괄적인 자료를 제공. 각 단계에서 필요한 리소스와 링크를 통해 운영체제 구축의 기초부터 고급 기능까지 체계적으로 학습할 수 있도록 안내.
+> OS를 직접 구축하는 데 필요한 사전 지식, 크로스 컴파일·에뮬레이터·디버깅 환경, 단계별 튜토리얼과 학습용 OS 자료를 폭넓게 소개한다. x86-64, ARM, RISC-V의 특징과 학습 경로를 비교하고, 부트로더부터 메모리 관리, 프로세스, 인터럽트, 파일 시스템, 유저 모드까지 이어지는 단계별 로드맵을 제안한다.
 
 ---
 
 ![Image](image_c0f0ecc0fc0a99738196c603.webp)
+
+GitHub 저장소: [https://github.com/babbleberry/rpi4-osdev](https://github.com/babbleberry/rpi4-osdev)
 
 🔗 [https://www.perplexity.ai/search/0dc30e87-9cb3-4b9f-9b3e-6718de2710bc](https://www.perplexity.ai/search/0dc30e87-9cb3-4b9f-9b3e-6718de2710bc)
 
@@ -284,4 +286,6 @@ Exception Level 모델(EL0-EL3)이 x86의 Ring 시스템보다 깔끔한 권한 
 | **RISC-V + xv6-riscv** | 현대적 설계, 탁월한 문서화, 가장 깔끔한 학습 경험 | OS 기본 원리 학습에 집중하고 싶은 분 |
 | **x86-64** | 가장 풍부한 커뮤니티 자료, 모든 PC에서 실행 가능 | 실용적 지식과 광범위한 지원 원하는 분 |
 | **ARM + Raspberry Pi** | 실제 하드웨어 제공, 임베디드 시스템 연관성 | 실물 장치에서 OS 실행 경험 원하는 분 |
+
+원본 링크: [https://www.perplexity.ai/search/0dc30e87-9cb3-4b9f-9b3e-6718de2710bc](https://www.perplexity.ai/search/0dc30e87-9cb3-4b9f-9b3e-6718de2710bc)
 

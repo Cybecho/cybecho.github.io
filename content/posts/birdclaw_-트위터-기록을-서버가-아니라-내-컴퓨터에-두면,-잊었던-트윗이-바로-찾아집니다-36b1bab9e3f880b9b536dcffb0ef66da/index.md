@@ -21,9 +21,8 @@ notion_id: "36b1bab9-e3f8-80b9-b536-dcffb0ef66da"
 - 백업은 Git 친화적인 텍스트 파일로 나가니, 기록이 특정 서비스에 갇히지 않습니다. 아직 개발 중이라 스키마가 바뀔 수 있다는 점은 알고 써야 합니다.
 ![Image](image_5834206605df1810a545c755.webp)
 
+GitHub 저장소: [https://github.com/steipete/birdclaw](https://github.com/steipete/birdclaw)
 몇 년 전에 좋아요를 눌렀던 트윗, 다시 보고 싶었던 적 있으시죠? X 검색창에 단어 하나를 쳐넣으면 최신 트윗 몇 개만 던져주고 마는 경우가 많습니다. 내 기록인데, 정작 내 손에 있는 게 아니라는 느낌을 받아보신 적 있으실 겁니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=VJ_GeNfZXrQ)
 
 ## 내 기록인데, 왜 내 손에 없을까요?
 

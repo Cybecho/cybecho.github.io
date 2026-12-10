@@ -5,8 +5,8 @@ draft: false
 tags: ["MAC"]
 series: ["Infra & Network"]
 description: "맥의 Secure Enclave를 이용한 SSH 키 관리 방식은 개인키를 보안 칩에서 격리하여 보호하고, 생체 인증을 통해 물리적 접근을 제어한다. 이는 기존의 파일 기반 키 관리 방식보다 높은 보안성을 제공하며, 키의 복제가 불가능하여 분실이나 도난 시에도 인증 정보의 오용을 방지한다. 이러한 시스템은 현대적인 보안 표준에 부합하는 우수한 인증 솔루션으로 평가된다."
+featured_image: "image_d642c6bfe46d2e91f40ccf3f.webp"
 notion_id: "1ab1bab9-e3f8-80c9-9e87-d5c097f63c36"
-notion_url: "https://www.notion.so/mac-ssh-1ab1bab9e3f880c99e87d5c097f63c36"
 ---
 
 # mac에서 ssh 키젠은 어디서 일어나는가?
@@ -16,7 +16,11 @@ notion_url: "https://www.notion.so/mac-ssh-1ab1bab9e3f880c99e87d5c097f63c36"
 
 ---
 
-![Image](image_1adb0eac7a7c.webp)
+GitHub 저장소: [https://github.com/maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
+
+![Image](image_d642c6bfe46d2e91f40ccf3f.webp)
+
+![Image](image_a9d9cd4f266758de3b5acc84.webp)
 
 🔗 [https://github.com/maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
 

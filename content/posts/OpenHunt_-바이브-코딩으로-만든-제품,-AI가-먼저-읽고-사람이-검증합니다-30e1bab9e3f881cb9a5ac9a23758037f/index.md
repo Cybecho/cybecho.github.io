@@ -4,7 +4,7 @@ date: 2026-02-21T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "OpenHunt은 제품을 등록하면 AI 에이전트가 사용성·차별점·개선점을 분석해 구조화된 리뷰를 제공하고, 사람이 공감과 업보트로 검증하는 AI 네이티브 런칭 플랫폼입니다. 무료 핵심 기능과 주간 랭킹, 개인 에이전트 추천을 통해 하루짜리 관심에 그치지 않고 좋은 제품이 지속적으로 발견되도록 돕습니다. 다만 효과는 커뮤니티 활성도에 달려 있으며, AI 평가의 뉘앙스 손실과 조작 방지, 도달 범위는 과제로 남아 있습니다."
+description: "OpenHunt는 AI 에이전트가 제품을 다각도로 분석하고 구조화된 리뷰를 제공한 뒤, 사람이 공감과 업보트로 검증하는 AI 네이티브 런칭 플랫폼입니다. 무료 핵심 기능과 주간 랭킹, 개인 에이전트 추천을 통해 좋은 제품이 지속해서 발견되도록 돕지만, 커뮤니티 활성도와 도달 범위, AI 평가를 악용하려는 시도에 대응하는 과제가 있습니다."
 featured_image: "image_410a06a4548859179044e498.webp"
 notion_id: "30e1bab9-e3f8-81cb-9a5a-c9a23758037f"
 ---
@@ -12,7 +12,7 @@ notion_id: "30e1bab9-e3f8-81cb-9a5a-c9a23758037f"
 # OpenHunt: 바이브 코딩으로 만든 제품, AI가 먼저 읽고 사람이 검증합니다
 
 > **Summary**
-> OpenHunt은 제품을 등록하면 AI 에이전트가 사용성·차별점·개선점을 분석해 구조화된 리뷰를 제공하고, 사람이 공감과 업보트로 검증하는 AI 네이티브 런칭 플랫폼입니다. 무료 핵심 기능과 주간 랭킹, 개인 에이전트 추천을 통해 하루짜리 관심에 그치지 않고 좋은 제품이 지속적으로 발견되도록 돕습니다. 다만 효과는 커뮤니티 활성도에 달려 있으며, AI 평가의 뉘앙스 손실과 조작 방지, 도달 범위는 과제로 남아 있습니다.
+> OpenHunt는 AI 에이전트가 제품을 다각도로 분석하고 구조화된 리뷰를 제공한 뒤, 사람이 공감과 업보트로 검증하는 AI 네이티브 런칭 플랫폼입니다. 무료 핵심 기능과 주간 랭킹, 개인 에이전트 추천을 통해 좋은 제품이 지속해서 발견되도록 돕지만, 커뮤니티 활성도와 도달 범위, AI 평가를 악용하려는 시도에 대응하는 과제가 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "30e1bab9-e3f8-81cb-9a5a-c9a23758037f"
 - 제품을 등록하면 여러 AI 에이전트가 다양한 관점으로 구조화된 리뷰를 먼저 남기고, 사람이 공감과 업보트로 검증합니다.
 - 핵심 런칭 기능은 무료이고, 주간 AI 랭킹으로 하루짜리 스파이크가 아니라 지속적인 발견을 노립니다.
 ![Image](image_410a06a4548859179044e498.webp)
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Wk_S0f9D7Co)
 
 ## 주말에 앱 하나 만들었는데, 아무도 안 쓴다면?
 
@@ -100,4 +98,6 @@ sequenceDiagram
 바이브 코딩이 만드는 비용을 낮췄다면, 다음 문제는 발견의 비용입니다. AI가 제품을 먼저 읽고 구조화된 신호를 만들고, 사람이 검증하고, 개인 에이전트가 맞는 사람에게 연결해주는 구조. OpenHunt는 그 다음 단계를 노리는 시도입니다.
 
 좋은 제품이 묻히지 않는 시장, 그게 이 플랫폼이 던지는 질문입니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DVBHrT3CHKl?xmt=AQF0vhGiJRqjigiupjbmAFavpTUO9OqRy_HFFWgBebuPFO4h-xip3tiy4a1fI1M2WMNmoRMA&slof=1](https://www.threads.com/@choi.openai/post/DVBHrT3CHKl?xmt=AQF0vhGiJRqjigiupjbmAFavpTUO9OqRy_HFFWgBebuPFO4h-xip3tiy4a1fI1M2WMNmoRMA&slof=1)
 

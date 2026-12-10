@@ -21,9 +21,8 @@ notion_id: "3f61bab9-e3f8-814d-940f-e3e39cf09dbd"
 - 장면 목록의 문장·색·카메라 값만 바꾸면 내 영상이 됩니다. 렌더링은 한 줄 명령어로 끝납니다.
 ![Image](image_108f80a5fbf0dd2a2ce91ba5.webp)
 
+GitHub 저장소: [https://github.com/mrsarac/ff-tracking](https://github.com/mrsarac/ff-tracking)
 에이전트가 터미널에 글을 쓰는 장면을 영상으로 남기고 싶다고요? 화면 녹화를 켜면 될까요? 녹화 버튼을 누르는 순간 카메라는 고정되고, 소리는 따로 녹음해야 하고, 자막은 또 따로 입혀야 합니다. 그런데 촬영도 녹음도 없이, 코드만으로 6초짜리 영상을 완성했다면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=0Ntthwpfd8Q)
 
 ## 화면 속에서는 무슨 일이 벌어질까요?
 
@@ -80,4 +79,6 @@ flowchart TD
 ```
 
 촬영은 카메라가 하는 일이라고 믿었습니다. 그런데 이 6초는 말합니다. 카메라도, 소리도, 결국은 코드로 쓸 수 있다고요!
+
+원본 링크: [https://github.com/mrsarac/ff-tracking](https://github.com/mrsarac/ff-tracking)
 

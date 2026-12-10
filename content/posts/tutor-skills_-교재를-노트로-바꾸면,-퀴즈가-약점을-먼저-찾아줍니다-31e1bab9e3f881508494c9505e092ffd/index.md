@@ -21,9 +21,8 @@ notion_id: "31e1bab9-e3f8-8150-8494-c9505e092ffd"
 - 문서 모드 9단계와 코드베이스 모드 9단계가 따로 있어, 교재 공부와 새 프로젝트 온보딩을 같은 구조로 돌릴 수 있습니다.
 ![Image](image_8b29966c5eae18af457c039d.webp)
 
+GitHub 저장소: [https://github.com/bevibing/tutor-skills](https://github.com/bevibing/tutor-skills)
 시험 전날, 교재를 세 번이나 읽었는데 막상 문제 앞에서는 손이 멈춘 적 있으시죠? 읽을 때는 다 아는 것 같은데, 물으면 입이 안 떨어집니다. 왜 그럴까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=BGg-eWQk6bk)
 
 ## 읽는 것과 아는 것은 왜 다를까요?
 
@@ -90,4 +89,6 @@ stateDiagram-v2
 설치는 스킬 마켓플레이스에서 `tutor-skills`를 검색해 추가하면 됩니다. 클로드 코드 CLI와 옵시디언이 필요합니다. MIT 라이선스입니다.
 
 공부는 읽는 양이 아니라, 물음에 답한 횟수로 쌓입니다. 노트 한 권보다 약점을 아는 지도 한 장이 먼저입니다!
+
+원본 링크: [https://news.hada.io/topic?id=27156](https://news.hada.io/topic?id=27156)
 

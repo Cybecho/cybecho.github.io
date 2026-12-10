@@ -21,9 +21,8 @@ notion_id: "41b1bab9-e3f8-8178-9480-e038ba5f0d2d"
 - 플러그인 자체는 무료이고 MIT 라이선스입니다. 그림과 3D 비용만 각 서비스에 직접 내고, 유료 단계마다 금액을 확인받고 진행합니다.
 ![Image](image_772a5a11334af8ed159d0158.webp)
 
+GitHub 저장소: [https://github.com/Sunghwan0112/spritecast](https://github.com/Sunghwan0112/spritecast)
 게임 캐릭터 하나를 8방향으로 걷게 만들어 본 적 있으시죠? 앞·뒤·옆·대각선, 방향마다 다리를 그려야 합니다. 한 장만 잘 그리면 끝이 아닙니다. 여덟 장이 모두 같은 사람이어야 하고, 다리는 번갈아 움직여야 합니다. 손으로 그리면 며칠이 걸리는 작업입니다. AI 이미지 모델에 맡기면 어떨까요? 예쁜 그림은 나옵니다. 그런데 걷지는 않습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ZLogvXzKDws)
 
 ## 이미지 모델 혼자서는 왜 걷게 못 만들까요?
 
@@ -110,4 +109,6 @@ flowchart TB
 이 글은 게임 엔진 소개가 아닙니다. P356에서 다룬 estella가 2D와 3D를 한 엔진에 담아 에이전트가 게임 자체를 만드는 도구라면, spritecast는 게임에 들어갈 그림 자산, 그중에서도 스프라이트만 만드는 플러그인입니다. 영상 시스템인 P321의 OpenMontage와도 다릅니다. 게임의 몸통이 아니라, 그 몸통 위를 걷는 캐릭터와 소품을 만드는 도구입니다!
 
 그림 한 장이 게임 캐릭터가 되는 시대입니다. 이제 남은 질문은 하나입니다. 어떤 캐릭터를 걷게 만들어 볼까요?
+
+원본 링크: [https://github.com/Sunghwan0112/spritecast](https://github.com/Sunghwan0112/spritecast)
 

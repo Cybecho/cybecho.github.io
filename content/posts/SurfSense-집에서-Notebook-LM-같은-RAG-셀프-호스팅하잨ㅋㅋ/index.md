@@ -3,7 +3,7 @@ title: "SurfSense 집에서 Notebook LM 같은 RAG 셀프 호스팅하잨ㅋㅋ"
 date: 2025-12-27T15:07:00.000Z
 draft: false
 series: ["Let's Open Source"]
-description: "SurfSense는 개인 지식을 통합하는 오픈소스 AI 연구 비서로, 내부 문서와 인증이 필요한 자료를 처리할 수 있습니다. 20초 만에 팟캐스트를 생성하고, 하이브리드 검색 기능으로 정확한 정보를 찾으며, 다양한 파일 형식을 지원합니다. Ollama와 통합하여 모든 처리를 로컬에서 실행하며, 빠르게 성장하는 커뮤니티와 함께 다양한 설치 방법을 제공합니다."
+description: "SurfSense ist ein quelloffener, selbst gehosteter KI-Forschungsassistent, der private Dokumente und geschützte Inhalte in einer zentralen Wissensbasis vereint. Er bietet lokale Verarbeitung mit Ollama, hybride Suche, Unterstützung für zahlreiche Dateiformate und Podcast-Erstellung und kann über Cloud, Docker oder manuell eingerichtet werden."
 featured_image: "image_4bd52468392d2faaf5d5b435.webp"
 notion_id: "2d61bab9-e3f8-802f-8cf7-f3dbafd17712"
 ---
@@ -11,11 +11,13 @@ notion_id: "2d61bab9-e3f8-802f-8cf7-f3dbafd17712"
 # SurfSense 집에서 Notebook LM 같은 RAG 셀프 호스팅하잨ㅋㅋ
 
 > **Summary**
-> SurfSense는 개인 지식을 통합하는 오픈소스 AI 연구 비서로, 내부 문서와 인증이 필요한 자료를 처리할 수 있습니다. 20초 만에 팟캐스트를 생성하고, 하이브리드 검색 기능으로 정확한 정보를 찾으며, 다양한 파일 형식을 지원합니다. Ollama와 통합하여 모든 처리를 로컬에서 실행하며, 빠르게 성장하는 커뮤니티와 함께 다양한 설치 방법을 제공합니다.
+> SurfSense ist ein quelloffener, selbst gehosteter KI-Forschungsassistent, der private Dokumente und geschützte Inhalte in einer zentralen Wissensbasis vereint. Er bietet lokale Verarbeitung mit Ollama, hybride Suche, Unterstützung für zahlreiche Dateiformate und Podcast-Erstellung und kann über Cloud, Docker oder manuell eingerichtet werden.
 
 ---
 
 ![Image](image_4bd52468392d2faaf5d5b435.webp)
+
+GitHub 저장소: [https://github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)
 
 # SurfSense: 당신만의 AI 연구 비서를 로컬에서 구축하다
 
@@ -57,4 +59,6 @@ PDF, DOCX는 기본이고 EPUB, ODT, 심지어 WPS 파일까지. 오디오와 �
 1. **Docker**: 5분 안에 자체 호스팅 완료
 1. **Manual**: 완전한 커스터마이징을 원한다면
 오픈소스, 자체 호스팅 가능, 그리고 진짜 나만의 AI 연구 비서. SurfSense는 그냥 또 하나의 AI 도구가 아닙니다. 당신의 모든 디지털 지식을 하나로 연결하는 중앙 허브입니다.
+
+원본 링크: [https://github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)
 

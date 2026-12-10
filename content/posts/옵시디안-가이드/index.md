@@ -5,8 +5,8 @@ draft: false
 tags: ["obsidian"]
 series: ["Tips"]
 description: "옵시디언을 사용하기 위한 준비와 추천 사이트, 튜토리얼 링크가 포함되어 있으며, 다양한 플러그인과 시간 관리 도구에 대한 정보도 제공된다."
+featured_image: "image_b70947849c92e51d0c1c58fe.webp"
 notion_id: "f44f605d-ea1f-4c4f-a732-f9e11042ff5a"
-notion_url: "https://www.notion.so/f44f605dea1f4c4fa732f9e11042ff5a"
 ---
 
 # 옵시디안 가이드
@@ -17,7 +17,7 @@ notion_url: "https://www.notion.so/f44f605dea1f4c4fa732f9e11042ff5a"
 ---
 
 
-![Image](image_49f5a6ca9beb.webp)
+![Image](image_b70947849c92e51d0c1c58fe.webp)
 
 ---
 
@@ -30,8 +30,6 @@ notion_url: "https://www.notion.so/f44f605dea1f4c4fa732f9e11042ff5a"
 # 각종 튜토리얼
 
 🔗 [https://www.youtube.com/watch?v=IGcD8hoHnu4&list=PLy4SLsxzyLUUJlu0L-_U7c1jy_bqvPMR6](https://www.youtube.com/watch?v=IGcD8hoHnu4&list=PLy4SLsxzyLUUJlu0L-_U7c1jy_bqvPMR6)
-
-🔗 [https://www.youtube.com/watch?v=3DvKX5fe9sc&list=PLy4SLsxzyLUXWGeigCsuP_xOUQ5sODiVC](https://www.youtube.com/watch?v=3DvKX5fe9sc&list=PLy4SLsxzyLUXWGeigCsuP_xOUQ5sODiVC)
 
 🔗 [https://velog.io/@joshuara7235/옵시디언-사용해-보실래요](https://velog.io/@joshuara7235/옵시디언-사용해-보실래요)
 

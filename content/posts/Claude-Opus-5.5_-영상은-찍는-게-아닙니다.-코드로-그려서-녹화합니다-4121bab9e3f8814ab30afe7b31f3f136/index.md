@@ -4,7 +4,7 @@ date: 2026-11-08T00:00:00.000Z
 draft: false
 tags: ["video-generation","coding"]
 series: ["AI Media"]
-description: "Opus 5.5는 영상을 직접 생성하는 대신 시간에 따라 결정적으로 장면을 그리는 코드를 작성하고, 브라우저가 프레임을 렌더링해 MP4로 만듭니다. 명확한 지시, 레퍼런스, 프레임 검증이 좋은 결과의 핵심이며, 공개된 703개 프롬프트 모음집은 제작 패턴을 익히는 데 활용할 수 있습니다. 이 방식은 수정이 쉽고 모션 그래픽에 적합하지만, 실사 영상과 소리는 별도로 다뤄야 합니다."
+description: "Opus 5.5 tworzy animacje, pisząc kod, który przeglądarka renderuje, a następnie nagrywa do MP4. Kluczem jest deterministyczne generowanie każdej klatki na podstawie czasu oraz jasne prompty, odniesienia i iteracyjne sprawdzanie efektów. Publiczna kolekcja 703 promptów pomaga poznawać sprawdzone wzorce, choć metoda najlepiej sprawdza się w grafice ruchomej, a nie w realistycznych nagraniach."
 featured_image: "image_dbf45649157b43ed2fa824d4.webp"
 notion_id: "4121bab9-e3f8-814a-b30a-fe7b31f3f136"
 ---
@@ -12,7 +12,7 @@ notion_id: "4121bab9-e3f8-814a-b30a-fe7b31f3f136"
 # Claude Opus 5.5: 영상은 찍는 게 아닙니다. 코드로 그려서 녹화합니다
 
 > **Summary**
-> Opus 5.5는 영상을 직접 생성하는 대신 시간에 따라 결정적으로 장면을 그리는 코드를 작성하고, 브라우저가 프레임을 렌더링해 MP4로 만듭니다. 명확한 지시, 레퍼런스, 프레임 검증이 좋은 결과의 핵심이며, 공개된 703개 프롬프트 모음집은 제작 패턴을 익히는 데 활용할 수 있습니다. 이 방식은 수정이 쉽고 모션 그래픽에 적합하지만, 실사 영상과 소리는 별도로 다뤄야 합니다.
+> Opus 5.5 tworzy animacje, pisząc kod, który przeglądarka renderuje, a następnie nagrywa do MP4. Kluczem jest deterministyczne generowanie każdej klatki na podstawie czasu oraz jasne prompty, odniesienia i iteracyjne sprawdzanie efektów. Publiczna kolekcja 703 promptów pomaga poznawać sprawdzone wzorce, choć metoda najlepiej sprawdza się w grafice ruchomej, a nie w realistycznych nagraniach.
 
 ---
 
@@ -89,4 +89,6 @@ flowchart TD
 비슷한 주제의 글 세 편과 각도가 다릅니다. P320은 7단계 게이트를 두는 제작 지침서, P321은 12개 파이프라인을 갖춘 시스템, P336은 디자인 작업 공간 안에 들어간 모션 기능이었습니다. 이 글은 그 앞단, 현상 자체입니다. Opus 5.5가 코드를 쓰고 브라우저가 그리는 방식이 왜 바이럴이 됐는지, 그리고 그 프롬프트 703개가 어떻게 패턴 도서관이 됐는지를 다뤘습니다. 지침서도, 시스템도, 기능도 아닌, 시작점이 되는 이야기입니다.
 
 영상은 찍는 게 아닙니다. 코드로 그려서 녹화하는 것입니다. 그 문장 하나가 바뀌면, 모션 그래픽은 디자인 기술에서 글쓰기 기술로 옮겨갑니다!
+
+원본 링크: [https://www.threads.com/share/BAVauXozNH](https://www.threads.com/share/BAVauXozNH)
 

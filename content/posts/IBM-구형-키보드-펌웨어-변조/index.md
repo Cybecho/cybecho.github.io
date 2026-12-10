@@ -3,7 +3,7 @@ title: "IBM 구형 키보드 펌웨어 변조"
 date: 2025-02-10T03:09:00.000Z
 draft: false
 series: ["HW"]
-description: "구형 IBM 키보드에서 Fn 키를 Ctrl 키로, Ctrl 키를 Win 키로 재매핑하는 방법을 설명합니다. 레지스트리 편집기를 사용하여 Scancode Map 값을 수정하고, BIOS 설정을 통해 키 기능을 변경하는 방법도 안내합니다. 또한, KeyTweak, AutoHotkey와 같은 유틸리티를 활용하거나 물리적 하드웨어 개조 방법도 소개합니다. 각 방법의 장단점과 추천 순서도 포함되어 있습니다."
+description: "구형 IBM 키보드에서 Ctrl을 Win 키로 재매핑하는 방법으로 레지스트리나 SharpKeys를 소개하며, Fn 키는 하드웨어·펌웨어에서 처리될 수 있어 일반적인 소프트웨어 재매핑이 어려울 수 있다고 설명합니다. Fn 키 변경은 BIOS의 Fn/Ctrl 스왑이나 DIP 스위치 지원 여부를 확인하고, 지원되지 않으면 조합 키 대체나 하드웨어 개조를 고려할 수 있지만 모델 호환성과 개조 위험에 유의해야 합니다."
 featured_image: "image_e9e6194fa0da8c2de1dd22c9.webp"
 notion_id: "1961bab9-e3f8-805d-a851-fe877c67eb03"
 ---
@@ -11,11 +11,13 @@ notion_id: "1961bab9-e3f8-805d-a851-fe877c67eb03"
 # IBM 구형 키보드 펌웨어 변조
 
 > **Summary**
-> 구형 IBM 키보드에서 Fn 키를 Ctrl 키로, Ctrl 키를 Win 키로 재매핑하는 방법을 설명합니다. 레지스트리 편집기를 사용하여 Scancode Map 값을 수정하고, BIOS 설정을 통해 키 기능을 변경하는 방법도 안내합니다. 또한, KeyTweak, AutoHotkey와 같은 유틸리티를 활용하거나 물리적 하드웨어 개조 방법도 소개합니다. 각 방법의 장단점과 추천 순서도 포함되어 있습니다.
+> 구형 IBM 키보드에서 Ctrl을 Win 키로 재매핑하는 방법으로 레지스트리나 SharpKeys를 소개하며, Fn 키는 하드웨어·펌웨어에서 처리될 수 있어 일반적인 소프트웨어 재매핑이 어려울 수 있다고 설명합니다. Fn 키 변경은 BIOS의 Fn/Ctrl 스왑이나 DIP 스위치 지원 여부를 확인하고, 지원되지 않으면 조합 키 대체나 하드웨어 개조를 고려할 수 있지만 모델 호환성과 개조 위험에 유의해야 합니다.
 
 ---
 
 ![Image](image_e9e6194fa0da8c2de1dd22c9.webp)
+
+GitHub 저장소: [https://github.com/randyrants/sharpkeys](https://github.com/randyrants/sharpkeys)
 
 [https://www.reddit.com/r/thinkpad/comments/ondeco/how_to_swap_the_fn_ctrl_keys_on_the_sk8845_sk8835/](https://www.reddit.com/r/thinkpad/comments/ondeco/how_to_swap_the_fn_ctrl_keys_on_the_sk8845_sk8835/)
 

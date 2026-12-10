@@ -3,7 +3,7 @@ title: "Copyparty - 거의 모든 기기를 파일 서버로 만드는 오픈소
 date: 2025-07-30T02:38:00.000Z
 draft: false
 series: ["Let's Open Source"]
-description: "Copyparty는 파이썬 파일 하나로 다양한 기기를 파일 서버로 변환하는 오픈소스 프로젝트로, 복잡한 설정 없이 즉시 실행할 수 있는 실용성을 제공합니다. HTTP, WebDAV, FTP 등 다양한 프로토콜을 지원하며, 사용자 계정 관리와 임시 공유 링크 생성 기능도 포함되어 있습니다. 이 프로젝트는 안정적인 파일 전송과 함께 미디어 스트리밍, 파일 탐색 및 문서 편집 기능을 제공하여 개인 로컬 네트워크의 핵심 인프라로 자리 잡을 수 있습니다."
+description: "Copyparty는 Termux를 통해 안드로이드 기기에서도 간편하게 실행할 수 있는 다기능 오픈소스 파일 서버로, 다양한 전송 프로토콜과 이어받기, 스트리밍, 검색, 권한 관리 기능을 제공합니다. 불안정한 FTP 전송 문제를 해결해 개인 파일 공유와 사진 백업에 활용할 수 있으며, 지속적으로 운영하려면 계정과 접근 권한을 설정하고 HTTPS 및 자동 실행을 보완하는 것이 중요합니다."
 featured_image: "image_c9dd46cdca53ee4e9d62dc2d.webp"
 notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 ---
@@ -11,11 +11,13 @@ notion_id: "2401bab9-e3f8-80d4-9296-f15fe73d6138"
 # Copyparty - 거의 모든 기기를 파일 서버로 만드는 오픈소스
 
 > **Summary**
-> Copyparty는 파이썬 파일 하나로 다양한 기기를 파일 서버로 변환하는 오픈소스 프로젝트로, 복잡한 설정 없이 즉시 실행할 수 있는 실용성을 제공합니다. HTTP, WebDAV, FTP 등 다양한 프로토콜을 지원하며, 사용자 계정 관리와 임시 공유 링크 생성 기능도 포함되어 있습니다. 이 프로젝트는 안정적인 파일 전송과 함께 미디어 스트리밍, 파일 탐색 및 문서 편집 기능을 제공하여 개인 로컬 네트워크의 핵심 인프라로 자리 잡을 수 있습니다.
+> Copyparty는 Termux를 통해 안드로이드 기기에서도 간편하게 실행할 수 있는 다기능 오픈소스 파일 서버로, 다양한 전송 프로토콜과 이어받기, 스트리밍, 검색, 권한 관리 기능을 제공합니다. 불안정한 FTP 전송 문제를 해결해 개인 파일 공유와 사진 백업에 활용할 수 있으며, 지속적으로 운영하려면 계정과 접근 권한을 설정하고 HTTPS 및 자동 실행을 보완하는 것이 중요합니다.
 
 ---
 
 ![Image](image_c9dd46cdca53ee4e9d62dc2d.webp)
+
+GitHub 저장소: [https://github.com/9001/copyparty](https://github.com/9001/copyparty)
 
 > 두근거리는 윤태님의 오전 알람…
 > [https://news.hada.io/topic?id=22224&utm_source=slack&utm_medium=bot&utm_campaign=T03RSCWHMT6](https://news.hada.io/topic?id=22224&utm_source=slack&utm_medium=bot&utm_campaign=T03RSCWHMT6)

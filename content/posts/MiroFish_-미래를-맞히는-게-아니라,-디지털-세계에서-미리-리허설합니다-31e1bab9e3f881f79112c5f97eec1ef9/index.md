@@ -4,7 +4,7 @@ date: 2026-03-09T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "MiroFish는 현실 자료를 바탕으로 AI 에이전트들이 상호작용하는 디지털 사회를 만들어 정책이나 여론의 가능성을 시뮬레이션하는 오픈소스 도구입니다. 정확도 검증은 아직 없어 예측을 정답으로 받아들이기보다, 의사결정 전에 여러 시나리오를 무위험으로 리허설하는 용도로 활용하는 것이 적절합니다."
+description: "MiroFish는 현실 자료를 바탕으로 AI 에이전트들이 상호작용하는 디지털 사회를 만들고, 정책이나 여론의 가능한 전개를 시뮬레이션하는 오픈소스 도구입니다. OASIS 엔진은 최대 백만 개 에이전트를 지원하지만, 공개된 정확도 검증은 아직 없어 결과를 예측의 정답이 아닌 무위험 리허설과 가능성 탐색에 활용하는 것이 적절합니다."
 featured_image: "image_411692fd71ed71105e65b53d.webp"
 notion_id: "31e1bab9-e3f8-81f7-9112-c5f97eec1ef9"
 ---
@@ -12,7 +12,7 @@ notion_id: "31e1bab9-e3f8-81f7-9112-c5f97eec1ef9"
 # MiroFish: 미래를 맞히는 게 아니라, 디지털 세계에서 미리 리허설합니다
 
 > **Summary**
-> MiroFish는 현실 자료를 바탕으로 AI 에이전트들이 상호작용하는 디지털 사회를 만들어 정책이나 여론의 가능성을 시뮬레이션하는 오픈소스 도구입니다. 정확도 검증은 아직 없어 예측을 정답으로 받아들이기보다, 의사결정 전에 여러 시나리오를 무위험으로 리허설하는 용도로 활용하는 것이 적절합니다.
+> MiroFish는 현실 자료를 바탕으로 AI 에이전트들이 상호작용하는 디지털 사회를 만들고, 정책이나 여론의 가능한 전개를 시뮬레이션하는 오픈소스 도구입니다. OASIS 엔진은 최대 백만 개 에이전트를 지원하지만, 공개된 정확도 검증은 아직 없어 결과를 예측의 정답이 아닌 무위험 리허설과 가능성 탐색에 활용하는 것이 적절합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "31e1bab9-e3f8-81f7-9112-c5f97eec1ef9"
 - 다만 공개된 정확도 검증은 아직 없습니다. 미래를 맞히는 수정구가 아니라, 결정을 내리기 전에 무위험으로 리허설하는 도구로 쓰는 게 맞습니다.
 ![Image](image_411692fd71ed71105e65b53d.webp)
 
+GitHub 저장소: [https://github.com/666ghj/MiroFish](https://github.com/666ghj/MiroFish)
 새 정책을 발표하기 전에, 여론이 어떻게 흘러갈지 미리 볼 수 있다면 어떨까요? 숫자 모델에 물어보는 게 아니라, 가상의 사회를 만들어서 직접 지켜보는 겁니다. 이게 바로 군집 지능입니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=out1QDqYiP4)
@@ -97,4 +98,6 @@ flowchart LR
 화제성도 대단했습니다. 2026년 3월 7일 GitHub 글로벌 트렌딩 1위에 올랐고, 당시 별 5,700개·포크 623개를 기록했습니다. 이후 샨다 그룹 창업자로부터 3,000만 위안, 우리 돈으로 약 60억 원의 투자를 받았습니다. 만든 사람은 20살 대학생 개발자로, 전작인 여론 분석 도구도 트렌딩 1위를 찍은 적이 있습니다. 예측 기능은 열흘 남짓 만에 만들었다고 합니다.
 
 미래를 맞히는 도구가 아니라, 미래를 연습하는 도구입니다. 그 연습이 쓸모가 있는지는, 직접 돌려보고 판단하면 됩니다!
+
+원본 링크: [https://www.threads.com/@polo10c/post/DVnAYf_CU77?xmt=AQF08fDfmLKHYiUa73iUJqDhXmFnZAj1ccskShqXQ1M6kzmU_Od0uzkQhIsTkMDuIFU1Od0&slof=1](https://www.threads.com/@polo10c/post/DVnAYf_CU77?xmt=AQF08fDfmLKHYiUa73iUJqDhXmFnZAj1ccskShqXQ1M6kzmU_Od0uzkQhIsTkMDuIFU1Od0&slof=1)
 

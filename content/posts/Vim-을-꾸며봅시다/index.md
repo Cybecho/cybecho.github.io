@@ -18,8 +18,6 @@ notion_id: "8cfdb875-ba1f-4b0c-bd55-d2d5f1f4d9db"
 
 ![Image](image_a96fd063a11c35e805cf7b11.webp)
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ONcFKXoJ7uQ&t=323s)
-
 🔗 [https://leehc257.tistory.com/](https://leehc257.tistory.com/)
 
 🔗 [https://itlearningcenter.tistory.com/entry/【1804-LTS】VIM-Plug-in-설치하기](https://itlearningcenter.tistory.com/entry/【1804-LTS】VIM-Plug-in-설치하기)

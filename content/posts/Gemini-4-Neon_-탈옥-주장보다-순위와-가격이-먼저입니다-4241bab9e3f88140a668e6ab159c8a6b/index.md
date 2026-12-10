@@ -4,7 +4,7 @@ date: 2026-11-26T00:00:00.000Z
 draft: false
 tags: ["prompt-engineering","보안","인사이트"]
 series: ["AI Harness"]
-description: "Gemini 4 Neon lidera por poco el índice de agentes de código con 59 puntos frente a los 58 de Claude Opus 5.5, y cuesta casi la mitad por tarea. La afirmación de que un prompt lo convierte en un operador sin restricciones sigue sin verificarse; conviene evaluar el modelo por resultados, precio y rendimiento en las tareas propias."
+description: "Gemini 4 Neon은 코딩 에이전트 지수에서 59점으로 Claude Opus 5.5를 1점 앞서고, 작업당 비용은 6.86달러로 절반 수준입니다. 하나의 프롬프트로 무검열 모델이 됐다는 주장은 검증되지 않았으므로, 탈옥 주장보다 벤치마크와 실제 작업 결과를 기준으로 평가해야 합니다."
 featured_image: "image_3a888c1ddb1bb5329feea67d.webp"
 notion_id: "4241bab9-e3f8-8140-a668-e6ab159c8a6b"
 ---
@@ -12,7 +12,7 @@ notion_id: "4241bab9-e3f8-8140-a668-e6ab159c8a6b"
 # Gemini 4 Neon: 탈옥 주장보다 순위와 가격이 먼저입니다
 
 > **Summary**
-> Gemini 4 Neon lidera por poco el índice de agentes de código con 59 puntos frente a los 58 de Claude Opus 5.5, y cuesta casi la mitad por tarea. La afirmación de que un prompt lo convierte en un operador sin restricciones sigue sin verificarse; conviene evaluar el modelo por resultados, precio y rendimiento en las tareas propias.
+> Gemini 4 Neon은 코딩 에이전트 지수에서 59점으로 Claude Opus 5.5를 1점 앞서고, 작업당 비용은 6.86달러로 절반 수준입니다. 하나의 프롬프트로 무검열 모델이 됐다는 주장은 검증되지 않았으므로, 탈옥 주장보다 벤치마크와 실제 작업 결과를 기준으로 평가해야 합니다.
 
 ---
 
@@ -64,4 +64,6 @@ flowchart TD
 ## 판단은 숫자로 합니다
 
 탈옥 주장은 자극적이지만 검증되지 않았습니다. 프롬프트를 따라 하기 전에 주장의 출처와 재현 여부를 먼저 보세요. 모델의 가치는 탈옥 여부가 아니라 순위·가격·실제 작업 결과로 판단하는 게 맞습니다. 숫자는 확인됐고, 주장은 아직입니다! 검증된 숫자는 그대로 두고, 주장은 주장으로 남겨 두는 게 순서입니다.
+
+원본 링크: [https://x.com/0xcarnagee/status/2125708073868071236?a=yh97HRBnQaBMpebq-CA&s=12](https://x.com/0xcarnagee/status/2125708073868071236?a=yh97HRBnQaBMpebq-CA&s=12)
 

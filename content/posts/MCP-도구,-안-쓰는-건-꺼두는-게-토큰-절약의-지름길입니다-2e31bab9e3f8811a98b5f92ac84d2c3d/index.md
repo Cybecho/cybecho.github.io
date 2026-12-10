@@ -3,7 +3,7 @@ title: "mcproxy: MCP 도구, 안 쓰는 건 꺼두는 게 토큰 절약의 지�
 date: 2026-01-09T00:00:00.000Z
 draft: false
 series: ["Let's Open Source"]
-description: "mcproxy는 클로드 코드와 MCP 서버 사이에서 도구 목록과 호출을 필터링해 사용하지 않는 도구를 차단하고, 불필요한 설명이 프롬프트에 포함되는 일을 줄여 토큰을 절약합니다. 도구별 설정은 간단하지만, 효과는 사용하지 않는 도구가 많을수록 커집니다."
+description: "mcproxy é um proxy entre o Claude Code e servidores MCP que permite desativar ferramentas não utilizadas, removendo suas descrições do contexto e bloqueando chamadas, para reduzir o consumo de tokens. É simples de configurar, mas seu benefício depende da quantidade de ferramentas dispensáveis."
 featured_image: "image_dd4319637b2c0926ff7bbef8.webp"
 notion_id: "2e31bab9-e3f8-811a-98b5-f92ac84d2c3d"
 ---
@@ -11,11 +11,13 @@ notion_id: "2e31bab9-e3f8-811a-98b5-f92ac84d2c3d"
 # mcproxy: MCP 도구, 안 쓰는 건 꺼두는 게 토큰 절약의 지름길입니다
 
 > **Summary**
-> mcproxy는 클로드 코드와 MCP 서버 사이에서 도구 목록과 호출을 필터링해 사용하지 않는 도구를 차단하고, 불필요한 설명이 프롬프트에 포함되는 일을 줄여 토큰을 절약합니다. 도구별 설정은 간단하지만, 효과는 사용하지 않는 도구가 많을수록 커집니다.
+> mcproxy é um proxy entre o Claude Code e servidores MCP que permite desativar ferramentas não utilizadas, removendo suas descrições do contexto e bloqueando chamadas, para reduzir o consumo de tokens. É simples de configurar, mas seu benefício depende da quantidade de ferramentas dispensáveis.
 
 ---
 
 - MCP 서버가 주는 도구는 설명까지 통째로 컨텍스트에 실립니다. 안 쓰는 도구가 많을수록 토큰이 불어납니다.
+GitHub 저장소: [https://github.com/team-attention/mcproxy](https://github.com/team-attention/mcproxy)
+
 - mcproxy는 클로드 코드와 MCP 서버 사이에 끼는 프록시입니다. 설정 파일에서 도구마다 켜고 끌 수 있습니다.
 - 도구를 끄면 목록에서 빠지고, 호출도 막힙니다. 토큰 절약은 복잡한 최적화가 아니라 안 쓰는 걸 빼는 일입니다.
 ![Image](image_dd4319637b2c0926ff7bbef8.webp)
@@ -83,4 +85,6 @@ README에 구체적인 절감 수치는 없습니다. 얼마나 아낄 수 있�
 ## 맺음말
 
 토큰 절약은 대단한 최적화 기법이 아닙니다. 안 쓰는 걸 빼는 일입니다. mcproxy는 그 빼는 일을 프록시 하나로 대신해줍니다. 도구 목록에서 빼고, 호출까지 막습니다. 단순하지만 확실합니다! 지난 한 달 동안 한 번도 안 쓴 도구가 있다면, 그게 바로 토큰이 새는 구멍입니다.
+
+원본 링크: [https://github.com/team-attention/mcproxy](https://github.com/team-attention/mcproxy)
 

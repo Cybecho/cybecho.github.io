@@ -4,7 +4,7 @@ date: 2026-03-16T00:00:00.000Z
 draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
-description: "2025년 랜섬웨어 피해는 전년보다 30% 늘어난 7,458건으로 역대 최다를 기록했으며, 하반기 감소는 사실상 미미했습니다. AI를 활용한 공격과 다중 갈취, 취약점 악용이 확산되고 있어 단속이나 사후 대응만으로는 부족합니다. 공격 표면과 유출 정보를 꾸준히 점검하고, 패치·다단계 인증·불변 백업으로 선제 방어해야 합니다."
+description: "2025년 랜섬웨어 피해는 전년 대비 30% 증가한 7,458건으로 역대 최다를 기록했으며, 하반기에도 피해가 사실상 줄지 않았습니다. AI와 전문화된 범죄 조직이 공격을 고도화하고 알려진 취약점 악용도 늘고 있어, 다단계 인증·신속한 패치·불변 백업과 함께 공격 표면 및 정보 노출을 선제적으로 점검해야 합니다."
 featured_image: "image_ea32246578ff5969997fa2f7.webp"
 notion_id: "3251bab9-e3f8-818e-b6f6-cfe8f06aa9c2"
 ---
@@ -12,7 +12,7 @@ notion_id: "3251bab9-e3f8-818e-b6f6-cfe8f06aa9c2"
 # 2025년 랜섬웨어 피해 7,458건, 역대 최다입니다. 하반기 줄었다고 안심하면 안 됩니다
 
 > **Summary**
-> 2025년 랜섬웨어 피해는 전년보다 30% 늘어난 7,458건으로 역대 최다를 기록했으며, 하반기 감소는 사실상 미미했습니다. AI를 활용한 공격과 다중 갈취, 취약점 악용이 확산되고 있어 단속이나 사후 대응만으로는 부족합니다. 공격 표면과 유출 정보를 꾸준히 점검하고, 패치·다단계 인증·불변 백업으로 선제 방어해야 합니다.
+> 2025년 랜섬웨어 피해는 전년 대비 30% 증가한 7,458건으로 역대 최다를 기록했으며, 하반기에도 피해가 사실상 줄지 않았습니다. AI와 전문화된 범죄 조직이 공격을 고도화하고 알려진 취약점 악용도 늘고 있어, 다단계 인증·신속한 패치·불변 백업과 함께 공격 표면 및 정보 노출을 선제적으로 점검해야 합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "3251bab9-e3f8-818e-b6f6-cfe8f06aa9c2"
 ![Image](image_ea32246578ff5969997fa2f7.webp)
 
 월요일 아침, 보안팀 메신저에 이런 메시지가 뜬 적 있으시죠? "파일이 안 열립니다. 화면에 영어로 된 메모가 떴어요." 그 순간부터 회사는 멈춥니다. 파일은 잠겼고, 메모에는 비트코인 주소가 적혀 있습니다. 이 장면이 2025년에만 7,458번 벌어졌습니다. 다크웹 유출 사이트에 이름이 올라간 피해만 세어도 그렇습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=EDyN1QYdsFw)
 
 ## 하반기 피해가 줄었다고요? 숫자부터 다시 보겠습니다
 
@@ -66,4 +64,6 @@ flowchart LR
 ## 그래서 뭘 하면 되나요?
 
 결론은 하나입니다. 공격을 당한 뒤에 수습하는 방식으로는 안 됩니다. 공격받기 전에 노출을 줄이는 쪽으로 가야 합니다. 공격 표면을 계속 들여다보고, 초기 접근 거래 게시물을 감시하고, 유출된 데이터에 우리 정보가 있는지 확인하는 겁니다. 백업은 복원이 되는 불변 백업으로, 다단계 인증과 패치는 기본으로 챙겨야 합니다. 피해 사실을 공개하는 곳은 전체의 10.5%에 불과하다는 조사도 있습니다. 보이는 숫자가 전부가 아니라는 뜻입니다. 숫자가 줄었다는 소식에 안심하기보다, 우리 차례가 오기 전에 문을 잠그는 쪽이 낫습니다!
+
+원본 링크: [https://scontent-icn2-1.cdninstagram.com/m1/v/t0.50684-6/An_4I7Yzbn7vGQIO2p1MK9_W1qrAAMpWqrnoo6XnOgmoyA8xmRFp4kZxc2tEfBXYzcNJ6n6IfpdYFXJEdggNzt8Cj3ZGqq2cOGoZzM-iamsm01Sl6Vx8aYd6mHqTQFQ/ransomware-2025h2_KO_download.pdf?_nc_gid=AEW1onbh-5W8qsapbIBQ-g&](https://scontent-icn2-1.cdninstagram.com/m1/v/t0.50684-6/An_4I7Yzbn7vGQIO2p1MK9_W1qrAAMpWqrnoo6XnOgmoyA8xmRFp4kZxc2tEfBXYzcNJ6n6IfpdYFXJEdggNzt8Cj3ZGqq2cOGoZzM-iamsm01Sl6Vx8aYd6mHqTQFQ/ransomware-2025h2_KO_download.pdf?_nc_gid=AEW1onbh-5W8qsapbIBQ-g)*nc_oc=AdmwPQs*-YG-zbeZ13XZOX1IKv9EP-6gOGEh3RJQoMEa1dj7gpsdpdmo6NbVxeIdxz9EWttTRLWagZoFSAlipTRB&ccb=10-5&oh=00_Afz1ZwmvzJnZN3Jig7I9f-tpejkysQb_8uRBBQRqpHsP3A&oe=69DF0F7B&_nc_sid=de6fe6
 

@@ -24,8 +24,6 @@ notion_id: "1951bab9-e3f8-801d-9e28-c01d67d46790"
 
 # 2. Nano KVM
 
-🎥 [동영상 보기](https://youtu.be/xJJvupLO9uM?si=PWe9RXrQDxCIGddo)
-
 # 3. JetKVM
 
 🎥 [동영상 보기](https://youtu.be/6pYfHedjjgw?si=Drz7MMuarPFqQ67m)

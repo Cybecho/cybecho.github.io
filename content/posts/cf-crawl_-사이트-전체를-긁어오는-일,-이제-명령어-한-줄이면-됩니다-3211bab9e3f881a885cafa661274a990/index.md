@@ -21,9 +21,8 @@ notion_id: "3211bab9-e3f8-81a8-85ca-fa661274a990"
 - 문서 사이트를 통째로 가져와 RAG나 학습 자료로 쓰는 흐름이, 크롤러를 직접 만들지 않고도 됩니다.
 ![Image](image_d815f648ede7e4a6ee4438f7.webp)
 
+GitHub 저장소: [https://github.com/bart-turczynski/cf-crawl](https://github.com/bart-turczynski/cf-crawl)
 문서 사이트 하나를 통째로 AI에게 읽히고 싶었던 적 있으시죠? 페이지를 하나씩 열고, 복사하고, 붙여넣고. 열 페이지쯤 되면 손이 먼저 멈춥니다. 그런데 이제는 시작 주소 하나만 주면 됩니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=n_nW5qf4b1A)
 
 ## `/crawl` 엔드포인트, 뭐가 달라졌나요?
 
@@ -98,4 +97,6 @@ flowchart LR
 ```
 
 크롤러를 직접 만드는 일은 이제 선택이 됐습니다. 시작 주소 하나, 명령어 한 줄. 문서 사이트 통째로 가져오는 일이 이렇게 가벼워진 적이 있었을까요?
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DVxN2A8iTE3](https://www.threads.com/@unclejobs.ai/post/DVxN2A8iTE3)
 

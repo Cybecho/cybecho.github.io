@@ -4,7 +4,7 @@ date: 2026-06-02T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Media"]
-description: "Codex의 이미지 생성 기능과 슬라이드 제작 스킬을 활용하면 개요와 스타일을 확인한 뒤 슬라이드 이미지를 병렬로 만들고 .pptx로 묶을 수 있습니다. 추가 API 비용 없이 빠르게 디자인된 발표 자료를 만들 수 있지만, 각 장이 통이미지라 글자를 직접 편집할 수 없고 장마다 생성 시간과 사용량이 듭니다."
+description: "Codex 스킬은 개요와 스타일을 정한 뒤 샘플 한 장을 확인하고, 나머지 슬라이드 이미지를 병렬 생성해 .pptx로 묶어줍니다. Codex 전용 방식은 구독에 포함된 이미지 생성 기능을 활용해 추가 API 비용이 없고, 다른 에이전트용 스킬은 별도 이미지 API가 필요합니다. 결과물은 디자인의 일관성이 뛰어나지만 각 장이 통이미지라 글자를 직접 편집할 수 없고, 수정 시 해당 장을 다시 생성해야 합니다."
 featured_image: "image_1f40505422fb81e5f6382623.webp"
 notion_id: "3731bab9-e3f8-81ba-a5b0-dd19d02f5267"
 ---
@@ -12,7 +12,7 @@ notion_id: "3731bab9-e3f8-81ba-a5b0-dd19d02f5267"
 # Codex: 슬라이드, 직접 만들지 않습니다. 시키면 한 장씩 그려줍니다
 
 > **Summary**
-> Codex의 이미지 생성 기능과 슬라이드 제작 스킬을 활용하면 개요와 스타일을 확인한 뒤 슬라이드 이미지를 병렬로 만들고 .pptx로 묶을 수 있습니다. 추가 API 비용 없이 빠르게 디자인된 발표 자료를 만들 수 있지만, 각 장이 통이미지라 글자를 직접 편집할 수 없고 장마다 생성 시간과 사용량이 듭니다.
+> Codex 스킬은 개요와 스타일을 정한 뒤 샘플 한 장을 확인하고, 나머지 슬라이드 이미지를 병렬 생성해 .pptx로 묶어줍니다. Codex 전용 방식은 구독에 포함된 이미지 생성 기능을 활용해 추가 API 비용이 없고, 다른 에이전트용 스킬은 별도 이미지 API가 필요합니다. 결과물은 디자인의 일관성이 뛰어나지만 각 장이 통이미지라 글자를 직접 편집할 수 없고, 수정 시 해당 장을 다시 생성해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3731bab9-e3f8-81ba-a5b0-dd19d02f5267"
 - 다만 슬라이드 한 장이 통이미지라서, 글자를 나중에 고치려면 그 장을 다시 만들어야 합니다.
 ![Image](image_1f40505422fb81e5f6382623.webp)
 
+GitHub 저장소: [https://github.com/openai/codex](https://github.com/openai/codex)
 발표 전날 밤, 빈 타이틀 슬라이드 앞에서 커서만 깜빡이던 적 있으시죠? 내용은 머릿속에 있는데, 장표로 옮기는 손이 따라주지 않습니다. 이럴 때 Codex에게 슬라이드를 맡기면, 이제는 글자만 늘어놓지 않습니다. 한 장 한 장을 그림으로 그려서 묶어줍니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=czNkgUazQRw)
@@ -92,4 +93,6 @@ flowchart TD
 ### 그래서, 뭐부터 하면 될까요?
 
 발표 자료가 필요할 때, 빈 슬라이드부터 채우지 마세요. 원본 글 하나를 Codex에 건네고, 개요부터 확인해 보세요. 개요가 서면, 나머지 장은 스킬이 알아서 그려줍니다. 슬라이드는 만드는 게 아니라, 시키면 그려주는 시대가 됐습니다!
+
+원본 링크: [https://www.linkedin.com/mwlite/feed/posts/jyoung105_codex-%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B4%80%EB%A0%A8-%EB%91%90-%EA%B0%80%EC%A7%80-%EC%A4%80%EB%B9%84%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%96%B4%EC%A0%9C-activity-7460840114970345472-AS8k?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link](https://www.linkedin.com/mwlite/feed/posts/jyoung105_codex-%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B4%80%EB%A0%A8-%EB%91%90-%EA%B0%80%EC%A7%80-%EC%A4%80%EB%B9%84%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%96%B4%EC%A0%9C-activity-7460840114970345472-AS8k?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link)
 

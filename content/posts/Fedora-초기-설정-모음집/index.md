@@ -1,22 +1,29 @@
 ---
-title: "Fedora 초기 설정 모음집  "
+title: "Fedora 초기 설정 모음집\n\nfirefox-aurora"
 date: 2024-05-13T00:58:00.000Z
 draft: false
 tags: ["RHEL/Fedora/Rocky"]
 series: ["Let's Linux!"]
 description: "Fedora 초기 설정을 위한 가이드로, 설치 후 해야 할 작업, 추천 프로그램 목록, DNF와 Flatpak의 차이, 사용자 정의 키 매핑 도구, 윈도우 타일링 및 다양한 시각적 효과 설정 방법을 포함하고 있습니다. GNOME 환경에서의 커스터마이징을 위한 다양한 애플리케이션과 확장 기능도 소개됩니다."
+featured_image: "image_3c023a8bf3e0fa37e9dd5b8f.webp"
 notion_id: "e7e897a7-6094-48d2-bdcb-62d8c10ad62c"
-notion_url: "https://www.notion.so/Fedora-firefox-aurora-e7e897a7609448d2bdcb62d8c10ad62c"
 ---
 
 # Fedora 초기 설정 모음집
 
-
+firefox-aurora
 
 > **Summary**
 > Fedora 초기 설정을 위한 가이드로, 설치 후 해야 할 작업, 추천 프로그램 목록, DNF와 Flatpak의 차이, 사용자 정의 키 매핑 도구, 윈도우 타일링 및 다양한 시각적 효과 설정 방법을 포함하고 있습니다. GNOME 환경에서의 커스터마이징을 위한 다양한 애플리케이션과 확장 기능도 소개됩니다.
 
 ---
+
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+
+![Image](image_3c023a8bf3e0fa37e9dd5b8f.webp)
+
+![Image](image_614e204488600b529230b4aa.webp)
 
 # Install[https://www.notion.so/ko-kr](https://www.notion.so/ko-kr)
 
@@ -95,9 +102,8 @@ sudo dnf install tlp tlp-rdw
 
 🔗 [https://youtu.be/01tFhnlA-5I?si=6ecUbjPfGfBWgpt8](https://youtu.be/01tFhnlA-5I?si=6ecUbjPfGfBWgpt8)
 
-🔗 [https://youtu.be/a3ePEjpg3lU?si=OWbvNDf_Ic58ZBka](https://youtu.be/a3ePEjpg3lU?si=OWbvNDf_Ic58ZBka)
-
-🔗 [https://www.youtube.com/watch?v=te1AEj_RA64](https://www.youtube.com/watch?v=te1AEj_RA64)
+grubby
+</bookmark>
 
 <details>
 <summary>grubby (faile)</summary>

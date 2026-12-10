@@ -4,7 +4,7 @@ date: 2026-01-18T06:04:00.000Z
 draft: false
 tags: ["Docker"]
 series: ["Infra & Network"]
-description: "bootc는 컨테이너 이미지를 OS로 부팅하는 기술로, Docker Hub의 한계로 인해 GHCR로 마이그레이션을 결정했다. Docker Hub는 대용량 이미지 전송에 적합하지 않으며, 반복적인 \"Access Denied\" 오류가 발생했다. 반면 GHCR은 무제한 저장 용량과 안정적인 대용량 전송을 제공하며, GitHub 생태계와 통합되어 있다. 결론적으로, GHCR은 bootc와 같은 대용량 이미지에 더 적합하다."
+description: "Docker Hub에서 21.6GB 규모의 bootc OS 이미지를 푸시할 때 대용량 레이어 전송 중 타임아웃과 반복적인 “Access Denied” 문제가 발생해 GHCR로 이전했다. GHCR은 대용량 전송이 안정적이고, pull 제한이 없으며, GitHub 생태계와 자연스럽게 연동되어 bootc 이미지 배포에 더 적합하다."
 featured_image: "image_e70a038269f3e0efd5466417.webp"
 notion_id: "2ec1bab9-e3f8-8018-b375-dacb5a22e952"
 ---
@@ -12,11 +12,13 @@ notion_id: "2ec1bab9-e3f8-8018-b375-dacb5a22e952"
 # 왜 bootc 이미지 저장소로 Docker Hub가 아닌 GHCR을 선택했는가
 
 > **Summary**
-> bootc는 컨테이너 이미지를 OS로 부팅하는 기술로, Docker Hub의 한계로 인해 GHCR로 마이그레이션을 결정했다. Docker Hub는 대용량 이미지 전송에 적합하지 않으며, 반복적인 "Access Denied" 오류가 발생했다. 반면 GHCR은 무제한 저장 용량과 안정적인 대용량 전송을 제공하며, GitHub 생태계와 통합되어 있다. 결론적으로, GHCR은 bootc와 같은 대용량 이미지에 더 적합하다.
+> Docker Hub에서 21.6GB 규모의 bootc OS 이미지를 푸시할 때 대용량 레이어 전송 중 타임아웃과 반복적인 “Access Denied” 문제가 발생해 GHCR로 이전했다. GHCR은 대용량 전송이 안정적이고, pull 제한이 없으며, GitHub 생태계와 자연스럽게 연동되어 bootc 이미지 배포에 더 적합하다.
 
 ---
 
 ![Image](image_e70a038269f3e0efd5466417.webp)
+
+GitHub 저장소: [https://github.com/containers/bootc](https://github.com/containers/bootc)
 
 # **배경: bootc와 컨테이너 기반 OS**
 

@@ -4,7 +4,7 @@ date: 2026-01-19T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["AI Harness"]
-description: "Claude Code의 활용 가이드는 AI를 개발 전 주기에 통합하는 방법을 제시하며, 문제를 세분화하고 명확한 지시를 통해 AI의 성능을 극대화하는 전략을 강조합니다. 작업 모드 선택, 컨텍스트 관리, 환경 설정, 고급 자동화 및 Git 통합을 통해 생산성을 높이고 보안을 강화하는 방법을 설명합니다. 단계별 학습 로드맵을 통해 개발자는 AI와 협력하여 시스템을 설계하고 지휘하는 역할로 성장해야 합니다."
+description: "Claude Code를 효과적으로 활용하려면 복잡한 작업을 구체적인 단계로 나누고, 작업의 위험도에 맞춰 계획 모드와 실행 모드를 선택하며, 컨텍스트를 간결하게 관리해야 한다. CLAUDE.md, MCP, Hooks, 서브에이전트와 Git 도구를 활용해 개발과 자동화를 개선하되, 위험한 작업은 격리된 환경에서 수행하고 최종 판단과 책임은 개발자가 맡아야 한다."
 featured_image: "image_6838251e995d2dc7f6fed76e.webp"
 notion_id: "2ed1bab9-e3f8-81c6-be58-d6a12a146fde"
 ---
@@ -12,11 +12,13 @@ notion_id: "2ed1bab9-e3f8-81c6-be58-d6a12a146fde"
 # Claude code 빡고수의 엔지니어링을 엿보자
 
 > **Summary**
-> Claude Code의 활용 가이드는 AI를 개발 전 주기에 통합하는 방법을 제시하며, 문제를 세분화하고 명확한 지시를 통해 AI의 성능을 극대화하는 전략을 강조합니다. 작업 모드 선택, 컨텍스트 관리, 환경 설정, 고급 자동화 및 Git 통합을 통해 생산성을 높이고 보안을 강화하는 방법을 설명합니다. 단계별 학습 로드맵을 통해 개발자는 AI와 협력하여 시스템을 설계하고 지휘하는 역할로 성장해야 합니다.
+> Claude Code를 효과적으로 활용하려면 복잡한 작업을 구체적인 단계로 나누고, 작업의 위험도에 맞춰 계획 모드와 실행 모드를 선택하며, 컨텍스트를 간결하게 관리해야 한다. CLAUDE.md, MCP, Hooks, 서브에이전트와 Git 도구를 활용해 개발과 자동화를 개선하되, 위험한 작업은 격리된 환경에서 수행하고 최종 판단과 책임은 개발자가 맡아야 한다.
 
 ---
 
 > 앤트로픽(Anthropic) 해커톤 우승자의 실제 사용 경험 "Claude Code"를 10개월간 하드코어하게 사용하며 깎아온 실전 설정 가이드가 공개됐습니다. Skills, Hooks, MCP를 조합해 생산성을 극한으로 끌어올리는 엔지니어링을 볼 수 있는데요.해당 내용을 가이드북으로 정리했습니다. 🧵
+
+GitHub 저장소: [https://github.com/affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code)
 
 가이드 : [https://x.com/affaanmustafa/status/2012378465664745795?s=20](https://x.com/affaanmustafa/status/2012378465664745795?s=20)
 
@@ -57,4 +59,6 @@ Claude Code는 Git 및 GitHub CLI와 통합되어 커밋 메시지 생성, PR �
 
 Claude Code 마스터리는 단기간에 이루어지지 않으며, 초급(1-3개월), 중급(3-12개월), 고급(1년 이상)의 체계적인 과정을 거쳐야 합니다. 초급 단계에서는 기본 명령어와 CLAUDE.md 활용에 집중하고, 중급에서는 MCP 연동과 커스텀 스킬 제작을 시도하며, 고급 단계에 이르러서는 시스템 프롬프트 최적화와 SDK를 활용한 파이프라인 통합을 수행합니다.궁극적으로 개발자는 코드를 단순히 타이핑하는 역할에서 벗어나 시스템을 설계하고 여러 AI 에이전트를 지휘하는 시스템 지휘자로 성장해야 합니다. AI는 부조종사일 뿐 최종 결정과 책임은 인간 개발자에게 있으며, 10억 토큰 이상의 소비를 통해 AI와의 협업 직관을 키우는 것이 핵심입니다.
 
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DTrU0sQABz_?xmt=AQF0rapg5m-BpeAqoPzn5fczm_NARVn1qsxbSNpiTfKxpHK0PaQtxsCTfXvcjakvxTfoAmET&slof=1](https://www.threads.com/@choi.openai/post/DTrU0sQABz_?xmt=AQF0rapg5m-BpeAqoPzn5fczm_NARVn1qsxbSNpiTfKxpHK0PaQtxsCTfXvcjakvxTfoAmET&slof=1)
 

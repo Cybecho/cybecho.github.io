@@ -21,9 +21,8 @@ notion_id: "3fd1bab9-e3f8-811d-b7d0-c12611472788"
 - 에이전트마다 캐릭터가 하나씩 붙습니다. 캐릭터가 지금 듣고 있는지, 일하는 중인지, 승인을 기다리는지 몸으로 보여줍니다.
 ![Image](image_e4c4db7ee5238c0a29b8246e.webp)
 
+GitHub 저장소: [https://github.com/lcoutodemos/chums](https://github.com/lcoutodemos/chums)
 코딩 에이전트를 쓰다 보면 이런 순간이 있습니다. 맥에 일을 맡기고 나왔는데, 중간에 에이전트가 멈춰 섰습니다. 권한을 물어보고 있거나, 뭔가 막힌 겁니다. 집에 돌아갈 때까지 기다려야 할까요? 손목에 찬 시계로 답을 줄 수 있다면, 이야기가 달라집니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=wtVmx5ylWic)
 
 ## 새 비서가 아니라, 이미 쓰는 에이전트를 손목으로 꺼냅니다
 
@@ -107,4 +106,6 @@ flowchart LR
 ## 손목은 작은 화면이 아니라, 짧은 대화 창구입니다
 
 코딩 에이전트는 맥에서 일합니다. 손목은 그 일을 밖에서도 이어주는 창구입니다. 말하고, 상태를 보고, 승인하고, 짧은 답을 듣는 것. 이 네 가지가 손목에서 하는 일의 전부입니다. 그리고 그 전부만으로, 자리를 비운 시간도 작업 시간이 됩니다!
+
+원본 링크: [https://github.com/lcoutodemos/chums?shem=aimgspe](https://github.com/lcoutodemos/chums?shem=aimgspe),
 

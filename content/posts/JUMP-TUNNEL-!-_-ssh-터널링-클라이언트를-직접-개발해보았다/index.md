@@ -4,23 +4,45 @@ date: 2025-03-15T04:16:00.000Z
 draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
-description: "Jump Tunnel은 SSH 터널링을 단순화하기 위해 개발된 GUI 프로그램으로, Bastion Host를 통해 내부망을 안전하게 보호하고 ProxyJump 기능을 활용하여 복잡한 SSH 연결을 간소화합니다. 사용자는 공통 계정과 키를 통해 여러 서버에 쉽게 접근할 수 있으며, 자동화된 설정으로 사용자 편의성을 높였습니다."
+description: "Jump Tunnel은 Bastion Host와 ProxyJump를 활용해 여러 단계의 SSH 접속을 단순화하고, 서버 연결 정보를 트리 형태로 구성해 SSH 키 생성과 ~/.ssh/config 설정을 자동화하는 GUI 도구입니다. 복잡한 터널링과 계정·키 관리를 편리하게 만드는 것이 개발의 목적입니다."
+featured_image: "image_539685a50cf8346bc06a61c6.webp"
 notion_id: "1b71bab9-e3f8-8022-849f-ce52c62d729e"
-notion_url: "https://www.notion.so/JUMP-TUNNEL-ssh-1b71bab9e3f88022849fce52c62d729e"
 ---
 
 # JUMP TUNNEL ! : ssh 터널링 클라이언트를 직접 개발해보았다
 
 > **Summary**
-> Jump Tunnel은 SSH 터널링을 단순화하기 위해 개발된 GUI 프로그램으로, Bastion Host를 통해 내부망을 안전하게 보호하고 ProxyJump 기능을 활용하여 복잡한 SSH 연결을 간소화합니다. 사용자는 공통 계정과 키를 통해 여러 서버에 쉽게 접근할 수 있으며, 자동화된 설정으로 사용자 편의성을 높였습니다.
+> Jump Tunnel은 Bastion Host와 ProxyJump를 활용해 여러 단계의 SSH 접속을 단순화하고, 서버 연결 정보를 트리 형태로 구성해 SSH 키 생성과 ~/.ssh/config 설정을 자동화하는 GUI 도구입니다. 복잡한 터널링과 계정·키 관리를 편리하게 만드는 것이 개발의 목적입니다.
 
 ---
 
-![Image](image_d3355a9b1e44.png)
+![Image](image_539685a50cf8346bc06a61c6.webp)
 
-![Image](image_2c44a47cf29f.webp)
+GitHub 저장소: [https://github.com/Cybecho/JumpTunnel](https://github.com/Cybecho/JumpTunnel)
+
+![Image](image_3462b2590ccac41b249a7d79.webp)
 
 🔗 [https://github.com/Cybecho/JumpTunnel](https://github.com/Cybecho/JumpTunnel)
+
+![Image](image_514fe220d35e1d4c2ea5b801.webp)
+
+![Image](image_d243281ee75db59497ce8527.png)
+
+![Image](image_d08e3306c3a51899dc6f6876.png)
+
+![Image](image_9234a012bbd93f21eb25ff7c.png)
+
+![Image](image_e36afe0ca125b2c28b74bfaf.webp)
+
+![Image](image_1f6c2d63d690b71bf95505d0.webp)
+
+![Image](image_93e7c5d6d2cf10321ee16158.png)
+
+![Image](image_26587742a57bfe1d63220330.webp)
+
+![Image](image_8621c061f01263ab205d22ee.webp)
+
+![Image](image_f700dd45bcbbae3d59c1a31f.png)
 
 # 4.5
 

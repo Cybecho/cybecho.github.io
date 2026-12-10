@@ -21,9 +21,8 @@ notion_id: "32c1bab9-e3f8-8143-873f-f0477978cf5f"
 - 주 에이전트가 부하 에이전트에게 일을 나누고, 세션은 앱을 껐다 켜도 그대로 이어집니다.
 ![Image](image_1ee0af1b24771bd9b2b70b94.webp)
 
+GitHub 저장소: [https://github.com/annujk/opensquirrel](https://github.com/annujk/opensquirrel)
 터미널 탭을 네 개 띄워 놓고, 어느 탭에서 무슨 일이 돌아가는지 찾느라 헤맨 적 있으시죠? 하나는 테스트를 돌리고, 하나는 기능을 만들고, 하나는 버그를 잡는데, 정작 지금 답을 기다리는 에이전트가 어느 탭인지 모르겠는 순간 말입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=MPYUbQRxdjY)
 
 ### 왜 한 화면에 모아야 할까요?
 
@@ -92,4 +91,6 @@ flowchart LR
 테마도 여덟 가지가 들어 있습니다. `midnight`, `charcoal`, `gruvbox`, `solarized-dark`, `light`, `solarized-light`, `ops`, `monokai-pro` 중에서 고르면 됩니다.
 
 에이전트가 많아질수록, 관리하는 화면이 먼저 정리돼야 합니다!
+
+원본 링크: [https://www.threads.com/@iam_mychan/post/DWJw8BFEtfy](https://www.threads.com/@iam_mychan/post/DWJw8BFEtfy)
 

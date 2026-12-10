@@ -4,7 +4,7 @@ date: 2026-01-27T00:00:00.000Z
 draft: false
 tags: ["video-generation"]
 series: ["AI Media"]
-description: "오픈소스 도구가 Claude로 PDF 내용을 분석하고 Remotion으로 영상화해, 페이지를 카드·확대·슬라이드·부채꼴 장면으로 보여줍니다. 핵심 제목과 설명, 진행률을 더해 복잡한 보고서나 논문을 짧은 영상으로 요약하며, Claude Code를 사용하면 설정과 렌더링도 자동화할 수 있습니다."
+description: "pdf2video는 Claude가 PDF의 핵심 내용을 분석하고 Remotion이 이를 장면별 영상으로 만드는 오픈소스 도구입니다. 페이지를 카드처럼 펼치거나 확대·전환하는 애니메이션과 자막, 진행률을 활용해 복잡한 보고서나 논문을 보기 쉬운 영상으로 요약하며, Claude Code로 설정과 렌더링을 자동화할 수 있습니다."
 featured_image: "image_b695b1e7b252e78df81e890e.webp"
 notion_id: "2f41bab9-e3f8-81de-850b-c66c1f9db0fc"
 ---
@@ -12,18 +12,18 @@ notion_id: "2f41bab9-e3f8-81de-850b-c66c1f9db0fc"
 # pdf2video: PDF 보고서를 영상으로 바꾸면, 읽는 대신 봅니다
 
 > **Summary**
-> 오픈소스 도구가 Claude로 PDF 내용을 분석하고 Remotion으로 영상화해, 페이지를 카드·확대·슬라이드·부채꼴 장면으로 보여줍니다. 핵심 제목과 설명, 진행률을 더해 복잡한 보고서나 논문을 짧은 영상으로 요약하며, Claude Code를 사용하면 설정과 렌더링도 자동화할 수 있습니다.
+> pdf2video는 Claude가 PDF의 핵심 내용을 분석하고 Remotion이 이를 장면별 영상으로 만드는 오픈소스 도구입니다. 페이지를 카드처럼 펼치거나 확대·전환하는 애니메이션과 자막, 진행률을 활용해 복잡한 보고서나 논문을 보기 쉬운 영상으로 요약하며, Claude Code로 설정과 렌더링을 자동화할 수 있습니다.
 
 ---
 
 - PDF 문서를 영상으로 바꿔주는 오픈소스 도구가 나왔습니다. Claude가 내용을 읽고, Remotion이 영상으로 만듭니다!
+GitHub 저장소: [https://github.com/DangJin/pdf2video](https://github.com/DangJin/pdf2video)
+
 - 페이지를 카드처럼 펼치고, 핵심 부분은 확대하고, 장면마다 타이핑 자막과 진행률이 붙습니다.
 - 복잡한 보고서나 논문을 영상으로 요약해서 보여줄 때 특히 유용합니다. 정보성 콘텐츠를 만드는 분들에게 딱 맞는 도구입니다.
 ![Image](image_b695b1e7b252e78df81e890e.webp)
 
 두꺼운 PDF 보고서를 받아들고 한숨 쉰 적 있으시죠? 30페이지짜리 논문, 읽어야 하는데 시간은 없고, 핵심만 뽑아서 공유해야 하는데 손이 안 갑니다. 이럴 때 보고서를 영상으로 바꿔주면 어떨까요? 읽는 대신 보면 됩니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=9PwpJpJJ3IY)
 
 ## PDF를 영상으로 바꾸는 도구, 어떻게 동작할까요?
 
@@ -66,4 +66,6 @@ flowchart TD
 이 프로젝트에는 Claude Code 스킬도 들어 있습니다. Claude에게 PDF를 영상으로 바꿔달라고 말하면, Claude가 PDF를 읽고 분석해서 핵심과 페이지 제목을 뽑고, 설정 파일(`props.json`)을 만들고, 영상까지 자동으로 렌더링합니다. 설정 파일을 직접 쓸 필요도 없습니다.
 
 앞으로는 TTS 해설과 중요 내용 하이라이트 기능도 추가될 예정입니다. 해설이 붙으면 영상이 더 완성됩니다. 복잡한 보고서나 논문을 영상으로 요약해서 보여줄 때, 특히 정보성 콘텐츠를 만드는 분들에게 유용합니다. PDF를 읽는 대신, 영상으로 보면 됩니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DT957Cgisb7?xmt=AQF0KdF8FminarVn-FlTu841qXc-fv7N5SQH47q4xmoC8QMbSxf3pU5v91iLbOR8XGRDVuOp&slof=1](https://www.threads.com/@choi.openai/post/DT957Cgisb7?xmt=AQF0KdF8FminarVn-FlTu841qXc-fv7N5SQH47q4xmoC8QMbSxf3pU5v91iLbOR8XGRDVuOp&slof=1)
 

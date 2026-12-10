@@ -4,7 +4,7 @@ date: 2023-12-03T00:00:00.000Z
 draft: false
 tags: ["MAC","WINDOWS","Arch"]
 series: ["Dev Environment"]
-description: "VS Code의 투명 배경 설정 방법에 대한 안내로, Windows와 Linux는 특정 링크를 통해 설정할 수 있으며, Mac에서는 추가 확장을 설치해야 합니다. 설치 후 경고 메시지가 나타날 수 있으나 무시해도 안전하며, 다양한 설정 옵션과 문제 해결 방법도 제공됩니다."
+description: "VS Code에서 Vibrancy 확장을 사용해 창을 투명하게 설정하는 방법과 Windows, Linux, macOS별 설치 안내를 제공한다. 설치 손상 경고는 확장이 체크섬 확인 파일을 수정하면서 발생하며 무시하거나 체크섬 수정 확장으로 해결할 수 있다. 테마·투명도 설정, 활성화 및 비활성화 절차와 운영체제별 문제 해결 방법도 안내한다."
 featured_image: "image_dba14e7c56ec4bbc9b926a13.webp"
 notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 ---
@@ -12,13 +12,15 @@ notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 # VS code 투명화 (vs code설치가 손상된 것 같습니다)
 
 > **Summary**
-> VS Code의 투명 배경 설정 방법에 대한 안내로, Windows와 Linux는 특정 링크를 통해 설정할 수 있으며, Mac에서는 추가 확장을 설치해야 합니다. 설치 후 경고 메시지가 나타날 수 있으나 무시해도 안전하며, 다양한 설정 옵션과 문제 해결 방법도 제공됩니다.
+> VS Code에서 Vibrancy 확장을 사용해 창을 투명하게 설정하는 방법과 Windows, Linux, macOS별 설치 안내를 제공한다. 설치 손상 경고는 확장이 체크섬 확인 파일을 수정하면서 발생하며 무시하거나 체크섬 수정 확장으로 해결할 수 있다. 테마·투명도 설정, 활성화 및 비활성화 절차와 운영체제별 문제 해결 방법도 안내한다.
 
 ---
 
 ![Image](image_dba14e7c56ec4bbc9b926a13.webp)
 
 ## 윈도우,Linux는 아래 링크 따라하면 돼
+
+GitHub 저장소: [https://github.com/EYHN/vscode-vibrancy](https://github.com/EYHN/vscode-vibrancy)
 
 🔗 [https://dev.to/anubra266/transparent-background-in-vscode-1mdk](https://dev.to/anubra266/transparent-background-in-vscode-1mdk)
 

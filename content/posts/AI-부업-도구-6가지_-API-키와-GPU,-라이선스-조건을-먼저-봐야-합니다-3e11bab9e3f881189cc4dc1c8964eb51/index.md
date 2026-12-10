@@ -4,7 +4,7 @@ date: 2026-09-20T00:00:00.000Z
 draft: false
 tags: ["AI","blog-monetization","video-generation"]
 series: ["AI Media"]
-description: "AI 부업 도구 6가지는 API 키, GPU, 라이선스 조건이 서로 다르므로 사용 전 확인해야 합니다. AutoClip은 클라우드 모델 사용 시 API 키가 필요하고, PersonaLive에는 GPU가 필요합니다. RedInk는 비상업 라이선스라 수익형 부업에 쓰기 어렵고, Remotion은 직원 3명 이하 조직까지 상업적으로 무료입니다."
+description: "AI 부업 도구는 API 키, GPU, 라이선스 조건이 서로 다르므로 사용 전 확인해야 합니다. AutoClip은 클라우드 모델 사용 시 API 키가 필요하고, OpenHands와 MuMu AI Novel도 LLM 연결 또는 API 키가 필요합니다. PersonaLive는 GPU가 필요하며 상업 이용 조건을 확인해야 합니다. RedInk는 비상업 라이선스라 수익형 부업에 적합하지 않고, Remotion은 직원 3명 이하 조직까지 무료로 상업 이용할 수 있습니다."
 featured_image: "image_fb09d64cfcf9fcfd52696bc8.webp"
 notion_id: "3e11bab9-e3f8-8118-9cc4-dc1c8964eb51"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e11bab9-e3f8-8118-9cc4-dc1c8964eb51"
 # AI 부업 도구 6가지: API 키와 GPU, 라이선스 조건을 먼저 봐야 합니다
 
 > **Summary**
-> AI 부업 도구 6가지는 API 키, GPU, 라이선스 조건이 서로 다르므로 사용 전 확인해야 합니다. AutoClip은 클라우드 모델 사용 시 API 키가 필요하고, PersonaLive에는 GPU가 필요합니다. RedInk는 비상업 라이선스라 수익형 부업에 쓰기 어렵고, Remotion은 직원 3명 이하 조직까지 상업적으로 무료입니다.
+> AI 부업 도구는 API 키, GPU, 라이선스 조건이 서로 다르므로 사용 전 확인해야 합니다. AutoClip은 클라우드 모델 사용 시 API 키가 필요하고, OpenHands와 MuMu AI Novel도 LLM 연결 또는 API 키가 필요합니다. PersonaLive는 GPU가 필요하며 상업 이용 조건을 확인해야 합니다. RedInk는 비상업 라이선스라 수익형 부업에 적합하지 않고, Remotion은 직원 3명 이하 조직까지 무료로 상업 이용할 수 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "3e11bab9-e3f8-8118-9cc4-dc1c8964eb51"
 ![Image](image_fb09d64cfcf9fcfd52696bc8.webp)
 
 AI 부업 도구 소개 영상을 보면 API 키도 GPU도 필요 없다는 문구가 자주 보이죠? 그런데 저장소를 열어 보면 조건이 제각각입니다. 여섯 개를 하나씩 확인해 봤습니다. 결론부터 말하면, 문구만 믿고 시작하면 중간에 막힙니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=S_wap45Iq8U)
 
 ## 조건이 갈리는 지점부터 볼까요?
 
@@ -58,4 +56,6 @@ flowchart LR
 ```
 
 여섯 개를 한 문구로 묶는 소개는 편하지만 정확하지 않습니다. API 키, GPU, 라이선스, 이 세 가지를 도구마다 확인하는 습관이 부업의 첫 비용을 아낍니다. 공짜 도구일수록 조건표부터 읽으십시오!
+
+원본 링크: [https://www.instagram.com/reel/DdfMIzWtcw3/](https://www.instagram.com/reel/DdfMIzWtcw3/)
 

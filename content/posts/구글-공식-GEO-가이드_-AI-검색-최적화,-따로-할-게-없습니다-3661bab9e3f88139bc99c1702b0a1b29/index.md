@@ -4,7 +4,7 @@ date: 2026-05-20T00:00:00.000Z
 draft: false
 tags: ["blog-monetization"]
 series: ["블로그 수익 글쓰기"]
-description: "구글 공식 가이드에 따르면 AI 검색 최적화는 따로 없습니다. AI 오버뷰와 AI 모드는 핵심 검색 순위·품질 시스템 위에서 돌아가기 때문입니다. llms.txt, 청킹, AI 전용 스키마 같은 꼼수는 안 해도 되고, 대신 직접 경험이 담긴 비상품화 콘텐츠와 색인·스니펫·서치 콘솔까지 챙긴 기술 구조가 남습니다."
+description: "구글의 GEO 가이드는 AI 검색에 별도 최적화 꼼수가 필요 없으며, 기존 SEO 기본기가 중요하다고 강조합니다. 직접 경험과 독창성이 담긴 콘텐츠를 사람에게 읽기 쉽게 만들고, 색인·스니펫·서치 콘솔 등 기술 구조를 챙기세요. llms.txt, 콘텐츠 청킹, AI 전용 스키마나 인위적 멘션 확보는 불필요하며, 유사 페이지를 대량 생성하면 스팸 정책에 위배될 수 있습니다."
 featured_image: "image_10d9ac2a8b000aca9db785a3.webp"
 notion_id: "3661bab9-e3f8-8139-bc99-c1702b0a1b29"
 ---
@@ -12,7 +12,7 @@ notion_id: "3661bab9-e3f8-8139-bc99-c1702b0a1b29"
 # 구글 공식 GEO 가이드: AI 검색 최적화, 따로 할 게 없습니다
 
 > **Summary**
-> 구글 공식 가이드에 따르면 AI 검색 최적화는 따로 없습니다. AI 오버뷰와 AI 모드는 핵심 검색 순위·품질 시스템 위에서 돌아가기 때문입니다. llms.txt, 청킹, AI 전용 스키마 같은 꼼수는 안 해도 되고, 대신 직접 경험이 담긴 비상품화 콘텐츠와 색인·스니펫·서치 콘솔까지 챙긴 기술 구조가 남습니다.
+> 구글의 GEO 가이드는 AI 검색에 별도 최적화 꼼수가 필요 없으며, 기존 SEO 기본기가 중요하다고 강조합니다. 직접 경험과 독창성이 담긴 콘텐츠를 사람에게 읽기 쉽게 만들고, 색인·스니펫·서치 콘솔 등 기술 구조를 챙기세요. llms.txt, 콘텐츠 청킹, AI 전용 스키마나 인위적 멘션 확보는 불필요하며, 유사 페이지를 대량 생성하면 스팸 정책에 위배될 수 있습니다.
 
 ---
 
@@ -87,4 +87,6 @@ flowchart LR
 AI 에이전트가 예약을 하고, 스펙을 비교하고, 정보를 수집하는 시대가 오고 있습니다. 브라우저 에이전트는 사이트를 직접 열어 스크린샷을 보고, DOM 구조를 뜯고, 접근성 트리를 읽습니다. 가이드도 여유 있으면 에이전트 친화적 웹사이트 준비를 살펴보라고 권합니다. 범용 커머스 프로토콜 같은 새 규격도 나오고 있습니다. 다만 이건 "여유 있으면" 영역입니다. 핵심은 앞의 기본기입니다.
 
 결론은 심플합니다. AI 검색 시대에도 왕도는 없습니다. 사람에게 유용한 글을 쓰고, 기술 기본기를 챙기면 됩니다. 꼼수에 쓸 시간에, 직접 경험 한 줄을 더 쓰는 게 낫습니다!
+
+원본 링크: [https://www.linkedin.com/posts/yongjoonyang_%EA%B5%AC%EA%B8%80%EC%9D%B4-%EA%B3%B5%EC%8B%9D%EC%A0%81%EC%9C%BC%EB%A1%9C-aeogeo-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%A5%BC-%EB%B0%9C%ED%91%9C%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%A0%84%EC%B2%B4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%9D%BD%EC%96%B4%EB%B4%A4%EC%9D%84-share-7461080783982592001-Hl15?utm_source=share&utm_medium=member_android&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI](https://www.linkedin.com/posts/yongjoonyang_%EA%B5%AC%EA%B8%80%EC%9D%B4-%EA%B3%B5%EC%8B%9D%EC%A0%81%EC%9C%BC%EB%A1%9C-aeogeo-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%A5%BC-%EB%B0%9C%ED%91%9C%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%A0%84%EC%B2%B4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%9D%BD%EC%96%B4%EB%B4%A4%EC%9D%84-share-7461080783982592001-Hl15?utm_source=share&utm_medium=member_android&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI)
 

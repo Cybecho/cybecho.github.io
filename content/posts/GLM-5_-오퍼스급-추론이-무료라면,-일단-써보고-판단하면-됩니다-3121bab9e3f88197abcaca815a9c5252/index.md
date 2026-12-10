@@ -4,7 +4,7 @@ date: 2026-02-25T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["AI Harness"]
-description: "GLM-5는 정체불명 스텔스 모델 포니 알파의 정체로, 오퍼스 4.5와 맞먹는 추론 성능을 가진 지아이의 새 플래그십 모델입니다. 킬로 코드가 이 모델을 한시적으로 무료로 풀었습니다. API 키도, 구독도, 숨은 비용도 없이 CLI와 VS Code 확장 어디서든 쓸 수 있습니다. 무료는 영원하지 않으므로, 기간이 끝나기 전에 직접 써보고 내 작업에 맞는지 확인하는 게 핵심입니다."
+description: "GLM-5는 오퍼스 4.5급 추론과 코딩 성능을 내세우는 지아이의 플래그십 모델로, 복잡한 디버깅·설계·리팩터링 작업에 적합합니다. 킬로 코드에서 API 키나 구독 없이 한시적으로 무료 제공되며, CLI와 VS Code 확장에서 사용할 수 있으므로 무료 기간이 끝나기 전에 직접 시험해 작업에 맞는지 확인하는 것이 좋습니다."
 featured_image: "image_2f0f8e2891b71eceb3a4304b.webp"
 notion_id: "3121bab9-e3f8-8197-abca-ca815a9c5252"
 ---
@@ -12,7 +12,7 @@ notion_id: "3121bab9-e3f8-8197-abca-ca815a9c5252"
 # GLM-5: 오퍼스급 추론이 무료라면, 일단 써보고 판단하면 됩니다
 
 > **Summary**
-> GLM-5는 정체불명 스텔스 모델 포니 알파의 정체로, 오퍼스 4.5와 맞먹는 추론 성능을 가진 지아이의 새 플래그십 모델입니다. 킬로 코드가 이 모델을 한시적으로 무료로 풀었습니다. API 키도, 구독도, 숨은 비용도 없이 CLI와 VS Code 확장 어디서든 쓸 수 있습니다. 무료는 영원하지 않으므로, 기간이 끝나기 전에 직접 써보고 내 작업에 맞는지 확인하는 게 핵심입니다.
+> GLM-5는 오퍼스 4.5급 추론과 코딩 성능을 내세우는 지아이의 플래그십 모델로, 복잡한 디버깅·설계·리팩터링 작업에 적합합니다. 킬로 코드에서 API 키나 구독 없이 한시적으로 무료 제공되며, CLI와 VS Code 확장에서 사용할 수 있으므로 무료 기간이 끝나기 전에 직접 시험해 작업에 맞는지 확인하는 것이 좋습니다.
 
 ---
 
@@ -21,13 +21,15 @@ notion_id: "3121bab9-e3f8-8197-abca-ca815a9c5252"
 - 무료는 영원하지 않습니다. 기간이 끝나기 전에 직접 써보고, 내 작업에 맞는지 확인하는 게 핵심입니다.
 ![Image](image_2f0f8e2891b71eceb3a4304b.webp)
 
+GitHub 저장소: [https://github.com/zai-org/GLM-5](https://github.com/zai-org/GLM-5)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=v0oimxCfx8g)
+
 ## 오퍼스급 모델, 써보고 싶은데 구독료가 부담되시죠?
 
 최신 코딩 모델을 써보고 싶습니다. 그런데 플래그십 모델 구독료는 만만치 않습니다. 월 20달러, 80달러, 200달러까지. 성능은 탐나는데 지갑이 먼저 망설여집니다. 이런 적 있으시죠?
 
 그런데 오퍼스급 모델을 무료로 쓸 수 있는 기회가 왔습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=v0oimxCfx8g)
 
 ## 포니 알파, 정체가 뭐였을까요?
 
@@ -89,4 +91,6 @@ flowchart LR
 ## 맺음말
 
 오퍼스급 모델을 무료로 써볼 기회는 자주 오지 않습니다. 한시적이라는 말의 무게를 생각하면, 일단 써보고 내 작업에 맞는지 확인하는 게 먼저입니다!
+
+원본 링크: [https://kilo.ai/landing/new-glm-models?rdt_cid=5031762831356265215&utm_campaign=ww_users_acq_communities_glm-5_signup&utm_content=glm5-free-goosebumps&utm_medium=cpc&utm_source=reddit&utm_term=ww_acq_users_communities-kimi](https://kilo.ai/landing/new-glm-models?rdt_cid=5031762831356265215&utm_campaign=ww_users_acq_communities_glm-5_signup&utm_content=glm5-free-goosebumps&utm_medium=cpc&utm_source=reddit&utm_term=ww_acq_users_communities-kimi)
 

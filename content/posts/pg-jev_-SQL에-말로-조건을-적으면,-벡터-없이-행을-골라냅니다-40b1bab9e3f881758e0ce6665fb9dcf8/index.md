@@ -21,9 +21,8 @@ notion_id: "40b1bab9-e3f8-8175-8e0c-e6665fb9dcf8"
 - 2,000행 첫 실행이 3.5초, 두 번째는 50밀리초입니다. 다만 행 내용은 외부 API로 나가니, 공유해도 되는 데이터에만 써야 합니다.
 ![Image](image_af3b407968e60fc4f12e3c3e.webp)
 
+GitHub 저장소: [https://github.com/realZachi/pg-jev](https://github.com/realZachi/pg-jev)
 고객 문의 테이블을 열어본 적 있으시죠? "화난 고객부터 봐야 하는데" — 막상 SQL을 쓰려니 막힙니다. 감정은 `LIKE '%화남%'`으로 고를 수 없으니까요!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Ck7wB7pdebQ)
 
 ## 말로 조건을 적으면, SQL이 그대로 받습니다
 
@@ -89,4 +88,6 @@ flowchart TD
 조건을 잘 쓰는 요령도 있습니다. "이탈 위험" 같은 뭉뚱그린 말보다, "취소를 협박하거나, 요금에 이의를 제기하거나, 법적 조치를 언급한다"처럼 정확히 적는 게 낫습니다. 숫자와 날짜, 정확히 맞는 값은 SQL에 맡기고, 의미 판단만 모델에 맡기는 겁니다. 조건을 쓸 때, 모호한 말을 그대로 두신 적은 없으신가요?
 
 SQL이 못하는 일을 억지로 SQL로 쓰지 않아도 됩니다. 말로 묻고, 확률로 받고, SQL로 마무리하면 됩니다. 다만 그 편리함의 대가가 전수 검사와 외부 전송이라는 점, 잊지 마세요!
+
+원본 링크: [https://github.com/realZachi/pg-jev](https://github.com/realZachi/pg-jev)
 

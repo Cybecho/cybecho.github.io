@@ -18,8 +18,6 @@ notion_id: "eaeb1169-7c03-4682-91a6-e17c748f7710"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=IpdgeNbXN5o)
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=4XZ4Xn2Rt-U)
-
 ## OBJ 내부에 머터리얼은 인스펙터에서 수정할수가 없어서 머터리얼만 따로 복사해옵니다
 
 ![Image](image_caf6904c019f1836ddaba108.webp)

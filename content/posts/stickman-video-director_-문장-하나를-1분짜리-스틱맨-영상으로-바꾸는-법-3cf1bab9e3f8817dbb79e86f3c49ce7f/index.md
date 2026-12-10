@@ -21,9 +21,8 @@ notion_id: "3cf1bab9-e3f8-817d-bb79-e86f3c49ce7f"
 - 모델로 찍어내는 방식과 코드로 직접 그려내는 방식, 두 가지 엔진이 있어서 비용과 일관성을 골라 쓸 수 있습니다.
 ![Image](image_e3df84bd4d45ac53fc27f40b.webp)
 
+GitHub 저장소: [https://github.com/kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 "쇼츠 하나 만들어볼까?" 아이디어는 머릿속에 있습니다. 설명하고 싶은 개념 하나, 들려주고 싶은 이야기 하나쯤은 누구나 갖고 있습니다. 그런데 막상 영상으로 옮기려고 하면 손이 멈춥니다. 그리는 법을 몰라서가 아닙니다. 무엇을 어떻게 보여줄지, 그 연출을 정하는 일이 막막하기 때문입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=4D9wJ3NYk00)
 
 ## 문장을 영상에 넣는다는 건, 무슨 뜻일까요?
 
@@ -75,4 +74,6 @@ sequenceDiagram
 스킬 자체는 무료입니다. 다만 에이전트 요금제, 이미지·음성 API, 영상 생성 크레딧은 각자 비용이 따로 듭니다. 여섯 개 클립을 따로 만들다 보니 목소리나 음악이 장면마다 미세하게 달라질 수도 있습니다. 그럴 때는 한 줄짜리 외부 내레이션과 배경음악을 이어붙일 때 덧입히는 방법이 안내돼 있습니다. 만든 영상은 직접 발행하고 수익화할 수 있습니다. 다만 파트너 프로그램 승인은 채널 전체를 보고 정해집니다.
 
 그림을 잘 그려야 영상을 만들 수 있던 시대는 지났습니다! 이제 필요한 건 문장 하나와, 그 문장을 어떻게 보여줄지 정해주는 감독입니다. 문장을 주면 영상이 나오는 게 아니라, 문장을 연출하면 영상이 나옵니다!
+
+원본 링크: [https://github.com/kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 

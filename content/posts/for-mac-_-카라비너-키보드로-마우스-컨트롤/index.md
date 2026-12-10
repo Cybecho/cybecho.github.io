@@ -4,7 +4,7 @@ date: 2023-11-25T00:00:00.000Z
 draft: false
 tags: ["MAC"]
 series: ["Dev Environment"]
-description: "키보드로 마우스를 조작하는 방법에 대한 안내로, Karabiner를 사용하여 Mac에서 마우스 없이 키보드만으로 작업할 수 있는 설정을 설명합니다. JSON 파일을 특정 디렉토리에 복사하여 사용하며, T480 및 Rainy75 모델에 대한 수정된 코드 예시도 포함되어 있습니다. 마우스 이동 및 스크롤을 위한 키 조합도 안내합니다."
+description: "카라비너의 복합 수정 규칙을 설치해 맥에서 키보드만으로 마우스 커서를 정밀하거나 빠르게 이동하고, 스크롤하는 방법을 소개한다. T480과 Rainy75용 설정을 제공하며, 각각의 키 조합과 설정 파일 경로를 안내한다."
 featured_image: "image_d83f2287adc2472007fd264e.webp"
 notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 ---
@@ -12,9 +12,11 @@ notion_id: "264702d1-bd8d-4677-b511-7e3e7d0a44b2"
 # for mac : 카라비너 키보드로 마우스 컨트롤 
 
 > **Summary**
-> 키보드로 마우스를 조작하는 방법에 대한 안내로, Karabiner를 사용하여 Mac에서 마우스 없이 키보드만으로 작업할 수 있는 설정을 설명합니다. JSON 파일을 특정 디렉토리에 복사하여 사용하며, T480 및 Rainy75 모델에 대한 수정된 코드 예시도 포함되어 있습니다. 마우스 이동 및 스크롤을 위한 키 조합도 안내합니다.
+> 카라비너의 복합 수정 규칙을 설치해 맥에서 키보드만으로 마우스 커서를 정밀하거나 빠르게 이동하고, 스크롤하는 방법을 소개한다. T480과 Rainy75용 설정을 제공하며, 각각의 키 조합과 설정 파일 경로를 안내한다.
 
 ---
+
+GitHub 저장소: [https://github.com/wonjongseo/mouse-karabiner](https://github.com/wonjongseo/mouse-karabiner)
 
 ![Image](image_d83f2287adc2472007fd264e.webp)
 

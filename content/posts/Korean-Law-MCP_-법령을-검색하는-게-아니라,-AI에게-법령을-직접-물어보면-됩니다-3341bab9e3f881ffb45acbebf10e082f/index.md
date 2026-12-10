@@ -4,7 +4,7 @@ date: 2026-03-31T00:00:00.000Z
 draft: false
 tags: ["mcp"]
 series: ["AI Harness"]
-description: "Korean Law MCP는 법제처 42개 API를 10개 도구로 묶어, AI 어시스턴트가 대한민국 법령·판례를 원문 그대로 조회하게 만드는 MCP 서버입니다. '화관법 알려줘' 한 마디면 약칭을 풀고 조문을 찾아오고, AI 답변의 인용이 진짜인지 원문과 대조해 검증까지 해줍니다. 설치 없이 공개 서버 주소 하나만 연결하면 바로 쓸 수 있고, 도구는 64개에서 10개로 압축되며 더 빨라졌습니다."
+description: "Korean Law MCP는 법제처 API를 통합해 AI가 대한민국 법령과 판례 원문을 조회하고, 약칭과 조문번호를 해석하며, 인용의 진위를 검증하도록 지원합니다. 공개 서버 주소로 쉽게 연결할 수 있고, 도구를 10개로 간소화해 조회 속도와 편의성을 높였습니다."
 featured_image: "image_70f06e6a5a22c77b89ad4c7c.webp"
 notion_id: "3341bab9-e3f8-81ff-b45a-cbebf10e082f"
 ---
@@ -12,7 +12,7 @@ notion_id: "3341bab9-e3f8-81ff-b45a-cbebf10e082f"
 # Korean Law MCP: 법령을 검색하는 게 아니라, AI에게 법령을 직접 물어보면 됩니다
 
 > **Summary**
-> Korean Law MCP는 법제처 42개 API를 10개 도구로 묶어, AI 어시스턴트가 대한민국 법령·판례를 원문 그대로 조회하게 만드는 MCP 서버입니다. '화관법 알려줘' 한 마디면 약칭을 풀고 조문을 찾아오고, AI 답변의 인용이 진짜인지 원문과 대조해 검증까지 해줍니다. 설치 없이 공개 서버 주소 하나만 연결하면 바로 쓸 수 있고, 도구는 64개에서 10개로 압축되며 더 빨라졌습니다.
+> Korean Law MCP는 법제처 API를 통합해 AI가 대한민국 법령과 판례 원문을 조회하고, 약칭과 조문번호를 해석하며, 인용의 진위를 검증하도록 지원합니다. 공개 서버 주소로 쉽게 연결할 수 있고, 도구를 10개로 간소화해 조회 속도와 편의성을 높였습니다.
 
 ---
 
@@ -92,4 +92,6 @@ flowchart LR
 지금 이 공개 서버는 MCP 5종 합계로 하루 평균 약 165만 건의 요청을 처리하고 있습니다. 별은 2,920개를 넘겼습니다. 법을 찾는 일이 AI의 기본기가 되는 속도, 생각보다 빠릅니다!
 
 법은 검색하는 대상이 아니라, AI가 원문에서 직접 읽고 검증하는 재료가 되었습니다. 다음에 법이 궁금해지면, 사이트 메뉴를 뒤적이기 전에 AI에게 물어보는 게 먼저일지도 모릅니다.
+
+원본 링크: [https://news.hada.io/topic?id=27995&shem=dsdf,sharefoc,agadiscoversdl,,sh/x/discover/m1/4](https://news.hada.io/topic?id=27995&shem=dsdf%2Csharefoc%2Cagadiscoversdl%2C%2Csh%2Fx%2Fdiscover%2Fm1%2F4)
 

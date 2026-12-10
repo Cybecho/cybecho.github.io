@@ -21,9 +21,8 @@ notion_id: "41f1bab9-e3f8-816f-8277-d4c69d80dc67"
 - 계정도, 광고도, 사용 기록 전송도 없습니다. 파일은 내 컴퓨터에 남고, DRM 우회나 유료 장벽 뚫기는 하지 않습니다.
 ![Image](image_7228783104c01fd6805709a5.webp)
 
+GitHub 저장소: [https://github.com/OpenSelena/libreget](https://github.com/OpenSelena/libreget)
 유튜브 영상 하나 받으려고 검색하면, 광고투성이 사이트가 먼저 뜹니다. 인스타 릴스는 또 다른 앱, 산 강의 백업은 또 다른 스크립트. 받으려는 파일은 하나인데, 도구는 세 개, 네 개로 늘어납니다. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=nAeNApj0WGw)
 
 ## 왜 다운로드 도구는 늘 흩어져 있었을까요?
 
@@ -88,4 +87,6 @@ flowchart LR
 처음 실행할 때 경고가 뜨는 것도 알아두면 좋습니다. 유료 인증서가 없어서 윈도우는 스마트스크린 경고가, 맥은 게이트키퍼 경고가 뜹니다. 한 번만 처리하면 됩니다. 맥에서는 게이트키퍼 해제를 위해 터미널 명령 두 줄이 필요합니다. 리눅스 `AppImage`는 배포판에 따라 `libfuse2` 설치가 필요할 수 있습니다.
 
 링크 하나 붙이면 끝나는 다운로드, 이제 도구 하나로 모았습니다. 받는 일에 쓰는 도구가 네 개였다면, 이제는 하나로 줄여볼 차례입니다!
+
+원본 링크: [https://x.com/yxl44/status/2123710617098039594?a=4GKxQHUOhJElztX6b0g&s=12](https://x.com/yxl44/status/2123710617098039594?a=4GKxQHUOhJElztX6b0g&s=12)
 

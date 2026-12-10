@@ -21,9 +21,8 @@ notion_id: "3791bab9-e3f8-8100-b4d9-d873b5efdf31"
 - "다 했습니다"라는 말이 아니라, 검증된 증거가 끝을 정합니다. 다만 그만큼 토큰이 든다는 점은 알고 써야 합니다.
 ![Image](image_2af90f79749fe496bd64b5af.webp)
 
+GitHub 저장소: [https://github.com/code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex)
 몇 년째 이어지는 게임 프로젝트가 있다고 해볼까요? 코드는 수십만 줄, 시스템은 서로 얽혀 있고, 새로 온 에이전트는 첫날부터 길을 잃습니다. 기능 하나를 맡겼는데, 에이전트는 금방 "다 했습니다"라고 말합니다. 그런데 빌드가 안 되죠. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=G_Snfh2M41M)
 
 ## 코드베이스가 크면, 왜 에이전트가 먼저 지칠까요?
 
@@ -94,4 +93,6 @@ flowchart TD
 숫자도 짚어둘게요. 저장소는 2026년 5월 25일에 생겼고, 별 3,939개와 포크 254개를 받았습니다. 부모 프로젝트인 OmO는 별 7만 개가 넘습니다. 게임 전용 기능은 없습니다. 큰 코드베이스를 다루는 하네스라서, 오래된 게임 프로젝트에도 잘 맞는다는 게 핵심입니다.
 
 큰 코드베이스에서 에이전트의 문제는 실력이 아니라 기억과 검증입니다. LazyCodex는 그 두 가지를 하네스로 묶어줍니다. 목표만 주면, 검증될 때까지 멈추지 않습니다!
+
+원본 링크: [https://www.linkedin.com/mwlite/feed/posts/y30ngyu_%EA%B2%8C%EC%9E%84-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%97%AC%EB%9F%AC%EB%B6%84-httpslazycodexai-%EB%A5%BC-%EC%95%84%EC%A3%BC-%EA%B0%95%EB%A0%A5%ED%9E%88-ugcPost-7467533913242984448-1g2Q/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via](https://www.linkedin.com/mwlite/feed/posts/y30ngyu_%EA%B2%8C%EC%9E%84-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%97%AC%EB%9F%AC%EB%B6%84-httpslazycodexai-%EB%A5%BC-%EC%95%84%EC%A3%BC-%EA%B0%95%EB%A0%A5%ED%9E%88-ugcPost-7467533913242984448-1g2Q/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via)
 

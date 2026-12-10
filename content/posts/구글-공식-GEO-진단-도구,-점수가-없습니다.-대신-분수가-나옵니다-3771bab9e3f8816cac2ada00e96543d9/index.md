@@ -4,7 +4,7 @@ date: 2026-06-06T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "라이트하우스의 Agentic Browsing 검사는 WebMCP, 접근성 트리, 레이아웃 안정성, llms.txt 등 6개 항목을 점수 대신 통과한 검사 수로 보여줍니다. 이는 검색 순위가 아니라 에이전트가 사이트에서 작업을 수행하기 쉬운지를 진단하며, 지금은 접근성과 화면 안정성을 개선하고 WebMCP는 필요해질 때까지 지켜보면 됩니다."
+description: "라이트하우스 13.3의 ‘Agentic Browsing’은 점수 대신 6개 검사 중 통과한 항목을 분수로 보여주며, WebMCP 통합·접근성 트리·레이아웃 안정성·llms.txt를 확인합니다. 이는 검색 순위 평가가 아니라 에이전트가 사이트에서 작업을 수행하기 쉽게 준비됐는지 살피는 도구입니다. 접근성과 레이아웃을 개선하고 llms.txt 형식을 점검하되, WebMCP 검사는 아직 해당 사항이 없으면 지켜보면 됩니다."
 featured_image: "image_de4f3e5b0e8d4889586de95a.webp"
 notion_id: "3771bab9-e3f8-816c-ac2a-da00e96543d9"
 ---
@@ -12,7 +12,7 @@ notion_id: "3771bab9-e3f8-816c-ac2a-da00e96543d9"
 # 구글 공식 GEO 진단 도구, 점수가 없습니다. 대신 분수가 나옵니다
 
 > **Summary**
-> 라이트하우스의 Agentic Browsing 검사는 WebMCP, 접근성 트리, 레이아웃 안정성, llms.txt 등 6개 항목을 점수 대신 통과한 검사 수로 보여줍니다. 이는 검색 순위가 아니라 에이전트가 사이트에서 작업을 수행하기 쉬운지를 진단하며, 지금은 접근성과 화면 안정성을 개선하고 WebMCP는 필요해질 때까지 지켜보면 됩니다.
+> 라이트하우스 13.3의 ‘Agentic Browsing’은 점수 대신 6개 검사 중 통과한 항목을 분수로 보여주며, WebMCP 통합·접근성 트리·레이아웃 안정성·llms.txt를 확인합니다. 이는 검색 순위 평가가 아니라 에이전트가 사이트에서 작업을 수행하기 쉽게 준비됐는지 살피는 도구입니다. 접근성과 레이아웃을 개선하고 llms.txt 형식을 점검하되, WebMCP 검사는 아직 해당 사항이 없으면 지켜보면 됩니다.
 
 ---
 
@@ -96,4 +96,6 @@ flowchart TD
 WebMCP는 아직 만들지 않아도 됩니다. 세 가지 검사가 모두 "해당 없음"으로 남아 있는 동안은 지켜보는 게 맞습니다. 검사가 점수를 매기기 시작하면 그때 움직이면 됩니다.
 
 참고로, 원문 게시글은 로그인 뒤에 있어 전문을 직접 읽지 못했습니다. 이 글은 구글 공식 문서와 검증 기사로 내용을 교차 확인해 썼습니다. 측정이 시작됐다는 사실 자체가, 준비할 시간이 있다는 뜻이니까요!
+
+원본 링크: [https://www.linkedin.com/mwlite/feed/posts/ksytiger_%EA%B5%AC%EA%B8%80-%EA%B3%B5%EC%8B%9D%EC%9C%BC%EB%A1%9C-geo-%EC%B5%9C%EC%A0%81%ED%99%94%EB%A5%BC-%EC%A7%84%EB%8B%A8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%88%B4%EC%9D%B4-%EB%82%98%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4-%EA%B5%AC%EA%B8%80%EC%9D%98-share-7467423633519321088-NEMI/?utm_source=share&utm_medium=member_android&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI](https://www.linkedin.com/mwlite/feed/posts/ksytiger_%EA%B5%AC%EA%B8%80-%EA%B3%B5%EC%8B%9D%EC%9C%BC%EB%A1%9C-geo-%EC%B5%9C%EC%A0%81%ED%99%94%EB%A5%BC-%EC%A7%84%EB%8B%A8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%88%B4%EC%9D%B4-%EB%82%98%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4-%EA%B5%AC%EA%B8%80%EC%9D%98-share-7467423633519321088-NEMI/?utm_source=share&utm_medium=member_android&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI)
 

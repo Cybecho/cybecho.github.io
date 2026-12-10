@@ -4,19 +4,19 @@ date: 2024-03-15T15:32:00.000Z
 draft: false
 tags: ["WINDOWS"]
 series: ["Don't Hate Windows!"]
-description: "oh-my-zsh의 구문 강조 및 자동 완성 플러그인 설치 방법을 설명합니다. 구문 강조는 사용 가능한 명령어를 색상으로 구분해 보여주며, 자동 완성은 자주 사용하는 명령어를 제안합니다. 설치는 간단하며, .zshrc 파일에 플러그인을 추가하고 터미널을 재시작하면 적용됩니다."
+description: "oh-my-zsh의 구문 강조 플러그인은 사용 가능한 명령어를 색상으로 표시하고, 자동 제안 플러그인은 자주 사용하는 명령어나 파일 이름을 추천해 입력을 돕습니다. 두 플러그인을 설치한 뒤 .zshrc에 추가하고 터미널을 다시 시작하면 적용됩니다."
+featured_image: "image_b637c5190e29474cf3decda9.webp"
 notion_id: "88066d62-94b4-45b5-909d-a248df0b4e91"
-notion_url: "https://www.notion.so/oh-my-zsh-88066d6294b445b5909da248df0b4e91"
 ---
 
 # oh my zsh - 플러그인 (자동완성,구문강조 등)
 
 > **Summary**
-> oh-my-zsh의 구문 강조 및 자동 완성 플러그인 설치 방법을 설명합니다. 구문 강조는 사용 가능한 명령어를 색상으로 구분해 보여주며, 자동 완성은 자주 사용하는 명령어를 제안합니다. 설치는 간단하며, .zshrc 파일에 플러그인을 추가하고 터미널을 재시작하면 적용됩니다.
+> oh-my-zsh의 구문 강조 플러그인은 사용 가능한 명령어를 색상으로 표시하고, 자동 제안 플러그인은 자주 사용하는 명령어나 파일 이름을 추천해 입력을 돕습니다. 두 플러그인을 설치한 뒤 .zshrc에 추가하고 터미널을 다시 시작하면 적용됩니다.
 
 ---
 
-![Image](image_db41d88ebc09.png)
+![Image](image_b637c5190e29474cf3decda9.webp)
 
 🔗 [https://tasddc.tistory.com/41](https://tasddc.tistory.com/41)
 
@@ -28,6 +28,7 @@ syntax-highlighting라는 플러그인은 말 그대로 **'구문 강조'** �
 
 ![Image](image_f4a615ec1ad7.png)
 
+GitHub 저장소: [https://github.com/zsh-users/zsh-autosuggestions.git](https://github.com/zsh-users/zsh-autosuggestions.git)
 적용 전
 
 ![Image](image_855dada1d2e2.png)
@@ -65,7 +66,7 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions)
 
 그러고 나서 터미널을 껐다가 다시 켜주면 적용이 완료됩니다!
 
-### [[ auto-suggestions 소개 및 적용 법 ]](https://tasddc.tistory.com/41#%-B%--auto-suggestions%C-%A-%EC%--%-C%EA%B-%-C%--%EB%B-%-F%--%EC%A-%--%EC%-A%A-%--%EB%B-%--%--%-D)
+### [[ auto-suggestions 소개 및 적용 법 ]](https://tasddc.tistory.com/41#%25-B%25--auto-suggestions%25C-%25A-%EC%25--%25-C%EA%25B-%25-C%25--%EB%25B-%25-F%25--%EC%25A-%25--%EC%25-A%25A-%25--%EB%25B-%25--%25--%25-D)
 
 이번에 소개할 플러그인은 **auto-suggestions입니다!**
 

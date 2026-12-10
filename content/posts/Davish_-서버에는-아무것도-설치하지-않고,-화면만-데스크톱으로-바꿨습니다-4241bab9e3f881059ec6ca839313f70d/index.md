@@ -4,7 +4,7 @@ date: 2026-11-27T00:00:00.000Z
 draft: false
 tags: ["Infra","Docker","shell"]
 series: ["Let's Homelab!"]
-description: "davish는 서버에 프로그램이나 에이전트를 설치하지 않고 SSH와 SFTP만으로 터미널, 파일, Docker, 로그 등 서버 관리 기능을 데스크톱 화면에 모아 제공합니다. 파괴적인 작업은 실행 전 명령을 확인하고, 명령 기록을 스크립트로 내보낼 수 있어 투명성과 안전성을 높입니다. 다만 반복 작업 자동화에는 한계가 있고, 아직 초기 단계라 일부 버그와 코드 서명 문제가 있습니다."
+description: "davish는 서버에 별도 프로그램이나 포트를 추가하지 않고 SSH와 SFTP만으로 터미널, 파일, Docker, 로그 등을 데스크톱 형태의 한 화면에서 관리하는 오픈소스 앱입니다. 위험한 작업은 실행 전에 명령을 보여주고 실행 기록을 남기지만, 아직 초기 프로젝트라 일부 버그와 코드 서명 문제가 있습니다."
 featured_image: "image_1ec5cdb48de227fd8063ea63.webp"
 notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 ---
@@ -12,7 +12,7 @@ notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 # Davish: 서버에는 아무것도 설치하지 않고, 화면만 데스크톱으로 바꿨습니다
 
 > **Summary**
-> davish는 서버에 프로그램이나 에이전트를 설치하지 않고 SSH와 SFTP만으로 터미널, 파일, Docker, 로그 등 서버 관리 기능을 데스크톱 화면에 모아 제공합니다. 파괴적인 작업은 실행 전 명령을 확인하고, 명령 기록을 스크립트로 내보낼 수 있어 투명성과 안전성을 높입니다. 다만 반복 작업 자동화에는 한계가 있고, 아직 초기 단계라 일부 버그와 코드 서명 문제가 있습니다.
+> davish는 서버에 별도 프로그램이나 포트를 추가하지 않고 SSH와 SFTP만으로 터미널, 파일, Docker, 로그 등을 데스크톱 형태의 한 화면에서 관리하는 오픈소스 앱입니다. 위험한 작업은 실행 전에 명령을 보여주고 실행 기록을 남기지만, 아직 초기 프로젝트라 일부 버그와 코드 서명 문제가 있습니다.
 
 ---
 
@@ -21,6 +21,8 @@ notion_id: "4241bab9-e3f8-8105-9ec6-ca839313f70d"
 - 파괴적인 작업은 실행 전에 정확한 명령을 보여주고, 실행한 모든 명령은 셸 스크립트로 내보낼 수 있습니다.
 ![Image](image_1ec5cdb48de227fd8063ea63.webp)
 
+GitHub 저장소: [https://github.com/2hjaito/davish](https://github.com/2hjaito/davish)
+GitHub 저장소: [https://github.com/2hjaito/davish](https://github.com/2hjaito/davish)
 서버가 두 대, 세 대로 늘어나면 터미널 창도 같이 늘어납니다. 한쪽에서는 로그를 보고, 다른 쪽에서는 파일을 옮기고, 또 다른 쪽에서는 컨테이너를 확인하다 보면 어느 창이 어느 서버인지 헷갈린 적 있으시죠? 웹 패널을 하나 더 띄우자니 서버에 또 뭔가를 설치하고 포트를 열고 지켜야 해서 꺼려집니다. 이 앱은 그 지점을 정면으로 파고들었습니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=P4yWIjaFI_s)
@@ -65,4 +67,8 @@ sequenceDiagram
 GUI는 속도와 자동화를 대신하지 못합니다. 반복 작업은 스크립트와 자동화 도구의 몫입니다. 이 앱의 자리는 매일 하는 작은 일입니다. 컨테이너 하나 확인하고, 로그 끝부분을 보고, 설정 파일 한 줄을 고치는 일 말입니다. 실행 전에 명령을 보여주니 초보자는 그 명령을 보며 배우기도 합니다. 다만 아직 어린 프로젝트라는 점은 알아두는 게 좋습니다. 2026년 10월 말에 공개됐고, 토론에서는 터미널과 파일 창이 충돌하는 버그 보고도 나왔습니다. macOS와 Windows 빌드는 아직 코드 서명이 없어 처음 실행할 때 경고가 뜹니다. 그래도 방향은 분명합니다!
 
 서버 관리는 터미널만으로 해야 한다는 법은 없습니다. 설치할 게 없다는 조건만 지키면, 데스크톱도 충분히 좋은 서버 관리 도구가 됩니다!
+
+원본 링크: [https://www.reddit.com/r/SelfHosting/s/bAvMhszRgh](https://www.reddit.com/r/SelfHosting/s/bAvMhszRgh)
+
+원본 링크: [https://www.reddit.com/r/SelfHosting/s/bAvMhszRgh](https://www.reddit.com/r/SelfHosting/s/bAvMhszRgh)
 

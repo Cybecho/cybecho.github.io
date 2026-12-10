@@ -4,7 +4,7 @@ date: 2026-03-15T00:00:00.000Z
 draft: false
 tags: ["harness","agent"]
 series: ["AI Harness"]
-description: "Deep Agents는 계획, 서브 에이전트, 파일시스템, 승인 절차를 갖춘 오픈소스 에이전트 하네스로, 특정 모델에 종속되지 않아 도구 호출이 가능한 다양한 모델을 사용할 수 있습니다. LangGraph 기반으로 장기 작업과 실무 배포를 지원하며, 도구와 샌드박스로 안전 경계를 설정할 수 있습니다."
+description: "Deep Agents는 MIT 라이선스로 공개된 모델 독립형 에이전트 하네스로, 계획 도구·서브 에이전트·파일시스템·승인 절차를 제공해 복잡한 작업을 수행하도록 돕습니다. LangGraph 기반으로 스트리밍, 저장, 장기 기억과 실무 배포를 지원하며, 도구와 샌드박스의 경계를 안전하게 설정하는 것이 중요합니다."
 featured_image: "image_76cf124f6cd468c52f030318.webp"
 notion_id: "3241bab9-e3f8-81e7-bbd6-d715821005fa"
 ---
@@ -12,7 +12,7 @@ notion_id: "3241bab9-e3f8-81e7-bbd6-d715821005fa"
 # Deep Agents: 클로드 코드의 설계도를 통째로 가져오면, 모델은 골라 쓸 수 있습니다
 
 > **Summary**
-> Deep Agents는 계획, 서브 에이전트, 파일시스템, 승인 절차를 갖춘 오픈소스 에이전트 하네스로, 특정 모델에 종속되지 않아 도구 호출이 가능한 다양한 모델을 사용할 수 있습니다. LangGraph 기반으로 장기 작업과 실무 배포를 지원하며, 도구와 샌드박스로 안전 경계를 설정할 수 있습니다.
+> Deep Agents는 MIT 라이선스로 공개된 모델 독립형 에이전트 하네스로, 계획 도구·서브 에이전트·파일시스템·승인 절차를 제공해 복잡한 작업을 수행하도록 돕습니다. LangGraph 기반으로 스트리밍, 저장, 장기 기억과 실무 배포를 지원하며, 도구와 샌드박스의 경계를 안전하게 설정하는 것이 중요합니다.
 
 ---
 
@@ -109,4 +109,8 @@ result = agent.invoke({"messages": "Research LangGraph and write a summary"})
 한 가지 주의할 점도 있습니다. 이 하네스는 모델을 신뢰하는 구조입니다. 에이전트는 도구가 허락하는 일은 무엇이든 할 수 있습니다. 경계는 모델의 양심에 맡기지 말고, 도구와 샌드박스 단에서 정해야 합니다!
 
 모델이 아니라 하네스가 에이전트의 실력을 정합니다. 설계도가 공개됐으니, 이제는 골라 쓰는 일만 남았습니다. 어떤 모델을 붙여볼까요?
+
+원본 링크: [https://www.threads.com/@feelfree_ai/post/DV5qRthEUCS](https://www.threads.com/@feelfree_ai/post/DV5qRthEUCS)
+
+원본 링크: [https://www.threads.com/@feelfree_ai/post/DV5qRthEUCS](https://www.threads.com/@feelfree_ai/post/DV5qRthEUCS)
 

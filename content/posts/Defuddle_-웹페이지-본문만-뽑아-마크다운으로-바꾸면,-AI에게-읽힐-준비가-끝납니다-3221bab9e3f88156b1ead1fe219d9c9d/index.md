@@ -4,7 +4,7 @@ date: 2026-03-14T00:00:00.000Z
 draft: false
 tags: ["browser-automation","rag"]
 series: ["AI Harness"]
-description: "Defuddle는 웹페이지의 광고·메뉴·댓글 등을 제거하고 본문을 정돈해 마크다운으로 변환하는 무료 오픈소스 도구입니다. CLI, 브라우저·Node.js 라이브러리, 호스티드 API로 사용할 수 있으며 유튜브 자막도 추출합니다. 아직 개발 중이므로 중요한 결과는 직접 확인하는 것이 좋습니다."
+description: "Defuddle는 웹페이지의 광고·메뉴·댓글 같은 잡음을 제거하고 본문을 표준화해 마크다운으로 변환하는 무료 오픈소스 도구입니다. CLI, 호스티드 API, 브라우저와 Node.js 라이브러리로 사용할 수 있으며 유튜브 자막도 추출합니다. 개발 중인 프로젝트이므로 중요한 결과는 직접 확인하는 것이 좋습니다."
 featured_image: "image_16204ad297576fe07a099fee.webp"
 notion_id: "3221bab9-e3f8-8156-b1ea-d1fe219d9c9d"
 ---
@@ -12,7 +12,7 @@ notion_id: "3221bab9-e3f8-8156-b1ea-d1fe219d9c9d"
 # Defuddle: 웹페이지 본문만 뽑아 마크다운으로 바꾸면, AI에게 읽힐 준비가 끝납니다
 
 > **Summary**
-> Defuddle는 웹페이지의 광고·메뉴·댓글 등을 제거하고 본문을 정돈해 마크다운으로 변환하는 무료 오픈소스 도구입니다. CLI, 브라우저·Node.js 라이브러리, 호스티드 API로 사용할 수 있으며 유튜브 자막도 추출합니다. 아직 개발 중이므로 중요한 결과는 직접 확인하는 것이 좋습니다.
+> Defuddle는 웹페이지의 광고·메뉴·댓글 같은 잡음을 제거하고 본문을 표준화해 마크다운으로 변환하는 무료 오픈소스 도구입니다. CLI, 호스티드 API, 브라우저와 Node.js 라이브러리로 사용할 수 있으며 유튜브 자막도 추출합니다. 개발 중인 프로젝트이므로 중요한 결과는 직접 확인하는 것이 좋습니다.
 
 ---
 
@@ -21,9 +21,12 @@ notion_id: "3221bab9-e3f8-8156-b1ea-d1fe219d9c9d"
 - 유튜브 링크도 자막·타임스탬프·챕터가 담긴 마크다운으로 바꿔주지만, 아직 개발 중인 프로젝트라 결과를 한 번은 눈으로 확인하는 게 맞습니다.
 ![Image](image_16204ad297576fe07a099fee.webp)
 
+GitHub 저장소: [https://github.com/kepano/defuddle](https://github.com/kepano/defuddle)
+GitHub 저장소: [https://github.com/kepano/defuddle](https://github.com/kepano/defuddle)
 좋은 글을 찾아 AI에게 요약해달라고 했는데, 광고 문구와 메뉴 이름이 섞여 돌아온 적 있으시죠? 복사한 본문에는 읽지도 않은 댓글이 붙어 있고, 토큰은 그만큼 더 듭니다. 웹페이지를 그대로 던지는 건, 책 한 권을 달라고 했는데 서점 간판까지 같이 받는 일과 비슷합니다!
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Vy1MdjickAI)
+웹 클리퍼가 페이지를 한 번의 클릭으로 저장하는 과정을 보여주는 공식 데모 영상입니다.
+</video>
 
 ## 왜 웹페이지를 그대로 주면 안 될까요?
 
@@ -107,4 +110,8 @@ npx defuddle parse https://example.com/article --markdown --json \
 ```
 
 웹페이지에서 본문만 뽑는 일, 이제는 명령어 한 줄이면 됩니다. 남은 일은 뽑힌 마크다운을 내 노트에 쌓는 것뿐입니다!
+
+원본 링크: [https://www.threads.com/@toy_crane911/post/DVzEu4SExMh](https://www.threads.com/@toy_crane911/post/DVzEu4SExMh)
+
+원본 링크: [https://www.threads.com/@toy_crane911/post/DVzEu4SExMh](https://www.threads.com/@toy_crane911/post/DVzEu4SExMh)
 

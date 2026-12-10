@@ -4,7 +4,7 @@ date: 2026-02-03T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["AI Harness"]
-description: "OpenSpec은 완벽한 PRD를 미리 작성하는 대신, 제안·구현·보관의 반복 과정에서 spec을 최신 상태로 유지하는 가벼운 AI 개발 방식입니다. 요구사항을 저장소 파일로 관리해 AI가 맥락을 잃지 않도록 하고, 수정이 반복돼도 구현의 일관성과 안정성을 높입니다."
+description: "OpenSpec는 완벽한 PRD 대신 저장소에 최신 spec을 유지해 AI가 요구사항과 맥락을 놓치지 않도록 돕는 가벼운 개발 도구입니다. 탐색·제안·구현·보관을 반복하며 변경 사항을 spec에 반영해, 수정이 거듭돼도 결과의 안정성과 예측 가능성을 높입니다."
 featured_image: "image_24e661510beafcd73d347f8c.webp"
 notion_id: "2fc1bab9-e3f8-8193-b69f-e8b31f121817"
 ---
@@ -12,7 +12,7 @@ notion_id: "2fc1bab9-e3f8-8193-b69f-e8b31f121817"
 # OpenSpec: PRD를 완벽하게 짜지 말고, 바뀔 때마다 spec을 고치면 됩니다
 
 > **Summary**
-> OpenSpec은 완벽한 PRD를 미리 작성하는 대신, 제안·구현·보관의 반복 과정에서 spec을 최신 상태로 유지하는 가벼운 AI 개발 방식입니다. 요구사항을 저장소 파일로 관리해 AI가 맥락을 잃지 않도록 하고, 수정이 반복돼도 구현의 일관성과 안정성을 높입니다.
+> OpenSpec는 완벽한 PRD 대신 저장소에 최신 spec을 유지해 AI가 요구사항과 맥락을 놓치지 않도록 돕는 가벼운 개발 도구입니다. 탐색·제안·구현·보관을 반복하며 변경 사항을 spec에 반영해, 수정이 거듭돼도 결과의 안정성과 예측 가능성을 높입니다.
 
 ---
 
@@ -21,13 +21,15 @@ notion_id: "2fc1bab9-e3f8-8193-b69f-e8b31f121817"
 - 제안하고, 구현하고, spec에 반영하는 순환이 돕니다. 수정을 거듭해도 안정성이 유지됩니다!
 ![Image](image_24e661510beafcd73d347f8c.webp)
 
+GitHub 저장소: [https://github.com/Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=e9c7Gyd8zCY)
+
 ## AI에게 맡겼는데, 고칠수록 이상해진다면?
 
 AI 코딩 어시스턴트에게 기능 하나를 맡겼습니다. 처음엔 잘 돌아갔습니다. 그런데 고칠 게 생겨서 다시 시켰더니, 멀쩡하던 부분이 이상해졌습니다. 또 고쳤더니 이번엔 다른 곳이 틀어졌습니다. 이런 적 있으시죠?
 
 문제는 AI가 게으른 게 아닙니다. 요구사항이 대화 기록에만 있기 때문입니다. 대화가 길어지면 맥락 창이 넘치고, AI는 처음에 정한 약속을 잊어버립니다. 그래서 고칠수록 어긋나는 겁니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=e9c7Gyd8zCY)
 
 ## OpenSpec, 코드 쓰기 전에 spec으로 약속합니다
 
@@ -90,4 +92,6 @@ flowchart LR
 ## PRD를 완벽하게 짜는 게 목표가 아닙니다
 
 PRD를 완벽하게 짜는 게 목표가 아닙니다. 바뀔 때마다 spec을 고쳐서 최신 상태로 유지하는 게 목표입니다. 그럼 수정을 거듭해도 AI는 약속을 잊지 않습니다. spec이 최신이면, 고치는 만큼 안정성이 따라옵니다!
+
+원본 링크: [https://www.threads.com/@devitez/post/DUQVof0krbG?xmt=AQF0lwXna2Syqao_KSE8SLUrI4WWiAu4lEW2Ib54Q9sdav25qrM-yj-FpAPukY4y0p3po-8&slof=1](https://www.threads.com/@devitez/post/DUQVof0krbG?xmt=AQF0lwXna2Syqao_KSE8SLUrI4WWiAu4lEW2Ib54Q9sdav25qrM-yj-FpAPukY4y0p3po-8&slof=1)
 

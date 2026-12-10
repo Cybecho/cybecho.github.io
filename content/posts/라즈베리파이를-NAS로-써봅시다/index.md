@@ -2,11 +2,11 @@
 title: "라즈베리파이를 NAS로 써봅시다"
 date: 2024-04-18T14:24:00.000Z
 draft: false
-tags: ["ubuntu", "RaspberryPI"]
+tags: ["ubuntu","RaspberryPI"]
 series: ["Let's Homelab!"]
 description: "라즈베리파이를 NAS로 구축하는 방법에 대한 다양한 리소스와 시스템 옵션을 소개합니다. OpenMediaVault, NextCloudPi, DietPi, Raspbian + Samba, RockStor와 같은 솔루션을 고려할 수 있으며, 각 시스템의 장단점에 따라 적합한 선택을 해야 합니다. 또한, VPN을 사용한 트랜스미션 설정 방법도 설명하고 있습니다."
+featured_image: "image_54a6ab0f0cfa246ded0610d7.webp"
 notion_id: "c14b3bdc-7760-48b5-9441-9ab34d05cbc5"
-notion_url: "https://www.notion.so/NAS-c14b3bdc776048b594419ab34d05cbc5"
 ---
 
 # 라즈베리파이를 NAS로 써봅시다
@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/NAS-c14b3bdc776048b594419ab34d05cbc5"
 
 ---
 
-![Image](image_792352bf76aa.webp)
+![Image](image_54a6ab0f0cfa246ded0610d7.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=l30sADfDiM8)
 
@@ -35,8 +35,6 @@ notion_url: "https://www.notion.so/NAS-c14b3bdc776048b594419ab34d05cbc5"
 🔗 [https://www.clien.net/service/board/cm_nas/17774824](https://www.clien.net/service/board/cm_nas/17774824)
 
 # HDD
-
-🔗 [https://www.youtube.com/watch?v=8jdNf4sYQkQ](https://www.youtube.com/watch?v=8jdNf4sYQkQ)
 
 🔗 [https://ko.aliexpress.com/item/4000059200336.html?spm=a2g0o.productlist.main.19.54b2Z8jPZ8jPDY&algo_pvid=d4cf5d66-f87a-4547-93c8-2c828539883a&algo_exp_id=d4cf5d66-f87a-4547-93c8-2c828539883a-9&pdp_npi=4%40dis%21KRW%2140890%2136393%21%21%2128.55%2125.41%21%402102f6cb17137091143828191edc9e%2110000000140320928%21sea%21KR%214285360891%21&curPageLogUid=yvHBB0U6bJ6W&utparam-url=scene%3Asearch%7Cquery_from%3A](https://ko.aliexpress.com/item/4000059200336.html?spm=a2g0o.productlist.main.19.54b2Z8jPZ8jPDY&algo_pvid=d4cf5d66-f87a-4547-93c8-2c828539883a&algo_exp_id=d4cf5d66-f87a-4547-93c8-2c828539883a-9&pdp_npi=4%40dis%21KRW%2140890%2136393%21%21%2128.55%2125.41%21%402102f6cb17137091143828191edc9e%2110000000140320928%21sea%21KR%214285360891%21&curPageLogUid=yvHBB0U6bJ6W&utparam-url=scene%3Asearch%7Cquery_from%3A)
 

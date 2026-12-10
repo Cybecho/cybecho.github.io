@@ -4,7 +4,7 @@ date: 2026-11-27T00:00:00.000Z
 draft: false
 tags: ["Infra","보안","Distributed Computing"]
 series: ["Infra & Network"]
-description: "워커 안에서 404 하나가 수백 ms의 CPU를 태우는 이유와, 빌드 시 만든 경로 허용 목록·탐지용 요청 차단·진짜 IP 기반 속도 제한의 세 겹 방어를 정리했습니다. 스캔 요청을 0-4ms에 끊어 CPU 초과를 0건으로 만든 실전 수치가 핵심입니다."
+description: "스캐너가 보내는 알 수 없는 경로와 탐지용 요청은 앱에 도달하기 전에 엣지에서 차단하면 워커 CPU 부담을 크게 줄일 수 있습니다. 빌드 시 생성한 경로 허용 목록, 본문을 읽기 전의 요청 검사, 플랫폼이 제공하는 진짜 IP 기반 속도 제한을 함께 적용해 악성 요청을 0~4ms에 처리하고 정상 요청은 앱으로 전달합니다."
 featured_image: "image_a28a0261f8fc869b6eff2d15.webp"
 notion_id: "4251bab9-e3f8-81e3-8fc3-e426a7bf1342"
 ---
@@ -12,7 +12,7 @@ notion_id: "4251bab9-e3f8-81e3-8fc3-e426a7bf1342"
 # 스캐너의 404 폭격, 엣지에서 0-4ms로 끊으면 워커 CPU가 살아납니다
 
 > **Summary**
-> 워커 안에서 404 하나가 수백 ms의 CPU를 태우는 이유와, 빌드 시 만든 경로 허용 목록·탐지용 요청 차단·진짜 IP 기반 속도 제한의 세 겹 방어를 정리했습니다. 스캔 요청을 0-4ms에 끊어 CPU 초과를 0건으로 만든 실전 수치가 핵심입니다.
+> 스캐너가 보내는 알 수 없는 경로와 탐지용 요청은 앱에 도달하기 전에 엣지에서 차단하면 워커 CPU 부담을 크게 줄일 수 있습니다. 빌드 시 생성한 경로 허용 목록, 본문을 읽기 전의 요청 검사, 플랫폼이 제공하는 진짜 IP 기반 속도 제한을 함께 적용해 악성 요청을 0~4ms에 처리하고 정상 요청은 앱으로 전달합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "4251bab9-e3f8-81e3-8fc3-e426a7bf1342"
 ![Image](image_a28a0261f8fc869b6eff2d15.webp)
 
 새벽 3시, 방문자는 거의 없는데 워커 CPU 그래프가 치솟고 있다면 어떤 기분이 드실까요? 한 소프트웨어 디렉터리 서비스가 딱 그 상황을 만났습니다. 원인은 사람이 아니었습니다. 인터넷을 훑는 스캐너들이 매시간 쏟아붓는 탐지용 요청이었습니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=H7Qe96fqg1M)
 
 ## 404 하나가 왜 이렇게 비쌀까요?
 
@@ -65,4 +63,6 @@ flowchart TD
 실제 운영 추적에서 52개 요청을 살펴본 결과, CPU 초과 사례는 0건이었습니다. 알 수 없는 경로와 탐지용 요청은 0~4ms에 끝났습니다. 서명 없는 결제 웹훅 찌르기는 425ms에서 0~1ms로 줄었습니다. 모바일 JSON 캐시는 30ms에서 1ms로, 차가운 카테고리 페이지 렌더링은 498ms에서 12ms로 줄었습니다. 목록과 실제 경로가 어긋나지 않게, 빌드할 때마다 목록을 실제 `app/` 구조와 비교하는 테스트도 함께 둡니다. 새 경로를 추가하고 목록을 안 고치면 빌드가 바로 잡아냅니다.
 
 방어의 핵심은 한 방이 아닙니다. 허용 목록으로 문을 좁히고, 탐지용 요청을 앞에서 끊고, 속도 제한은 진짜 IP로 거는 것. 세 겹이 겹쳐질 때 스캐너의 404 폭격은 0~4ms짜리 짧은 응답으로 끝납니다!
+
+원본 링크: [https://www.google.com/url?opi=89978449&q=https://news.hada.io/topic%3Fid%3D37856&sa=U&ved=2ahUKEwjPqaLWoaeYAxUwRPUHHf99MZkQ3cgJegQIDBAP&usg=AOvVaw2nMeg8gGTpCebPUnKyPSmy](https://www.google.com/url?opi=89978449&q=https%3A%2F%2Fnews.hada.io%2Ftopic%3Fid%3D37856&sa=U&ved=2ahUKEwjPqaLWoaeYAxUwRPUHHf99MZkQ3cgJegQIDBAP&usg=AOvVaw2nMeg8gGTpCebPUnKyPSmy)
 

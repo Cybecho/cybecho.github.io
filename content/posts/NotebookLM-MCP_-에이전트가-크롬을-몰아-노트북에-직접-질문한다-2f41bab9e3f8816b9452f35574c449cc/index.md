@@ -4,7 +4,7 @@ date: 2026-01-26T00:00:00.000Z
 draft: false
 tags: ["mcp","browser-automation"]
 series: ["AI Harness"]
-description: "노트북LM MCP 서버는 크롬 브라우저를 자동화해 AI 에이전트가 노트북에 질문하고 출처를 확인하거나 자료를 추가하고 오디오 요약을 생성하도록 지원합니다. 설치와 초기 로그인이 간편하지만, 저장소가 2026년 9월 아카이브되어 유지보수와 장기적인 사용이 불확실합니다."
+description: "NotebookLM MCP는 크롬을 자동화해 AI 에이전트가 노트북에 질문하고 출처 확인, 자료 추가, 오디오 요약 생성을 할 수 있게 했지만, 2026년 9월 저장소가 아카이브되어 유지보수가 중단됐으므로 장기적인 사용에는 대안이나 포크를 고려해야 합니다."
 featured_image: "image_fb5941bab3986e4daaf8cad4.webp"
 notion_id: "2f41bab9-e3f8-816b-9452-f35574c449cc"
 ---
@@ -12,7 +12,7 @@ notion_id: "2f41bab9-e3f8-816b-9452-f35574c449cc"
 # NotebookLM MCP: 에이전트가 크롬을 몰아 노트북에 직접 질문한다
 
 > **Summary**
-> 노트북LM MCP 서버는 크롬 브라우저를 자동화해 AI 에이전트가 노트북에 질문하고 출처를 확인하거나 자료를 추가하고 오디오 요약을 생성하도록 지원합니다. 설치와 초기 로그인이 간편하지만, 저장소가 2026년 9월 아카이브되어 유지보수와 장기적인 사용이 불확실합니다.
+> NotebookLM MCP는 크롬을 자동화해 AI 에이전트가 노트북에 질문하고 출처 확인, 자료 추가, 오디오 요약 생성을 할 수 있게 했지만, 2026년 9월 저장소가 아카이브되어 유지보수가 중단됐으므로 장기적인 사용에는 대안이나 포크를 고려해야 합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2f41bab9-e3f8-816b-9452-f35574c449cc"
 ![Image](image_fb5941bab3986e4daaf8cad4.webp)
 
 노트북LM에 자료를 잔뜩 넣어두고, 에이전트한테 "이거 요약해줘"라고 시키고 싶었던 적 있으시죠? 노트북LM은 브라우저에서 직접 쓰는 도구라, 에이전트가 바로 붙어서 쓰기엔 손이 많이 갔습니다. MCP 서버가 그 사이를 잇습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=HRDYY-qSDuU)
 
 ## MCP가 뭐길래 노트북LM을 여는 걸까요?
 
@@ -65,4 +63,6 @@ flowchart TD
 2026년 9월, 저장소가 아카이브됐습니다. 더 이상 업데이트도, 버그 수정도, 지원도 없습니다. 패키지도 새 릴리스가 없습니다. 상류 서비스가 바뀌면 멈출 수 있습니다. 포크는 자유입니다. 지금 당장 쓰려면 되지만, 장기적으로 의존하기엔 위험합니다. 대안이나 포크를 염두에 두는 게 좋습니다.
 
 노트북LM을 에이전트 손에 쥐여준다는 발상 자체가 이 서버의 전부였습니다. 브라우저를 직접 모는 방식이 우아하지는 않았지만, 질문·출처·오디오 요약을 한 번에 꺼내주는 길은 분명히 열렸습니다. 아카이브된 지금은 그 길을 이어갈 다음 주자를 찾는 게 남았습니다.
+
+원본 링크: [https://www.threads.com/@ai_tusol/post/DT7PTU0j0rV?xmt=AQF0zVq8fbxSVZedV7z2YMTjeT6iPzoSb6lZymzQFc-I4nd1YW1zuflj-g8F9WCif68-YW7e&slof=1](https://www.threads.com/@ai_tusol/post/DT7PTU0j0rV?xmt=AQF0zVq8fbxSVZedV7z2YMTjeT6iPzoSb6lZymzQFc-I4nd1YW1zuflj-g8F9WCif68-YW7e&slof=1)
 

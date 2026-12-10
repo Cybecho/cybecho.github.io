@@ -3,7 +3,7 @@ title: "Google Pixel 1 무제한 업로드 그 외 대안들"
 date: 2025-07-14T15:15:00.000Z
 draft: false
 series: ["HW"]
-description: "Google Pixel 1은 무제한 원본 화질 이미지 업로드를 지원하며, 배터리 성능 저하로 전원 공급을 안정화하기 위한 방법과 FTP 서버 운영, 외장 USB 저장소 마운트, 클라이언트와의 네트워크 연결 방법을 설명합니다. 또한 JPEG 인코딩, RAW 파일 업로드, Android 에뮬레이터 사용, Revanced Manager 패치 등 다양한 대안 방법들이 제안됩니다. 다른 사용자들이 제안한 방법으로는 싱글보드컴퓨터 활용, P2P 동기화, 오픈소스 서버 호스팅 등이 있습니다."
+description: "Google Pixel 1을 개조해 외장 저장소와 FTP, Tailscale을 활용한 사진 자동 업로드 시스템을 구축했으며, 안정적으로 운영 중이다. 글에서는 JPEG·RAW 변환, 기기 스푸핑, 에뮬레이터, 셀프호스팅 서비스와 저가 오브젝트 스토리지 등 무제한 또는 대체 사진 백업 방법도 소개한다."
 featured_image: "image_ea2bbc7192262932a2452ca0.webp"
 notion_id: "2311bab9-e3f8-8006-872f-cf8f734a4f0a"
 ---
@@ -11,11 +11,13 @@ notion_id: "2311bab9-e3f8-8006-872f-cf8f734a4f0a"
 # Google Pixel 1 무제한 업로드 그 외 대안들
 
 > **Summary**
-> Google Pixel 1은 무제한 원본 화질 이미지 업로드를 지원하며, 배터리 성능 저하로 전원 공급을 안정화하기 위한 방법과 FTP 서버 운영, 외장 USB 저장소 마운트, 클라이언트와의 네트워크 연결 방법을 설명합니다. 또한 JPEG 인코딩, RAW 파일 업로드, Android 에뮬레이터 사용, Revanced Manager 패치 등 다양한 대안 방법들이 제안됩니다. 다른 사용자들이 제안한 방법으로는 싱글보드컴퓨터 활용, P2P 동기화, 오픈소스 서버 호스팅 등이 있습니다.
+> Google Pixel 1을 개조해 외장 저장소와 FTP, Tailscale을 활용한 사진 자동 업로드 시스템을 구축했으며, 안정적으로 운영 중이다. 글에서는 JPEG·RAW 변환, 기기 스푸핑, 에뮬레이터, 셀프호스팅 서비스와 저가 오브젝트 스토리지 등 무제한 또는 대체 사진 백업 방법도 소개한다.
 
 ---
 
 # 이건 내가 작성한 글
+
+GitHub 저장소: [https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module](https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module)
 
 🔗 [https://www.reddit.com/r/homelab/comments/1m04ix4/android_service_for_unlimited_google_photos/](https://www.reddit.com/r/homelab/comments/1m04ix4/android_service_for_unlimited_google_photos/)
 

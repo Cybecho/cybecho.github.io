@@ -21,9 +21,8 @@ notion_id: "2a81bab9-e3f8-8197-b03f-f790024a75b3"
 - 비즈니스부터 개발과 생산성까지 범주별로 골라 [Claude.ai](http://claude.ai/)와 Code와 API에서 재사용합니다.
 ![Image](image_4468f772c31cc08057e496d0.webp)
 
+GitHub 저장소: [https://github.com/ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 같은 지시를 매번 길게 붙여 넣다 보면 어느 순간 지칩니다. 브랜드 규칙, 보고서 형식, 테스트 절차가 대화마다 흩어져 있기 때문입니다. 반복되는 업무 방식을 파일 하나로 묶어 두면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=PgSVBlZbpww)
 
 ## 스킬은 왜 따로 묶어야 할까요?
 
@@ -57,4 +56,6 @@ flowchart LR
 ```
 
 결국 목록을 여는 목적은 남의 스킬을 모으는 데 있지 않습니다. 내 반복 업무를 자산으로 바꾸는 첫 단위를 찾는 데 있습니다.
+
+원본 링크: [https://github.com/ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 

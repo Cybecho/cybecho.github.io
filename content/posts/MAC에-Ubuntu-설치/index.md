@@ -5,8 +5,8 @@ draft: false
 tags: ["ubuntu"]
 series: ["Let's Linux!"]
 description: "MAC에서 Ubuntu를 설치하기 위한 부팅 디스크 생성 방법과 GUID 파티션 맵 옵션이 보이지 않을 때의 해결 방법, sudo 권한 부여 및 Homebrew 설치 방법에 대해 설명합니다. 또한, Ubuntu에 Zsh를 설치하는 방법도 포함되어 있습니다."
+featured_image: "image_a91050d243ee24362c16aafe.webp"
 notion_id: "ea0b8202-261c-4b59-b210-2c951b01976d"
-notion_url: "https://www.notion.so/MAC-Ubuntu-ea0b8202261c4b59b2102c951b01976d"
 ---
 
 # MAC에 Ubuntu 설치
@@ -16,6 +16,8 @@ notion_url: "https://www.notion.so/MAC-Ubuntu-ea0b8202261c4b59b2102c951b01976d"
 
 ---
 
+![Image](image_a91050d243ee24362c16aafe.webp)
+
 # 부팅 디스크로 우분투 설치
 
 🎥 [동영상 보기](https://www.youtube.com/watch?time_continue=167&v=o30qsxv1CsM&embeds_referring_euri=https://www.clien.net/service/board/cm_linux/15115374&source_ve_path=MTM5MTE3LDEyNzI5OSwyODY2MywxMzc3MjEsMTI3Mjk5LDEyNzI5OSwyODY2MywxMjczMDEsMjM4NTE&feature=emb_title)
@@ -23,8 +25,6 @@ notion_url: "https://www.notion.so/MAC-Ubuntu-ea0b8202261c4b59b2102c951b01976d"
 🎥 [동영상 보기](https://www.youtube.com/watch?v=KIgxEEzT9ek)
 
 # Ubuntu 원격 접속 관련
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=bn1Nxo44LCo)
 
 🔗 [https://linuxhint.com/best_remote_desktop_sharing_apps_ubuntu/](https://linuxhint.com/best_remote_desktop_sharing_apps_ubuntu/)
 
@@ -126,7 +126,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/i
 
 입력 후 두명령어를 입력하라고 한다 (homebrew를 활성화하기위해 PATH 를 추가하는 과정)
 
-![Image](image_5518bb085581.png)
+![Image](image_da404ad8117f95cee8854ff7.webp)
 
 
 이후 다음 명령어 실행
@@ -143,7 +143,7 @@ echo 'export MANPATH="${HOME}/.linuxbrew/share/man:$MANPATH"' >>~/.bash_profile
 echo 'export INFOPATH="${HOME}/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile
 ```
 
-![Image](image_c335ccce17bb.webp)
+![Image](image_bf0987ee4ec3650dd5218178.webp)
 
 
 초기화 파일을 새롭게 읽음

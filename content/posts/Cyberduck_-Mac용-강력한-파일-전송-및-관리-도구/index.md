@@ -2,21 +2,23 @@
 title: "Cyberduck: Mac용 강력한 파일 전송 및 관리 도구"
 date: 2024-12-26T14:13:00.000Z
 draft: false
-tags: ["MAC", "AWS"]
+tags: ["MAC","AWS"]
 series: ["Infra & Network"]
-description: "Cyberduck은 Mac과 Windows에서 사용 가능한 무료 오픈 소스 파일 전송 및 관리 도구로, FTP, SFTP, WebDAV 등 다양한 프로토콜과 클라우드 서비스(Amazon S3, Microsoft Azure, Google Drive, Dropbox)를 지원합니다. 사용자 친화적인 인터페이스와 실시간 파일 편집 기능을 제공하며, 웹 개발, 서버 관리 및 클라우드 스토리지 통합 관리에 적합합니다."
+description: "Cyberduck은 Mac과 Windows에서 사용할 수 있는 무료 오픈 소스 파일 전송 도구로, FTP, SFTP, WebDAV와 Amazon S3, Google Drive 등 다양한 클라우드 서비스를 지원합니다. 직관적인 인터페이스와 드래그 앤 드롭, 외부 편집기 연동 기능으로 서버 및 클라우드 파일을 쉽게 관리하고 전송할 수 있습니다."
+featured_image: "image_f80482fb87ee21c193d75423.webp"
 notion_id: "1681bab9-e3f8-8084-9f5e-f988bb8f3544"
-notion_url: "https://www.notion.so/Cyberduck-Mac-1681bab9e3f880849f5ef988bb8f3544"
 ---
 
 # Cyberduck: Mac용 강력한 파일 전송 및 관리 도구
 
 > **Summary**
-> Cyberduck은 Mac과 Windows에서 사용 가능한 무료 오픈 소스 파일 전송 및 관리 도구로, FTP, SFTP, WebDAV 등 다양한 프로토콜과 클라우드 서비스(Amazon S3, Microsoft Azure, Google Drive, Dropbox)를 지원합니다. 사용자 친화적인 인터페이스와 실시간 파일 편집 기능을 제공하며, 웹 개발, 서버 관리 및 클라우드 스토리지 통합 관리에 적합합니다.
+> Cyberduck은 Mac과 Windows에서 사용할 수 있는 무료 오픈 소스 파일 전송 도구로, FTP, SFTP, WebDAV와 Amazon S3, Google Drive 등 다양한 클라우드 서비스를 지원합니다. 직관적인 인터페이스와 드래그 앤 드롭, 외부 편집기 연동 기능으로 서버 및 클라우드 파일을 쉽게 관리하고 전송할 수 있습니다.
 
 ---
 
-![Image](image_21f67fae7fb5.webp)
+![Image](image_f80482fb87ee21c193d75423.webp)
+
+GitHub 저장소: [https://github.com/iterate-ch/cyberduck](https://github.com/iterate-ch/cyberduck)
 
 [https://codegear.tistory.com/64](https://codegear.tistory.com/64)
 

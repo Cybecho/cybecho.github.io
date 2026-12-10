@@ -4,7 +4,7 @@ date: 2026-01-27T00:00:00.000Z
 draft: false
 tags: ["agent","mcp"]
 series: ["AI Harness"]
-description: "에이전트가 OS를 대체하는 것이 아니라 윈도우·맥·리눅스·클라우드 위에 새로운 작업 층으로 자리 잡아 파일과 앱을 연결하고 목표를 실행합니다. 코워크와 MCP를 통해 앱 연동과 다단계 작업을 하나의 흐름으로 처리하며, OS는 그대로 유지됩니다."
+description: "Agentic OS는 기존 운영체제를 대체하는 것이 아니라, 그 위에서 파일과 앱을 연결하고 목표에 따라 작업을 수행하는 에이전트 층입니다. 코워크와 MCP를 통해 여러 운영체제와 앱을 아우르며, 기획부터 실행·검증·배포까지 하나의 흐름으로 이어갈 수 있습니다."
 featured_image: "image_4b388d1c27ab33b0859b51a5.webp"
 notion_id: "2f41bab9-e3f8-81e6-a612-f21ab371d8d2"
 ---
@@ -12,7 +12,7 @@ notion_id: "2f41bab9-e3f8-81e6-a612-f21ab371d8d2"
 # Agentic OS, OS가 바뀌는 게 아니라 에이전트 층이 새로 생기는 겁니다
 
 > **Summary**
-> 에이전트가 OS를 대체하는 것이 아니라 윈도우·맥·리눅스·클라우드 위에 새로운 작업 층으로 자리 잡아 파일과 앱을 연결하고 목표를 실행합니다. 코워크와 MCP를 통해 앱 연동과 다단계 작업을 하나의 흐름으로 처리하며, OS는 그대로 유지됩니다.
+> Agentic OS는 기존 운영체제를 대체하는 것이 아니라, 그 위에서 파일과 앱을 연결하고 목표에 따라 작업을 수행하는 에이전트 층입니다. 코워크와 MCP를 통해 여러 운영체제와 앱을 아우르며, 기획부터 실행·검증·배포까지 하나의 흐름으로 이어갈 수 있습니다.
 
 ---
 
@@ -94,4 +94,6 @@ sequenceDiagram
 구독 요금도 현실적인 선에 있습니다. 일반 유료 요금제는 월 20달러부터 쓸 수 있고, 최상위 요금제는 월 100달러에서 200달러 사이입니다. 연구 미리보기라는 단서도 함께 붙어 있습니다.
 
 OS는 그대로 두고, 그 위에서 일하는 층이 바뀌고 있습니다. 에이전트가 앱과 파일을 묶는 시대, 그 층의 이름이 바로 Agentic OS입니다.
+
+원본 링크: [https://www.threads.com/@gonnector/post/DT_clFxE2SF?xmt=AQF0_2iz1UpVb6NiVgrte3SAW1rNsJrRB5aYxrN6C33xAlQhN-gFJIFlbOPOmRcwt61ufRHV&slof=1](https://www.threads.com/@gonnector/post/DT_clFxE2SF?xmt=AQF0_2iz1UpVb6NiVgrte3SAW1rNsJrRB5aYxrN6C33xAlQhN-gFJIFlbOPOmRcwt61ufRHV&slof=1)
 

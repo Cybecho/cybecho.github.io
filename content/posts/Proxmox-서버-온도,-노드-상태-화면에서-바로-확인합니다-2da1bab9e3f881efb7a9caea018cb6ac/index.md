@@ -21,9 +21,8 @@ notion_id: "2da1bab9-e3f8-81ef-b7a9-caea018cb6ac"
 - 시스템 파일을 패치하는 방식이라 백업과 복구 경로를 먼저 확보하는 일이 설치만큼 중요합니다.
 ![Image](image_88e0c45a91fe1a658cf37855.webp)
 
+GitHub 저장소: [https://github.com/Meliox/PVE-mods](https://github.com/Meliox/PVE-mods)
 홈서버 팬 소리가 갑자기 커지면 웹 UI부터 열게 됩니다. 그런데 CPU 사용률은 보여도 정작 온도는 보이지 않죠. 터미널로 들어가 센서 값을 따로 확인해야 한다면, 상태 화면이 반쪽처럼 느껴지지 않을까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=VPA_Yr8rgnA)
 
 ## 노드 화면에서 어떤 값이 보일까요?
 
@@ -56,4 +55,6 @@ flowchart LR
 편해지는 만큼 조심할 점도 분명합니다. Proxmox를 업그레이드하면 수정한 시스템 파일이 새 파일로 덮어써져 모드가 사라질 수 있습니다. 그때는 무작정 재설치하기보다 백업이 남아 있는지, 현재 버전과 호환되는지부터 확인해야 합니다. 웹 UI를 건드리는 패치인 만큼 복구 경로가 없으면 작은 표시 기능이 큰 점검 거리로 바뀝니다!
 
 결론적으로 이 모드는 온도 확인을 터미널 작업에서 노드 상태 확인으로 끌어올립니다. 백업과 복구 순서를 지키면 홈서버 상태를 훨씬 빠르게 읽을 수 있습니다!
+
+원본 링크: [https://github.com/Meliox/PVE-mods?tab=readme-ov-file%23install](https://github.com/Meliox/PVE-mods?tab=readme-ov-file%23install)
 

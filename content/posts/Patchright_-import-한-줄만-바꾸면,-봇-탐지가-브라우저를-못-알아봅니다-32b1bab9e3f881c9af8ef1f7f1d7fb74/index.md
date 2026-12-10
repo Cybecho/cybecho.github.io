@@ -4,7 +4,7 @@ date: 2026-03-22T00:00:00.000Z
 draft: false
 tags: ["browser-automation"]
 series: ["AI Harness"]
-description: "Patchright는 Playwright의 브라우저 자동화 신호를 줄여 봇 탐지를 피하도록 수정한 도구입니다. 일부 탐지 시스템에서 효과가 있을 수 있지만 크로미움 전용이며 콘솔 기능이 제한되고, 자바스크립트 챌린지·TLS 지문·IP 평판 문제는 해결하지 못하므로 사이트 이용 규칙을 확인해야 합니다."
+description: "Patchright는 Playwright의 브라우저 자동화 신호를 수정해 봇 탐지를 줄이는 도구로, 기존 코드에 적용하기 쉽지만 Chromium만 지원하고 콘솔 기능이 제한됩니다. 탐지를 항상 우회하는 것은 아니며 IP 평판이나 자바스크립트 챌린지에는 효과가 없을 수 있으므로 사이트 이용 규칙을 확인해야 합니다."
 featured_image: "image_2feff9cd91fbd0b0cb5dd6c9.webp"
 notion_id: "32b1bab9-e3f8-81c9-af8e-f1f7f1d7fb74"
 ---
@@ -12,7 +12,7 @@ notion_id: "32b1bab9-e3f8-81c9-af8e-f1f7f1d7fb74"
 # Patchright: import 한 줄만 바꾸면, 봇 탐지가 브라우저를 못 알아봅니다
 
 > **Summary**
-> Patchright는 Playwright의 브라우저 자동화 신호를 줄여 봇 탐지를 피하도록 수정한 도구입니다. 일부 탐지 시스템에서 효과가 있을 수 있지만 크로미움 전용이며 콘솔 기능이 제한되고, 자바스크립트 챌린지·TLS 지문·IP 평판 문제는 해결하지 못하므로 사이트 이용 규칙을 확인해야 합니다.
+> Patchright는 Playwright의 브라우저 자동화 신호를 수정해 봇 탐지를 줄이는 도구로, 기존 코드에 적용하기 쉽지만 Chromium만 지원하고 콘솔 기능이 제한됩니다. 탐지를 항상 우회하는 것은 아니며 IP 평판이나 자바스크립트 챌린지에는 효과가 없을 수 있으므로 사이트 이용 규칙을 확인해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "32b1bab9-e3f8-81c9-af8e-f1f7f1d7fb74"
 - import 한 줄만 바꾸면 됩니다. 다만 크로미움 전용이고, 콘솔 API가 안 되는 대가가 있습니다.
 ![Image](image_2feff9cd91fbd0b0cb5dd6c9.webp)
 
+GitHub 저장소: [https://github.com/Kaliiiiiiiiii-Vinyzu/patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright)
 공개된 특허 문서를 몇 장 모으려고 브라우저 자동화를 돌렸는데, 페이지가 열리기도 전에 차단 화면이 떴던 적 있으시죠? 코드는 멀쩡했습니다. 그런데 사이트는 브라우저가 뜨는 순간부터 로봇이라고 판단했습니다. 이 글은 그 막힘을 뚫은 도구, Patchright를 소개합니다.
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=lDQGkl8Jxsg)
@@ -106,4 +107,6 @@ flowchart LR
 라이선스는 Apache 2.0이라 상업적 이용도 가능합니다. README는 교육 목적이라는 단서를 달고 있습니다. 탐지 업체의 기법은 계속 바뀌니, 오늘 통과했다는 말이 내일도 통한다는 보장은 없습니다.
 
 결론은 단순합니다. 막힌 크롤러를 고치려고 코드를 뜯기 전에, 브라우저가 내는 신호부터 살펴볼 일입니다. 신호를 고치면 코드는 그대로 두고 문을 열 수 있습니다!
+
+원본 링크: [https://www.threads.com/@j.g_y_/post/DWJmrmJmE3A](https://www.threads.com/@j.g_y_/post/DWJmrmJmE3A)
 

@@ -4,19 +4,21 @@ date: 2023-05-21T00:00:00.000Z
 draft: false
 tags: ["MAC"]
 series: ["Let's MAC!"]
-description: "맥 초기 세팅에 대한 다양한 리소스와 팁을 제공하며, 필수 앱, 한영 전환 딜레이 해결 방법, 유니티 개발환경 세팅, 윈도우 설치 방법, 그리고 셀레니움 설정 시 보안 속성 삭제 방법을 포함하고 있습니다."
+description: "맥 초기 설정과 개발 환경 구축에 참고할 GitHub 저장소와 다양한 가이드를 모았습니다. 필수 앱, 한영 전환 지연 해결, Unity·Windows 설치, Selenium의 ChromeDriver 보안 경고 해결 방법을 다룹니다."
+featured_image: "image_76f9e30c25c183b24406f736.webp"
 notion_id: "1f116f3b-d12e-427b-a1c5-0ff9ecd4500c"
-notion_url: "https://www.notion.so/1f116f3bd12e427ba1c50ff9ecd4500c"
 ---
 
 # 맥 초기 세팅
 
 > **Summary**
-> 맥 초기 세팅에 대한 다양한 리소스와 팁을 제공하며, 필수 앱, 한영 전환 딜레이 해결 방법, 유니티 개발환경 세팅, 윈도우 설치 방법, 그리고 셀레니움 설정 시 보안 속성 삭제 방법을 포함하고 있습니다.
+> 맥 초기 설정과 개발 환경 구축에 참고할 GitHub 저장소와 다양한 가이드를 모았습니다. 필수 앱, 한영 전환 지연 해결, Unity·Windows 설치, Selenium의 ChromeDriver 보안 경고 해결 방법을 다룹니다.
 
 ---
 
-![Image](image_7f5d2c3793b7.webp)
+![Image](image_76f9e30c25c183b24406f736.webp)
+
+GitHub 저장소: [https://github.com/uyu423/TIL](https://github.com/uyu423/TIL)
 
 🔗 [https://github.com/uyu423/TIL/blob/master/MacOS/MacOS%20%EC%B4%88%EA%B8%B0%ED%99%94%20%ED%9B%84%20%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD%20%EC%84%B8%ED%8C%85.md](https://github.com/uyu423/TIL/blob/master/MacOS/MacOS%20%EC%B4%88%EA%B8%B0%ED%99%94%20%ED%9B%84%20%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD%20%EC%84%B8%ED%8C%85.md)
 

@@ -4,7 +4,7 @@ date: 2025-11-12T00:00:00.000Z
 draft: false
 tags: ["AI","Claude","인사이트"]
 series: ["AI Harness"]
-description: "Claude Use Cases는 연구·글쓰기·코딩·분석부터 일상 업무까지 다양한 완성 산출물 사례를 보여 줍니다. 원하는 결과물의 형식과 필요한 재료를 먼저 정한 뒤, 사례를 참고해 내 상황에 맞게 요청하면 더 구체적인 결과를 얻을 수 있습니다."
+description: "Claude Use Cases는 연구·글쓰기·코딩부터 영업·재무·일상 업무까지 다양한 완성 산출물 사례를 제공한다. 프롬프트를 그대로 복사하기보다 원하는 결과물의 형식과 재료를 먼저 정하고, 관련 사례를 참고해 자신의 업무에 맞게 요청을 설계하는 것이 핵심이다."
 featured_image: "image_580b2468fb0b996e48412bcd.webp"
 notion_id: "2a81bab9-e3f8-8142-a175-c8a2bf74a194"
 ---
@@ -12,7 +12,7 @@ notion_id: "2a81bab9-e3f8-8142-a175-c8a2bf74a194"
 # Claude Use Cases: 프롬프트가 아니라 완성 산출물로 배우는 사례집입니다
 
 > **Summary**
-> Claude Use Cases는 연구·글쓰기·코딩·분석부터 일상 업무까지 다양한 완성 산출물 사례를 보여 줍니다. 원하는 결과물의 형식과 필요한 재료를 먼저 정한 뒤, 사례를 참고해 내 상황에 맞게 요청하면 더 구체적인 결과를 얻을 수 있습니다.
+> Claude Use Cases는 연구·글쓰기·코딩부터 영업·재무·일상 업무까지 다양한 완성 산출물 사례를 제공한다. 프롬프트를 그대로 복사하기보다 원하는 결과물의 형식과 재료를 먼저 정하고, 관련 사례를 참고해 자신의 업무에 맞게 요청을 설계하는 것이 핵심이다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2a81bab9-e3f8-8142-a175-c8a2bf74a194"
 ![Image](image_580b2468fb0b996e48412bcd.webp)
 
 Claude를 켜 놓고도 막상 무엇을 시켜야 할지 떠오르지 않는 날이 있습니다. 기능 설명은 읽었는데 내 업무 장면으로 번역이 안 됩니다. 완성된 결과물을 먼저 보면 요청 문장이 달라지지 않을까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=xTqq7lQAwgQ)
 
 ## 사례를 보면 무엇이 보일까요?
 
@@ -53,4 +51,6 @@ flowchart LR
 ```
 
 처음에는 사례 하나만 골라 같은 형식으로 따라 만들어 보는 것으로 충분합니다. 결과물이 손에 잡히면 다음 요청은 훨씬 구체해집니다.
+
+원본 링크: [https://claude.com/resources/use-cases?media_id=3763233667851374154_67001888484&media_author_id=67001888484&source_reply_media_id=3763275594952963572&ranking_info_token=GCAwMzc5MGQ0MDNlNWI0ZWZhOGJmZDExOTYwZjgyYTYwZSX2tbwFJu6umZENGBMzNzYzMjc1NTk0OTUyOTYzNTcyKANlYWcA&utm_source=ig_text_post_permalink](https://claude.com/resources/use-cases?media_id=3763233667851374154_67001888484&media_author_id=67001888484&source_reply_media_id=3763275594952963572&ranking_info_token=GCAwMzc5MGQ0MDNlNWI0ZWZhOGJmZDExOTYwZjgyYTYwZSX2tbwFJu6umZENGBMzNzYzMjc1NTk0OTUyOTYzNTcyKANlYWcA&utm_source=ig_text_post_permalink)
 

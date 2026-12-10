@@ -4,19 +4,21 @@ date: 2024-03-08T15:32:00.000Z
 draft: false
 tags: ["WINDOWS"]
 series: ["Don't Hate Windows!"]
-description: "FanControl을 사용하여 팬 속도를 조절하는 방법에 대한 정보를 제공하며, 관련 링크와 동영상도 참고할 수 있습니다."
+description: "FanControl을 이용해 Windows에서 팬 속도를 조절하는 방법을 소개하며, GitHub 사용 안내와 참고 링크 및 영어 동영상을 제공합니다."
+featured_image: "image_e41a80cc0ad0c0447b95d564.gif"
 notion_id: "47684b53-fd0e-4d26-b7dc-e60105df33f5"
-notion_url: "https://www.notion.so/FanControl-47684b53fd0e4d26b7dce60105df33f5"
 ---
 
 # 읜도우 FanControl을 통해 팬속 조절
 
 > **Summary**
-> FanControl을 사용하여 팬 속도를 조절하는 방법에 대한 정보를 제공하며, 관련 링크와 동영상도 참고할 수 있습니다.
+> FanControl을 이용해 Windows에서 팬 속도를 조절하는 방법을 소개하며, GitHub 사용 안내와 참고 링크 및 영어 동영상을 제공합니다.
 
 ---
 
-![Image](image_4e637d01b796.gif)
+![Image](image_e41a80cc0ad0c0447b95d564.gif)
+
+GitHub 저장소: [https://github.com/Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases)
 
 🔗 [https://github.com/Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases)
 

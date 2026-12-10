@@ -21,9 +21,8 @@ notion_id: "4241bab9-e3f8-8171-bb28-d02d6c1ec480"
 - 영상은 타임라인이 아니라 코드로 렌더링됩니다. 모든 프레임이 수정 가능하고, 버전 관리도 됩니다!
 ![Image](image_9a97baf1a925831a8e4cb40b.webp)
 
+GitHub 저장소: [https://github.com/motionvideohq/motionvideo.xyz](https://github.com/motionvideohq/motionvideo.xyz)
 런칭 영상을 만들어야 하는데, 키프레임 툴 앞에서 한참을 망설인 적 있으시죠? 모션 디자이너의 일정은 멀고, 화면 녹화로는 뭔가 아쉽습니다. 그런데 코딩 에이전트는 이미 애니메이션 코드를 쓸 수 있습니다. 부족한 건 맛이었습니다. 얼마나 머무를지, 무엇이 겹칠지, 어떤 이징이 자연스러운지 말이죠.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=IObdSQh8XdI)
 
 ## 모션 디자인, 코드로 쓴다는 건 뭘까요?
 
@@ -68,4 +67,6 @@ flowchart TD
 무료와 유료의 경계도 분명합니다. 디렉토리 둘러보기와 기본 스킬은 무료이고, 모든 기법의 프롬프트와 전체 템플릿, 프로 스킬과 프로 MCP 도구는 유료 플랜에서 열립니다. 웹사이트 소스 코드는 MIT 라이선스로 공개돼 있습니다. 9개 언어로 현지화돼 있고, 북마크로 영상과 도구, 스튜디오, 스킬을 한곳에 모아둘 수도 있습니다.
 
 모션 디자인을 배우는 가장 빠른 방법은, 잘 만든 영상의 프롬프트를 열어보는 겁니다. 그 프롬프트가 스킬과 함께 정리돼 있다면, 에이전트는 다음 영상을 혼자 만들 수 있습니다. 코드로 쓰는 모션, 이제는 감이 아니라 스킬의 영역입니다!
+
+원본 링크: [https://github.com/motionvideohq/motionvideo.xyz](https://github.com/motionvideohq/motionvideo.xyz)
 

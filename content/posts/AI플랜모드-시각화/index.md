@@ -4,7 +4,7 @@ date: 2026-02-07T00:00:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "브라우저 기반 UI에서 에이전트가 생성한 코드 계획을 표시하고 리뷰할 수 있으며, 팀원과 쉽게 공유하고 피드백을 전송할 수 있다. 다양한 주석 기능과 함께 승인된 계획은 외부 노트 앱에 자동 저장된다. Plannotator UI를 통해 주석 달기, 승인 및 변경 요청 시 구조화된 피드백이 전달된다. 맥, 리눅스, 윈도우에서 설치 가능하다."
+description: "Claude Code와 OpenCode에 통합된 Plannotator는 브라우저에서 코드 계획을 검토하고 주석과 이미지 피드백을 남길 수 있게 합니다. 승인을 선택하면 에이전트가 구현을 시작하고, 수정 요청은 구조화된 피드백으로 전달됩니다. Git diff 기반 코드 리뷰와 외부 노트 앱 저장도 지원하며, BSL 1.1 라이선스로 제공됩니다."
 featured_image: "image_6115976221cf6a115dd36a5c.webp"
 notion_id: "3001bab9-e3f8-8170-b39d-c31e9043995b"
 ---
@@ -12,7 +12,7 @@ notion_id: "3001bab9-e3f8-8170-b39d-c31e9043995b"
 # AI플랜모드 시각화
 
 > **Summary**
-> 브라우저 기반 UI에서 에이전트가 생성한 코드 계획을 표시하고 리뷰할 수 있으며, 팀원과 쉽게 공유하고 피드백을 전송할 수 있다. 다양한 주석 기능과 함께 승인된 계획은 외부 노트 앱에 자동 저장된다. Plannotator UI를 통해 주석 달기, 승인 및 변경 요청 시 구조화된 피드백이 전달된다. 맥, 리눅스, 윈도우에서 설치 가능하다.
+> Claude Code와 OpenCode에 통합된 Plannotator는 브라우저에서 코드 계획을 검토하고 주석과 이미지 피드백을 남길 수 있게 합니다. 승인을 선택하면 에이전트가 구현을 시작하고, 수정 요청은 구조화된 피드백으로 전달됩니다. Git diff 기반 코드 리뷰와 외부 노트 앱 저장도 지원하며, BSL 1.1 라이선스로 제공됩니다.
 
 ---
 
@@ -34,3 +34,5 @@ notion_id: "3001bab9-e3f8-8170-b39d-c31e9043995b"
   - **승인** → 에이전트가 구현 시작
   - **변경 요청** → 입력한 주석이 구조화된 피드백으로 전달
 - Business Source License 1.1 (BSL)
+원본 링크: [https://share.google/zLEQi1dOZ8JiuPb1T](https://share.google/zLEQi1dOZ8JiuPb1T)
+

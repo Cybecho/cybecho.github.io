@@ -4,7 +4,7 @@ date: 2025-12-30T00:00:00.000Z
 draft: false
 tags: ["Infra","agent","shell"]
 series: ["Dev Environment"]
-description: "exe.dev는 SSH 접속 자체를 API처럼 써서 웹 콘솔 없이 Ubuntu VM을 만들고, CPU와 RAM 총량 풀을 여러 VM이 공유합니다. 지속 디스크와 sudo, 기본 비공개와 공유 링크로 에이전트 샌드박스에 적합합니다. 현재 Personal 조건과 저장 당시 프리뷰 조건은 구분해야 합니다."
+description: "exe.dev는 SSH 접속만으로 실제 Ubuntu VM을 만들고 관리할 수 있는 개발 환경입니다. CPU와 RAM 자원 풀을 여러 VM이 공유해 저부하 환경을 여러 개 운영하기 좋으며, 지속 디스크와 sudo 권한, 비공개 실행 및 공유 링크를 제공합니다. 동시 고부하 작업에서는 자원 경쟁이 생길 수 있어 상시 고부하 서버보다 빠르게 여는 개발 환경이나 에이전트 샌드박스에 적합합니다."
 featured_image: "image_476fccb5fbd072a15229cf89.webp"
 notion_id: "2d81bab9-e3f8-815f-abce-ed1ab8831acf"
 ---
@@ -12,7 +12,7 @@ notion_id: "2d81bab9-e3f8-815f-abce-ed1ab8831acf"
 # SSH 한 번으로 VM이 생기는 개발 환경, 자원 풀 방식입니다
 
 > **Summary**
-> exe.dev는 SSH 접속 자체를 API처럼 써서 웹 콘솔 없이 Ubuntu VM을 만들고, CPU와 RAM 총량 풀을 여러 VM이 공유합니다. 지속 디스크와 sudo, 기본 비공개와 공유 링크로 에이전트 샌드박스에 적합합니다. 현재 Personal 조건과 저장 당시 프리뷰 조건은 구분해야 합니다.
+> exe.dev는 SSH 접속만으로 실제 Ubuntu VM을 만들고 관리할 수 있는 개발 환경입니다. CPU와 RAM 자원 풀을 여러 VM이 공유해 저부하 환경을 여러 개 운영하기 좋으며, 지속 디스크와 sudo 권한, 비공개 실행 및 공유 링크를 제공합니다. 동시 고부하 작업에서는 자원 경쟁이 생길 수 있어 상시 고부하 서버보다 빠르게 여는 개발 환경이나 에이전트 샌드박스에 적합합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2d81bab9-e3f8-815f-abce-ed1ab8831acf"
 ![Image](image_476fccb5fbd072a15229cf89.webp)
 
 작은 도구 하나를 띄우려는데 VM 생성 화면부터 열어야 했던 적 있으시죠? 실험용 서버가 늘어날수록 만드는 일보다 관리하는 일이 더 귀찮아집니다. `exe.dev`는 그 순서를 뒤집었습니다. 터미널에서 접속하는 행위 자체가 시작점입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=UmSLm44dfpc)
 
 ## 왜 SSH 접속이 곧 API일까요?
 
@@ -57,4 +55,6 @@ flowchart TB
 서비스는 기본적으로 비공개 상태로 실행되고, 필요할 때 공유 링크로 열 수 있습니다. 그래서 에이전트가 코드를 실행하고 작은 웹 서비스를 띄우는 샌드박스로 쓰기 좋습니다. 물론 풀을 나눠 쓰는 만큼 모든 VM이 동시에 무거운 작업을 하면 서로 자원을 두고 경쟁합니다. 상시 고부하 서버보다는 가볍고 많은 개발 환경을 빠르게 여는 데 강점이 있습니다!
 
 결론은 단순합니다. `exe.dev`는 VM을 한 대씩 사는 방식이 아니라, 자원 풀 안에서 필요한 만큼 환경을 여는 방식입니다. SSH 한 번으로 시작한다는 점이 이 서비스의 가장 큰 매력입니다!
+
+원본 링크: [https://share.google/Yr7htcDlf2vnkyFxR](https://share.google/Yr7htcDlf2vnkyFxR)
 

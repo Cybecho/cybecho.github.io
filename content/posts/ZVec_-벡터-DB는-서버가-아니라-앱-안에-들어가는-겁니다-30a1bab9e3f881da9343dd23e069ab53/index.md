@@ -3,7 +3,7 @@ title: "ZVec: 벡터 DB는 서버가 아니라 앱 안에 들어가는 겁니다
 date: 2026-02-17T00:00:00.000Z
 draft: false
 series: ["Let's Open Source"]
-description: "ZVec은 알리바바의 Proxima 엔진을 기반으로 한 오픈소스 벡터 데이터베이스로, 서버 없이 앱에 내장해 벡터·전문 검색과 필터를 결합한 하이브리드 검색을 제공합니다. 설치와 사용이 간편하고 온디바이스 RAG 등에 적합하지만, 아직 1.0 이전 버전이며 쓰기는 한 번에 하나의 프로세스만 가능합니다."
+description: "ZVec은 서버나 데몬 없이 앱에 직접 내장해 로컬에서 벡터·전문·하이브리드 검색을 제공하는 오픈소스 벡터 데이터베이스입니다. Alibaba의 Proxima 엔진을 기반으로 여러 언어와 플랫폼을 지원하며 RAG, 에이전트, 온디바이스 검색 등에 적합합니다. 다만 아직 v0.8.1이며, 쓰기는 한 번에 하나의 프로세스만 가능합니다."
 featured_image: "image_c0107d1ed984edf1567b724d.webp"
 notion_id: "30a1bab9-e3f8-81da-9343-dd23e069ab53"
 ---
@@ -11,11 +11,13 @@ notion_id: "30a1bab9-e3f8-81da-9343-dd23e069ab53"
 # ZVec: 벡터 DB는 서버가 아니라 앱 안에 들어가는 겁니다
 
 > **Summary**
-> ZVec은 알리바바의 Proxima 엔진을 기반으로 한 오픈소스 벡터 데이터베이스로, 서버 없이 앱에 내장해 벡터·전문 검색과 필터를 결합한 하이브리드 검색을 제공합니다. 설치와 사용이 간편하고 온디바이스 RAG 등에 적합하지만, 아직 1.0 이전 버전이며 쓰기는 한 번에 하나의 프로세스만 가능합니다.
+> ZVec은 서버나 데몬 없이 앱에 직접 내장해 로컬에서 벡터·전문·하이브리드 검색을 제공하는 오픈소스 벡터 데이터베이스입니다. Alibaba의 Proxima 엔진을 기반으로 여러 언어와 플랫폼을 지원하며 RAG, 에이전트, 온디바이스 검색 등에 적합합니다. 다만 아직 v0.8.1이며, 쓰기는 한 번에 하나의 프로세스만 가능합니다.
 
 ---
 
 - ZVec은 서버 없이 앱 안에 직접 심어 쓰는 초경량 벡터 DB입니다. 설치 한 줄이면 바로 검색이 시작됩니다.
+GitHub 저장소: [https://github.com/alibaba/zvec](https://github.com/alibaba/zvec)
+
 - 알리바바의 실전 검색 엔진 Proxima를 기반으로, 수십억 개 벡터를 밀리초 단위로 찾습니다.
 - 벡터 검색·전문 검색·필터를 한 번의 쿼리로 합치는 하이브리드 검색까지 되는데, 설정 파일도 서버도 필요 없습니다.
 ![Image](image_c0107d1ed984edf1567b724d.webp)
@@ -101,4 +103,6 @@ flowchart TD
 짚을 점도 있습니다. 아직 정식 1.0 전 버전(v0.8.1)이라 API가 바뀔 수 있습니다. 그리고 쓰기는 단일 프로세스만 독점합니다. 읽기는 여러 프로세스가 동시에 할 수 있지만, 쓰기는 한 번에 하나의 프로세스만 가능합니다. 여러 곳에서 동시에 쓰는 구조라면 이 제약을 먼저 확인해야 합니다.
 
 벡터 DB는 서버가 아니라 앱 안에 들어가는 겁니다. ZVec은 그걸 가장 단순하게 만든 선택지입니다!
+
+원본 링크: [https://www.threads.com/@feelfree_ai/post/DU2mvyvElUu?xmt=AQF01AicaL1EkhPrcl7nj915jVo9HpLBJxJip8mZO24kjCSWULOka8r-t5rHlXIXUy4pGxYd&slof=1](https://www.threads.com/@feelfree_ai/post/DU2mvyvElUu?xmt=AQF01AicaL1EkhPrcl7nj915jVo9HpLBJxJip8mZO24kjCSWULOka8r-t5rHlXIXUy4pGxYd&slof=1)
 

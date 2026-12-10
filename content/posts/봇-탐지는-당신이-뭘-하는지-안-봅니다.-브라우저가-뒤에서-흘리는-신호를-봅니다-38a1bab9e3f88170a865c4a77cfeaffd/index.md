@@ -4,7 +4,7 @@ date: 2026-06-25T00:00:00.000Z
 draft: false
 tags: ["browser-automation"]
 series: ["AI Harness"]
-description: "쇼핑몰이 봇을 막는 이유는 데이터가 곧 돈이기 때문입니다. 가격·재고·리뷰·랭킹이 실시간으로 새면 무기가 통째로 샙니다. 탐지는 마우스 움직임이 아니라 브라우저가 뒤에서 흘리는 신호를 봅니다. Runtime.enable 명령 하나면 클릭 한 번 없이도 봇으로 찍힙니다. 요즘 쏟아지는 무탐지 SaaS의 속은 십중팔구 패치된 드라이버 그대로라, 포장지에 돈을 내기 전에 알맹이를 먼저 볼 일입니다."
+description: "쇼핑몰은 가격·재고 등 데이터 보호를 위해 브라우저 자동화 흔적을 탐지하며, 글은 자동화 도구의 신호를 줄이는 우회 기법과 한계를 소개합니다. 탐지 방식은 계속 바뀌고 우회가 보장되지 않으며 사이트 이용 약관을 위반할 수 있으므로, 자동화 전 관련 규칙을 확인해야 합니다."
 featured_image: "image_6525e05c2369e382c9805759.webp"
 notion_id: "38a1bab9-e3f8-8170-a865-c4a77cfeaffd"
 ---
@@ -12,7 +12,7 @@ notion_id: "38a1bab9-e3f8-8170-a865-c4a77cfeaffd"
 # 봇 탐지는 당신이 뭘 하는지 안 봅니다. 브라우저가 뒤에서 흘리는 신호를 봅니다
 
 > **Summary**
-> 쇼핑몰이 봇을 막는 이유는 데이터가 곧 돈이기 때문입니다. 가격·재고·리뷰·랭킹이 실시간으로 새면 무기가 통째로 샙니다. 탐지는 마우스 움직임이 아니라 브라우저가 뒤에서 흘리는 신호를 봅니다. Runtime.enable 명령 하나면 클릭 한 번 없이도 봇으로 찍힙니다. 요즘 쏟아지는 무탐지 SaaS의 속은 십중팔구 패치된 드라이버 그대로라, 포장지에 돈을 내기 전에 알맹이를 먼저 볼 일입니다.
+> 쇼핑몰은 가격·재고 등 데이터 보호를 위해 브라우저 자동화 흔적을 탐지하며, 글은 자동화 도구의 신호를 줄이는 우회 기법과 한계를 소개합니다. 탐지 방식은 계속 바뀌고 우회가 보장되지 않으며 사이트 이용 약관을 위반할 수 있으므로, 자동화 전 관련 규칙을 확인해야 합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "38a1bab9-e3f8-8170-a865-c4a77cfeaffd"
 ![Image](image_6525e05c2369e382c9805759.webp)
 
 상품 페이지 하나 보려고 브라우저 자동화를 돌렸는데, 페이지가 열리기도 전에 차단 화면이 떴던 적 있으시죠? 코드는 멀쩡했습니다. 클릭 한 번, 스크롤 한 번 안 했는데 말이죠.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=afobK3UbTeE)
 
 ### 쇼핑몰은 왜 봇을 첫 요청부터 자를까요?
 
@@ -87,4 +85,6 @@ flowchart LR
 그리고 한 가지 더 있습니다. 봇 탐지를 우회하는 행위는 사이트 이용 약관에 어긋날 수 있습니다. 자동화하기 전에 대상 사이트의 규칙부터 확인하는 게 먼저입니다. 내 데이터를 다루는 일과 남의 데이터를 긁어오는 일은 다릅니다.
 
 막힌 크롤러 앞에서 코드를 뜯기 전에, 브라우저가 뒤에서 무슨 쪽지를 돌리는지부터 살펴볼 일입니다!
+
+원본 링크: [https://www.threads.com/@why.anthropic/post/DZ_Qu6qlg58?xmt=AQG0VBudJvfyHJy0Ij9Yzy5Wik5zNGOMi9GmppMJiJEV2RSCJzsDhEe7tqV4OHfMaRbLFXEB&slof=1](https://www.threads.com/@why.anthropic/post/DZ_Qu6qlg58?xmt=AQG0VBudJvfyHJy0Ij9Yzy5Wik5zNGOMi9GmppMJiJEV2RSCJzsDhEe7tqV4OHfMaRbLFXEB&slof=1)
 

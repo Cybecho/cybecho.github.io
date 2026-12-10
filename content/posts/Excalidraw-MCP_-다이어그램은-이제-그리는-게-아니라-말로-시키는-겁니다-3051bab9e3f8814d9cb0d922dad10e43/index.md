@@ -4,7 +4,7 @@ date: 2026-02-12T00:00:00.000Z
 draft: false
 tags: ["mcp"]
 series: ["AI Harness"]
-description: "Excalidraw MCP는 말로 요청하면 채팅 안에서 손그림 스타일 다이어그램을 실시간으로 만들고 편집할 수 있는 공식 서버로, 가입이나 API 키가 필요 없습니다. 다만 모델이 결과를 직접 확인하지 못하고 터미널에서는 캔버스가 보이지 않는 등 한계가 있어, 용도에 맞게 활용해야 합니다."
+description: "Excalidraw MCP는 채팅에서 자연어로 요청해 손그림 스타일 다이어그램을 만들고 편집·공유할 수 있는 공식 서버로, 가입이나 API 키가 필요 없습니다. 다만 모델이 결과를 직접 확인하지 못해 사람이 수정해야 하며, 터미널에서는 캔버스가 보이지 않고 링크만 제공되는 등 제약이 있습니다."
 featured_image: "image_bf10d1b07ec60f14a358347e.webp"
 notion_id: "3051bab9-e3f8-814d-9cb0-d922dad10e43"
 ---
@@ -12,7 +12,7 @@ notion_id: "3051bab9-e3f8-814d-9cb0-d922dad10e43"
 # Excalidraw MCP: 다이어그램은 이제 그리는 게 아니라 말로 시키는 겁니다
 
 > **Summary**
-> Excalidraw MCP는 말로 요청하면 채팅 안에서 손그림 스타일 다이어그램을 실시간으로 만들고 편집할 수 있는 공식 서버로, 가입이나 API 키가 필요 없습니다. 다만 모델이 결과를 직접 확인하지 못하고 터미널에서는 캔버스가 보이지 않는 등 한계가 있어, 용도에 맞게 활용해야 합니다.
+> Excalidraw MCP는 채팅에서 자연어로 요청해 손그림 스타일 다이어그램을 만들고 편집·공유할 수 있는 공식 서버로, 가입이나 API 키가 필요 없습니다. 다만 모델이 결과를 직접 확인하지 못해 사람이 수정해야 하며, 터미널에서는 캔버스가 보이지 않고 링크만 제공되는 등 제약이 있습니다.
 
 ---
 
@@ -21,13 +21,13 @@ notion_id: "3051bab9-e3f8-814d-9cb0-d922dad10e43"
 - 단, 터미널에서는 캔버스가 안 보이고 링크만 받고, 모델은 그린 결과를 눈으로 못 봐서 화살표가 빗나가는 일도 있습니다.
 ![Image](image_bf10d1b07ec60f14a358347e.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=ufW78Amq5qA)
+
 ## 발표 전날 밤, 아키텍처 그림 그리느라 늦어본 적 있으시죠?
 
 발표 전날 밤입니다. 아키텍처 그림 하나가 남았습니다. 상자를 그리고, 화살표를 잇고, 글자를 맞추고, 정렬이 삐뚤어져서 다시 맞춥니다. 그림 하나 그리는 데 한 시간이 훌쩍 갑니다. 이런 적 있으시죠?
 
 그런데 이제 그림을 그릴 필요가 없습니다. 말로 시키면 됩니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ufW78Amq5qA)
 
 ## Excalidraw MCP, 도대체 뭘까요?
 
@@ -113,4 +113,6 @@ flowchart LR
 ## 그림 그리는 시간이 줄면, 무엇이 남을까요?
 
 다이어그램은 이제 그리는 게 아니라 말로 시키는 일입니다. 그림 그리는 데 쓰던 한 시간이, 그림이 맞는지 생각하는 시간으로 바뀝니다. 상자를 어디에 둘지가 아니라, 구조가 맞는지 묻는 데 시간을 쓰면 됩니다!
+
+원본 링크: [https://www.threads.com/@aicoffeechat/post/DUot0hMCo5E?xmt=AQF06RDv54pNb3OsHqgxgWkXxOEDMmGjjWw7WOZbPRxJpXLK-QoOWWv_XfrrtP2ZdS15mp4&slof=1](https://www.threads.com/@aicoffeechat/post/DUot0hMCo5E?xmt=AQF06RDv54pNb3OsHqgxgWkXxOEDMmGjjWw7WOZbPRxJpXLK-QoOWWv_XfrrtP2ZdS15mp4&slof=1)
 

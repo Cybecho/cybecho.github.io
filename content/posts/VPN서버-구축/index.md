@@ -24,8 +24,6 @@ Tailscale이나 PiVPN 하나 설정해두시고 VPN 접속해서 SSH 접속하�
 
 ### proxy서버 설정
 
-🔗 [https://youtu.be/q2lNjV07GlY?si=t3dQx47IFmfovI5l](https://youtu.be/q2lNjV07GlY?si=t3dQx47IFmfovI5l)
-
 🔗 [https://xenostudy.tistory.com/693](https://xenostudy.tistory.com/693)
 
 ### VPN서버 설정 (openVPN 사용할거임)

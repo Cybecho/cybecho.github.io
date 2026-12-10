@@ -4,7 +4,7 @@ date: 2026-02-13T00:00:00.000Z
 draft: false
 tags: ["mcp","local-llm"]
 series: ["AI Harness"]
-description: "API 키 없이 로컬 LLM이 실제 구글 검색 결과를 쓸 수 있게 해주는 MCP 서버 noapi-google-search-mcp를 소개합니다. 헤드리스 크로미움으로 브라우저가 직접 구글을 방문하는 방식이라 공식 API의 클라우드 설정·하루 100회 한도·커스텀 검색 결과 문제를 피하고, 검색·뉴스·논문·쇼핑·항공권·호텔·날씨·금융까지 자연어로 물으면 LLM이 도구를 골라 실행합니다. 설치는 두 줄이면 되고 설정 파일에 넣을 비밀값도 없습니다."
+description: "noapi-google-search-mcp는 헤드리스 크로미움으로 구글을 직접 검색해 로컬 LLM에 최신 정보를 제공하는 MCP 서버입니다. API 키와 사용량 제한 없이 웹·뉴스·논문·쇼핑·항공권·날씨 등 다양한 검색을 자연어로 이용할 수 있으며, 페이지 구조 변경에 영향을 받을 수 있고 브라우저 실행 자원을 사용합니다."
 featured_image: "image_ccb67281549683c49e85e3f7.webp"
 notion_id: "3061bab9-e3f8-810f-b091-fb82a274bd3c"
 ---
@@ -12,7 +12,7 @@ notion_id: "3061bab9-e3f8-810f-b091-fb82a274bd3c"
 # noapi-google-search-mcp: API 키 없이 로컬 LLM이 구글 검색을 직접 합니다
 
 > **Summary**
-> API 키 없이 로컬 LLM이 실제 구글 검색 결과를 쓸 수 있게 해주는 MCP 서버 noapi-google-search-mcp를 소개합니다. 헤드리스 크로미움으로 브라우저가 직접 구글을 방문하는 방식이라 공식 API의 클라우드 설정·하루 100회 한도·커스텀 검색 결과 문제를 피하고, 검색·뉴스·논문·쇼핑·항공권·호텔·날씨·금융까지 자연어로 물으면 LLM이 도구를 골라 실행합니다. 설치는 두 줄이면 되고 설정 파일에 넣을 비밀값도 없습니다.
+> noapi-google-search-mcp는 헤드리스 크로미움으로 구글을 직접 검색해 로컬 LLM에 최신 정보를 제공하는 MCP 서버입니다. API 키와 사용량 제한 없이 웹·뉴스·논문·쇼핑·항공권·날씨 등 다양한 검색을 자연어로 이용할 수 있으며, 페이지 구조 변경에 영향을 받을 수 있고 브라우저 실행 자원을 사용합니다.
 
 ---
 
@@ -21,13 +21,13 @@ notion_id: "3061bab9-e3f8-810f-b091-fb82a274bd3c"
 - 검색·뉴스·논문·쇼핑·항공권·호텔·날씨·금융까지, 자연어로 물으면 LLM이 도구를 골라 실행합니다.
 ![Image](image_ccb67281549683c49e85e3f7.webp)
 
+GitHub 저장소: [https://github.com/engram-ae/noapi-google-search-mcp](https://github.com/engram-ae/noapi-google-search-mcp)
+
 ## 로컬 LLM에게 최신 뉴스를 물어본 적 있으시죠?
 
 로컬 LLM을 켜고 "이번 주 AI 뉴스 알려줘"라고 물었습니다. 돌아온 답은 몇 달 전 얘기였습니다. 모델이 학습한 시점 이후의 일은 모르는 게 당연합니다. 그런데 답은 당당했습니다. 모른다고 말하지 않고, 그럴듯하게 지어냈습니다. 이런 적 있으시죠?
 
 해결책은 검색을 붙이는 것입니다. 그런데 공식 API를 쓰려면 클라우드 프로젝트를 만들고, 키를 발급받고, 검색 엔진을 설정해야 합니다. 하루 100회까지만 무료입니다. 그 과정을 통째로 건너뛰는 방법이 있습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=kqkb-pm0FYA)
 
 ## noapi-google-search-mcp, 브라우저가 직접 검색합니다
 

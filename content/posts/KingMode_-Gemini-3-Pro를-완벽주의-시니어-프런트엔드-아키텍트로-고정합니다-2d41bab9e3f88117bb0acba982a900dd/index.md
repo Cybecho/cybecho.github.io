@@ -4,7 +4,7 @@ date: 2025-12-25T00:00:00.000Z
 draft: false
 tags: ["AI","prompt-engineering","coding"]
 series: ["AI Harness"]
-description: "KingMode 프롬프트가 Gemini 3 Pro의 게으름과 라이브러리 환각을 막고 지정 라이브러리 준수와 군더더기 없는 출력을 강제하는 방식, Ultrathink 심층 분석, 영화 트래커 앱과 10,000개 이상 데이터 추천 엔진 사례를 정리했습니다."
+description: "KingMode는 지정 라이브러리 준수와 간결한 코드 출력을 규칙으로 삼아 Gemini 3 Pro를 시니어 프런트엔드 아키텍트처럼 활용하는 프롬프트입니다. 어려운 작업에서는 “Ultrathink”로 아키텍처, 데이터 구조, 성능을 먼저 분석하게 하며, 생성된 코드의 정확성과 품질은 직접 검증해야 합니다."
 featured_image: "image_c53c58c1592139b839c522c1.webp"
 notion_id: "2d41bab9-e3f8-8117-bb0a-cba982a900dd"
 ---
@@ -12,7 +12,7 @@ notion_id: "2d41bab9-e3f8-8117-bb0a-cba982a900dd"
 # KingMode: Gemini 3 Pro를 완벽주의 시니어 프런트엔드 아키텍트로 고정합니다
 
 > **Summary**
-> KingMode 프롬프트가 Gemini 3 Pro의 게으름과 라이브러리 환각을 막고 지정 라이브러리 준수와 군더더기 없는 출력을 강제하는 방식, Ultrathink 심층 분석, 영화 트래커 앱과 10,000개 이상 데이터 추천 엔진 사례를 정리했습니다.
+> KingMode는 지정 라이브러리 준수와 간결한 코드 출력을 규칙으로 삼아 Gemini 3 Pro를 시니어 프런트엔드 아키텍트처럼 활용하는 프롬프트입니다. 어려운 작업에서는 “Ultrathink”로 아키텍처, 데이터 구조, 성능을 먼저 분석하게 하며, 생성된 코드의 정확성과 품질은 직접 검증해야 합니다.
 
 ---
 
@@ -58,4 +58,6 @@ flowchart TD
 ```
 
 KingMode의 가치는 마법의 주문이 아니라 작업 태도를 규칙으로 고정하는 데 있습니다. 빠르게 만들되, 어려운 지점에서는 멈춰서 설계하게 만드는 것, 그 분리가 이 프롬프트의 본체입니다!
+
+원본 링크: [https://g.co/gemini/share/0493f4297e1e](https://g.co/gemini/share/0493f4297e1e)
 

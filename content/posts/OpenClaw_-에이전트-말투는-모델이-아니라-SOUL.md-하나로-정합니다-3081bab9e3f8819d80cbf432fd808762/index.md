@@ -4,7 +4,7 @@ date: 2026-02-15T00:00:00.000Z
 draft: false
 tags: ["agent","prompt-engineering"]
 series: ["AI Harness"]
-description: "OpenClaw는 SOUL.md를 매 세션 시스템 프롬프트에 주입해 에이전트의 말투·가치관·경계를 정하며, 모델을 바꾸지 않고도 개성을 조정할 수 있습니다. 파일을 짧고 구체적으로 작성하고 Git으로 변경 사항을 관리해 프롬프트 인젝션이나 악의적인 수정에 대비해야 합니다."
+description: "OpenClaw의 SOUL.md는 매 세션 시스템 프롬프트에 주입되어 에이전트의 말투·가치관·경계를 정하고, 모델을 바꾸지 않아도 개성 있는 답변을 만든다. 짧고 구체적인 규칙으로 다듬되, 에이전트 행동에 큰 영향을 주므로 Git으로 변경 사항을 관리해 안전하게 보호하는 것이 중요하다."
 featured_image: "image_d442a42fe52d2323604835e5.webp"
 notion_id: "3081bab9-e3f8-819d-80cb-f432fd808762"
 ---
@@ -12,7 +12,7 @@ notion_id: "3081bab9-e3f8-819d-80cb-f432fd808762"
 # OpenClaw: 에이전트 말투는 모델이 아니라 SOUL.md 하나로 정합니다
 
 > **Summary**
-> OpenClaw는 SOUL.md를 매 세션 시스템 프롬프트에 주입해 에이전트의 말투·가치관·경계를 정하며, 모델을 바꾸지 않고도 개성을 조정할 수 있습니다. 파일을 짧고 구체적으로 작성하고 Git으로 변경 사항을 관리해 프롬프트 인젝션이나 악의적인 수정에 대비해야 합니다.
+> OpenClaw의 SOUL.md는 매 세션 시스템 프롬프트에 주입되어 에이전트의 말투·가치관·경계를 정하고, 모델을 바꾸지 않아도 개성 있는 답변을 만든다. 짧고 구체적인 규칙으로 다듬되, 에이전트 행동에 큰 영향을 주므로 Git으로 변경 사항을 관리해 안전하게 보호하는 것이 중요하다.
 
 ---
 
@@ -21,11 +21,13 @@ notion_id: "3081bab9-e3f8-819d-80cb-f432fd808762"
 - "좋은 질문입니다" 같은 인사말을 빼고, 유머는 허용하되 억지로 만들지 말고, 실수하면 돌려 말하지 말라는 규칙을 적으면, 같은 모델도 다른 동료처럼 말합니다.
 ![Image](image_d442a42fe52d2323604835e5.webp)
 
+GitHub 저장소: [https://github.com/openclaw/openclaw](https://github.com/openclaw/openclaw)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=KeydT1e0A78)
+
 ## 메신저로 물었는데, 답이 매번 똑같지 않으세요?
 
 AI 에이전트를 메신저에 연결해두고 물어봤습니다. 돌아온 답은 "좋은 질문입니다. 기꺼이 도와드리겠습니다."로 시작했습니다. 질문은 돌려 말하고, 결론은 끝까지 내지 않고, 말투는 매번 똑같습니다. 모델이 똑똑한 건 알겠는데, 대화가 재미가 없습니다. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=KeydT1e0A78)
 
 ## 왜 에이전트 말투가 다 똑같을까요?
 
@@ -92,4 +94,6 @@ sequenceDiagram
 ## 맺음말
 
 에이전트에게 개성을 주려면 모델을 바꿀 게 아니라, 어떤 동료인지 적어주면 됩니다. `SOUL.md` 하나면, 같은 모델도 다른 사람이 됩니다.
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DUxS8NIDzDQ?xmt=AQF0dLiwW4YqcwccijwE6YC23Z4BuB1lJRFCPvYfxe6OCeWju0o-zNkKp-enSdxjElT59VQ&slof=1](https://www.threads.com/@choi.openai/post/DUxS8NIDzDQ?xmt=AQF0dLiwW4YqcwccijwE6YC23Z4BuB1lJRFCPvYfxe6OCeWju0o-zNkKp-enSdxjElT59VQ&slof=1)
 

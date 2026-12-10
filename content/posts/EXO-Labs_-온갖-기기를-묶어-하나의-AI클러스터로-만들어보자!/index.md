@@ -4,7 +4,7 @@ date: 2025-12-21T02:07:00.000Z
 draft: false
 tags: ["Infra"]
 series: ["Let's Open Source"]
-description: "EXO Labs는 다양한 개인 기기를 하나의 AI 클러스터로 통합하는 오픈소스 프레임워크를 개발하고 있으며, 이를 통해 대규모 언어 모델을 효율적으로 실행할 수 있는 솔루션을 제공합니다. 핵심 기술로는 파이프라인 병렬 추론, 동적 모델 파티셔닝, P2P 구조가 있으며, Apple Silicon의 특성을 활용하여 메모리 효율성을 극대화하고 있습니다. EXO는 사용자 경험을 단순화하고, 다양한 모델을 지원하며, AI 민주화를 실현하는 데 기여하고 있습니다. 향후 네트워크 지연시간 극복과 iOS 구현의 고도화가 과제로 남아 있습니다."
+description: "EXO는 GPU 서버, 컴퓨터, 스마트폰 등 다양한 기기를 P2P 방식으로 연결해 대형 AI 모델을 분산 실행하는 오픈소스 프레임워크입니다. 기기 성능에 맞춰 모델을 자동 분할하고, 단일 요청의 지연시간을 감수하는 대신 다중 요청 처리량을 높여 기존 장비의 활용도를 높이고 AI 접근성을 넓힙니다."
 featured_image: "image_b02e3e7d6bc4205c044a5474.webp"
 notion_id: "2d01bab9-e3f8-8075-8c69-dceda6820d2f"
 ---
@@ -12,11 +12,15 @@ notion_id: "2d01bab9-e3f8-8075-8c69-dceda6820d2f"
 # EXO Labs: 온갖 기기를 묶어 하나의 AI클러스터로 만들어보자!
 
 > **Summary**
-> EXO Labs는 다양한 개인 기기를 하나의 AI 클러스터로 통합하는 오픈소스 프레임워크를 개발하고 있으며, 이를 통해 대규모 언어 모델을 효율적으로 실행할 수 있는 솔루션을 제공합니다. 핵심 기술로는 파이프라인 병렬 추론, 동적 모델 파티셔닝, P2P 구조가 있으며, Apple Silicon의 특성을 활용하여 메모리 효율성을 극대화하고 있습니다. EXO는 사용자 경험을 단순화하고, 다양한 모델을 지원하며, AI 민주화를 실현하는 데 기여하고 있습니다. 향후 네트워크 지연시간 극복과 iOS 구현의 고도화가 과제로 남아 있습니다.
+> EXO는 GPU 서버, 컴퓨터, 스마트폰 등 다양한 기기를 P2P 방식으로 연결해 대형 AI 모델을 분산 실행하는 오픈소스 프레임워크입니다. 기기 성능에 맞춰 모델을 자동 분할하고, 단일 요청의 지연시간을 감수하는 대신 다중 요청 처리량을 높여 기존 장비의 활용도를 높이고 AI 접근성을 넓힙니다.
 
 ---
 
 ![Image](image_b02e3e7d6bc4205c044a5474.webp)
+
+GitHub 저장소: [https://github.com/exo-explore/exo](https://github.com/exo-explore/exo)
+
+GitHub 저장소: [https://github.com/exo-explore/exo](https://github.com/exo-explore/exo)
 
 > EXO Labs는 EXO라는 오픈소스 프레임워크로, 여러 종류의 장비(GPU 서버, 워크스테이션, 노트북, 심지어 스마트폰까지)를 하나의 AI 추론 클러스터처럼 묶어 쓰는 것을 목표로 합니다.
 
@@ -83,4 +87,8 @@ EXO는 비싼 전문 GPU 서버가 없어도 이미 우리 주변에 널려 있�
 ### 결론 및 향후 전망
 
 네트워크 지연시간 극복과 iOS 구현의 고도화라는 과제가 남아있지만, EXO Labs는 이미 32,000개 이상의 GitHub 스타를 기록하며 전 세계적인 기대를 받고 있습니다. 이들은 AI 인프라의 미래가 중앙집중식 데이터센터에만 머물지 않고, 우리 곁의 모든 기기가 연결된 분산형 생태계로 나아갈 수 있음을 증명하고 있습니다.
+
+원본 링크: [https://github.com/exo-explore/exo](https://github.com/exo-explore/exo)
+
+원본 링크: [https://github.com/exo-explore/exo](https://github.com/exo-explore/exo)
 

@@ -4,7 +4,7 @@ date: 2026-02-23T00:00:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "에이전트가 대량으로 생성한 코드는 사람이 모두 읽는 대신, 머지 규칙과 최신 커밋 기준 검증, 중앙화된 재실행, 고정된 모델, 안전한 자동 정리, 검증 가능한 증거를 갖춘 7단계 파이프라인으로 관리해야 합니다. UI 변경은 브라우저 화면 비교와 회귀 테스트로 확인하고, 기계가 남긴 증거를 기계가 판단하는 구조를 구축하는 것이 핵심입니다."
+description: "에이전트가 대량으로 생성한 코드는 사람이 일일이 읽기보다, 머지 규칙과 정책 게이트, 최신 커밋 기준 재검증, 자동 수정 및 검증 가능한 증거를 갖춘 7단계 파이프라인으로 검증해야 합니다. UI 변경은 브라우저 화면 비교 등으로 확인하고, 기계가 남긴 증거를 바탕으로 검증을 자동화하는 것이 핵심입니다."
 featured_image: "image_462d96b274954123d655687f.webp"
 notion_id: "30f1bab9-e3f8-817a-aab8-da5b41a7e6dc"
 ---
@@ -12,7 +12,7 @@ notion_id: "30f1bab9-e3f8-817a-aab8-da5b41a7e6dc"
 # 에이전트가 짠 코드, 사람이 읽지 말고 기계가 남긴 증거로 검증합니다
 
 > **Summary**
-> 에이전트가 대량으로 생성한 코드는 사람이 모두 읽는 대신, 머지 규칙과 최신 커밋 기준 검증, 중앙화된 재실행, 고정된 모델, 안전한 자동 정리, 검증 가능한 증거를 갖춘 7단계 파이프라인으로 관리해야 합니다. UI 변경은 브라우저 화면 비교와 회귀 테스트로 확인하고, 기계가 남긴 증거를 기계가 판단하는 구조를 구축하는 것이 핵심입니다.
+> 에이전트가 대량으로 생성한 코드는 사람이 일일이 읽기보다, 머지 규칙과 정책 게이트, 최신 커밋 기준 재검증, 자동 수정 및 검증 가능한 증거를 갖춘 7단계 파이프라인으로 검증해야 합니다. UI 변경은 브라우저 화면 비교 등으로 확인하고, 기계가 남긴 증거를 바탕으로 검증을 자동화하는 것이 핵심입니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "30f1bab9-e3f8-817a-aab8-da5b41a7e6dc"
 ![Image](image_462d96b274954123d655687f.webp)
 
 에이전트한테 코드 짜달라고 했더니, 다음 날 아침 커밋이 수백 개 쌓여 있는 걸 본 적 있으시죠? 어떤 에이전트 개발자는 하루에 커밋 3,000회가 넘는 날도 있습니다. 리뷰어 한 명이 다 읽는 건 물리적으로 불가능합니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=4UtrRVtUN_g)
 
 ## 사람이 읽는 걸 포기하면, 무엇이 남을까요?
 
@@ -89,4 +87,6 @@ flowchart LR
 ## 그래서, 누가 검증하나요?
 
 에이전트가 짠 코드를 누가 검증하냐는 질문, 답은 결국 사람이 아닙니다. 기계가 남긴 증거를 기계가 판단하는 구조, 그게 답입니다!
+
+원본 링크: [https://www.linkedin.com/posts/jyoung105_agent-%EA%B0%80-%EC%A7%A0-%EC%BD%94%EB%93%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%8B%A4-%EB%AA%BB-%EC%9D%BD%EB%8A%94%EB%8D%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B2%80%EC%A6%9D%ED%95%98%EC%A3%A0-7%EB%8B%A8%EA%B3%84%EB%A1%9C-activity-7430886237923835904-FaP7?utm_medium=ios_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_source=social_share_send&utm_campaign=share_via](https://www.linkedin.com/posts/jyoung105_agent-%EA%B0%80-%EC%A7%A0-%EC%BD%94%EB%93%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%8B%A4-%EB%AA%BB-%EC%9D%BD%EB%8A%94%EB%8D%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B2%80%EC%A6%9D%ED%95%98%EC%A3%A0-7%EB%8B%A8%EA%B3%84%EB%A1%9C-activity-7430886237923835904-FaP7?utm_medium=ios_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_source=social_share_send&utm_campaign=share_via)
 

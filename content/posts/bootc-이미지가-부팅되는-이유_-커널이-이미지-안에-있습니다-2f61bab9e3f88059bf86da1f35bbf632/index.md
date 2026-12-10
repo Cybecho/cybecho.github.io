@@ -4,7 +4,7 @@ date: 2026-01-25T06:54:00.000Z
 draft: false
 tags: ["Docker","Infra"]
 series: ["Let's Bootc!"]
-description: "bootc 이미지는 커널과 initramfs를 포함해 부팅에 필요한 파일을 제공하지만, 이것만으로는 부팅되지 않습니다. bootc install이 디스크를 파티셔닝하고 부트로더를 설치한 뒤 이미지를 OSTree 형식으로 배치해야 독립적인 OS로 부팅할 수 있으며, podman run으로 실행하면 호스트 커널을 사용하는 일반 컨테이너로 동작합니다."
+description: "bootc 이미지는 커널과 initramfs를 포함해 부팅에 필요한 파일을 제공하지만, 실제로 부팅하려면 bootc install로 디스크를 파티셔닝하고 부트로더를 설치한 뒤 이미지를 OSTree 형식으로 배치해야 합니다. 같은 이미지도 podman run에서는 호스트 커널을 사용하는 컨테이너로, 설치 후에는 자체 커널로 동작하는 독립 OS로 실행됩니다."
 featured_image: "image_e2fd1851f7fb86b4096edc31.webp"
 notion_id: "2f61bab9-e3f8-8059-bf86-da1f35bbf632"
 ---
@@ -12,18 +12,18 @@ notion_id: "2f61bab9-e3f8-8059-bf86-da1f35bbf632"
 # bootc: 이미지가 부팅되는 이유? 커널이 이미지 안에 있습니다
 
 > **Summary**
-> bootc 이미지는 커널과 initramfs를 포함해 부팅에 필요한 파일을 제공하지만, 이것만으로는 부팅되지 않습니다. bootc install이 디스크를 파티셔닝하고 부트로더를 설치한 뒤 이미지를 OSTree 형식으로 배치해야 독립적인 OS로 부팅할 수 있으며, podman run으로 실행하면 호스트 커널을 사용하는 일반 컨테이너로 동작합니다.
+> bootc 이미지는 커널과 initramfs를 포함해 부팅에 필요한 파일을 제공하지만, 실제로 부팅하려면 bootc install로 디스크를 파티셔닝하고 부트로더를 설치한 뒤 이미지를 OSTree 형식으로 배치해야 합니다. 같은 이미지도 podman run에서는 호스트 커널을 사용하는 컨테이너로, 설치 후에는 자체 커널로 동작하는 독립 OS로 실행됩니다.
 
 ---
 
 - bootc 이미지는 커널과 initramfs를 이미지 안에 포함하고 있어서 부팅이 가능합니다. 일반 컨테이너 이미지의 `/boot`은 비어 있습니다.
+GitHub 저장소: [https://github.com/bootc-dev/bootc](https://github.com/bootc-dev/bootc)
+
 - 커널 파일이 있다고 바로 부팅되는 건 아닙니다. `bootc install`이 디스크를 파티셔닝하고 부트로더를 설치하고 이미지를 OSTree 형식으로 배치해야 부팅이 시작됩니다.
 - 같은 이미지가 `podman run`으로는 일반 컨테이너처럼, 디스크에 설치하면 독립적인 OS로 동작합니다. 이 둘을 가르는 것이 `bootc install`입니다.
 ![Image](image_e2fd1851f7fb86b4096edc31.webp)
 
 컨테이너 이미지를 USB에 구워서 재부팅했더니, 그 자체로 OS가 부팅된다고 하면 어떨까요? 평소 쓰던 컨테이너는 호스트 OS 위에서 돌아가는 격리된 프로세스였는데, 이 이미지는 호스트 없이도 부팅됩니다. 커널이 어디서 오는 걸까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ERVyBc_fElY)
 
 ## 일반 컨테이너는 왜 부팅이 안 될까요?
 

@@ -4,7 +4,7 @@ date: 2026-05-07T00:00:00.000Z
 draft: false
 tags: ["harness","agent"]
 series: ["AI Harness"]
-description: "Hermes는 작업 기록을 분석해 스킬을 사후에 개선하고, Browser Harness는 작업 중 필요한 도구를 직접 만들어 로그인된 크롬에서 활용합니다. 두 학습 방식이 결합하면 에이전트가 작업할 때마다 도구와 스킬이 함께 발전해 자동화의 속도와 정확도를 높입니다."
+description: "Hermes는 작업 기록을 분석해 스킬을 사후에 개선하고, Browser Harness는 작업 중 필요한 도구를 직접 만들어 로그인된 크롬에서 활용합니다. 두 방식이 결합되면 에이전트가 매 작업마다 도구와 스킬을 함께 개선하며, 자동화 코드 작성의 주도권이 사람에서 에이전트로 옮겨갑니다."
 featured_image: "image_9f6c068e1ecc2982884de815.webp"
 notion_id: "3581bab9-e3f8-8179-81dc-c325c39e682e"
 ---
@@ -12,7 +12,7 @@ notion_id: "3581bab9-e3f8-8179-81dc-c325c39e682e"
 # Hermes Agent: 에이전트가 자기 도구를 직접 만들면, 학습 속도가 곱해집니다
 
 > **Summary**
-> Hermes는 작업 기록을 분석해 스킬을 사후에 개선하고, Browser Harness는 작업 중 필요한 도구를 직접 만들어 로그인된 크롬에서 활용합니다. 두 학습 방식이 결합하면 에이전트가 작업할 때마다 도구와 스킬이 함께 발전해 자동화의 속도와 정확도를 높입니다.
+> Hermes는 작업 기록을 분석해 스킬을 사후에 개선하고, Browser Harness는 작업 중 필요한 도구를 직접 만들어 로그인된 크롬에서 활용합니다. 두 방식이 결합되면 에이전트가 매 작업마다 도구와 스킬을 함께 개선하며, 자동화 코드 작성의 주도권이 사람에서 에이전트로 옮겨갑니다.
 
 ---
 
@@ -83,4 +83,6 @@ flowchart LR
 ```
 
 도구를 만드는 일이 사람의 손에서 에이전트의 손으로 넘어가고 있습니다. 다음에 자동화할 일이 생기면, 누가 코드를 짤지부터 다시 생각해 봐야겠습니다.
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DX_wmtmCU9e](https://www.threads.com/@unclejobs.ai/post/DX_wmtmCU9e)
 

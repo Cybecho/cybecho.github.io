@@ -4,7 +4,7 @@ date: 2026-09-19T00:00:00.000Z
 draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
-description: "Cloudflare Quick Tunnels는 계정 가입 없이 로컬 서버를 임시 HTTPS 주소로 공개하는 무료 서비스로, 명령어 하나면 팀과 바로 공유할 수 있습니다. 내 컴퓨터에서 나가는 연결을 쓰기 때문에 외부 포트를 열 필요가 없고, HTTPS와 DDoS 방어는 Cloudflare가 처리합니다. 링크만 아는 사람은 누구나 들어올 수 있지만, 이메일 일회용 PIN으로 초대장처럼 제한할 수도 있습니다. 프로세스를 멈추면 터널도 사라지고 호스트명도 매번 바뀌며, 동시 요청 200개 제한과 SSE 미지원 같은 제약이 있어 임시 미리보기와 테스트용이고, 상시 운영에는 계정 기반 일반 터널을 써야 합니다."
+description: "Cloudflare Quick Tunnels expose a local server through a temporary HTTPS link using a single cloudflared command, without an account, domain, or open ports. They’re useful for previews, testing, and webhooks, but anyone with the link can access the service unless email restrictions are enabled; URLs change, availability isn’t guaranteed, and usage is limited, so ongoing services should use a regular Cloudflare Tunnel."
 featured_image: "image_7ab97f6251c86ff15c866bdf.webp"
 notion_id: "3e01bab9-e3f8-8130-8675-dae708415ccf"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e01bab9-e3f8-8130-8675-dae708415ccf"
 # Cloudflare Quick Tunnels: 계정 없이, 명령어 하나로 로컬 서버를 인터넷에 공개합니다
 
 > **Summary**
-> Cloudflare Quick Tunnels는 계정 가입 없이 로컬 서버를 임시 HTTPS 주소로 공개하는 무료 서비스로, 명령어 하나면 팀과 바로 공유할 수 있습니다. 내 컴퓨터에서 나가는 연결을 쓰기 때문에 외부 포트를 열 필요가 없고, HTTPS와 DDoS 방어는 Cloudflare가 처리합니다. 링크만 아는 사람은 누구나 들어올 수 있지만, 이메일 일회용 PIN으로 초대장처럼 제한할 수도 있습니다. 프로세스를 멈추면 터널도 사라지고 호스트명도 매번 바뀌며, 동시 요청 200개 제한과 SSE 미지원 같은 제약이 있어 임시 미리보기와 테스트용이고, 상시 운영에는 계정 기반 일반 터널을 써야 합니다.
+> Cloudflare Quick Tunnels expose a local server through a temporary HTTPS link using a single cloudflared command, without an account, domain, or open ports. They’re useful for previews, testing, and webhooks, but anyone with the link can access the service unless email restrictions are enabled; URLs change, availability isn’t guaranteed, and usage is limited, so ongoing services should use a regular Cloudflare Tunnel.
 
 ---
 
@@ -75,4 +75,6 @@ flowchart TD
 상시 운영이 필요하다면 계정을 연결하는 일반 Cloudflare Tunnel을 쓰면 됩니다. 고정된 호스트명과 안정적인 운영이 필요할 때의 선택지입니다. 임시냐, 상시냐. 용도에 따라 갈리는 지점입니다!
 
 배포가 아니라 공유가 필요할 때, 명령어 하나면 됩니다. 다만 임시라는 걸 잊지 마세요. 터미널을 닫는 순간, 그 주소는 사라집니다!
+
+원본 링크: [https://news.hada.io/topic?id=33904](https://news.hada.io/topic?id=33904)
 

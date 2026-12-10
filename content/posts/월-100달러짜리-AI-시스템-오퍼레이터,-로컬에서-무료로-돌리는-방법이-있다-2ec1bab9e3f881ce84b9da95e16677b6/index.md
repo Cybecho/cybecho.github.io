@@ -4,7 +4,7 @@ date: 2026-01-19T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "TerminaI는 Gemini 3를 기반으로 로컬에서 무료로 실행되는 오픈소스 AI 시스템 오퍼레이터입니다. 명령 실행 전 위험도를 검토하고, 작업 수준에 따라 사용자 승인이나 추가 인증을 요청하며, 모든 주요 작업을 감사 로그에 기록합니다. 긴 로그 분석과 오류 수정도 지원해 컴퓨터 제어의 편의성과 데이터 주권, 사용자 통제를 함께 제공합니다."
+description: "TerminaI는 Gemini 3 기반의 무료 오픈소스 로컬 AI 시스템 오퍼레이터로, 터미널 명령을 실행하고 긴 로그와 코드베이스를 분석하며 오류 수정을 돕습니다. System 2 정책 엔진과 단계별 승인 절차로 위험한 작업을 통제하고, 모든 작업을 감사 로그에 기록해 사용자의 데이터와 실행 권한을 보호합니다."
 featured_image: "image_28b61899c6272ee14eee9eb8.webp"
 notion_id: "2ec1bab9-e3f8-81ce-84b9-da95e16677b6"
 ---
@@ -12,7 +12,7 @@ notion_id: "2ec1bab9-e3f8-81ce-84b9-da95e16677b6"
 # TerminaI: 월 100달러짜리 AI 시스템 오퍼레이터, 로컬에서 무료로 돌리는 방법이 있다
 
 > **Summary**
-> TerminaI는 Gemini 3를 기반으로 로컬에서 무료로 실행되는 오픈소스 AI 시스템 오퍼레이터입니다. 명령 실행 전 위험도를 검토하고, 작업 수준에 따라 사용자 승인이나 추가 인증을 요청하며, 모든 주요 작업을 감사 로그에 기록합니다. 긴 로그 분석과 오류 수정도 지원해 컴퓨터 제어의 편의성과 데이터 주권, 사용자 통제를 함께 제공합니다.
+> TerminaI는 Gemini 3 기반의 무료 오픈소스 로컬 AI 시스템 오퍼레이터로, 터미널 명령을 실행하고 긴 로그와 코드베이스를 분석하며 오류 수정을 돕습니다. System 2 정책 엔진과 단계별 승인 절차로 위험한 작업을 통제하고, 모든 작업을 감사 로그에 기록해 사용자의 데이터와 실행 권한을 보호합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2ec1bab9-e3f8-81ce-84b9-da95e16677b6"
 ![Image](image_28b61899c6272ee14eee9eb8.webp)
 
 터미널에서 `rm`을 치기 전에, 손이 한 번 멈칫한 적 있으시죠? 지워지는 건 되돌릴 수 없다는 걸 아니까요. 그런데 AI가 대신 명령어를 쳐준다면 어떨까요? 편하긴 한데, 뭘 지울지 모른다는 게 더 불안합니다. 그래서 나온 게 TerminaI입니다. 월 100달러짜리 Claude Cowork를 내 컴퓨터에서 무료로 돌리는, 오픈소스 시스템 오퍼레이터입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=UAmKyyZ-b9E)
 
 ## TerminaI, 도대체 뭘까요?
 
@@ -38,6 +36,8 @@ TerminaI(터미나이)는 사용자의 시스템을 관리하고 제어하는 AI
 - **투명성**: TerminaI는 오픈소스, Claude Cowork는 블랙박스입니다.
 - **OS 지원**: TerminaI는 크로스 플랫폼, Claude Cowork는 초기 macOS 중심입니다.
 ![Image](image_a04db3aa8da37a73d4a65179.gif)
+
+GitHub 저장소: [https://github.com/Prof-Harita/terminaI](https://github.com/Prof-Harita/terminaI)
 
 ## 왜 로컬이어야 할까요?
 

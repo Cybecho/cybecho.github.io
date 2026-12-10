@@ -4,7 +4,7 @@ date: 2026-09-19T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "Jev Search interpretiert Suchanfragen, wählt passende Quellen und Zeiträume aus und durchsucht zwölf Plattformen parallel. Ein Entscheidungsmodell bewertet und sortiert die Ergebnisse, liefert aber nur Links, Auszüge und Relevanzwerte statt Antworten. Der MIT-lizenzierte App-Code ist offen; für den Betrieb sind kostenpflichtige Such- und Modell-APIs erforderlich, daher sollten Nutzungskosten begrenzt werden."
+description: "Jev Search interprets natural-language queries, selects sources, time ranges, and search terms, then searches 12 platforms in parallel and ranks results with relevance scores, returning links and excerpts rather than generated answers. Its MIT-licensed app relies on paid hosted decision-model and search APIs, so users need API keys and should set spending limits."
 featured_image: "image_d5054160bed33eb3b269fa83.webp"
 notion_id: "3e01bab9-e3f8-8198-ba4f-d5fe1a2007d9"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e01bab9-e3f8-8198-ba4f-d5fe1a2007d9"
 # Jev Search: 검색은 AI가 계획하고, 답 대신 링크와 점수를 돌려줍니다
 
 > **Summary**
-> Jev Search interpretiert Suchanfragen, wählt passende Quellen und Zeiträume aus und durchsucht zwölf Plattformen parallel. Ein Entscheidungsmodell bewertet und sortiert die Ergebnisse, liefert aber nur Links, Auszüge und Relevanzwerte statt Antworten. Der MIT-lizenzierte App-Code ist offen; für den Betrieb sind kostenpflichtige Such- und Modell-APIs erforderlich, daher sollten Nutzungskosten begrenzt werden.
+> Jev Search interprets natural-language queries, selects sources, time ranges, and search terms, then searches 12 platforms in parallel and ranks results with relevance scores, returning links and excerpts rather than generated answers. Its MIT-licensed app relies on paid hosted decision-model and search APIs, so users need API keys and should set spending limits.
 
 ---
 
@@ -73,4 +73,6 @@ flowchart LR
 ## 맺음말
 
 검색의 다음 단계는 더 많은 결과가 아니라, 더 정확한 판단입니다. 질문을 해석하고, 소스를 고르고, 점수를 매기는 일까지 맡기는 검색, 그게 이 도구가 보여주는 방향입니다!
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DdcrHskiNSP](https://www.threads.com/@unclejobs.ai/post/DdcrHskiNSP)
 

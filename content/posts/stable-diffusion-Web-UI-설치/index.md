@@ -4,19 +4,23 @@ date: 2023-03-28T00:00:00.000Z
 draft: false
 tags: ["ubuntu","Python"]
 series: ["Self-Hosted AI"]
-description: "Stable Diffusion 웹 UI 설치를 위한 가이드로, GitHub에서 레포지토리를 다운로드하고 Python 3.10으로 다운그레이드하여 설치 오류를 해결하는 방법을 설명합니다. VRAM을 줄이는 방법과 다양한 프롬프트 입력 방식, 필수 및 추천 익스텐션에 대한 정보도 포함되어 있습니다. 로컬 서버 웹 호스팅 방법도 간단히 언급됩니다."
-featured_image: "image_efca25a86748.png"
+description: "AUTOMATIC1111 Stable Diffusion Web UI 설치를 위한 GitHub 저장소와 가이드를 소개하고, Windows 설치 시 Python·PyTorch 오류 해결법과 VRAM 절약 설정을 안내합니다. 또한 체크포인트, LoRA, VAE, 임베딩, 프롬프트 작성법과 유용한 확장 기능을 정리하고, 로컬 서버를 외부에서 호스팅하는 방법을 언급합니다."
+featured_image: "image_f7132d2b8d16d61554d755e7.webp"
 notion_id: "a3fc2a94-6365-4500-9281-c7828c7b6f23"
 ---
 
 # stable-diffusion Web UI 설치
 
 > **Summary**
-> Stable Diffusion 웹 UI 설치를 위한 가이드로, GitHub에서 레포지토리를 다운로드하고 Python 3.10으로 다운그레이드하여 설치 오류를 해결하는 방법을 설명합니다. VRAM을 줄이는 방법과 다양한 프롬프트 입력 방식, 필수 및 추천 익스텐션에 대한 정보도 포함되어 있습니다. 로컬 서버 웹 호스팅 방법도 간단히 언급됩니다.
+> AUTOMATIC1111 Stable Diffusion Web UI 설치를 위한 GitHub 저장소와 가이드를 소개하고, Windows 설치 시 Python·PyTorch 오류 해결법과 VRAM 절약 설정을 안내합니다. 또한 체크포인트, LoRA, VAE, 임베딩, 프롬프트 작성법과 유용한 확장 기능을 정리하고, 로컬 서버를 외부에서 호스팅하는 방법을 언급합니다.
 
 ---
 
-![Image](image_efca25a86748.png)
+![Image](image_f7132d2b8d16d61554d755e7.webp)
+
+GitHub 저장소: [https://github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+
+🎥 [동영상 보기](https://youtu.be/0CUHf3Gp4WQ)
 
 아래 레파토지로 다운로드받는것을 추천드립니다.
 
@@ -112,8 +116,6 @@ COMMANDLINE_ARGS=COMMANDLINE_ARGS=--medvram
 
 Checkpoint , Lora에대한 설명이 잘 되어있음
 
-🎥 [동영상 보기](https://youtu.be/lIeUcj9LJyQ)
-
 ### **| 기본 문법**
 
 프롬프트는 콤마 "," 로 구분
@@ -141,8 +143,6 @@ Checkpoint , Lora에대한 설명이 잘 되어있음
 🔗 [https://rupicat.com/entry/Stable-Diffusion-Webui-필수-유용한-Extensions-익스텐션-들](https://rupicat.com/entry/Stable-Diffusion-Webui-필수-유용한-Extensions-익스텐션-들)
 
 1. ControlNet
-🔗 [https://youtu.be/ABn25X18wfM](https://youtu.be/ABn25X18wfM)
-
   1. OpenPose Editor
   1. Posex
   1. [Civitai.com](http://civitai.com/) Poses
@@ -160,8 +160,6 @@ Checkpoint , Lora에대한 설명이 잘 되어있음
 
 <details>
 <summary>img2img 사용법</summary>
-
-🎥 [동영상 보기](https://youtu.be/0CUHf3Gp4WQ)
 
 </details>
 

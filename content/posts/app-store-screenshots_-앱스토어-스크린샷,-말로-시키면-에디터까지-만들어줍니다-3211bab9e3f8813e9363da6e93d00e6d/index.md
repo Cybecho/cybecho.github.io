@@ -21,9 +21,8 @@ notion_id: "3211bab9-e3f8-813e-9363-da6e93d00e6d"
 - 아이폰부터 워치·맥·안드로이드까지 한 번에 다루고, 작업 상태는 파일 하나로 저장돼 깃으로 관리할 수 있습니다.
 ![Image](image_b23ada1bcd54a33a956fc1e6.webp)
 
+GitHub 저장소: [https://github.com/ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)
 앱을 거의 다 만들었는데, 스토어에 올릴 스크린샷 앞에서 손이 멈춘 적 있으시죠? 화면은 있는데, 어떤 문구를 얹어야 할지, 크기는 어떻게 맞춰야 할지, 디자이너에게 맡기자니 일정이 안 맞습니다. 이 스킬은 그 지점에서 출발합니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=iJGoFLsSL_M)
 
 ## 스크린샷 한 장이 아니라 에디터 통째로 만든다고요?
 
@@ -87,4 +86,6 @@ flowchart LR
 이 스킬로 만든 예시 스크린샷은 실제 앱스토어에 오른 앱의 페이지에도 쓰였습니다. 설치 수 1만 4천 회를 넘겼고, 오픈소스라서 누구나 쓸 수 있습니다!
 
 스크린샷은 출시의 마지막 관문이 아니라, 앱을 처음 만나는 사람에게 건네는 첫인상입니다. 그 첫인상을 말로 짓는 시대가 왔습니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DVyGOI2iY66?xmt=AQF0d-NrM5B2tpafUe0nT0pkzruJ7Pz550Km0paxbn5F-NkJnqzx6XOhoFHZzFbdEbrHg_UF&slof=1](https://www.threads.com/@choi.openai/post/DVyGOI2iY66?xmt=AQF0d-NrM5B2tpafUe0nT0pkzruJ7Pz550Km0paxbn5F-NkJnqzx6XOhoFHZzFbdEbrHg_UF&slof=1)
 

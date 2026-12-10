@@ -21,9 +21,8 @@ notion_id: "3341bab9-e3f8-81ad-84db-d0725b55b3a4"
 - 무료 오픈소스이지만 모델 연결은 따로 필요하고, 유료 논문은 열지 못한다는 점은 알고 써야 합니다.
 ![Image](image_aade39035cbc51c2fef22f83.webp)
 
+GitHub 저장소: [https://github.com/Companion-Inc/feynman](https://github.com/Companion-Inc/feynman)
 논문 서너 편만 읽어도 하루가 훌쩍 갑니다. 읽다 보면 참고문헌이 꼬리를 물고, 정작 내 질문에 대한 답은 저 멀리에 있습니다. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=o8YKulqsvbQ)
 
 ## 논문 하나, 30분, 출처 달린 분석?
 
@@ -106,4 +105,6 @@ curl -fsSL https://feynman.is/install | bash
 그리고 한 가지 더 있습니다. 사용 데이터를 익명으로 수집하는 기능이 켜져 있습니다. 명령어, 토큰 수, 오류 같은 정보만 보내고, 질문이나 논문 내용은 보내지 않는다고 설명돼 있습니다. 끄고 싶으면 `FEYNMAN_TELEMETRY=off`로 설정하면 됩니다.
 
 논문 읽는 일이 줄면, 읽은 뒤 생각하는 일이 늘어납니다! 그 시간을 벌어주는 도구가, 지금 연구실에서 가장 필요한 도구 아닐까요?
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DWVKZUOCU-c](https://www.threads.com/@unclejobs.ai/post/DWVKZUOCU-c)
 

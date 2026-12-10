@@ -4,7 +4,7 @@ date: 2026-02-23T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "Pixel Agents는 클로드 코드 에이전트의 상태와 활동을 픽셀 캐릭터의 움직임, 말풍선, 컨텍스트 막대로 실시간 시각화하는 도구입니다. 여러 에이전트를 한눈에 관리하고 사무실에서 실행·재개할 수 있으며, 공간과 캐릭터를 꾸미고 브라우저에서도 사용할 수 있습니다. 현재는 클로드 코드만 지원합니다."
+description: "Pixel Agents는 클로드 코드 에이전트를 픽셀 캐릭터로 시각화해 여러 에이전트의 작업 상태와 입력 대기를 한눈에 보여주는 도구입니다. VS Code나 브라우저에서 에이전트를 실행하고 사무실과 캐릭터를 꾸밀 수 있으며, 현재는 클로드 코드만 지원합니다."
 featured_image: "image_3de47b9830916b9ce055a178.webp"
 notion_id: "3101bab9-e3f8-8111-a64d-efdd945cd036"
 ---
@@ -12,7 +12,7 @@ notion_id: "3101bab9-e3f8-8111-a64d-efdd945cd036"
 # Pixel Agents: 에이전트가 지금 뭘 하는지, 로그가 아니라 캐릭터 움직임으로 봅니다
 
 > **Summary**
-> Pixel Agents는 클로드 코드 에이전트의 상태와 활동을 픽셀 캐릭터의 움직임, 말풍선, 컨텍스트 막대로 실시간 시각화하는 도구입니다. 여러 에이전트를 한눈에 관리하고 사무실에서 실행·재개할 수 있으며, 공간과 캐릭터를 꾸미고 브라우저에서도 사용할 수 있습니다. 현재는 클로드 코드만 지원합니다.
+> Pixel Agents는 클로드 코드 에이전트를 픽셀 캐릭터로 시각화해 여러 에이전트의 작업 상태와 입력 대기를 한눈에 보여주는 도구입니다. VS Code나 브라우저에서 에이전트를 실행하고 사무실과 캐릭터를 꾸밀 수 있으며, 현재는 클로드 코드만 지원합니다.
 
 ---
 
@@ -26,8 +26,6 @@ notion_id: "3101bab9-e3f8-8111-a64d-efdd945cd036"
 터미널 탭이 세 개가 됐습니다. 한 탭에서는 파일을 고치고, 한 탭에서는 문서를 찾고, 한 탭에서는 뭔가 기다리고 있습니다. 그런데 어느 탭이 뭘 하는지, 로그를 한 줄씩 읽어야만 압니다. 탭을 오가다 보면 흐름이 끊깁니다. 이런 적 있으시죠?
 
 그래서 나온 발상이 있습니다. 로그를 읽는 대신, 사무실을 보는 겁니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=62Rfe1w9NBc)
 
 ## Pixel Agents: 에이전트 한 명이 캐릭터 한 명입니다
 
@@ -85,4 +83,6 @@ VS Code가 없어도 쓸 수 있습니다. `npx pixel-agents` 한 줄이면 같�
 그래서 이 확장은 "모든 에이전트를 보여준다"가 아니라 "클로드 코드를 사무실로 보여준다"가 정확한 설명입니다. 그런데 클로드 코드로 여러 에이전트를 돌리는 분이라면, 지금 당장 체감이 큽니다. 터미널 탭을 오가며 로그를 읽던 방식에서, 사무실 한 장면을 보는 방식으로 바뀌니까요.
 
 에이전트가 많아질수록, 보는 방식이 중요해집니다. 로그 한 줄이 아니라, 사무실 한 장면으로 확인하는 습관이 생기면, 디버깅이 훨씬 직관적으로 느껴집니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DVFCT1mjCDd?xmt=AQF02I9HXE8KOA5qNk2M-eEbJxrfbJpTCoVBWyyPgNPXpS-2hFchYhPJ6PZMAA3Rux9oEfk&slof=1](https://www.threads.com/@choi.openai/post/DVFCT1mjCDd?xmt=AQF02I9HXE8KOA5qNk2M-eEbJxrfbJpTCoVBWyyPgNPXpS-2hFchYhPJ6PZMAA3Rux9oEfk&slof=1)
 

@@ -4,7 +4,7 @@ date: 2026-02-18T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["AI Harness"]
-description: "TOON은 JSON 데이터를 손실 없이 표현하면서 토큰을 크게 줄이는 직렬화 포맷입니다. 필드 이름을 헤더에 한 번만 쓰고 중첩은 들여쓰기로 표현해, 균일한 배열에서 30~60%의 토큰을 절감합니다. 벤치마크에서 정확도 72.2%로 JSON(71.4%)보다 높으면서 토큰은 42.6% 덜 썼고, 구조 검증은 100%를 달성했습니다. CLI와 encode/decode API로 JSON과 양방향 변환을 지원합니다."
+description: "TOON은 균일한 배열에서 필드명을 한 번만 쓰고 중첩을 들여쓰기로 표현해 JSON 데이터를 간결하게 전달하는 포맷으로, 벤치마크에서 토큰을 42.6% 줄이면서 정확도는 JSON과 비슷하거나 약간 높았습니다. LLM 입력에 균일한 배열을 보낼 때 유용하며, 순수한 표에는 CSV, API나 저장에는 JSON이 더 적합할 수 있습니다."
 featured_image: "image_b176b85a0b3f4007b950db50.webp"
 notion_id: "30b1bab9-e3f8-81a9-99c6-f2fea764f5d5"
 ---
@@ -12,11 +12,13 @@ notion_id: "30b1bab9-e3f8-81a9-99c6-f2fea764f5d5"
 # TOON: LLM에 보내는 JSON, 토큰을 절반으로 줄이고 정확도는 그대로 가져갑니다
 
 > **Summary**
-> TOON은 JSON 데이터를 손실 없이 표현하면서 토큰을 크게 줄이는 직렬화 포맷입니다. 필드 이름을 헤더에 한 번만 쓰고 중첩은 들여쓰기로 표현해, 균일한 배열에서 30~60%의 토큰을 절감합니다. 벤치마크에서 정확도 72.2%로 JSON(71.4%)보다 높으면서 토큰은 42.6% 덜 썼고, 구조 검증은 100%를 달성했습니다. CLI와 encode/decode API로 JSON과 양방향 변환을 지원합니다.
+> TOON은 균일한 배열에서 필드명을 한 번만 쓰고 중첩을 들여쓰기로 표현해 JSON 데이터를 간결하게 전달하는 포맷으로, 벤치마크에서 토큰을 42.6% 줄이면서 정확도는 JSON과 비슷하거나 약간 높았습니다. LLM 입력에 균일한 배열을 보낼 때 유용하며, 순수한 표에는 CSV, API나 저장에는 JSON이 더 적합할 수 있습니다.
 
 ---
 
 - TOON은 JSON 데이터를 손실 없이 표현하면서 토큰을 크게 줄이는 직렬화 포맷입니다. 균일한 배열에서 토큰이 30~60% 줄어듭니다.
+GitHub 저장소: [https://github.com/toon-format/toon](https://github.com/toon-format/toon)
+
 - 비결은 두 가지입니다. 필드 이름을 헤더에 한 번만 쓰고, 중첩은 들여쓰기로 표현합니다.
 - 정확도는 그대로입니다. 벤치마크에서 TOON은 JSON보다 토큰 42.6%를 덜 쓰면서 정확도는 72.2%로 오히려 조금 높았습니다.
 ![Image](image_b176b85a0b3f4007b950db50.webp)
@@ -127,4 +129,6 @@ cat data.json | npx @toon-format/cli --stats
 ## 맺음말
 
 JSON을 버릴 필요는 없습니다. LLM에 보낼 때만 TOON으로 번역하면 됩니다. 토큰은 절반 가까이 줄고, 정확도는 그대로입니다. 균일한 배열 데이터를 LLM에 자주 보낸다면, 한 번쯤 시험해 볼 만한 선택지입니다.
+
+원본 링크: [https://news.hada.io/topic?id=24458](https://news.hada.io/topic?id=24458)
 

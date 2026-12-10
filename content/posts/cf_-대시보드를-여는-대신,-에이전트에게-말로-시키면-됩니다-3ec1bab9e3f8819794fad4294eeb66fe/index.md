@@ -21,9 +21,8 @@ notion_id: "3ec1bab9-e3f8-8197-94fa-d4294eeb66fe"
 - 설정은 타입스크립트 파일로 바뀌었고 Vite가 기본 개발 서버가 됐습니다. 기존 프로젝트는 `cf migrate` 한 줄로 옮깁니다.
 ![Image](image_c0adc22a35680a52f99037f4.webp)
 
+GitHub 저장소: [https://github.com/cloudflare/cf](https://github.com/cloudflare/cf)
 DNS 레코드 하나 바꾸려고 대시보드 탭을 몇 개나 오가셨나요? 에이전트에게 "큐에 막힌 메시지 확인해줘"라고 말했는데, 에이전트는 대시보드를 클릭할 손이 없어서 멈춰 섰던 적 있으시죠? 그 손이 이제 터미널에 생겼습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=QU2-eIPvL0Y)
 
 ## 왜 새 CLI가 필요했을까요?
 
@@ -86,4 +85,6 @@ flowchart TB
 터미널 말고도 전체 API를 지원하는 MCP 서버가 함께 제공돼, 에이전트가 대시보드를 돌아다니지 않고 관리할 수 있는 선택지가 더 늘어났습니다. CLI와 MCP, 둘 다 같은 방향을 가리킵니다. 에이전트가 인프라를 다루는 통로를 터미널과 도구 안에 마련해 주는 겁니다.
 
 대시보드를 여는 대신 말로 시키면 됩니다. 터미널이 에이전트의 손이 됐습니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/Dd7yWKlAhYE](https://www.threads.com/@choi.openai/post/Dd7yWKlAhYE)
 

@@ -4,7 +4,7 @@ date: 2026-03-13T00:00:00.000Z
 draft: false
 tags: ["browser-automation","coding"]
 series: ["AI Harness"]
-description: "Lightpanda는 화면 렌더링을 생략하고 자바스크립트 실행과 DOM 구축에 집중하는 헤드리스 브라우저로, 프로젝트 벤치마크에서 Chrome보다 약 9배 빠르고 메모리를 16배 적게 사용합니다. Playwright·Puppeteer와 연동할 수 있어 대량 크롤링과 AI 에이전트에 적합하지만, 시각적 스크린샷이나 CSS 확인에는 Chrome이 필요하며 아직 베타 단계입니다."
+description: "Lightpanda는 화면 렌더링을 생략하고 자바스크립트 실행과 DOM 구축에 집중하는 헤드리스 브라우저로, 자체 벤치마크에서 Chrome보다 약 9배 빠르고 메모리를 16배 적게 사용합니다. Playwright·Puppeteer와 연동해 크롤링과 에이전트 작업을 효율화할 수 있지만, 시각적 스크린샷이나 CSS 확인에는 Chrome이 필요하며 현재 베타 단계입니다."
 featured_image: "image_7500d3e076f4945da7373ceb.webp"
 notion_id: "3221bab9-e3f8-810f-b00e-d36bb4ab4b0d"
 ---
@@ -12,7 +12,7 @@ notion_id: "3221bab9-e3f8-810f-b00e-d36bb4ab4b0d"
 # Lightpanda: 화면을 그리지 않는 브라우저, 크롤링이 9배 빨라집니다
 
 > **Summary**
-> Lightpanda는 화면 렌더링을 생략하고 자바스크립트 실행과 DOM 구축에 집중하는 헤드리스 브라우저로, 프로젝트 벤치마크에서 Chrome보다 약 9배 빠르고 메모리를 16배 적게 사용합니다. Playwright·Puppeteer와 연동할 수 있어 대량 크롤링과 AI 에이전트에 적합하지만, 시각적 스크린샷이나 CSS 확인에는 Chrome이 필요하며 아직 베타 단계입니다.
+> Lightpanda는 화면 렌더링을 생략하고 자바스크립트 실행과 DOM 구축에 집중하는 헤드리스 브라우저로, 자체 벤치마크에서 Chrome보다 약 9배 빠르고 메모리를 16배 적게 사용합니다. Playwright·Puppeteer와 연동해 크롤링과 에이전트 작업을 효율화할 수 있지만, 시각적 스크린샷이나 CSS 확인에는 Chrome이 필요하며 현재 베타 단계입니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3221bab9-e3f8-810f-b00e-d36bb4ab4b0d"
 - 프로젝트 자체 벤치마크에서 100개 페이지를 5초에 처리하고 메모리는 123MB만 써서, Chrome 대비 9배 빠르고 16배 가볍다고 합니다.
 ![Image](image_7500d3e076f4945da7373ceb.webp)
 
+GitHub 저장소: [https://github.com/lightpanda-io/browser](https://github.com/lightpanda-io/browser)
 크롤링 서버를 돌리다 메모리 알림이 뜬 적 있으시죠? 페이지 몇백 개를 긁어오는데 브라우저 프로세스가 메모리를 야금야금 먹더니, 결국 서버가 버티지 못하는 장면 말입니다. 화면은 아무도 안 보는데 말이죠!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=IuI_8vnCd_4)
@@ -111,4 +112,6 @@ flowchart TD
 ```
 
 크롤링이 느린 이유는 코드가 아니라, 안 보는 화면을 그리느라 무거워진 브라우저였습니다. 화면을 빼는 선택이, 에이전트에게는 가장 빠른 지름길이었습니다!
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DV0NoDIiVJu](https://www.threads.com/@unclejobs.ai/post/DV0NoDIiVJu)
 

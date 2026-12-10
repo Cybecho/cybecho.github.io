@@ -4,7 +4,7 @@ date: 2026-12-02T00:00:00.000Z
 draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
-description: "TinyAgent부터 Pi, OpenCode, Hermes, OpenClaw까지 에이전트 하네스를 비교했습니다. 공통 루프와 세션 저장, 문맥 관리, 기억 방식의 차이까지 담았습니다."
+description: "에이전트 하네스는 모델의 도구 실행과 기억·문맥 관리를 담당하며, 같은 모델도 하네스 설계에 따라 다른 에이전트가 됩니다. Pi는 최소 구성과 세션 분기, OpenCode는 공유 세션과 하위 에이전트, Hermes는 스킬과 개인화된 기억, OpenClaw는 상시 실행과 다양한 채팅 채널에 강점이 있으므로 필요한 도구와 기억 방식을 기준으로 선택해야 합니다."
 featured_image: "image_5a7478fac0893c3355ef1466.webp"
 notion_id: "4291bab9-e3f8-8125-a2c6-c31ac4e3b681"
 ---
@@ -12,7 +12,7 @@ notion_id: "4291bab9-e3f8-8125-a2c6-c31ac4e3b681"
 # 에이전트 하네스 비주얼 가이드, 모델이 두뇌라면 하네스는 몸입니다
 
 > **Summary**
-> TinyAgent부터 Pi, OpenCode, Hermes, OpenClaw까지 에이전트 하네스를 비교했습니다. 공통 루프와 세션 저장, 문맥 관리, 기억 방식의 차이까지 담았습니다.
+> 에이전트 하네스는 모델의 도구 실행과 기억·문맥 관리를 담당하며, 같은 모델도 하네스 설계에 따라 다른 에이전트가 됩니다. Pi는 최소 구성과 세션 분기, OpenCode는 공유 세션과 하위 에이전트, Hermes는 스킬과 개인화된 기억, OpenClaw는 상시 실행과 다양한 채팅 채널에 강점이 있으므로 필요한 도구와 기억 방식을 기준으로 선택해야 합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "4291bab9-e3f8-8125-a2c6-c31ac4e3b681"
 ![Image](image_5a7478fac0893c3355ef1466.webp)
 
 같은 모델을 쓰는데 어떤 에이전트는 일을 끝내고, 어떤 에이전트는 중간에 길을 잃는 경험 있으시죠? 차이는 모델 바깥에 있습니다. LLM은 토큰을 받아 토큰을 만들 뿐, 파일을 직접 보지도 도구를 실행하지도 못합니다. 그 일을 대신하는 코드 전체가 하네스입니다. 모델이 두뇌라면 하네스는 몸입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=dzEBiSKLww8)
 
 ## 공통 뼈대는 무엇일까요?
 
@@ -56,4 +54,6 @@ flowchart TD
 ```
 
 결론은 이렇습니다. 에이전트를 고르는 일은 모델 이름만 비교하는 일이 아닙니다. 세션이 어디에 남고, 문맥이 어떻게 줄고, 기억을 누가 쓰는지를 봐야 합니다. 그 설계가 곧 에이전트의 성격입니다!
+
+원본 링크: [https://share.google/tSFCZBzkvtRjwG5mM](https://share.google/tSFCZBzkvtRjwG5mM)
 

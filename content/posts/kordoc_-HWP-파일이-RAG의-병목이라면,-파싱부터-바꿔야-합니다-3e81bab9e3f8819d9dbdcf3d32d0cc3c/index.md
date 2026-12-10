@@ -4,7 +4,7 @@ date: 2026-09-28T00:00:00.000Z
 draft: false
 tags: ["rag"]
 series: ["AI Harness"]
-description: "kordoc은 HWP·HWPX·PDF 등 다양한 문서를 마크다운과 RAG용 구조 청크로 변환하는 오픈소스 파서로, 표 구조 복원과 로컬 OCR을 지원합니다. 공개 벤치에서 높은 성능을 보였지만, 수치는 표 구조 일치 등 특정 범위에 한정되므로 실제 사용 시 최신 옵션과 지표를 확인해야 합니다."
+description: "kordoc은 HWP·HWPX·PDF 등 다양한 문서를 마크다운과 RAG용 구조 청크로 변환하는 오픈소스 파서입니다. 공개 벤치마크에서 높은 성능을 보였고, 특히 HWPX 표 구조 복원에 강점이 있으며 로컬 OCR과 라이브러리·CLI·MCP 방식도 지원합니다. RAG 검색 품질을 높이려면 모델뿐 아니라 문서 파싱부터 점검해야 합니다."
 featured_image: "image_02ada369e9465fc578125de5.webp"
 notion_id: "3e81bab9-e3f8-819d-9dbd-cf3d32d0cc3c"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e81bab9-e3f8-819d-9dbd-cf3d32d0cc3c"
 # kordoc: HWP 파일이 RAG의 병목이라면, 파싱부터 바꿔야 합니다
 
 > **Summary**
-> kordoc은 HWP·HWPX·PDF 등 다양한 문서를 마크다운과 RAG용 구조 청크로 변환하는 오픈소스 파서로, 표 구조 복원과 로컬 OCR을 지원합니다. 공개 벤치에서 높은 성능을 보였지만, 수치는 표 구조 일치 등 특정 범위에 한정되므로 실제 사용 시 최신 옵션과 지표를 확인해야 합니다.
+> kordoc은 HWP·HWPX·PDF 등 다양한 문서를 마크다운과 RAG용 구조 청크로 변환하는 오픈소스 파서입니다. 공개 벤치마크에서 높은 성능을 보였고, 특히 HWPX 표 구조 복원에 강점이 있으며 로컬 OCR과 라이브러리·CLI·MCP 방식도 지원합니다. RAG 검색 품질을 높이려면 모델뿐 아니라 문서 파싱부터 점검해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3e81bab9-e3f8-819d-9dbd-cf3d32d0cc3c"
 - 라이브러리·CLI·MCP 서버 세 가지로 쓰고, RAG용 구조 청크도 바로 뽑습니다. 스캔 PDF는 내장 OCR이 따로 읽습니다.
 ![Image](image_02ada369e9465fc578125de5.webp)
 
+GitHub 저장소: [https://github.com/chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)
 공공문서 한 묶음을 받아서 RAG에 넣으려고 열어본 적 있으시죠? HWP 파일이 잔뜩 섞여 있습니다. PDF는 표가 엇갈리고, HWP는 아예 열리지도 않습니다. 모델은 준비됐는데, 문서가 안 읽힙니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=9kRbwiTRQLs)
@@ -91,4 +92,6 @@ RAG용으로는 `--format chunks` 옵션이 있습니다. 제목 경로를 붙�
 모델이 좋아져도, 입력 문서가 깨져 있으면 답은 깨집니다. HWP 표 하나가 어긋나면, 그 표를 근거로 한 답이 통째로 틀어집니다. 파싱은 RAG에서 가장 지루한 단계이지만, 가장 먼저 점검해야 할 단계입니다.
 
 kordoc은 그 지루한 단계를 덜어주는 도구입니다. HWP와 PDF를 마크다운으로 바꾸고, 표 구조를 지키고, RAG 청크까지 뽑습니다. 문서 파싱에서 막혀 있었다면, 파서부터 바꿔보는 것이 순서입니다!
+
+원본 링크: [https://www.threads.com/@feelfree_ai/post/Ddx9HnpAcnv](https://www.threads.com/@feelfree_ai/post/Ddx9HnpAcnv)
 

@@ -4,7 +4,7 @@ date: 2026-01-27T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "이 플랫폼은 주식 분석에서 숫자를 지어내는 문제를 막기 위해 계산은 파이썬 코드가, 해석과 보고서 작성은 LLM이 맡도록 역할을 분리합니다. 다섯 개 분석 에이전트와 세 개 토론 에이전트가 협력해 출처를 추적할 수 있는 13장짜리 리서치 보고서를 만들며, 교육용·웹 앱·실전용 데스크톱 버전으로 제공됩니다. 오픈소스이지만 데이터 제공자와 LLM 사용을 위한 별도 키가 필요합니다."
+description: "FinRobot은 금융 분석에서 숫자 환각을 줄이기 위해 계산은 순수 파이썬 코드가, 해석과 서술은 LLM이 맡도록 설계됐다. 다섯 역할 에이전트가 분석과 보고서를 만들고 강세·약세·판단 에이전트가 결론을 검증하며, 출처를 추적할 수 있는 13장짜리 리서치 보고서를 생성한다. 교육용 V0, 웹 앱 V1, 실전용 데스크톱 앱 V2로 나뉘며, 데이터 및 LLM 키는 별도로 필요하다."
 featured_image: "image_3a3f6e50b0a76ddfa7cd2392.webp"
 notion_id: "2f41bab9-e3f8-81f0-a07b-e4011c4d7ad7"
 ---
@@ -12,18 +12,18 @@ notion_id: "2f41bab9-e3f8-81f0-a07b-e4011c4d7ad7"
 # FinRobot: AI 주식 분석 로봇, 숫자는 코드가 계산하고 결론은 토론이 정합니다
 
 > **Summary**
-> 이 플랫폼은 주식 분석에서 숫자를 지어내는 문제를 막기 위해 계산은 파이썬 코드가, 해석과 보고서 작성은 LLM이 맡도록 역할을 분리합니다. 다섯 개 분석 에이전트와 세 개 토론 에이전트가 협력해 출처를 추적할 수 있는 13장짜리 리서치 보고서를 만들며, 교육용·웹 앱·실전용 데스크톱 버전으로 제공됩니다. 오픈소스이지만 데이터 제공자와 LLM 사용을 위한 별도 키가 필요합니다.
+> FinRobot은 금융 분석에서 숫자 환각을 줄이기 위해 계산은 순수 파이썬 코드가, 해석과 서술은 LLM이 맡도록 설계됐다. 다섯 역할 에이전트가 분석과 보고서를 만들고 강세·약세·판단 에이전트가 결론을 검증하며, 출처를 추적할 수 있는 13장짜리 리서치 보고서를 생성한다. 교육용 V0, 웹 앱 V1, 실전용 데스크톱 앱 V2로 나뉘며, 데이터 및 LLM 키는 별도로 필요하다.
 
 ---
 
 - 주식 분석 AI의 가장 큰 약점은 숫자를 지어내는 겁니다. 이 플랫폼은 그 약점을 구조로 막았습니다.
+GitHub 저장소: [https://github.com/AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
+
 - 계산은 코드가 하고, 서술은 LLM이 합니다. 숫자는 순수 파이썬 연산자가 만들고, LLM은 그 숫자를 읽어 이야기를 씁니다.
 - 다섯 개 역할 에이전트가 분석을 만들고, 세 개 토론 에이전트가 결론을 검증합니다. 티커 하나를 넣으면 13장짜리 리서치 보고서가 나옵니다.
 ![Image](image_3a3f6e50b0a76ddfa7cd2392.webp)
 
 주가를 물어봤는데, AI가 그럴듯한 숫자를 술술 읊는 걸 본 적 있으시죠? 밸류에이션 값을 물었더니 소수점 둘째 자리까지 자신 있게 답하는데, 계산 과정을 물으면 말이 흐려집니다. 숫자까지 지어내는 AI, 믿고 투자 결정을 맡길 수 있을까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ed1GVEPfURM)
 
 ## 금융 AI, 왜 숫자를 믿기 어려울까요?
 
@@ -83,4 +83,6 @@ flowchart LR
 ## 맺음말
 
 AI가 주식 분석을 맡으려면, 잘 말하는 것보다 숫자를 틀리지 않는 것이 먼저입니다. 계산과 서술을 나누고, 결론에 토론을 붙인 구조가 그 답입니다!
+
+원본 링크: [https://www.threads.com/@yeopo92/post/DT8_lKYkxO0?xmt=AQF0yIJsnaky8mV_9GeCZEcZV4nYnvFyY-kuvYLIBuORl15lojws5JjnO5BizWK12VQMRDnL&slof=1](https://www.threads.com/@yeopo92/post/DT8_lKYkxO0?xmt=AQF0yIJsnaky8mV_9GeCZEcZV4nYnvFyY-kuvYLIBuORl15lojws5JjnO5BizWK12VQMRDnL&slof=1)
 

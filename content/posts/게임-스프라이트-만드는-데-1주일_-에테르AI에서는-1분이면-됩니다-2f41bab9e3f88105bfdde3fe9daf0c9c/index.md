@@ -4,7 +4,7 @@ date: 2026-01-26T00:00:00.000Z
 draft: false
 tags: ["image-generation"]
 series: ["AI Media"]
-description: "에테르AI는 스타일을 개인화하고 일관성을 유지하며 2D 스프라이트와 VFX를 빠르게 제작하고, 결과물을 유니티에서 바로 사용할 수 있게 합니다. AI 게임 개발에서는 2D에 에테르AI, 3D 모델에 Meshy AI, 코드에 AI 도구를 활용하며, 두 플랫폼을 통합하는 서비스도 예정돼 있습니다."
+description: "에테르AI는 스타일을 개인화하고 일관성을 유지하며 2D 스프라이트와 VFX를 약 1분 만에 제작해 게임 에셋 개발 시간을 크게 줄이고, 결과물을 유니티에서 바로 사용할 수 있습니다. AI 게임 개발 도구는 2D 에테르AI, 3D Meshy AI, 코드 AI 도구로 나뉘며, 2D와 3D를 통합한 플랫폼도 예정돼 있습니다."
 featured_image: "image_dff40f2a00d7ec76f6106b64.webp"
 notion_id: "2f41bab9-e3f8-8105-bfdd-e3fe9daf0c9c"
 ---
@@ -12,7 +12,7 @@ notion_id: "2f41bab9-e3f8-8105-bfdd-e3fe9daf0c9c"
 # 게임 스프라이트 만드는 데 1주일? 에테르AI에서는 1분이면 됩니다
 
 > **Summary**
-> 에테르AI는 스타일을 개인화하고 일관성을 유지하며 2D 스프라이트와 VFX를 빠르게 제작하고, 결과물을 유니티에서 바로 사용할 수 있게 합니다. AI 게임 개발에서는 2D에 에테르AI, 3D 모델에 Meshy AI, 코드에 AI 도구를 활용하며, 두 플랫폼을 통합하는 서비스도 예정돼 있습니다.
+> 에테르AI는 스타일을 개인화하고 일관성을 유지하며 2D 스프라이트와 VFX를 약 1분 만에 제작해 게임 에셋 개발 시간을 크게 줄이고, 결과물을 유니티에서 바로 사용할 수 있습니다. AI 게임 개발 도구는 2D 에테르AI, 3D Meshy AI, 코드 AI 도구로 나뉘며, 2D와 3D를 통합한 플랫폼도 예정돼 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2f41bab9-e3f8-8105-bfdd-e3fe9daf0c9c"
 ![Image](image_dff40f2a00d7ec76f6106b64.webp)
 
 게임 캐릭터 스프라이트 하나 그리려고 일주일을 잡아본 적 있으시죠? 그림을 그리고, 방향별로 다시 그리고, 애니메이션 프레임까지 맞추다 보면 일주일은 금방 갑니다. 그런데 이걸 1분이면 끝낼 수 있다면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=S8oilV9C4AQ)
 
 ## 에테르AI, 도대체 뭘까요?
 
@@ -67,4 +65,6 @@ AI 시대 게임 개발은 3가지로 나뉩니다. 2D는 에테르AI, 3D는 Mes
 ## 그래서, 뭐가 바뀔까요?
 
 게임 에셋 제작의 병목이 사라지고 있습니다. 스프라이트 하나에 1주일을 쓰던 시대에서, 1분이면 만드는 시대로 넘어가고 있습니다. 2D는 에테르AI, 3D는 Meshy AI, 코드는 코드 AI 도구. 이 3가지를 기억하면, AI 시대 게임 개발의 지도가 보입니다!
+
+원본 링크: [https://www.threads.com/@aetherforgeai.c0m/post/DThathAD9sd?xmt=AQF0nuQC6NJkJRQ3A5TZpHj94u6VTyr1rIjnceG9sYO001F4ZMSXNXtZYSFrTdqnYqI6cx0&slof=1](https://www.threads.com/@aetherforgeai.c0m/post/DThathAD9sd?xmt=AQF0nuQC6NJkJRQ3A5TZpHj94u6VTyr1rIjnceG9sYO001F4ZMSXNXtZYSFrTdqnYqI6cx0&slof=1)
 

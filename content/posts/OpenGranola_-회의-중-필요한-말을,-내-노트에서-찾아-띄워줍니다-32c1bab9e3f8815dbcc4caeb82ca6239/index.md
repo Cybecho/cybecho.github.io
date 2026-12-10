@@ -4,7 +4,7 @@ date: 2026-03-23T00:00:00.000Z
 draft: false
 tags: ["local-llm"]
 series: ["Self-Hosted AI"]
-description: "OpenGranola(OpenOats)는 회의 양쪽의 음성을 기기 안에서 받아 적고 메모에서 필요한 정보를 찾아 띄워주는 macOS 오픈소스 도구입니다. 오디오는 외부로 전송되지 않으며, 로컬 모델을 사용하면 텍스트도 기기 밖으로 나가지 않습니다. 현재 OpenOats 2.0에서는 라이브 기능이 빠졌고, 라이브 비서가 필요하면 1.x를 사용할 수 있습니다. 녹음 전에는 참석자의 동의를 받아야 합니다."
+description: "OpenGranola(현재 OpenOats)는 회의 음성을 기기 안에서 전사하고 메모를 검색해 실시간 발언을 돕는 macOS 오픈소스 비서였지만, 2.0에서는 라이브 기능이 제거되어 필요하면 1.x를 사용해야 합니다. 오디오는 외부로 전송되지 않으며, 로컬 모델을 사용하면 텍스트도 기기 안에서 처리할 수 있습니다."
 featured_image: "image_ba7a1cf9cac7f41b6828d8c0.webp"
 notion_id: "32c1bab9-e3f8-815d-bcc4-caeb82ca6239"
 ---
@@ -12,7 +12,7 @@ notion_id: "32c1bab9-e3f8-815d-bcc4-caeb82ca6239"
 # OpenGranola: 회의 중 필요한 말을, 내 노트에서 찾아 띄워줍니다
 
 > **Summary**
-> OpenGranola(OpenOats)는 회의 양쪽의 음성을 기기 안에서 받아 적고 메모에서 필요한 정보를 찾아 띄워주는 macOS 오픈소스 도구입니다. 오디오는 외부로 전송되지 않으며, 로컬 모델을 사용하면 텍스트도 기기 밖으로 나가지 않습니다. 현재 OpenOats 2.0에서는 라이브 기능이 빠졌고, 라이브 비서가 필요하면 1.x를 사용할 수 있습니다. 녹음 전에는 참석자의 동의를 받아야 합니다.
+> OpenGranola(현재 OpenOats)는 회의 음성을 기기 안에서 전사하고 메모를 검색해 실시간 발언을 돕는 macOS 오픈소스 비서였지만, 2.0에서는 라이브 기능이 제거되어 필요하면 1.x를 사용해야 합니다. 오디오는 외부로 전송되지 않으며, 로컬 모델을 사용하면 텍스트도 기기 안에서 처리할 수 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "32c1bab9-e3f8-815d-bcc4-caeb82ca6239"
 ![Image](image_ba7a1cf9cac7f41b6828d8c0.webp)
 
 회의가 끝나고 나서야 "아, 그 자료를 보여줄 걸" 하고 후회한 적 있으시죠? 상대방이 딱 그 얘기를 꺼냈을 때, 내 노트 어딘가에 답이 있었는데 말이죠.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=6FnhSC_eSz8)
 
 ## 회의 비서, 왜 구독이 아니라 내 컴퓨터여야 할까요?
 
@@ -92,4 +90,6 @@ flowchart LR
 다만 한 가지는 잊지 말아야 합니다. 녹음에는 동의가 필요합니다. 상대방에게 알리지 않고 녹음하면 안 되는 곳이 많습니다. 앱도 첫 녹음 전에 이 점을 확인받습니다.
 
 회의 비서의 값은 매달 내는 돈이 아니라, 내 기록이 어디에 머무는지로 정해집니다. 그 기준이라면, 답은 내 컴퓨터 안에 있습니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DWA1MExk49l/](https://www.threads.com/@choi.openai/post/DWA1MExk49l/)
 

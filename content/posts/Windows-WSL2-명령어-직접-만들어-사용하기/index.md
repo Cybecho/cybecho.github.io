@@ -2,21 +2,23 @@
 title: "Windows WSL2 명령어 직접 만들어 사용하기"
 date: 2023-09-14T00:00:00.000Z
 draft: false
-tags: ["WINDOWS", "ubuntu"]
+tags: ["WINDOWS","ubuntu"]
 series: ["Don't Hate Windows!"]
-description: "Ubuntu에서 자주 사용하는 명령어를 alias로 설정하는 방법과 zsh 플러그인 설치 방법을 설명합니다. cd ~/../../mnt/c 명령어를 win으로 설정하고, zsh-autosuggestions 및 zsh-syntax-highlighting 플러그인을 설치하여 명령어 자동 완성과 구문 강조 기능을 추가하는 방법을 안내합니다."
+description: "Ubuntu에서 .bashrc에 alias를 추가해 자주 쓰는 경로 이동 명령을 단축할 수 있다. WSL2의 zsh 환경에는 zsh-autosuggestions와 zsh-syntax-highlighting을 설치하고 .zshrc의 플러그인 목록에 추가해 자동 완성과 구문 강조를 사용할 수 있다."
+featured_image: "image_e898de3d2a3fc43926be3c8a.webp"
 notion_id: "de719076-4d87-414a-9cb2-3ac4dbc73514"
-notion_url: "https://www.notion.so/Windows-WSL2-de7190764d87414a9cb23ac4dbc73514"
 ---
 
 # Windows WSL2 명령어 직접 만들어 사용하기
 
 > **Summary**
-> Ubuntu에서 자주 사용하는 명령어를 alias로 설정하는 방법과 zsh 플러그인 설치 방법을 설명합니다. cd ~/../../mnt/c 명령어를 win으로 설정하고, zsh-autosuggestions 및 zsh-syntax-highlighting 플러그인을 설치하여 명령어 자동 완성과 구문 강조 기능을 추가하는 방법을 안내합니다.
+> Ubuntu에서 .bashrc에 alias를 추가해 자주 쓰는 경로 이동 명령을 단축할 수 있다. WSL2의 zsh 환경에는 zsh-autosuggestions와 zsh-syntax-highlighting을 설치하고 .zshrc의 플러그인 목록에 추가해 자동 완성과 구문 강조를 사용할 수 있다.
 
 ---
 
-![Image](image_5e5184915268.png)
+![Image](image_e898de3d2a3fc43926be3c8a.webp)
+
+GitHub 저장소: [https://github.com/zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 
 # 단순 명령어 alias 명칭 설정
 
@@ -41,7 +43,7 @@ source ~/.bashrc
 
 # AWS접속 명령어 단축키로 설정
 
-[AWS 서버 구축 후 MAC 터미널로 접속](https://www.notion.so/f7d98040a8fc4ed4bbc5f8301c5d6ab7) 
+[AWS 서버 구축 후 MAC 터미널로 접속](https://app.notion.com/p/f7d98040a8fc4ed4bbc5f8301c5d6ab7) 
 
 
 # zsh plugins 설치

@@ -4,7 +4,7 @@ date: 2026-03-13T00:00:00.000Z
 draft: false
 tags: ["agent","harness"]
 series: ["AI Harness"]
-description: "DOT Studio es una herramienta visual local que permite configurar agentes de IA en un lienzo, combinando identidad, habilidades, modelos y herramientas en unidades de trabajo colaborativo. OpenCode se encarga de ejecutar las tareas, mientras que el modo seguro permite revisar los cambios en un entorno aislado antes de aplicarlos."
+description: "DOT Studio는 에이전트의 정체성, 스킬, 모델, 협업 방식을 캔버스에서 시각적으로 구성하는 로컬 작업 공간입니다. 실행은 오픈코드가 맡으며, 낯선 에이전트는 안전 모드의 그림자 작업실에서 먼저 검토할 수 있습니다."
 featured_image: "image_6a017dc7cd798a5d87b74fb2.webp"
 notion_id: "3211bab9-e3f8-81bd-bf94-d14ebe5dda21"
 ---
@@ -12,7 +12,7 @@ notion_id: "3211bab9-e3f8-81bd-bf94-d14ebe5dda21"
 # DOT Studio: 터미널이 아니라 캔버스에서 에이전트를 조립하면 됩니다
 
 > **Summary**
-> DOT Studio es una herramienta visual local que permite configurar agentes de IA en un lienzo, combinando identidad, habilidades, modelos y herramientas en unidades de trabajo colaborativo. OpenCode se encarga de ejecutar las tareas, mientras que el modo seguro permite revisar los cambios en un entorno aislado antes de aplicarlos.
+> DOT Studio는 에이전트의 정체성, 스킬, 모델, 협업 방식을 캔버스에서 시각적으로 구성하는 로컬 작업 공간입니다. 실행은 오픈코드가 맡으며, 낯선 에이전트는 안전 모드의 그림자 작업실에서 먼저 검토할 수 있습니다.
 
 ---
 
@@ -23,7 +23,8 @@ notion_id: "3211bab9-e3f8-81bd-bf94-d14ebe5dda21"
 
 터미널에 명령어 한 줄을 치고, 에이전트가 뭘 하는지 로그만 보고 기다려본 적 있으시죠? 잘 돌아가면 다행이지만, 뭘 기준으로 움직이는지, 어떤 스킬을 붙였는지, 모델은 뭘 쓰는지, 화면에는 안 보입니다. 설정은 어딘가 파일 속에 있고, 파일은 터미널 뒤에 숨어 있습니다. 이게 지금 바이브 코딩의 기본 풍경입니다!
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=XCJRIXcQufY)
+오픈코드 위에 여러 에이전트를 오케스트라처럼 얹는 과정을 보여주는 영상입니다.
+</video>
 
 ## 터미널이 전부였던 이유가 뭘까요?
 
@@ -82,4 +83,8 @@ flowchart TD
 레지스트리에서 퍼포머나 액트를 가져와서 캔버스에 놓고, 부품을 뜯어본 뒤, 안전 모드로 돌려보고, 안정되면 초안을 저장하거나 발행합니다. 발행은 터미널 명령으로 합니다. 댄스는 깃허브 내보내기·가져오기 흐름을 씁니다. 작업 공간은 로컬에 남고, 발행은 별도 동작입니다.
 
 터미널이 나쁜 도구는 아닙니다. 다만 구성까지 터미널에 맡기면, 에이전트가 뭘 보고 움직이는지 아무도 모르게 됩니다. 캔버스에 올려놓으면 정체성과 스킬과 모델이 한눈에 들어옵니다. 에이전트를 조립한다는 감각, 그게 이 도구가 던지는 제안입니다.
+
+원본 링크: [https://www.threads.com/@vibe_ai_cat/post/DVx-vooCRnp](https://www.threads.com/@vibe_ai_cat/post/DVx-vooCRnp)
+
+원본 링크: [https://www.threads.com/@vibe_ai_cat/post/DVx-vooCRnp](https://www.threads.com/@vibe_ai_cat/post/DVx-vooCRnp)
 

@@ -4,7 +4,7 @@ date: 2026-02-21T00:00:00.000Z
 draft: false
 tags: ["agent","prompt-engineering"]
 series: ["AI Harness"]
-description: "Dance of Tal은 생각을 만드는 층과 표현을 만드는 층을 분리해 AI가 쓴 지원서의 반복적인 문체를 줄이는 구조입니다. Codex와 OpenClaw로 수백 건의 지원서를 자동 작성하고 탐지 테스트를 진행했으며, 이 아이디어는 정체성과 스킬을 조합하는 에이전트 관리 플랫폼으로 확장됐습니다."
+description: "생각을 만드는 ‘탈’과 표현을 만드는 ‘춤’을 분리해 지원자와 기업에 맞는 글을 작성하는 방법을 소개합니다. Codex와 OpenClaw로 수백 개의 지원서를 자동화했으며, 여러 평가와 AI 탐지 테스트에서 사람 글로 판정받았다고 설명합니다. 이 구조는 이후 에이전트 관리 플랫폼으로 확장됐습니다."
 featured_image: "image_9c2ebda9a94abd1a3b4873b6.webp"
 notion_id: "30d1bab9-e3f8-8179-b082-ff49ba4313a9"
 ---
@@ -12,7 +12,7 @@ notion_id: "30d1bab9-e3f8-8179-b082-ff49ba4313a9"
 # Dance of Tal: AI 탐지 테스트를 통과한 지원서, 비결은 생각과 표현의 분리입니다
 
 > **Summary**
-> Dance of Tal은 생각을 만드는 층과 표현을 만드는 층을 분리해 AI가 쓴 지원서의 반복적인 문체를 줄이는 구조입니다. Codex와 OpenClaw로 수백 건의 지원서를 자동 작성하고 탐지 테스트를 진행했으며, 이 아이디어는 정체성과 스킬을 조합하는 에이전트 관리 플랫폼으로 확장됐습니다.
+> 생각을 만드는 ‘탈’과 표현을 만드는 ‘춤’을 분리해 지원자와 기업에 맞는 글을 작성하는 방법을 소개합니다. Codex와 OpenClaw로 수백 개의 지원서를 자동화했으며, 여러 평가와 AI 탐지 테스트에서 사람 글로 판정받았다고 설명합니다. 이 구조는 이후 에이전트 관리 플랫폼으로 확장됐습니다.
 
 ---
 
@@ -25,7 +25,8 @@ notion_id: "30d1bab9-e3f8-8179-b082-ff49ba4313a9"
 
 지원서 한 장 쓰는 데 몇 시간 걸리던 시절이 있었습니다. 회사마다 문항이 다르고, 문장 하나하나 신경 쓰다 보면 밤이 깊어졌죠. 그런데 요즘은 AI가 대신 써준다고요? 문제는 그 다음입니다. 기업들이 AI 검사를 돌리기 시작했습니다!
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=VS9hlevsIvg)
+The future of job searching with OpenClaw
+</video>
 
 ## AI가 쓴 글, 왜 바로 들킬까요?
 
@@ -70,4 +71,8 @@ flowchart LR
 ## 그래서, 뭘 가져가면 좋을까요?
 
 AI 글쓰기의 문제는 모델 성능이 아닐 수 있습니다. 구조의 문제일 수 있습니다. 생각을 정하는 층과 표현을 정하는 층을 나누면, 글은 사람 가까워집니다. 지원서를 쓰고 계신다면, 문장을 고치기 전에 구조부터 나눠보시면 어떨까요? AI 검사를 피하는 꼼수가 아니라, 글을 사람답게 만드는 방법입니다!
+
+원본 링크: [https://www.threads.com/@junhao_321/post/DU9bom9kxWT?xmt=AQF0aSb4o2W75tuMRaPufi24O8_FFkHU9NQwwpZo2SHu6YK7vHziQLQt4v4-0fW_dHrsq7pi&slof=1](https://www.threads.com/@junhao_321/post/DU9bom9kxWT?xmt=AQF0aSb4o2W75tuMRaPufi24O8_FFkHU9NQwwpZo2SHu6YK7vHziQLQt4v4-0fW_dHrsq7pi&slof=1)
+
+원본 링크: [https://www.threads.com/@junhao_321/post/DU9bom9kxWT?xmt=AQF0aSb4o2W75tuMRaPufi24O8_FFkHU9NQwwpZo2SHu6YK7vHziQLQt4v4-0fW_dHrsq7pi&slof=1](https://www.threads.com/@junhao_321/post/DU9bom9kxWT?xmt=AQF0aSb4o2W75tuMRaPufi24O8_FFkHU9NQwwpZo2SHu6YK7vHziQLQt4v4-0fW_dHrsq7pi&slof=1)
 

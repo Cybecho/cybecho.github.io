@@ -3,7 +3,7 @@ title: "구독료 대신 오픈소스 7가지, 파일은 내 컴퓨터에 남습
 date: 2026-09-07T00:00:00.000Z
 draft: false
 series: ["Let's Homelab!"]
-description: "LibreOffice, Joplin, Zotero, KeePassXC, Thunderbird, GitHub Desktop, and Nextcloud can replace common office subscriptions while keeping files and settings under your control. Start with the six desktop apps unless you can manage a server for Nextcloud, and plan backups before moving your files."
+description: "오픈소스 도구 7가지(LibreOffice, Joplin, Zotero, Nextcloud, KeePassXC, Thunderbird, GitHub Desktop)로 문서·노트·연구·파일·비밀번호·메일·버전 관리를 구독료 없이 할 수 있습니다. 서버 운영이 부담스럽다면 데스크톱 앱 6개부터 시작하고, 노트와 비밀번호 데이터베이스를 안전하게 백업하세요."
 featured_image: "image_ce15ca725ebfd50c57005e47.webp"
 notion_id: "3d41bab9-e3f8-8181-8027-f9f6993b43a2"
 ---
@@ -11,7 +11,7 @@ notion_id: "3d41bab9-e3f8-8181-8027-f9f6993b43a2"
 # 구독료 대신 오픈소스 7가지, 파일은 내 컴퓨터에 남습니다
 
 > **Summary**
-> LibreOffice, Joplin, Zotero, KeePassXC, Thunderbird, GitHub Desktop, and Nextcloud can replace common office subscriptions while keeping files and settings under your control. Start with the six desktop apps unless you can manage a server for Nextcloud, and plan backups before moving your files.
+> 오픈소스 도구 7가지(LibreOffice, Joplin, Zotero, Nextcloud, KeePassXC, Thunderbird, GitHub Desktop)로 문서·노트·연구·파일·비밀번호·메일·버전 관리를 구독료 없이 할 수 있습니다. 서버 운영이 부담스럽다면 데스크톱 앱 6개부터 시작하고, 노트와 비밀번호 데이터베이스를 안전하게 백업하세요.
 
 ---
 
@@ -23,8 +23,6 @@ notion_id: "3d41bab9-e3f8-8181-8027-f9f6993b43a2"
 매달 빠져나가는 구독료 명세서, 한 번쯤 들여다보신 적 있으시죠? 오피스, 노트 앱, 클라우드, 비밀번호 관리까지 합치면 적지 않은 금액이 됩니다. 그런데 그 돈을 내는 이유를 따져보면, 대부분은 "파일을 만들고 정리하는 일" 때문입니다.
 
 한 가지 먼저 밝힙니다. 원문 공유 링크는 구글의 로봇 확인 절차에 막혀 직접 열지 못했습니다. 그래서 제목이 가리키는 7가지 사무 보조 도구를, 저장소가 확인된 오픈소스 프로젝트로 다시 정리했습니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=P1AwDj5KCPo)
 
 ## 7가지, 왜 하필 이 조합일까요?
 
@@ -105,4 +103,6 @@ flowchart TD
 ```
 
 구독료를 아끼는 일은 돈을 아끼는 일이기도 하지만, 파일을 어디에 두는지 다시 정하는 일이기도 합니다. 오늘 당장 바꿀 것 하나만 골라보세요. 문서부터 바꾸면 내일부터 구독료 명세서가 한 줄 짧아집니다!
+
+원본 링크: [https://share.google/aimode/wZjE5OamtXiTmovw7](https://share.google/aimode/wZjE5OamtXiTmovw7)
 

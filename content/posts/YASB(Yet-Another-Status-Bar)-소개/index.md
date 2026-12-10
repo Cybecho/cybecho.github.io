@@ -5,8 +5,8 @@ draft: false
 tags: ["WINDOWS"]
 series: ["Don't Hate Windows!"]
 description: "YASB는 윈도우에서 시스템 정보를 시각화하고 커스터마이징할 수 있는 파이썬 기반 오픈소스 상태 바입니다. 완벽한 커스터마이징과 다양한 위젯을 지원하며, 설치는 GitHub에서 다운로드하거나 패키지 매니저를 통해 간편하게 할 수 있습니다. 커뮤니티에서 만든 다양한 테마를 적용하여 개인화된 작업 환경을 만들 수 있습니다."
+featured_image: "image_054111b8836473f89b8171d3.webp"
 notion_id: "2831bab9-e3f8-806a-8ec1-e2539378d1f0"
-notion_url: "https://www.notion.so/YASB-Yet-Another-Status-Bar-2831bab9e3f8806a8ec1e2539378d1f0"
 ---
 
 # YASB(Yet Another Status Bar) 소개
@@ -15,6 +15,10 @@ notion_url: "https://www.notion.so/YASB-Yet-Another-Status-Bar-2831bab9e3f8806a8
 > YASB는 윈도우에서 시스템 정보를 시각화하고 커스터마이징할 수 있는 파이썬 기반 오픈소스 상태 바입니다. 완벽한 커스터마이징과 다양한 위젯을 지원하며, 설치는 GitHub에서 다운로드하거나 패키지 매니저를 통해 간편하게 할 수 있습니다. 커뮤니티에서 만든 다양한 테마를 적용하여 개인화된 작업 환경을 만들 수 있습니다.
 
 ---
+
+GitHub 저장소: [https://github.com/LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi)
+
+![Image](image_054111b8836473f89b8171d3.webp)
 
 ## 윈도우 환경에서의 커스텀 상태 바: YASB 사용 가이드
 

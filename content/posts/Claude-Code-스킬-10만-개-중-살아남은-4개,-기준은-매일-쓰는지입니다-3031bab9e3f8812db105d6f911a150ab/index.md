@@ -4,7 +4,7 @@ date: 2026-02-11T00:00:00.000Z
 draft: false
 tags: ["skill"]
 series: ["AI Harness"]
-description: "클로드 코드 스킬은 많이 설치하기보다 매일 쓰는 것만 남기는 것이 중요합니다. 개발 프로세스를 개선하는 Superpowers, AI 글을 자연스럽게 다듬는 Humanizer, 화면의 템플릿 느낌을 줄이는 UI/UX Pro Max, 스킬을 검색·설치·관리하는 Find Skills를 소개하며, 일주일 동안 쓰지 않은 스킬은 삭제하고 남은 스킬을 주기적으로 업데이트하라고 제안합니다."
+description: "Claude Code 스킬은 많이 설치하기보다 매일 쓰는 것만 남기는 게 중요합니다. 개발 프로세스를 개선하는 Superpowers, AI 글을 자연스럽게 다듬는 Humanizer, 템플릿 티를 줄이는 UI/UX Pro Max, 스킬을 검색·설치·관리하는 Find Skills를 소개하며, 일주일간 써보고 사용하지 않는 스킬은 정리하라고 제안합니다."
 featured_image: "image_d5efbdc0bc7afe70f0333900.webp"
 notion_id: "3031bab9-e3f8-812d-b105-d6f911a150ab"
 ---
@@ -12,7 +12,7 @@ notion_id: "3031bab9-e3f8-812d-b105-d6f911a150ab"
 # Claude Code 스킬 10만 개 중 살아남은 4개, 기준은 매일 쓰는지입니다
 
 > **Summary**
-> 클로드 코드 스킬은 많이 설치하기보다 매일 쓰는 것만 남기는 것이 중요합니다. 개발 프로세스를 개선하는 Superpowers, AI 글을 자연스럽게 다듬는 Humanizer, 화면의 템플릿 느낌을 줄이는 UI/UX Pro Max, 스킬을 검색·설치·관리하는 Find Skills를 소개하며, 일주일 동안 쓰지 않은 스킬은 삭제하고 남은 스킬을 주기적으로 업데이트하라고 제안합니다.
+> Claude Code 스킬은 많이 설치하기보다 매일 쓰는 것만 남기는 게 중요합니다. 개발 프로세스를 개선하는 Superpowers, AI 글을 자연스럽게 다듬는 Humanizer, 템플릿 티를 줄이는 UI/UX Pro Max, 스킬을 검색·설치·관리하는 Find Skills를 소개하며, 일주일간 써보고 사용하지 않는 스킬은 정리하라고 제안합니다.
 
 ---
 
@@ -21,13 +21,13 @@ notion_id: "3031bab9-e3f8-812d-b105-d6f911a150ab"
 - 설치는 이름으로 검색해 한 줄로 끝내고, 안 쓰는 스킬은 과감히 지우는 것. 그게 스킬 관리의 핵심입니다.
 ![Image](image_d5efbdc0bc7afe70f0333900.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=fOxC44g8vig)
+
 ## 좋아 보이는 스킬, 일단 깔아본 적 있으시죠?
 
 클로드 코드 스킬 목록을 보다 보면 손이 먼저 갑니다. "이건 유용하겠다" 싶어서 설치하고, 다음 스킬도 설치하고, 또 설치합니다. 그런데 일주일 뒤에 보면 어떨까요? 설치한 스킬 중 실제로 쓴 건 몇 개 안 됩니다. 10개 중 9개는 한 번도 안 쓰고 자리만 차지합니다. 이런 적 있으시죠?
 
 스킬이 10만 개를 넘긴 지금, 문제는 "뭘 깔까"가 아니라 "뭘 남길까"입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=fOxC44g8vig)
 
 ## 스킬 10만 개, 왜 고르는 게 일이 됐을까요?
 

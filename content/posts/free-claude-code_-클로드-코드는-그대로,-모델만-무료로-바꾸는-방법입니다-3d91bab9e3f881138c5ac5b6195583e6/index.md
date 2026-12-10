@@ -21,9 +21,8 @@ notion_id: "3d91bab9-e3f8-8113-8c5a-c5b6195583e6"
 - 진짜 클로드 모델을 공짜로 쓰는 게 아니라, 무료 모델로 클로드 코드의 작업 방식을 빌려 쓰는 것입니다.
 ![Image](image_833590d98445468a378a064a.webp)
 
+GitHub 저장소: [https://github.com/Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
 월 20달러 구독료 때문에 클로드 코드를 못 쓰고 계셨나요? 터미널에서 파일을 읽고, 코드를 고치고, 테스트까지 돌리는 코딩 에이전트의 작업 방식은 탐나는데, 구독료가 걸림돌이었던 분이 많으셨을 겁니다. 그런데 껍데기와 두뇌를 나누면 길이 열립니다. 클로드 코드라는 껍데기는 그대로 쓰고, 안에서 일하는 모델만 무료 모델로 바꾸는 방법이 있습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=M1dqGjdCEzQ)
 
 ## 껍데기와 두뇌를 나누면, 뭐가 달라질까요?
 
@@ -68,4 +67,6 @@ flowchart LR
 숫자도 정리해 두겠습니다. 2026년 9월 11일 캡처 기준 별 5만 4천 개, 포크 8천 7백 개였고, 2026년 11월 23일 확인 기준 별 7만 2천 697개, 포크 1만 1천 289개로 늘었습니다. 2026년 1월 28일에 처음 공개된 프로젝트입니다.
 
 공짜의 정체는 클로드가 아니라, 클로드 코드의 작업 방식을 빌려 쓰는 것입니다. 그 차이를 알고 쓰면, 무료 구간은 충분히 쓸 만합니다!
+
+원본 링크: [https://www.threads.com/@code4_social/post/DdKwkgGo-3Q](https://www.threads.com/@code4_social/post/DdKwkgGo-3Q)
 

@@ -4,7 +4,7 @@ date: 2026-10-20T00:00:00.000Z
 draft: false
 tags: ["video-generation"]
 series: ["AI Media"]
-description: "OpenDesign Motion은 사용자가 원하는 모델과 코딩 에이전트를 골라 프롬프트를 HTML·CSS·GSAP 코드로 바꾸고, HyperFrames로 편집 가능한 소스와 MP4를 만드는 무료 오픈소스 모션 그래픽 도구입니다. 고가의 최상위 모델이나 타임라인 편집 없이 제품 홍보 영상과 키네틱 타이포 등을 제작할 수 있지만, 실사 영상 제작에는 적합하지 않고 초기 버전이라는 점을 고려해야 합니다."
+description: "OpenDesign Motion은 선택한 AI 모델과 코딩 에이전트가 HTML, CSS, GSAP 코드로 모션 그래픽을 만들고, HyperFrames가 이를 편집 가능한 소스와 MP4로 렌더링하는 무료 오픈소스 도구입니다. 고가 모델에 의존하지 않고 제품 홍보나 키네틱 타이포그래피 같은 영상을 제작할 수 있지만, 실사 영상 제작용은 아니며 외부 모델 사용료가 발생할 수 있습니다."
 featured_image: "image_65d8e1bfab6e7aec98dab194.webp"
 notion_id: "3ff1bab9-e3f8-81ee-b759-d80ebdaab1c4"
 ---
@@ -12,7 +12,7 @@ notion_id: "3ff1bab9-e3f8-81ee-b759-d80ebdaab1c4"
 # OpenDesign Motion: 최상위 모델 없이도 모션 그래픽을 만듭니다. 모델은 골라 쓰는 것입니다
 
 > **Summary**
-> OpenDesign Motion은 사용자가 원하는 모델과 코딩 에이전트를 골라 프롬프트를 HTML·CSS·GSAP 코드로 바꾸고, HyperFrames로 편집 가능한 소스와 MP4를 만드는 무료 오픈소스 모션 그래픽 도구입니다. 고가의 최상위 모델이나 타임라인 편집 없이 제품 홍보 영상과 키네틱 타이포 등을 제작할 수 있지만, 실사 영상 제작에는 적합하지 않고 초기 버전이라는 점을 고려해야 합니다.
+> OpenDesign Motion은 선택한 AI 모델과 코딩 에이전트가 HTML, CSS, GSAP 코드로 모션 그래픽을 만들고, HyperFrames가 이를 편집 가능한 소스와 MP4로 렌더링하는 무료 오픈소스 도구입니다. 고가 모델에 의존하지 않고 제품 홍보나 키네틱 타이포그래피 같은 영상을 제작할 수 있지만, 실사 영상 제작용은 아니며 외부 모델 사용료가 발생할 수 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "3ff1bab9-e3f8-81ee-b759-d80ebdaab1c4"
 ![Image](image_65d8e1bfab6e7aec98dab194.webp)
 
 30초짜리 제품 홍보 영상이 급하게 필요했던 적 있으시죠? 영상 편집 툴을 켜면 타임라인부터 배워야 하고, AI 영상 생성기에 맡기면 결과물이 매번 달라집니다. 그런데 "한 문장으로 시키면 편집 가능한 영상이 나온다"면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=nxoX2H2onZk)
 
 ## 모션 그래픽, 왜 코드로 만드나요?
 
@@ -83,4 +81,6 @@ Threads 포스트 자체는 짧은 소개 글이었고 로그인 화면에 가�
 ## 결론: 모델이 아니라, 만드는 방식이 바뀌었습니다
 
 모션 그래픽의 진입 장벽은 비싼 모델이 아니라, "영상을 코드로 적는다"는 발상의 전환이었습니다. 모델은 골라 쓰면 됩니다! 결과물은 고쳐 쓸 수 있습니다! 30초 홍보 영상이 필요하다면, 타임라인을 배우기 전에 한 문장부터 적어보는 것도 방법입니다.
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DerGhp2CdrR](https://www.threads.com/@choi.openai/post/DerGhp2CdrR)
 

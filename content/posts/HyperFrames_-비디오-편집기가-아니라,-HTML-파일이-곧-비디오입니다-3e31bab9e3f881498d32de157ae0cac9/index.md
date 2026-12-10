@@ -4,7 +4,7 @@ date: 2026-09-23T00:00:00.000Z
 draft: false
 tags: ["video-generation"]
 series: ["AI Media"]
-description: "영상 편집 앱을 켜지 않고 HTML 파일 하나로 비디오를 만듭니다. index.html이 곧 비디오 컴포지션이고, 말로 설명하면 코딩 에이전트가 HTML을 쓰고 브라우저에서 미리본 뒤 MP4로 렌더링합니다. 같은 입력이면 같은 결과가 나오는 결정적 렌더링이라 자동화 파이프라인에 잘 맞고, GSAP·Lottie·CSS·Three.js 같은 애니메이션 런타임은 Frame Adapter로 연결해 프레임 단위로 정확하게 재생합니다. React도 빌드 단계도 필요 없고 Apache 2.0이라 상업 이용에 제한이 없지만, 렌더링은 기본적으로 내 컴퓨터에서 돌아가고 Node.js 22와 FFmpeg이 필요합니다."
+description: "HyperFrames는 HTML과 CSS로 비디오를 만들고, 브라우저에서 미리본 뒤 MP4로 렌더링하는 오픈소스 프레임워크입니다. 코딩 에이전트에 자연어로 제작과 수정을 요청할 수 있으며, React나 빌드 단계 없이 결정적으로 렌더링됩니다. Node.js 22와 FFmpeg이 필요하고, 기본 렌더링은 로컬에서 실행됩니다."
 featured_image: "image_7e8c223787856a4bc4d8ccdb.webp"
 notion_id: "3e31bab9-e3f8-8149-8d32-de157ae0cac9"
 ---
@@ -12,7 +12,7 @@ notion_id: "3e31bab9-e3f8-8149-8d32-de157ae0cac9"
 # HyperFrames: 비디오 편집기가 아니라, HTML 파일이 곧 비디오입니다
 
 > **Summary**
-> 영상 편집 앱을 켜지 않고 HTML 파일 하나로 비디오를 만듭니다. index.html이 곧 비디오 컴포지션이고, 말로 설명하면 코딩 에이전트가 HTML을 쓰고 브라우저에서 미리본 뒤 MP4로 렌더링합니다. 같은 입력이면 같은 결과가 나오는 결정적 렌더링이라 자동화 파이프라인에 잘 맞고, GSAP·Lottie·CSS·Three.js 같은 애니메이션 런타임은 Frame Adapter로 연결해 프레임 단위로 정확하게 재생합니다. React도 빌드 단계도 필요 없고 Apache 2.0이라 상업 이용에 제한이 없지만, 렌더링은 기본적으로 내 컴퓨터에서 돌아가고 Node.js 22와 FFmpeg이 필요합니다.
+> HyperFrames는 HTML과 CSS로 비디오를 만들고, 브라우저에서 미리본 뒤 MP4로 렌더링하는 오픈소스 프레임워크입니다. 코딩 에이전트에 자연어로 제작과 수정을 요청할 수 있으며, React나 빌드 단계 없이 결정적으로 렌더링됩니다. Node.js 22와 FFmpeg이 필요하고, 기본 렌더링은 로컬에서 실행됩니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3e31bab9-e3f8-8149-8d32-de157ae0cac9"
 - React도, 빌드 단계도, 독자적 문법도 필요 없습니다. 단, 렌더링은 내 컴퓨터에서 돌아가고 Node.js 22와 FFmpeg이 필요합니다.
 ![Image](image_7e8c223787856a4bc4d8ccdb.webp)
 
+GitHub 저장소: [https://github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 쇼츠 하나 만들려고 편집 앱을 켰는데, 자막 위치 하나 맞추는 데만 한 시간이 간 적 있으시죠? 컷 나누고, 자막 달고, 효과음 고르고, 썸네일 만들고. 영상 하나에 들어가는 손길이 너무 많습니다. 그런데 이 손길을 줄이는 방법이 편집 앱을 더 잘 쓰는 게 아니라, 편집 앱을 아예 안 쓰는 것이라면 어떨까요?
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=iqb5Rd6KKr8)
@@ -94,4 +95,6 @@ HyperFrames는 Apache 2.0 라이선스라 상업적 사용에 제한이 없습�
 세 가지는 미리 알아두면 좋습니다. 첫째, 준비물입니다. Node.js 22 이상과 FFmpeg이 필요합니다. 둘째, 비용 구조입니다. 프레임워크 자체는 무료 오픈소스지만, 스튜디오 앱의 Pro 요금제는 월 25달러이고, 영상·이미지·음성 생성 모델을 쓰면 별도 비용이 듭니다. 셋째, 렌더링 위치입니다. 기본은 내 컴퓨터에서 돌아갑니다. 대용량 렌더링을 자주 돌린다면 클라우드 렌더링 경로를 먼저 확인하는 편이 좋습니다.
 
 영상 편집이 코드가 되는 흐름에서, 이 도구가 바꾸는 건 편집의 재료입니다. 타임라인을 여는 대신 HTML 파일을 여는 것입니다. 그 한 줄이 바뀌면, 비디오 만들기가 웹 페이지 만들기가 됩니다. 여러분의 다음 영상, 혹시 HTML 파일 하나로 시작해 보시겠어요?
+
+원본 링크: [https://share.google/GDewXOzOBrXB9eOOa](https://share.google/GDewXOzOBrXB9eOOa)
 

@@ -4,7 +4,7 @@ date: 2024-05-20T12:34:00.000Z
 draft: false
 tags: ["RHEL/Fedora/Rocky","ubuntu","Debian"]
 series: ["Let's Linux!"]
-description: "GNOME 확장 프로그램 설치 방법과 다양한 유용한 확장 목록을 소개합니다. 주요 확장으로는 popShell, gTile, GSConnect, Bluetooth 빠른 연결, 사용자 테마 등이 있으며, 각 확장에 대한 링크와 설명이 포함되어 있습니다. 사용자는 자신에게 맞는 확장을 선택하여 GNOME 환경을 개선할 수 있습니다."
+description: "GNOME 확장 프로그램의 설치 방법과 배경 흐림, 타일링, 사용자 테마, GSConnect, 시스템 모니터링, 클립보드 관리 등 다양한 확장 기능을 소개하고, 각 기능의 링크를 제공합니다."
 featured_image: "image_96df8ed187931255578f0764.webp"
 notion_id: "b38fe92a-7425-4ac1-8d3a-f074fd5a354d"
 ---
@@ -12,7 +12,7 @@ notion_id: "b38fe92a-7425-4ac1-8d3a-f074fd5a354d"
 # gnome Extention
 
 > **Summary**
-> GNOME 확장 프로그램 설치 방법과 다양한 유용한 확장 목록을 소개합니다. 주요 확장으로는 popShell, gTile, GSConnect, Bluetooth 빠른 연결, 사용자 테마 등이 있으며, 각 확장에 대한 링크와 설명이 포함되어 있습니다. 사용자는 자신에게 맞는 확장을 선택하여 GNOME 환경을 개선할 수 있습니다.
+> GNOME 확장 프로그램의 설치 방법과 배경 흐림, 타일링, 사용자 테마, GSConnect, 시스템 모니터링, 클립보드 관리 등 다양한 확장 기능을 소개하고, 각 기능의 링크를 제공합니다.
 
 ---
 
@@ -64,8 +64,6 @@ sudo dnf install gnome-browser-connector
 🔗 [https://extensions.gnome.org/extension/3733/tiling-assistant/](https://extensions.gnome.org/extension/3733/tiling-assistant/)
 
 🔗 [https://extensions.gnome.org/extension/4548/tactile/](https://extensions.gnome.org/extension/4548/tactile/)
-
-🔗 [https://youtu.be/-t_H_HfOPss?si=bJFC7n7I5DUPMrk6](https://youtu.be/-t_H_HfOPss?si=bJFC7n7I5DUPMrk6)
 
 </details>
 

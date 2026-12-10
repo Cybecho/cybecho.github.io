@@ -21,9 +21,8 @@ notion_id: "41d1bab9-e3f8-8151-9e2d-c6f36ca99033"
 - 레딧·X·유튜브·틱톡·폴리마켓을 동시에 뒤지고, AI 심판이 하나로 묶어 브리핑을 만듭니다.
 ![Image](image_89c6dfbfa70b127b12ac63e9.webp)
 
+GitHub 저장소: [https://github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 새로운 도구가 나왔는데, 공식 문서만 읽고 판단해 본 적 있으시죠? 문서는 늘 장점만 말합니다. 진짜 평가는 사람들이 남긴 글에 있습니다. 문제는 그 글이 레딧·X·유튜브·틱톡에 흩어져 있다는 것입니다. 탭을 열 개 열고 하루를 쓰는 대신, 명령어 한 줄로 30일치를 긁어오는 방법이 있습니다. `last30days`라는 스킬입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Ua0APTMVcb8)
 
 ## 왜 구글 검색만으로는 부족할까요?
 
@@ -92,4 +91,6 @@ flowchart TD
 검색의 기준을 바꾸는 것입니다. 편집자가 고른 글이 아니라, 사람들이 반응한 글을 봅니다. 추천 수와 좋아요, 그리고 실제 돈이 걸린 확률로 순서를 정합니다. AI가 그 결과를 한 장으로 묶어줍니다. 정보가 부족한 것이 문제가 아니라, 흩어진 것이 문제라면 이 방식이 답이 됩니다!
 
 다음에 새로운 주제를 만나면, 검색창부터 열지 말고 30일치를 먼저 물어보는 것은 어떨까요?
+
+원본 링크: [https://x.com/dopamine_crypto/status/2123340511440244875](https://x.com/dopamine_crypto/status/2123340511440244875)
 

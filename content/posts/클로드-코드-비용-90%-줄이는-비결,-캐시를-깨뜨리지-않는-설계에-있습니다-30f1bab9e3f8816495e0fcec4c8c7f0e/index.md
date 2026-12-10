@@ -4,7 +4,7 @@ date: 2026-02-22T00:00:00.000Z
 draft: false
 tags: ["prompt-engineering","coding"]
 series: ["AI Harness"]
-description: "프롬프트 캐싱은 앞부분부터 정확히 일치하는 내용만 재사용하므로, 정적 프롬프트와 도구 순서를 고정하고 변경 사항은 뒤쪽 메시지로 전달해야 합니다. 도구는 제거하지 말고 가벼운 스텁으로 숨기며, 대화를 압축할 때도 기존 접두사를 유지하면 캐시 적중률을 높이고 비용을 줄일 수 있습니다."
+description: "프롬프트 캐싱으로 비용을 줄이려면 변하지 않는 시스템 프롬프트와 도구 정의를 앞부분에 고정하고, 변경 사항과 대화는 뒤에 배치해야 합니다. 도구는 제거하지 않고 스텁으로 숨기며, 대화 압축 시에도 기존 접두사를 유지하면 캐시 히트율을 높이고 비용 급증을 막을 수 있습니다."
 featured_image: "image_6db52d00552dc9162d511063.webp"
 notion_id: "30f1bab9-e3f8-8164-95e0-fcec4c8c7f0e"
 ---
@@ -12,7 +12,7 @@ notion_id: "30f1bab9-e3f8-8164-95e0-fcec4c8c7f0e"
 # 클로드 코드 비용 90% 줄이는 비결, 캐시를 깨뜨리지 않는 설계에 있습니다
 
 > **Summary**
-> 프롬프트 캐싱은 앞부분부터 정확히 일치하는 내용만 재사용하므로, 정적 프롬프트와 도구 순서를 고정하고 변경 사항은 뒤쪽 메시지로 전달해야 합니다. 도구는 제거하지 말고 가벼운 스텁으로 숨기며, 대화를 압축할 때도 기존 접두사를 유지하면 캐시 적중률을 높이고 비용을 줄일 수 있습니다.
+> 프롬프트 캐싱으로 비용을 줄이려면 변하지 않는 시스템 프롬프트와 도구 정의를 앞부분에 고정하고, 변경 사항과 대화는 뒤에 배치해야 합니다. 도구는 제거하지 않고 스텁으로 숨기며, 대화 압축 시에도 기존 접두사를 유지하면 캐시 히트율을 높이고 비용 급증을 막을 수 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "30f1bab9-e3f8-8164-95e0-fcec4c8c7f0e"
 ![Image](image_6db52d00552dc9162d511063.webp)
 
 에이전트를 돌리다 API 요금 고지서를 보고 깜짝 놀란 적 있으시죠? 매 턴마다 같은 맥락을 다시 보내는데, 왜 매번 처음부터 계산하는 걸까요? 답은 캐시에 있습니다. 캐시가 살아 있으면 같은 맥락을 10분의 1 가격에 재사용합니다. 캐시가 깨지면 처음부터 다시 계산합니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=ys6YQ2yfBpM)
 
 ## 캐시는 앞에서부터 일치하는 부분만 재사용합니다?
 
@@ -77,4 +75,6 @@ flowchart LR
 ## 캐시 히트율, 가동률처럼 봐야 하지 않을까요?
 
 캐시를 지키는 설계가 곧 에이전트 비용 구조를 결정합니다. 캐시 히트율을 서버 가동률처럼 모니터링하고, 수치가 떨어지면 장애로 선언한다는 팀도 있습니다. 캐시가 깨지는 순간 비용이 10배로 뛰는 경우도 있습니다. 에이전트를 만든다면 캐시 친화적 설계는 선택이 아닙니다. 지속 가능한 아키텍처의 출발점입니다!
+
+원본 링크: [https://www.linkedin.com/posts/jyoung105_claude-code-%EB%B9%84%EC%9A%A9%EC%9D%84-90-%EC%A4%84%EC%9D%B4%EB%8A%94-%EC%88%A8%EA%B2%A8%EC%A7%84-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99-anthropic-ugcPost-7430388990752763905-bele?utm_medium=ios_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_source=social_share_send&utm_campaign=share_via](https://www.linkedin.com/posts/jyoung105_claude-code-%EB%B9%84%EC%9A%A9%EC%9D%84-90-%EC%A4%84%EC%9D%B4%EB%8A%94-%EC%88%A8%EA%B2%A8%EC%A7%84-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99-anthropic-ugcPost-7430388990752763905-bele?utm_medium=ios_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_source=social_share_send&utm_campaign=share_via)
 

@@ -4,7 +4,7 @@ date: 2026-04-27T00:00:00.000Z
 draft: false
 tags: ["browser-automation","coding"]
 series: ["AI Harness"]
-description: "Scrapling은 적응형 파서와 스텔스 브라우저 기능을 갖춘 파이썬 크롤링 프레임워크로, 사이트 구조가 바뀌어도 요소를 다시 찾고 다양한 웹페이지에서 데이터를 추출합니다. AI 에이전트 시대와 맞물려 빠르게 성장했지만, 봇 방지 우회가 항상 보장되는 것은 아니며 사용자는 사이트 약관과 저작권을 고려해야 합니다."
+description: "Scrapling은 적응형 파서와 세 가지 가져오기 방식을 제공하는 파이썬 크롤링 프레임워크로, 사이트 구조가 바뀌어도 요소를 다시 찾고 자바스크립트 페이지와 봇 검사가 있는 사이트의 데이터를 수집합니다. AI 에이전트 시대의 수요와 빠른 개발로 주목받았지만, 우회가 항상 성공하는 것은 아니며 약관·저작권·사이트 통제를 고려해 책임 있게 사용해야 합니다."
 featured_image: "image_88d66dcd39f4fcdddc4a094d.webp"
 notion_id: "34e1bab9-e3f8-810c-bfc9-e27d0285644a"
 ---
@@ -12,7 +12,7 @@ notion_id: "34e1bab9-e3f8-810c-bfc9-e27d0285644a"
 # Scrapling: 반응 4개로 시작한 크롤러가 18개월 만에 깃허브 1위가 됐습니다
 
 > **Summary**
-> Scrapling은 적응형 파서와 스텔스 브라우저 기능을 갖춘 파이썬 크롤링 프레임워크로, 사이트 구조가 바뀌어도 요소를 다시 찾고 다양한 웹페이지에서 데이터를 추출합니다. AI 에이전트 시대와 맞물려 빠르게 성장했지만, 봇 방지 우회가 항상 보장되는 것은 아니며 사용자는 사이트 약관과 저작권을 고려해야 합니다.
+> Scrapling은 적응형 파서와 세 가지 가져오기 방식을 제공하는 파이썬 크롤링 프레임워크로, 사이트 구조가 바뀌어도 요소를 다시 찾고 자바스크립트 페이지와 봇 검사가 있는 사이트의 데이터를 수집합니다. AI 에이전트 시대의 수요와 빠른 개발로 주목받았지만, 우회가 항상 성공하는 것은 아니며 약관·저작권·사이트 통제를 고려해 책임 있게 사용해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "34e1bab9-e3f8-810c-bfc9-e27d0285644a"
 - 비결은 두 가지입니다. 사이트가 바뀌어도 요소를 스스로 다시 찾는 적응형 파서, 그리고 사람처럼 보여서 봇 검사를 통과하는 스텔스 가져오기 기능입니다.
 ![Image](image_88d66dcd39f4fcdddc4a094d.webp)
 
+GitHub 저장소: [https://github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
 웹에서 자료를 모으려다 "로봇이 아닙니다" 확인 화면 앞에서 막힌 적 있으시죠? 버튼을 눌러도, 기다려도, 결국 빈 페이지가 돌아온 그 순간 말입니다.
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=q-uj7wk0LRI)
@@ -89,4 +90,6 @@ flowchart LR
 그리고 우회가 항상 보장되는 것도 아닙니다. 독립 테스트에서는 데모 페이지 하나를 통과하는 데 3분 반이 걸렸고, 재시도도 필요했습니다. 데모가 아닌 실제 고보안 페이지는 더 까다롭습니다. 마법이 아니라, 조건이 맞는 도구입니다.
 
 다음에 웹에서 자료를 모을 일이 생기면, 도구를 고르기 전에 한 가지를 먼저 물어보시면 어떨까요? "이 도구는 사이트가 바뀌어도 살아남을까요?" 혼자 만든 도구 하나가 인프라의 균형을 흔들었습니다. 회사 크기가 아니라 속도와 타이밍이 승부를 가르는 시대입니다!
+
+원본 링크: [https://www.threads.com/@jisang0914/post/DXmUnGNGo4z?xmt=AQF0Q3kl2ewaVkDCPcvcko93bmmfz99sltOJ8LFbOk_S1BkFruSr3z0KY_P01E8Io432ygCV&slof=1](https://www.threads.com/@jisang0914/post/DXmUnGNGo4z?xmt=AQF0Q3kl2ewaVkDCPcvcko93bmmfz99sltOJ8LFbOk_S1BkFruSr3z0KY_P01E8Io432ygCV&slof=1)
 

@@ -4,7 +4,7 @@ date: 2026-02-19T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "BMAD-METHOD는 여러 전문 AI 에이전트가 함께 계획하고 토론하며, 사람이 판단을 주도하도록 돕는 애자일 AI 개발 방법론입니다. 작은 변경은 빠르게 구현하고 복잡한 작업은 단계적으로 계획하며, 결정과 맥락을 이어 가며 소프트웨어를 만들고 검증합니다."
+description: "BMAD-METHOD는 여러 전문 AI 에이전트가 토론하고 명시적으로 결정을 기록해 아이디어를 소프트웨어로 구현하는 애자일 개발 방법론입니다. 작은 변경은 빠르게, 복잡한 작업은 체계적으로 계획하며, 사람은 판단권을 유지한 채 계획·구현·검증·조정을 반복합니다."
 featured_image: "image_7617218ddea0aac2f7a2966e.webp"
 notion_id: "30b1bab9-e3f8-813e-971a-e7f3d9522bda"
 ---
@@ -12,11 +12,13 @@ notion_id: "30b1bab9-e3f8-813e-971a-e7f3d9522bda"
 # BMAD-METHOD: 에이전트끼리 대화하게 하면, 생각이 그대로 코드가 됩니다
 
 > **Summary**
-> BMAD-METHOD는 여러 전문 AI 에이전트가 함께 계획하고 토론하며, 사람이 판단을 주도하도록 돕는 애자일 AI 개발 방법론입니다. 작은 변경은 빠르게 구현하고 복잡한 작업은 단계적으로 계획하며, 결정과 맥락을 이어 가며 소프트웨어를 만들고 검증합니다.
+> BMAD-METHOD는 여러 전문 AI 에이전트가 토론하고 명시적으로 결정을 기록해 아이디어를 소프트웨어로 구현하는 애자일 개발 방법론입니다. 작은 변경은 빠르게, 복잡한 작업은 체계적으로 계획하며, 사람은 판단권을 유지한 채 계획·구현·검증·조정을 반복합니다.
 
 ---
 
 - BMAD-METHOD는 아이디어를 동작하는 소프트웨어로 바꾸는 애자일 AI 개발 방법론입니다.
+GitHub 저장소: [https://github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+
 - 핵심은 여러 전문 에이전트가 한 세션에서 토론하며 계획을 세우는 것입니다. 결정은 명시적으로 남고, 맥락은 다음 작업으로 이어집니다.
 - 작은 변경은 바로 빌드로, 큰 일은 깊이 있는 계획으로 — 일의 크기에 맞게 과정이 조절됩니다.
 ![Image](image_7617218ddea0aac2f7a2966e.webp)
@@ -87,4 +89,6 @@ V7은 미리보기 알파 단계입니다. 스킬 방식으로 설치하고, 202
 ## 맺음말
 
 AI에게 일을 맡기는 것과, AI와 함께 일하는 것은 다릅니다. BMAD-METHOD는 후자를 위한 방법입니다. 에이전트끼리 대화하게 하고, 결정은 명시적으로 남기고, 맥락은 이어가면, 생각은 그대로 코드가 됩니다!
+
+원본 링크: [https://github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
 

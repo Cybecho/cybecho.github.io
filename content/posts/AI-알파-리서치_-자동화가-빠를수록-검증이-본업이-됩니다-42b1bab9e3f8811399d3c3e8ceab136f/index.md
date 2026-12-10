@@ -4,7 +4,7 @@ date: 2026-12-03T00:00:00.000Z
 draft: false
 tags: ["AI","인사이트","이론"]
 series: ["Essays"]
-description: "AI 자동화 알파 리서치를 1년 넘게 실운용한 회고의 핵심을 정리했습니다. 과최적화, 보상 해킹, 시장 구조 변화 같은 취약성과 북을 잠시 접은 이유까지 담았습니다."
+description: "AI 자동화는 전략 아이디어 생성과 백테스트를 빠르게 하지만, 후보가 많을수록 과최적화와 데이터 스누핑 위험도 커집니다. 실전 성과를 지키려면 엄격한 검증, 재현 가능한 기록, 리스크 모니터링과 중단 기준을 갖춰야 하며, 자동화가 빨라질수록 잘못된 전략을 가려내는 인간의 판단이 더욱 중요합니다."
 featured_image: "image_888e1524a0d061619f958e54.webp"
 notion_id: "42b1bab9-e3f8-8113-99d3-c3e8ceab136f"
 ---
@@ -12,7 +12,7 @@ notion_id: "42b1bab9-e3f8-8113-99d3-c3e8ceab136f"
 # AI 알파 리서치: 자동화가 빠를수록 검증이 본업이 됩니다
 
 > **Summary**
-> AI 자동화 알파 리서치를 1년 넘게 실운용한 회고의 핵심을 정리했습니다. 과최적화, 보상 해킹, 시장 구조 변화 같은 취약성과 북을 잠시 접은 이유까지 담았습니다.
+> AI 자동화는 전략 아이디어 생성과 백테스트를 빠르게 하지만, 후보가 많을수록 과최적화와 데이터 스누핑 위험도 커집니다. 실전 성과를 지키려면 엄격한 검증, 재현 가능한 기록, 리스크 모니터링과 중단 기준을 갖춰야 하며, 자동화가 빨라질수록 잘못된 전략을 가려내는 인간의 판단이 더욱 중요합니다.
 
 ---
 
@@ -23,7 +23,8 @@ notion_id: "42b1bab9-e3f8-8113-99d3-c3e8ceab136f"
 
 전략 후보를 하루에 수백 개 만들 수 있다면 수익도 그만큼 늘까요? 실운용 1년을 넘긴 회고의 답은 반대에 가깝습니다. 자동화는 강력하지만 동시에 취약합니다. 빨라진 것은 탐색이고, 어려워진 것은 검증입니다!
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=wqhnFX_HZk4)
+습니다.
+</video>
 
 ## 자동화는 어디서 강할까요?
 
@@ -55,4 +56,6 @@ flowchart LR
 ```
 
 결론은 이렇습니다. AI 알파 리서치의 본업은 전략을 많이 만드는 일이 아니라, 틀린 전략을 빨리 버리는 일입니다. 자동화 속도가 오를수록 검증의 가치는 더 커집니다. 탐색은 기계에게 맡기되, 버리는 기준만큼은 사람이 설계하고 지켜야 합니다. 그 기준이 무너지면 빠른 시스템은 빠른 손실로 바뀝니다. 검증은 속도의 반대가 아니라 속도를 지키는 장치입니다!
+
+원본 링크: [https://www.linkedin.com/pulse/ai-%EA%B8%B0%EB%B0%98-%EC%9E%90%EB%8F%99%ED%99%94%EB%90%9C-%EC%95%8C%ED%8C%8C-%EB%A6%AC%EC%84%9C%EC%B9%98%EB%8A%94-%EA%B0%95%EB%A0%A5%ED%95%98%EC%A7%80%EB%A7%8C-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%B7%A8%EC%95%BD%ED%95%98%EB%8B%A4-%EC%8B%A4%EC%9A%B4%EC%9A%A9-1%EB%85%84%EB%B6%80%ED%84%B0-%EB%B6%81%EC%9D%84-%EC%9E%A0%EC%8B%9C-%EC%A0%91%EA%B8%B0%EA%B9%8C%EC%A7%80%EC%9D%98-yeachan-heo-olybc?utm_source=share&utm_medium=member_ios&utm_campaign=share_via](https://www.linkedin.com/pulse/ai-%EA%B8%B0%EB%B0%98-%EC%9E%90%EB%8F%99%ED%99%94%EB%90%9C-%EC%95%8C%ED%8C%8C-%EB%A6%AC%EC%84%9C%EC%B9%98%EB%8A%94-%EA%B0%95%EB%A0%A5%ED%95%98%EC%A7%80%EB%A7%8C-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%B7%A8%EC%95%BD%ED%95%98%EB%8B%A4-%EC%8B%A4%EC%9A%B4%EC%9A%A9-1%EB%85%84%EB%B6%80%ED%84%B0-%EB%B6%81%EC%9D%84-%EC%9E%A0%EC%8B%9C-%EC%A0%91%EA%B8%B0%EA%B9%8C%EC%A7%80%EC%9D%98-yeachan-heo-olybc?utm_source=share&utm_medium=member_ios&utm_campaign=share_via)
 

@@ -4,7 +4,7 @@ date: 2026-06-02T00:00:00.000Z
 draft: false
 tags: ["agent","image-generation"]
 series: ["AI Media"]
-description: "코덱스로 슬라이드를 만들 때는 발표 후 수정 빈도와 디자인 요구에 따라 방식을 선택해야 합니다. 코드 기반 공식 스킬은 편집과 검수에 유리하고 추가 비용이 없지만 디자인이 평범할 수 있으며, 이미지 기반 스킬은 더 화려한 결과물을 내지만 수정 시 재생성이 필요하고 비용과 품질 변동이 따릅니다. 반복 발행에는 일관된 템플릿 방식도 적합합니다."
+description: "코덱스의 슬라이드 제작 방식은 편집 가능한 코드 기반과 화려하지만 수정이 어려운 이미지 기반으로 나뉩니다. 발표 후 자주 고칠 자료는 코드 기반, 시각적 완성도가 우선인 자료는 이미지 기반, 반복 제작과 일관성이 중요한 자료는 템플릿 방식을 선택하는 것이 좋습니다. 비용과 결과의 일관성도 함께 고려해야 합니다."
 featured_image: "image_7b17db76014cf21b4012b0ed.webp"
 notion_id: "3731bab9-e3f8-81c4-a49b-d9c897679ea7"
 ---
@@ -12,7 +12,7 @@ notion_id: "3731bab9-e3f8-81c4-a49b-d9c897679ea7"
 # Codex: 슬라이드 이미지, 예쁘게 뽑는 길과 고쳐 쓰는 길은 다릅니다
 
 > **Summary**
-> 코덱스로 슬라이드를 만들 때는 발표 후 수정 빈도와 디자인 요구에 따라 방식을 선택해야 합니다. 코드 기반 공식 스킬은 편집과 검수에 유리하고 추가 비용이 없지만 디자인이 평범할 수 있으며, 이미지 기반 스킬은 더 화려한 결과물을 내지만 수정 시 재생성이 필요하고 비용과 품질 변동이 따릅니다. 반복 발행에는 일관된 템플릿 방식도 적합합니다.
+> 코덱스의 슬라이드 제작 방식은 편집 가능한 코드 기반과 화려하지만 수정이 어려운 이미지 기반으로 나뉩니다. 발표 후 자주 고칠 자료는 코드 기반, 시각적 완성도가 우선인 자료는 이미지 기반, 반복 제작과 일관성이 중요한 자료는 템플릿 방식을 선택하는 것이 좋습니다. 비용과 결과의 일관성도 함께 고려해야 합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3731bab9-e3f8-81c4-a49b-d9c897679ea7"
 - 그래서 고르기 전에, 발표 뒤에 고칠 일이 있을지를 먼저 물어봐야 합니다.
 ![Image](image_7b17db76014cf21b4012b0ed.webp)
 
+GitHub 저장소: [https://github.com/openai/codex](https://github.com/openai/codex)
 발표 자료 하나 만들어달라고 했는데, 받아든 파일을 열어보니 글자 하나 고치려고 다시 처음부터 만들어야 했던 적 있으시죠? 슬라이드를 만드는 일 자체는 쉬워졌습니다. 어려운 건 그 다음입니다. 만든 뒤에 고칠 수 있느냐는 질문입니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=srNeZzdn7ik)
@@ -77,4 +78,6 @@ flowchart TD
 ```
 
 예쁜 결과물을 원하면 이미지에 맡기고, 고칠 여지를 남기려면 코드에 맡기면 됩니다. 둘 다 코덱스 안에서 돌아가니, 고르는 기준은 기술이 아니라 발표 뒤의 내 일정입니다.
+
+원본 링크: [https://www.linkedin.com/mwlite/feed/posts/jyoung105_codex-%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B4%80%EB%A0%A8-%EB%91%90-%EA%B0%80%EC%A7%80-%EC%A4%80%EB%B9%84%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%96%B4%EC%A0%9C-activity-7460840114970345472-AS8k?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link](https://www.linkedin.com/mwlite/feed/posts/jyoung105_codex-%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B4%80%EB%A0%A8-%EB%91%90-%EA%B0%80%EC%A7%80-%EC%A4%80%EB%B9%84%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%96%B4%EC%A0%9C-activity-7460840114970345472-AS8k?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link)
 

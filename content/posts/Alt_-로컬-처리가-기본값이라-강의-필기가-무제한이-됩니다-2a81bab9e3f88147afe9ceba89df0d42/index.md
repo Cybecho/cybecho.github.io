@@ -4,7 +4,7 @@ date: 2025-11-11T00:00:00.000Z
 draft: false
 tags: ["AI","local-llm","Util"]
 series: ["On-Device AI"]
-description: "Alt는 로컬 AI로 강의와 회의를 실시간 전사하고 요약하는 필기 앱입니다. 저장 당시 무료와 PC 저장 주장을 현재 오프라인 무료 무제한, 유료 Pro와 Edu, 클라우드 동기화 조건과 구분했습니다."
+description: "Alt는 강의와 회의를 기기에서 실시간 전사하고 요약하는 로컬 AI 필기 앱으로, 오프라인 무료 무제한 기능을 제공한다. 현재는 유료 Pro·Edu 플랜과 클라우드 동기화도 제공하므로, 로컬 저장과 유료·동기화 기능의 차이를 확인할 필요가 있다."
 featured_image: "image_71a7b4ec60731e73ce134eae.webp"
 notion_id: "2a81bab9-e3f8-8147-afe9-ceba89df0d42"
 ---
@@ -12,7 +12,7 @@ notion_id: "2a81bab9-e3f8-8147-afe9-ceba89df0d42"
 # Alt: 로컬 처리가 기본값이라 강의 필기가 무제한이 됩니다
 
 > **Summary**
-> Alt는 로컬 AI로 강의와 회의를 실시간 전사하고 요약하는 필기 앱입니다. 저장 당시 무료와 PC 저장 주장을 현재 오프라인 무료 무제한, 유료 Pro와 Edu, 클라우드 동기화 조건과 구분했습니다.
+> Alt는 강의와 회의를 기기에서 실시간 전사하고 요약하는 로컬 AI 필기 앱으로, 오프라인 무료 무제한 기능을 제공한다. 현재는 유료 Pro·Edu 플랜과 클라우드 동기화도 제공하므로, 로컬 저장과 유료·동기화 기능의 차이를 확인할 필요가 있다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "2a81bab9-e3f8-8147-afe9-ceba89df0d42"
 ![Image](image_71a7b4ec60731e73ce134eae.webp)
 
 긴 강의를 듣다 보면 필기 속도가 교수님 말씀 속도를 따라가지 못하는 순간이 옵니다. 녹음 파일은 남았는데 다시 듣기는 막막하고, AI 회의록은 월 사용 시간 제한에 먼저 걸리기도 합니다. 시간 제한 없이 받아 적어 주는 도구가 있으면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=v2gtwoQFnTw)
 
 ## 로컬에서 돌리면 무엇이 달라질까요?
 
@@ -52,4 +50,6 @@ flowchart LR
     C[현재 공식 페이지] --> D[오프라인 무료 무제한]
     C --> E[유료 플랜과 동기화]
 ```
+
+원본 링크: [https://news.hada.io/topic?id=24159](https://news.hada.io/topic?id=24159)
 

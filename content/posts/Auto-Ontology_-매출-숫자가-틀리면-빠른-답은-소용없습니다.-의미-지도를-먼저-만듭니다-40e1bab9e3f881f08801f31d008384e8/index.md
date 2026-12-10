@@ -4,7 +4,7 @@ date: 2026-11-04T00:00:00.000Z
 draft: false
 tags: ["agent","mcp"]
 series: ["AI Harness"]
-description: "Auto Ontology는 데이터베이스의 스키마·값·쿼리 기록을 바탕으로 비즈니스 용어, 컬럼, 조인, 계산식, 출처를 연결한 의미 지도를 자동 생성합니다. 사람이 검수·인증한 정의를 바탕으로 에이전트가 SQL과 근거를 제시하며 답하고, 데이터가 부족하면 모른다고 응답합니다. MCP·CLI·REST API와 여러 데이터베이스를 지원하지만, 초안을 반드시 검수하고 설치 및 보안 요구사항을 고려해야 합니다."
+description: "Auto Ontology erstellt aus Datenbankschemata, Werten und Abfrageprotokollen eine semantische Karte mit Begriffen, Spalten, Beziehungen und geprüften Berechnungen. Menschen prüfen und zertifizieren die Vorschläge, bevor Agenten die Karte nutzen, um Fragen mit SQL und nachvollziehbaren Belegen zu beantworten – oder fehlende Daten offen einzugestehen. Die Lösung bietet Anbindungen über MCP, CLI und REST, erfordert jedoch sorgfältige Prüfung und sichere Bereitstellung."
 featured_image: "image_1f899e5f34911757de24a043.webp"
 notion_id: "40e1bab9-e3f8-81f0-8801-f31d008384e8"
 ---
@@ -12,7 +12,7 @@ notion_id: "40e1bab9-e3f8-81f0-8801-f31d008384e8"
 # Auto Ontology: 매출 숫자가 틀리면 빠른 답은 소용없습니다. 의미 지도를 먼저 만듭니다
 
 > **Summary**
-> Auto Ontology는 데이터베이스의 스키마·값·쿼리 기록을 바탕으로 비즈니스 용어, 컬럼, 조인, 계산식, 출처를 연결한 의미 지도를 자동 생성합니다. 사람이 검수·인증한 정의를 바탕으로 에이전트가 SQL과 근거를 제시하며 답하고, 데이터가 부족하면 모른다고 응답합니다. MCP·CLI·REST API와 여러 데이터베이스를 지원하지만, 초안을 반드시 검수하고 설치 및 보안 요구사항을 고려해야 합니다.
+> Auto Ontology erstellt aus Datenbankschemata, Werten und Abfrageprotokollen eine semantische Karte mit Begriffen, Spalten, Beziehungen und geprüften Berechnungen. Menschen prüfen und zertifizieren die Vorschläge, bevor Agenten die Karte nutzen, um Fragen mit SQL und nachvollziehbaren Belegen zu beantworten – oder fehlende Daten offen einzugestehen. Die Lösung bietet Anbindungen über MCP, CLI und REST, erfordert jedoch sorgfältige Prüfung und sichere Bereitstellung.
 
 ---
 
@@ -85,4 +85,6 @@ Auto Ontology는 에이전트에게 맥락을 건네는 통로를 세 가지로 
 또 하나, 보안 경계가 있습니다. 웹 앱과 MCP 서버는 공개 영역에 두되, 백엔드와 수집 서비스는 사설망 안에 두라고 안내합니다. 연결 정보는 볼트에 넣어두는 선택지도 있습니다. 예측 질문 기능은 외부 예측 서비스를 쓰는데, 연결된 테이블을 업로드하므로 조직의 데이터 검토를 먼저 거치라고 적혀 있습니다.
 
 숫자 하나가 틀리면 회의가 흔들립니다. AI가 빨리 답하는 것보다, 어떤 정의로 답했는지 보여주는 것이 먼저입니다! 의미 지도를 만들고, 사람이 인증하고, 에이전트는 그 위에서만 답하는 순서. 데이터 질문을 AI에게 맡기기 전에, 이 순서를 한 번 점검해보면 어떨까요?
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DfS2c0uD6F0](https://www.threads.com/@choi.openai/post/DfS2c0uD6F0)
 

@@ -4,7 +4,7 @@ date: 2026-03-18T00:00:00.000Z
 draft: false
 tags: ["rag","coding"]
 series: ["AI Harness"]
-description: "OpenDataLoader PDF는 PDF를 구조가 살아 있는 마크다운과 JSON으로 바꿔주는 무료 오픈소스 파서로, RAG 파이프라인에 넣기 전 전처리 단계입니다. 2단 레이아웃의 읽기 순서와 표 구조를 유지하고 머리말·바닥글 잡음을 걸러내며, 요소마다 좌표가 붙어 답의 출처를 정확히 가리킬 수 있습니다. 로컬 CPU만으로 빠르고 결정적으로 동작하고, 복잡한 표·스캔·수식은 하이브리드 모드로 넘기면 됩니다."
+description: "OpenDataLoader PDF는 PDF를 구조를 유지한 마크다운·JSON 등으로 변환해 토큰 사용을 줄이고 RAG 답변의 근거와 인용 정확도를 높이는 무료 오픈소스 도구입니다. CPU 기반 로컬 처리와 스캔본·복잡한 문서를 위한 하이브리드 모드를 지원하며, 숨은 텍스트 필터링과 PDF 접근성 개선 기능도 제공합니다."
 featured_image: "image_80116218fbaaa55ab5ae40bb.webp"
 notion_id: "3271bab9-e3f8-818f-8e38-e1532fa41f7a"
 ---
@@ -12,7 +12,7 @@ notion_id: "3271bab9-e3f8-818f-8e38-e1532fa41f7a"
 # OpenDataLoader PDF: PDF를 마크다운으로 미리 다듬으면, 토큰도 답도 아낍니다
 
 > **Summary**
-> OpenDataLoader PDF는 PDF를 구조가 살아 있는 마크다운과 JSON으로 바꿔주는 무료 오픈소스 파서로, RAG 파이프라인에 넣기 전 전처리 단계입니다. 2단 레이아웃의 읽기 순서와 표 구조를 유지하고 머리말·바닥글 잡음을 걸러내며, 요소마다 좌표가 붙어 답의 출처를 정확히 가리킬 수 있습니다. 로컬 CPU만으로 빠르고 결정적으로 동작하고, 복잡한 표·스캔·수식은 하이브리드 모드로 넘기면 됩니다.
+> OpenDataLoader PDF는 PDF를 구조를 유지한 마크다운·JSON 등으로 변환해 토큰 사용을 줄이고 RAG 답변의 근거와 인용 정확도를 높이는 무료 오픈소스 도구입니다. CPU 기반 로컬 처리와 스캔본·복잡한 문서를 위한 하이브리드 모드를 지원하며, 숨은 텍스트 필터링과 PDF 접근성 개선 기능도 제공합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3271bab9-e3f8-818f-8e38-e1532fa41f7a"
 - 로컬에서 CPU만으로 돌고, 어려운 문서는 하이브리드 모드로 넘기면 됩니다.
 ![Image](image_80116218fbaaa55ab5ae40bb.webp)
 
+GitHub 저장소: [https://github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 보고서 PDF 한 권을 통째로 AI에게 물어본 적 있으시죠? 답은 돌아왔는데, 근거가 엉뚱한 페이지에서 온 것 같고, 토큰은 생각보다 훨씬 많이 나갔습니다. 문제는 모델이 아니라, PDF를 그대로 넣은 순서였습니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=Pnwfzloz8eU)
@@ -116,4 +117,6 @@ flowchart LR
 자바 11 이상이 꼭 필요합니다. 파이썬만 설치하면 안 됩니다. 워드·엑셀·파워포인트는 처리하지 못합니다. PDF 전용입니다. 하이브리드 모드는 첫 시작이 느립니다. 모델 다운로드 시간을 감안해야 합니다. 벤치마크 1위는 자체 측정 결과입니다. 내 문서에서는 직접 비교해 보는 게 맞습니다.
 
 PDF를 통째로 넣는 대신, 구조부터 다듬어 넣는 습관이 토큰도 아끼고 답도 정확하게 만듭니다. 다음에 두꺼운 보고서를 AI에게 맡기기 전에, 마크다운 한 장부터 만들어 보시면 어떨까요?
+
+원본 링크: [https://github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 

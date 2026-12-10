@@ -4,7 +4,7 @@ date: 2025-08-07T11:01:00.000Z
 draft: false
 tags: ["Claude","coding"]
 series: ["AI Harness"]
-description: "슈퍼클로드와 제미나이 CLI의 결합으로 강력한 AI 코딩 환경이 구축되었다. 슈퍼클로드는 16개의 슬래시 커맨드와 11개의 전문가 페르소나를 통해 개발 과정을 지원하며, 제미나이는 방대한 컨텍스트를 제공하여 토큰 소모 문제를 해결한다. 이 조합은 개발자에게 새로운 경험을 선사하며, 설치 및 설정 방법도 자세히 설명되어 있다."
+description: "슈퍼클로드의 명령어, 페르소나, MCP를 제미나이 CLI의 방대한 컨텍스트와 결합하는 방법을 소개한다. 슈퍼클로드의 지침 파일과 커맨드를 Gemini 설정 폴더로 옮기고, 파일 참조를 수정한 뒤 커맨드를 TOML 형식으로 변환해 /sc 명령을 사용할 수 있게 한다. 이를 통해 두 도구의 장점을 활용한 AI 코딩 환경을 구축할 수 있지만, Gemini CLI의 불안정성은 유의해야 한다."
 featured_image: "image_678dcbdf86701da481bb296b.webp"
 notion_id: "2481bab9-e3f8-808a-9c76-ed03d482aaba"
 ---
@@ -12,11 +12,13 @@ notion_id: "2481bab9-e3f8-808a-9c76-ed03d482aaba"
 # Super Claude + Gemini CLI 강력한 기능을 Gemini의 방대한 Context에서 사용해보자.
 
 > **Summary**
-> 슈퍼클로드와 제미나이 CLI의 결합으로 강력한 AI 코딩 환경이 구축되었다. 슈퍼클로드는 16개의 슬래시 커맨드와 11개의 전문가 페르소나를 통해 개발 과정을 지원하며, 제미나이는 방대한 컨텍스트를 제공하여 토큰 소모 문제를 해결한다. 이 조합은 개발자에게 새로운 경험을 선사하며, 설치 및 설정 방법도 자세히 설명되어 있다.
+> 슈퍼클로드의 명령어, 페르소나, MCP를 제미나이 CLI의 방대한 컨텍스트와 결합하는 방법을 소개한다. 슈퍼클로드의 지침 파일과 커맨드를 Gemini 설정 폴더로 옮기고, 파일 참조를 수정한 뒤 커맨드를 TOML 형식으로 변환해 /sc 명령을 사용할 수 있게 한다. 이를 통해 두 도구의 장점을 활용한 AI 코딩 환경을 구축할 수 있지만, Gemini CLI의 불안정성은 유의해야 한다.
 
 ---
 
 ![Image](image_678dcbdf86701da481bb296b.webp)
+
+GitHub 저장소: [https://github.com/SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework)
 
 ## 슈퍼클로드의 정교함과 제미나이의 광활함을 한 곳에 담다
 

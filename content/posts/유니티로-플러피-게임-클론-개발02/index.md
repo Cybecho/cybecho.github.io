@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "프리팹을 특정 초 후에 삭제하는 방법과 UI 생성 방법을 설명하며, 점수를 증가시키는 콜라이더 생성 및 게임 오버 씬 설정에 대한 내용을 포함하고 있습니다. 코드 예시를 통해 점수를 화면에 표시하고, 트리거 설정을 통해 점수를 증가시키는 방법을 설명합니다."
-featured_image: "image_601ebd34294b.png"
+featured_image: "image_b0c618c6634eb6fd5eba4c22.webp"
 notion_id: "b4b74f0f-fe84-4f61-9ef2-1f438c04a435"
 ---
 
@@ -16,11 +16,9 @@ notion_id: "b4b74f0f-fe84-4f61-9ef2-1f438c04a435"
 
 ---
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=EqoU1PodQQ4&t=460s)
-
 # 프리팹 수정 후 오버라이즈 꼭 Apply
 
-![Image](image_601ebd34294b.png)
+![Image](image_b0c618c6634eb6fd5eba4c22.webp)
 
 ```c#
 //제네레이터 내부 스크립트 파일에서 특정 초 이상 지나가면 오브젝트를 삭제하는 코드
@@ -33,11 +31,11 @@ Destroy(newpipe,5.0f);
 
 하이어라키에서 우클릭 - UI - Canvas
 
-![Image](image_6dfe5611d611.png)
+![Image](image_8fa13ab0d14e2caa96161f2b.webp)
 
 
 > 🔥 **Rect Transform?**
-> ![Image](image_f3613ccb3516.png)
+> ![Image](image_1844ee7f3291f983878dfc29.webp)
 >
 > 특정 좌표를 기준점으로 상대적인 위치값을 가지는것. 따라서 각기다른 화면비율에따라 UI 위치가 유동적으로 변함
 >
@@ -81,7 +79,7 @@ public class Score : MonoBehaviour
 
 Prefab 내부에 Empty 생성하여 Box Collider 생성
 
-![Image](image_7ed12b99a085.png)
+![Image](image_1ef3b07994e56fc72717debb.webp)
 
 Is Trigger를 선택해둬야 콜라이더가 아니라 트리거 설정이되서 물리적 충돌이 생기지 않는다
 
@@ -106,5 +104,5 @@ public class ScoreUp : MonoBehaviour
 
 게임오버 씬 생성하고 UI 캔버스 생성하고 패널 추가하여 백그라운드 추가 후 Image추가해서 사진넣을때 Preserve Aspect 추가해두면 이미지 비율에 맞게 크기 설정 가능
 
-![Image](image_2bea81aba342.png)
+![Image](image_ebe8246822728330454f2edd.webp)
 

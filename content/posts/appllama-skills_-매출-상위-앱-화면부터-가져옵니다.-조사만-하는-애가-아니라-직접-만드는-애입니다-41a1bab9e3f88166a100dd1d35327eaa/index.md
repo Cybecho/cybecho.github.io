@@ -21,9 +21,8 @@ notion_id: "41a1bab9-e3f8-8166-a100-dd1d35327eaa"
 - 다만 조사용 MCP는 유료이고, 화면은 패턴만 가져오고 1:1 복사는 피해야 합니다.
 ![Image](image_bf7a1bd7df14970a8dc4e502.webp)
 
+GitHub 저장소: [https://github.com/Appllama/appllama-skills](https://github.com/Appllama/appllama-skills)
 "부업으로 앱 하나 만들어볼까?" 마음먹고 AI한테 화면을 만들어달라고 한 적 있으시죠? 그런데 나온 화면이 어딘가 어색합니다. 버튼 위치도, 가격 화면도, 뭔가 앱 같지가 않습니다. 그럴 때 돈 버는 앱은 어떻게 했는지 먼저 보면 됩니다. 이미 답이 나와 있는 곳에서 시작하는 게 빠릅니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=lkwX_kc0NS8)
 
 ## 돈 버는 앱은 화면부터 다릅니다
 
@@ -75,4 +74,6 @@ flowchart TD
 별 개수도 눈에 띕니다! 클립 시점에는 5,126개였는데, 지금 확인하니 5,633개까지 늘었습니다. 공개된 지 석 달 만에 이 정도 관심이 모였다는 뜻입니다.
 
 돈 버는 앱의 화면은 답안지가 아니라 교과서입니다. 베껴 쓰는 게 아니라, 왜 그렇게 만들었는지 읽고 자기 앱에 맞게 다시 그리는 게 순서입니다!
+
+원본 링크: [https://x.com/dopamine_crypto/status/2121849427908526339?a=iug-6ZiaBsLXZ1aeuVY&s=09](https://x.com/dopamine_crypto/status/2121849427908526339?a=iug-6ZiaBsLXZ1aeuVY&s=09)
 

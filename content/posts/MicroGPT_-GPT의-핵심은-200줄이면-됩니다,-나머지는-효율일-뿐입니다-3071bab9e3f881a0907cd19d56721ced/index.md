@@ -4,7 +4,7 @@ date: 2026-02-15T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["AI Harness"]
-description: "외부 라이브러리 없이 파이썬 표준 라이브러리만으로 데이터셋 준비부터 토큰화, 자동 미분, GPT 구조, Adam 학습과 추론까지 구현한 200줄짜리 MicroGPT를 소개합니다. 작은 모델을 통해 GPT의 핵심 알고리즘을 직접 살펴볼 수 있으며, 대규모 모델도 같은 기본 구조에 효율성을 더한 것임을 보여줍니다."
+description: "외부 라이브러리 없이 파이썬 표준 라이브러리만으로 GPT의 학습과 추론에 필요한 데이터 처리, 토큰화, 자동 미분, 모델, 최적화 과정을 200줄 안에 구현할 수 있습니다. 작은 이름 데이터셋을 학습하는 이 예제는 GPT의 핵심 알고리즘이 간결하고 이해 가능한 절차임을 보여줍니다."
 featured_image: "image_ccbf68a27db6de96c0fdddf5.webp"
 notion_id: "3071bab9-e3f8-81a0-907c-d19d56721ced"
 ---
@@ -12,7 +12,7 @@ notion_id: "3071bab9-e3f8-81a0-907c-d19d56721ced"
 # MicroGPT: GPT의 핵심은 200줄이면 됩니다, 나머지는 효율일 뿐입니다
 
 > **Summary**
-> 외부 라이브러리 없이 파이썬 표준 라이브러리만으로 데이터셋 준비부터 토큰화, 자동 미분, GPT 구조, Adam 학습과 추론까지 구현한 200줄짜리 MicroGPT를 소개합니다. 작은 모델을 통해 GPT의 핵심 알고리즘을 직접 살펴볼 수 있으며, 대규모 모델도 같은 기본 구조에 효율성을 더한 것임을 보여줍니다.
+> 외부 라이브러리 없이 파이썬 표준 라이브러리만으로 GPT의 학습과 추론에 필요한 데이터 처리, 토큰화, 자동 미분, 모델, 최적화 과정을 200줄 안에 구현할 수 있습니다. 작은 이름 데이터셋을 학습하는 이 예제는 GPT의 핵심 알고리즘이 간결하고 이해 가능한 절차임을 보여줍니다.
 
 ---
 
@@ -21,11 +21,11 @@ notion_id: "3071bab9-e3f8-81a0-907c-d19d56721ced"
 - 핵심은 단순합니다. 이 파일이 알고리즘의 전부이고, 나머지는 효율일 뿐입니다!
 ![Image](image_ccbf68a27db6de96c0fdddf5.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=kCc8FmEb1nY)
+
 ## GPT 내부를 보고 싶어 코드를 열어본 적 있으시죠?
 
 GPT가 어떻게 글을 쓰는지 궁금해서 코드를 열어본 적 있으시죠? 그런데 마주치는 건 수천 줄의 프레임워크 코드와 수백 개의 파일입니다. 어디가 모델이고 어디가 학습인지, 경계가 안 보입니다. 그런데 200줄이면 된다고요? 의존성 하나 없이, 파이썬 표준 라이브러리만으로 GPT의 전부를 담은 파일이 나왔습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 
 ## 200줄 안에 뭐가 들어 있을까요?
 
@@ -85,4 +85,6 @@ flowchart LR
 ## 이 파일이 주는 메시지
 
 이 파일이 알고리즘의 전부이고, 나머지는 효율일 뿐입니다. 거대한 모델을 볼 때의 두려움은, 알고 보면 절차를 끝까지 읽어본 적이 없어서 생기는 경우가 많습니다. 200줄을 한 번 끝까지 읽어보시면, GPT가 마법이 아니라 읽을 수 있는 절차라는 게 보입니다. 그 다음부터는 큰 모델도 같은 뼈대에 살을 붙인 것이라는 감이 잡히실 겁니다.
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DUvr2bvjlK3?xmt=AQF0Pism6ARAHnD4Odwlep-0Kq4E2wioO6LIxBsRvWya4PGF8Jm3_kt2Q5v6M-I6GDDBKV0Y&slof=1](https://www.threads.com/@choi.openai/post/DUvr2bvjlK3?xmt=AQF0Pism6ARAHnD4Odwlep-0Kq4E2wioO6LIxBsRvWya4PGF8Jm3_kt2Q5v6M-I6GDDBKV0Y&slof=1)
 

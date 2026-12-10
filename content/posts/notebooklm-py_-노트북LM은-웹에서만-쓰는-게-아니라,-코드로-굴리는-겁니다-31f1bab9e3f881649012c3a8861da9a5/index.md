@@ -21,9 +21,8 @@ notion_id: "31f1bab9-e3f8-8164-9012-c3a8861da9a5"
 - 비공식이라 구글 내부 API가 바뀌면 언제든 막힐 수 있습니다. 프로토타입·연구·개인 프로젝트용으로 쓰는 게 맞습니다.
 ![Image](image_5a25ec667d1b6ff10a245307.webp)
 
+GitHub 저장소: [https://github.com/teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)
 노트북LM에 자료 30개를 올린 적 있으시죠? PDF 하나, 유튜브 링크 하나, 클릭하고 기다리고, 또 클릭하고 기다리고. 분석 자체는 좋은데, 손이 먼저 지칩니다. 웹 UI는 호텔 로비와 비슷합니다. 안내받는 대로만 움직일 수 있죠. 그런데 마스터키가 있다면 어떨까요? 모든 층에 직접 들어가는 것처럼, 숨겨진 기능까지 코드로 부릴 수 있다면요!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=usTeU4Uh0iM)
 
 ## 웹에서만 쓰던 노트북LM, 코드로 부리면 뭐가 달라질까요?
 
@@ -82,4 +81,6 @@ flowchart TD
 ```
 
 웹 UI는 로비, 코드는 마스터키입니다. 노트북LM을 매일 손으로 돌리고 있다면, 한 번쯤 코드로 부려볼 만합니다!
+
+원본 링크: [https://www.threads.com/@yeopo92/post/DVrt2iAE4P7?xmt=AQF0Iy0DPolZFpTdIRspJdsKSNvSPfdz0_lTa1AL9L-tWOW39QWcReKorDV23D32exQNGN5M&slof=1](https://www.threads.com/@yeopo92/post/DVrt2iAE4P7?xmt=AQF0Iy0DPolZFpTdIRspJdsKSNvSPfdz0_lTa1AL9L-tWOW39QWcReKorDV23D32exQNGN5M&slof=1)
 

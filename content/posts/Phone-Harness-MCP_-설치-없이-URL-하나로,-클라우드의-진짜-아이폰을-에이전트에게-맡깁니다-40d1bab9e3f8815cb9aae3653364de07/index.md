@@ -4,7 +4,7 @@ date: 2026-11-03T00:00:00.000Z
 draft: false
 tags: ["phone-automation","mcp"]
 series: ["On-Device AI"]
-description: "Phone Harness MCP는 URL 하나로 클라우드의 실제 아이폰이나 안드로이드를 AI 에이전트에 연결해 화면 확인, 터치, 입력, 앱 테스트와 반복 작업을 맡기는 서비스입니다. 설치와 케이블은 필요 없지만 안드로이드는 분당 과금, 아이폰은 월정액이며, 에이전트가 계정 권한을 그대로 사용하므로 민감한 앱과 개인정보에 주의해야 합니다."
+description: "Phone Harness MCP permite a agentes de IA controlar móviles en la nube mediante una URL, sin instalaciones ni cables, para probar aplicaciones y automatizar tareas con acciones como tocar, escribir y navegar. Ofrece emuladores Android desde 5 centavos por minuto y iPhones en la nube desde 80 dólares al mes; frente a la conexión local del móvil propio, evita configuraciones, pero implica costes y exige cautela con las cuentas y aplicaciones sensibles."
 featured_image: "image_c7bbf1980584126811b0c5b0.webp"
 notion_id: "40d1bab9-e3f8-815c-b9aa-e3653364de07"
 ---
@@ -12,7 +12,7 @@ notion_id: "40d1bab9-e3f8-815c-b9aa-e3653364de07"
 # Phone Harness MCP: 설치 없이 URL 하나로, 클라우드의 진짜 아이폰을 에이전트에게 맡깁니다
 
 > **Summary**
-> Phone Harness MCP는 URL 하나로 클라우드의 실제 아이폰이나 안드로이드를 AI 에이전트에 연결해 화면 확인, 터치, 입력, 앱 테스트와 반복 작업을 맡기는 서비스입니다. 설치와 케이블은 필요 없지만 안드로이드는 분당 과금, 아이폰은 월정액이며, 에이전트가 계정 권한을 그대로 사용하므로 민감한 앱과 개인정보에 주의해야 합니다.
+> Phone Harness MCP permite a agentes de IA controlar móviles en la nube mediante una URL, sin instalaciones ni cables, para probar aplicaciones y automatizar tareas con acciones como tocar, escribir y navegar. Ofrece emuladores Android desde 5 centavos por minuto y iPhones en la nube desde 80 dólares al mes; frente a la conexión local del móvil propio, evita configuraciones, pero implica costes y exige cautela con las cuentas y aplicaciones sensibles.
 
 ---
 
@@ -77,4 +77,6 @@ flowchart TD
 폰을 오래 내버려두면 잠들어서 터치와 입력이 거부됩니다. 그럴 땐 깨우기 도구를 먼저 써야 합니다. 아이폰 예약은 대기열 순서대로 진행되니, 급하게 필요하다면 에뮬레이터부터 시험해 보는 편이 낫습니다.
 
 설치가 사라진 자리에 과금과 권한이 남았습니다. URL 하나로 폰을 빌리는 편리함은 분명합니다. 그 편리함이 내 계정과 내 돈과 연결된다는 점만 잊지 않으면 됩니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DfRx3ZZiuPx](https://www.threads.com/@choi.openai/post/DfRx3ZZiuPx)
 

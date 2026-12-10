@@ -21,9 +21,8 @@ notion_id: "31f1bab9-e3f8-81d1-bbe2-c440583fc2f9"
 - 프롬프트 전송부터 실행 중인 작업 조종, Git 커밋·푸시, 서브에이전트 실행까지 폰에서 되며, 통신은 종단간 암호화로 보호됩니다.
 ![Image](image_a9f051d28f17af1eaac1581a.webp)
 
+GitHub 저장소: [https://github.com/Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex)
 긴 작업 하나를 Codex에 맡기고 자리를 떴는데, 중간에 방향을 바꿔야 할 때가 있으시죠? 집에 돌아갈 때까지 기다리거나, 노트북을 다시 펼쳐야 했습니다. 이제는 침대에 누워서도, 카페에서도 폰 하나로 그 작업을 이어갈 수 있습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=tk9qrk5G4RQ)
 
 ## 왜 코딩 에이전트를 폰으로 부리려고 할까요?
 
@@ -95,4 +94,6 @@ flowchart TD
 물론 아직 초기 프로젝트라는 점은 알아둬야 합니다. 저장소 안내에도 "아직 매우 초기 단계라 버그를 예상하라"는 문장이 있습니다. 백그라운드 자동 재연결은 macOS에서만 되고, 기여도 아직 적극적으로 받지 않습니다. 그래도 방향은 분명합니다. 에이전트는 맥에 두고, 손은 폰으로 움직이는 겁니다!
 
 마지막으로 하나만 확인하면 됩니다. 맥이 켜져 있고 Codex가 로그인돼 있는지요. 그 두 가지만 맞으면, 침대에서도 카페에서도 Codex는 계속 일합니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DVsJHtqiuY8](https://www.threads.com/@choi.openai/post/DVsJHtqiuY8)
 

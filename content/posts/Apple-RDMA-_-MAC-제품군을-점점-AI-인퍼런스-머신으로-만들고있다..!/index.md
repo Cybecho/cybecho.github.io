@@ -4,19 +4,21 @@ date: 2025-12-21T02:34:00.000Z
 draft: false
 tags: ["Infra"]
 series: ["Infra & Network"]
-description: "Apple은 macOS 15.2에서 Thunderbolt 5를 통해 RDMA(Remote Direct Memory Access)를 지원하기 시작하며, 이를 통해 소비자용 Mac에서도 고속 데이터 전송이 가능해진다. RDMA는 CPU 개입 없이 메모리 간 직접 전송을 가능하게 하여 성능을 극대화한다. Thunderbolt 5의 특성 덕분에 여러 대의 Mac Studio를 연결하여 통합 메모리 풀을 형성할 수 있으며, 이는 새로운 \"Edge AI Cluster\" 개념을 통해 클라우드와 온디바이스 AI의 장점을 결합한다. Apple은 RDMA를 통해 NVIDIA 의존도를 줄이고, 새로운 소프트웨어 생태계를 구축할 기회를 제공하며, 데이터 프라이버시를 강화하는 방향으로 나아가고 있다."
+description: "Apple의 Thunderbolt 5 RDMA는 여러 Mac의 통합 메모리를 연결해 대형 AI 모델을 로컬에서 추론하는 ‘Edge AI 클러스터’의 가능성을 열어준다. 전력 효율과 데이터 프라이버시가 장점이지만, 높은 비용과 제한된 거리, 미성숙한 소프트웨어 생태계는 해결해야 할 과제다."
+featured_image: "image_27dcd38957b48f16decaec49.webp"
 notion_id: "2d01bab9-e3f8-802a-b3d1-edc4cab6dc5d"
-notion_url: "https://www.notion.so/Apple-RDMA-MAC-AI-2d01bab9e3f8802ab3d1edc4cab6dc5d"
 ---
 
 # Apple RDMA : MAC 제품군을 점점 AI 인퍼런스 머신으로 만들고있다..!
 
 > **Summary**
-> Apple은 macOS 15.2에서 Thunderbolt 5를 통해 RDMA(Remote Direct Memory Access)를 지원하기 시작하며, 이를 통해 소비자용 Mac에서도 고속 데이터 전송이 가능해진다. RDMA는 CPU 개입 없이 메모리 간 직접 전송을 가능하게 하여 성능을 극대화한다. Thunderbolt 5의 특성 덕분에 여러 대의 Mac Studio를 연결하여 통합 메모리 풀을 형성할 수 있으며, 이는 새로운 "Edge AI Cluster" 개념을 통해 클라우드와 온디바이스 AI의 장점을 결합한다. Apple은 RDMA를 통해 NVIDIA 의존도를 줄이고, 새로운 소프트웨어 생태계를 구축할 기회를 제공하며, 데이터 프라이버시를 강화하는 방향으로 나아가고 있다.
+> Apple의 Thunderbolt 5 RDMA는 여러 Mac의 통합 메모리를 연결해 대형 AI 모델을 로컬에서 추론하는 ‘Edge AI 클러스터’의 가능성을 열어준다. 전력 효율과 데이터 프라이버시가 장점이지만, 높은 비용과 제한된 거리, 미성숙한 소프트웨어 생태계는 해결해야 할 과제다.
 
 ---
 
-![Image](image_2829ddfb61a1.webp)
+![Image](image_27dcd38957b48f16decaec49.webp)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=bSq54AMAH0I)
 
 ## 초기 관찰: RDMA는 무엇이 특별한가?
 
@@ -122,7 +124,7 @@ Apple의 역사적 패턴을 보면 Metal API는 2014년에 발표되고 GPU 집
 
 NVIDIA H100 한 대는 $30,000에서 $40,000이고, Mac Studio M2 Ultra 4대도 $32,000에서 $40,000으로 비슷하지만, 전력 소비는 Mac이 약 1/5 수준이다. 가격은 비슷하지만 접근성과 운영 비용에서 차이가 난다. 더 중요한 것은 Apple이 기존 시장을 정면 공격하지 않고 새로운 카테고리를 만드는 경향이 있다는 점이다. iPhone으로 모바일 컴퓨팅을 재정의했고, AirPods로 오디오 시장을 재편했으며, Apple Silicon으로 PC 아키텍처에 도전했다. RDMA over Thunderbolt도 같은 맥락에서 이해할 수 있다.
 
-![Image](image_a25bf8be900d.webp)
+![Image](image_cc3ba7802a16c917f607ef73.webp)
 
 ## 7단계: 최종 종합 - 의의와 한계
 
@@ -147,6 +149,4 @@ NVIDIA 독점에 대한 실질적 대안을 제공함으로써 시장을 다변�
 "4대의 Studio를 묶어 LLM 인퍼런싱 클러스터로 쓰기 위한 기능"이라는 해석은 매우 설득력 있다. 기술적, 전략적, 사회적 차원에서 이를 뒷받침하는 증거들이 있다. 하지만 동시에 불확실성을 포용해야 한다. 기술의 미래는 예측 불가능하다. Apple의 RDMA는 게임 체인저가 될 수도 있고, 니치 기능으로 남을 수도 있으며, 완전히 예상 밖의 용도로 사용될 수도 있다.
 
 중요한 것은 가능성이 열렸다는 것이다. AI 컴퓨팅에 새로운 경로가 생겼다. 개발자들, 연구자들, 기업들이 실험하고 혁신하고 예상치 못한 것을 발견할 기회가 생겼다. 명확한 답이 아니라 더 좋은 질문들을 가능하게 만드는 것, 그것이 기술 발전의 본질이다. Apple의 RDMA over Thunderbolt는 새로운 질문들을 던진다. AI는 어떻게 조직되어야 하는가? 컴퓨팅 파워는 누구의 것인가? 미래의 연구실은 어떤 모습일까? 창의적 작업은 어떻게 변화할까? 이 질문들에 답하는 것은 우리 모두의 몫이다. Apple은 도구를 제공했고, 이제 우리가 그것으로 무엇을 만들지 결정할 차례다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=bSq54AMAH0I)
 

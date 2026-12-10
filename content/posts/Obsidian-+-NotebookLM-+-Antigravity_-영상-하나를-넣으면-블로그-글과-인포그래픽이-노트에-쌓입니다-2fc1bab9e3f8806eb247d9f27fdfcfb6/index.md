@@ -4,7 +4,7 @@ date: 2026-02-03T23:06:00.000Z
 draft: false
 tags: ["mcp"]
 series: ["AI Harness"]
-description: "Antigravity에서 NotebookLM MCP와 Obsidian MCP를 연결하면 유튜브 영상 등을 분석해 블로그 글과 인포그래픽으로 만들고 Obsidian 노트에 자동 저장할 수 있습니다. 설치에는 별도 API 키가 필요 없지만, NotebookLM MCP가 32개 도구를 사용하는 만큼 전체 도구 수를 관리하고 필요한 서버만 켜두는 것이 중요합니다."
+description: "NotebookLM MCP와 Obsidian MCP를 Antigravity에서 연동하면 유튜브 영상 등을 분석해 블로그 글과 인포그래픽으로 만들고 Obsidian 노트에 저장할 수 있습니다. 설치는 GitHub 주소와 구글 계정 로그인을 활용하며, NotebookLM MCP가 32개 도구를 사용하므로 전체 도구 수를 관리하고 필요한 서버만 켜두는 것이 중요합니다."
 featured_image: "image_93f0f0a38cda6a24ada78bfc.webp"
 notion_id: "2fc1bab9-e3f8-806e-b247-d9f27fdfcfb6"
 ---
@@ -12,7 +12,7 @@ notion_id: "2fc1bab9-e3f8-806e-b247-d9f27fdfcfb6"
 # Obsidian + NotebookLM + Antigravity: 영상 하나를 넣으면 블로그 글과 인포그래픽이 노트에 쌓입니다
 
 > **Summary**
-> Antigravity에서 NotebookLM MCP와 Obsidian MCP를 연결하면 유튜브 영상 등을 분석해 블로그 글과 인포그래픽으로 만들고 Obsidian 노트에 자동 저장할 수 있습니다. 설치에는 별도 API 키가 필요 없지만, NotebookLM MCP가 32개 도구를 사용하는 만큼 전체 도구 수를 관리하고 필요한 서버만 켜두는 것이 중요합니다.
+> NotebookLM MCP와 Obsidian MCP를 Antigravity에서 연동하면 유튜브 영상 등을 분석해 블로그 글과 인포그래픽으로 만들고 Obsidian 노트에 저장할 수 있습니다. 설치는 GitHub 주소와 구글 계정 로그인을 활용하며, NotebookLM MCP가 32개 도구를 사용하므로 전체 도구 수를 관리하고 필요한 서버만 켜두는 것이 중요합니다.
 
 ---
 
@@ -21,11 +21,11 @@ notion_id: "2fc1bab9-e3f8-806e-b247-d9f27fdfcfb6"
 - 단, 도구 개수 관리가 핵심입니다. `NotebookLM MCP` 하나만 32개 도구를 쓰고, `Antigravity`는 최대 100개, 권장 50개 이하입니다.
 ![Image](image_93f0f0a38cda6a24ada78bfc.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=9JzSq_MALdE)
+
 ## 유튜브 보고, 정리 안 하고 넘긴 적 있으시죠?
 
 유튜브에서 좋은 영상을 보고 "이건 정리해야지" 싶었는데, 며칠 뒤에 내용이 기억나지 않았습니다. 링크만 메모 앱에 쌓이고, 정리는 늘 다음으로 미뤄집니다. 보다 만 영상, 읽다 만 글, 흩어진 메모가 따로 노는 상태 말입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=9JzSq_MALdE)
 
 ## 셋을 묶는 건 MCP입니다
 

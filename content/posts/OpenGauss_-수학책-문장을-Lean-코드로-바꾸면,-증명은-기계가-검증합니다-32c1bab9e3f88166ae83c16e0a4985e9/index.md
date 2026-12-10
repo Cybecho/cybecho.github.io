@@ -4,7 +4,7 @@ date: 2026-03-23T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "자동 정형화는 자연어 수학을 Lean 코드로 바꿔 기계가 증명을 검증하게 하며, OpenGauss는 에이전트와 컴파일러의 반복 검증으로 강한 소수 정리를 3주 만에 형식화했습니다. 다만 코드가 원문의 뜻과 일치하는지 확인하고, 설계와 방향을 제시하는 사람의 역할은 여전히 중요합니다."
+description: "OpenGauss는 에이전트가 Lean 컴파일러의 피드백을 반복적으로 활용해 자연어 수학 증명을 기계 검증 코드로 바꾸며, 수년 걸릴 작업을 3주 만에 완료했습니다. 하지만 코드가 원래 명제와 같은 뜻인지 확인하는 일과 증명을 사람이 이해하기 쉽게 만드는 일은 여전히 과제로 남아 있습니다."
 featured_image: "image_5c10d870054a5375750d5af5.webp"
 notion_id: "32c1bab9-e3f8-8166-ae83-c16e0a4985e9"
 ---
@@ -12,7 +12,7 @@ notion_id: "32c1bab9-e3f8-8166-ae83-c16e0a4985e9"
 # OpenGauss: 수학책 문장을 Lean 코드로 바꾸면, 증명은 기계가 검증합니다
 
 > **Summary**
-> 자동 정형화는 자연어 수학을 Lean 코드로 바꿔 기계가 증명을 검증하게 하며, OpenGauss는 에이전트와 컴파일러의 반복 검증으로 강한 소수 정리를 3주 만에 형식화했습니다. 다만 코드가 원문의 뜻과 일치하는지 확인하고, 설계와 방향을 제시하는 사람의 역할은 여전히 중요합니다.
+> OpenGauss는 에이전트가 Lean 컴파일러의 피드백을 반복적으로 활용해 자연어 수학 증명을 기계 검증 코드로 바꾸며, 수년 걸릴 작업을 3주 만에 완료했습니다. 하지만 코드가 원래 명제와 같은 뜻인지 확인하는 일과 증명을 사람이 이해하기 쉽게 만드는 일은 여전히 과제로 남아 있습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "32c1bab9-e3f8-8166-ae83-c16e0a4985e9"
 ![Image](image_5c10d870054a5375750d5af5.webp)
 
 수학책 증명을 읽다가 중간에 "여기서 왜 이렇게 되지?" 하고 멈춘 적 있으시죠? 저자는 당연하다는 듯 넘어갔는데, 그 한 줄이 안 보이면 뒤가 전부 막힙니다. 그런데 그 "당연한 한 줄"이 바로 자동 정형화의 출발점입니다. 사람이 말로 쓴 수학을, 기계가 검증할 수 있는 코드로 바꾸는 일입니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=hh4cjZOddQA)
 
 ### 자동 정형화가 뭘까요?
 
@@ -86,4 +84,6 @@ flowchart TD
 오픈소스라는 말도 시점을 달고 읽어야 합니다. 2026년 3월 공개 당시에는 저장소가 열려 있었지만, 2026년 11월 현재 원본 저장소는 사라지고 미러만 남아 있습니다. 벤치마크는 따로 살아 있습니다. 공개됐다는 사실보다, 지금도 열려 있는지가 중요합니다.
 
 자동 정형화는 결국 증명에 영수증을 붙이는 일입니다. 맞다고 말하는 게 아니라, 맞음을 기계가 확인하게 만드는 일입니다. 그 영수증이 쌓이면, 수학은 더 이상 "믿고 읽는" 글이 아니라 "확인하고 쓰는" 코드가 됩니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DWLGEOYCWQh?xmt=AQF02IWLQQdyVauZeBTkCH0idcVsvEWki7m2DyVxzJZrS8TJoR2W91edmNneLm3-tapykmJS&slof=1](https://www.threads.com/@choi.openai/post/DWLGEOYCWQh?xmt=AQF02IWLQQdyVauZeBTkCH0idcVsvEWki7m2DyVxzJZrS8TJoR2W91edmNneLm3-tapykmJS&slof=1)
 

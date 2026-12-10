@@ -4,7 +4,7 @@ date: 2026-01-15T00:00:00.000Z
 draft: false
 tags: ["prompt-engineering","agent"]
 series: ["AI Harness"]
-description: "컨텍스트 엔지니어링은 정보를 많이 제공하는 대신, 질문과 진행 상황에 따라 필요한 정보만 단계적으로 제공하는 방식이다. 불필요하거나 질 낮은 정보는 LLM의 성능과 판단력을 떨어뜨리므로, 관련 도구와 사용법, 행동 지침, API 응답 스키마를 필요한 순간에 선별해 컨텍스트를 줄이는 것이 대규모 AI 서비스를 더 정확하고 효율적으로 만든다."
+description: "컨텍스트 엔지니어링은 정보를 많이 제공하는 대신 질문과 상황에 맞는 정보만 단계적으로 골라 제공해 LLM의 성능 저하와 환각을 줄이는 기술입니다. 필요한 도구와 사용법, 상황별 지침, API 응답 스키마를 필요한 순간에만 추가하는 것이 대규모 AI 서비스의 핵심입니다."
 featured_image: "image_f3bfb9383e1347fd9bf8e338.webp"
 notion_id: "2e91bab9-e3f8-81fa-a7fc-f58bda2bcea3"
 ---
@@ -12,7 +12,7 @@ notion_id: "2e91bab9-e3f8-81fa-a7fc-f58bda2bcea3"
 # 컨텍스트 엔지니어링의 핵심은 많이 주는 게 아니라 덜어내는 것이다
 
 > **Summary**
-> 컨텍스트 엔지니어링은 정보를 많이 제공하는 대신, 질문과 진행 상황에 따라 필요한 정보만 단계적으로 제공하는 방식이다. 불필요하거나 질 낮은 정보는 LLM의 성능과 판단력을 떨어뜨리므로, 관련 도구와 사용법, 행동 지침, API 응답 스키마를 필요한 순간에 선별해 컨텍스트를 줄이는 것이 대규모 AI 서비스를 더 정확하고 효율적으로 만든다.
+> 컨텍스트 엔지니어링은 정보를 많이 제공하는 대신 질문과 상황에 맞는 정보만 단계적으로 골라 제공해 LLM의 성능 저하와 환각을 줄이는 기술입니다. 필요한 도구와 사용법, 상황별 지침, API 응답 스키마를 필요한 순간에만 추가하는 것이 대규모 AI 서비스의 핵심입니다.
 
 ---
 
@@ -24,8 +24,6 @@ notion_id: "2e91bab9-e3f8-81fa-a7fc-f58bda2bcea3"
 "너는 10년차 전문가야. 답변은 JSON으로 해줘."
 
 프롬프트를 정교하게 쓰면 AI가 완벽한 답을 줄 거라고 생각하기 쉽습니다. 그런데 기업용 서비스에서는 이야기가 다릅니다. 27개 제품, 260개 API, 수백 페이지의 문서가 걸려 있는데, 프롬프트만 잘 쓴다고 해결될 일이 아닙니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=uhJJgc-0iTQ)
 
 ## 프롬프트와 컨텍스트, 뭐가 다를까요?
 
@@ -118,4 +116,6 @@ LLM 성능이 아무리 좋아져도 불필요한 정보는 판단이 흐려지�
 ![Image](image_f1e7cf5f03bbf34449878da6.webp)
 
 내 서비스의 컨텍스트에 지금 뭐가 들어가 있는지, 한 번 적어보는 겁니다.
+
+원본 링크: [https://techblog.lycorp.co.jp/ko/building-an-llm-service-for-enterprise-1-context-engineering](https://techblog.lycorp.co.jp/ko/building-an-llm-service-for-enterprise-1-context-engineering)
 

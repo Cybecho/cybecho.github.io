@@ -3,7 +3,7 @@ title: "Joulenap 1.0: 백업 서버 여러 대, 필요할 때만 깨우고 끝�
 date: 2026-08-11T00:00:00.000Z
 draft: false
 series: ["Let's Homelab!"]
-description: "Joulenap 1.0은 여러 Proxmox 호스트와 백업 서버를 관리하며, 백업·동기화·외부 감시·검증 작업에 맞춰 서버를 깨우고 작업 후 다시 잠재우는 스케줄러입니다. 새 실행 큐와 전원 임대 기능으로 서버를 효율적으로 공유하고, 설정은 자동 변환되지만 제외 모드와 대시보드 API·메트릭이 변경되어 업그레이드 후 확인이 필요합니다."
+description: "Joulenap 1.0은 여러 Proxmox 호스트와 백업 서버를 경로로 연결해 백업·동기화·외부 감시·검증을 자동화하고, 작업이 필요할 때만 서버를 깨우고 끝나면 다시 잠재웁니다. 새 대시보드와 설정 마법사를 제공하며, 업그레이드 시 제외 모드가 사라지고 API와 메트릭이 변경되므로 확인이 필요합니다."
 featured_image: "image_01555264bcff4185c4476846.webp"
 notion_id: "3b91bab9-e3f8-814e-a2fc-f09808c70b6a"
 ---
@@ -11,7 +11,7 @@ notion_id: "3b91bab9-e3f8-814e-a2fc-f09808c70b6a"
 # Joulenap 1.0: 백업 서버 여러 대, 필요할 때만 깨우고 끝나면 다시 잠재웁니다
 
 > **Summary**
-> Joulenap 1.0은 여러 Proxmox 호스트와 백업 서버를 관리하며, 백업·동기화·외부 감시·검증 작업에 맞춰 서버를 깨우고 작업 후 다시 잠재우는 스케줄러입니다. 새 실행 큐와 전원 임대 기능으로 서버를 효율적으로 공유하고, 설정은 자동 변환되지만 제외 모드와 대시보드 API·메트릭이 변경되어 업그레이드 후 확인이 필요합니다.
+> Joulenap 1.0은 여러 Proxmox 호스트와 백업 서버를 경로로 연결해 백업·동기화·외부 감시·검증을 자동화하고, 작업이 필요할 때만 서버를 깨우고 끝나면 다시 잠재웁니다. 새 대시보드와 설정 마법사를 제공하며, 업그레이드 시 제외 모드가 사라지고 API와 메트릭이 변경되므로 확인이 필요합니다.
 
 ---
 
@@ -21,8 +21,6 @@ notion_id: "3b91bab9-e3f8-814e-a2fc-f09808c70b6a"
 ![Image](image_01555264bcff4185c4476846.webp)
 
 집에 백업 서버 한 대 세워두신 분, 많으시죠? Proxmox Backup Server를 별도 장비에 깔아두면 든든합니다. 그런데 그 장비, 24시간 켜두시나요? 백업은 하루에 몇 분이면 끝나는데 말이죠.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=wve5CrMt0Ag)
 
 ## Joulenap은 뭐 하는 도구일까요?
 
@@ -89,4 +87,6 @@ API 토큰은 붙여넣거나, 루트 로그인으로 한 번만 만들어 씁�
 변환 직후에는 "마지막 백업"이 모든 게스트에서 "없음"으로 보입니다. 경로 식별자가 새로 생겨서 기록이 다시 쌓이기 때문입니다. 첫 실행이 지나면 돌아옵니다. 놀라지 않아도 됩니다!
 
 백업 서버는 잠자는 게 본업입니다. 1.0은 그 낮잠을 여러 대의 호스트와 여러 대의 서버로 넓혔습니다. 호스트가 두 대, 세 대로 늘어난 홈랩이라면, 이제 한 화면에서 다 묶어볼 수 있습니다!
+
+원본 링크: [https://www.reddit.com/r/Proxmox/comments/1vkgyd0/update_joulenap_10_is_out_multiple_pve_hosts/?solution=0af0d13797335b850af0d13797335b85&js_challenge=1&token=7afd7253fec22262ff1c52b1703fe9ec41f22134c0a2defcf25f306bab7575f0&jsc_orig_r=&share_id=OrQN6Mxq94PUPYZWAv6_O&utm_content=1&utm_medium=ios_app&utm_name=iossmf&utm_source=share&utm_term=2](https://www.reddit.com/r/Proxmox/comments/1vkgyd0/update_joulenap_10_is_out_multiple_pve_hosts/?solution=0af0d13797335b850af0d13797335b85&js_challenge=1&token=7afd7253fec22262ff1c52b1703fe9ec41f22134c0a2defcf25f306bab7575f0&jsc_orig_r=&share_id=OrQN6Mxq94PUPYZWAv6_O&utm_content=1&utm_medium=ios_app&utm_name=iossmf&utm_source=share&utm_term=2)
 

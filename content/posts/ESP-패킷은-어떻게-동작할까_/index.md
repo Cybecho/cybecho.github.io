@@ -5,8 +5,8 @@ draft: false
 tags: ["Infra"]
 series: ["Let's Homelab!"]
 description: "ESP 패킷의 작동 원리를 설명하며, IPsec VPN 환경에서의 통신 방식과 디폴트 라우팅의 역할을 분석합니다. ISP는 내부 네트워크 정보를 알지 못하지만, 외부 IP 헤더를 통해 패킷을 전달할 수 있습니다. 현재 구성은 Tunnel Mode로, IPsec 캡슐화 방식과 Wireshark 분석을 통해 확인됩니다. 각 라우터는 모르는 목적지를 ISP로 보내도록 설정되어 있어, 복잡한 라우팅 없이도 통신이 가능합니다."
+featured_image: "image_27f6f29cfff3bca9a7a076f6.webp"
 notion_id: "1a01bab9-e3f8-8053-9f61-ec583099a965"
-notion_url: "https://www.notion.so/ESP-1a01bab9e3f880539f61ec583099a965"
 ---
 
 # ESP 패킷은 어떻게 동작할까?
@@ -16,9 +16,7 @@ notion_url: "https://www.notion.so/ESP-1a01bab9e3f880539f61ec583099a965"
 
 ---
 
-![Image](image_fce67948dc65.webp)
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=bkcrSaJ_qxo)
+![Image](image_27f6f29cfff3bca9a7a076f6.webp)
 
 # 실습 의문점 정리 및 ESP 헤더 동작과정 분석
 
@@ -26,7 +24,7 @@ notion_url: "https://www.notion.so/ESP-1a01bab9e3f880539f61ec583099a965"
 
 ### >>>> ISP는 아무런 라우팅을 안했는데, 패킷이 목적지로 어떻게 이동하는가?
 
-![Image](image_9934ade6e4af.webp)
+![Image](image_86a41ea893daef956f0b3531.webp)
 
 R1과 HQ 간의 통신이 정상적으로 이루어지는 것을 확인했습니다. 
 
@@ -52,7 +50,7 @@ set peer 1.1.100.9
 set transform-set BABO
 reverse-route static
 end
-](https://www.notion.so/19f1bab9e3f8808ab5edfb43cff9731f#19f1bab9e3f880088687d68a83130e34) 
+](https://app.notion.com/p/19f1bab9e3f8808ab5edfb43cff9731f#19f1bab9e3f880088687d68a83130e34) 
 
 - **디폴트 라우팅:** 각 라우터(R1, R2, HQ, VPN)는 자신의 라우팅 테이블에 없는 목적지로 향하는 패킷을 "모르는 목적지는 ISP(또는 VPN) 라우터로 보내자"라는 규칙에 따라 디폴트 라우트로 전달합니다.
 - **캡슐화:** 실제 데이터 통신은 IPsec VPN 터널을 통해 이루어지며, 내부 IP 패킷은 캡슐화되어 외부 IP 주소(1.1.100.x)를 사용하는 트래픽으로 변환됩니다.
@@ -65,14 +63,14 @@ end
 1. **ISP 전달:** ISP는 외부 헤더(1.1.100.5 → 1.1.100.1)만 보고 VPN 라우터(1.1.100.1)까지 패킷을 전달합니다. ISP는 내부 IP를 알 필요가 없습니다.
 1. **VPN 라우터/HQ 라우터 처리:** VPN 라우터/HQ 라우터는 외부 헤더를 제거하고 내부 IP 정보(1.1.1.10 → 3.3.3.100)를 확인합니다. 목적지(3.3.3.100)가 자신에게 연결된 네트워크이므로 해당 방향으로 패킷을 보냅니다.
 1. **응답 패킷:** 응답 패킷도 동일한 과정을 거쳐 R1까지 전달됩니다.
-![Image](image_c735eeedb0dd.webp)
+![Image](image_91f216e44931f2d09f4a0bac.webp)
 
 
 ### >>>> ISP는 내부망 정보를 몰라도 통신이 가능한 이유
 
 ISP는 IPsec 트래픽의 외부 헤더(1.1.100.x)만 보고 패킷을 중계하며, 실제 내부 IP 주소 통신은 VPN 터널 안에서 캡슐화되어 처리됩니다. 각 라우터가 디폴트 라우트를 통해 "모르는 IP는 ISP로" 보내고, VPN/IPsec 설정에서 내부 IP를 외부 IP로 캡슐화하기 때문에 ISP는 특별한 라우팅 없이도 목적지로 패킷을 전달할 수 있습니다.
 
-![Image](image_83bcf2e17afd.webp)
+![Image](image_80420aaab5e2f0d553a0b632.webp)
 
 
 
@@ -83,7 +81,7 @@ ISP는 IPsec 트래픽의 외부 헤더(1.1.100.x)만 보고 패킷을 중계하
 
 패킷 구조만 보면 터널모드겠지만, 저희는 이번에 따로 터널을 설정해준기억이 없는데 과연 진짜 터널 모드인것일까? 라는 의문에서 시작된 문제 분석입니다.
 
-![Image](image_95ee03b1b347.webp)
+![Image](image_1629ca9b672c9f23f86c44cb.webp)
 
 ### >>>> IPsec 모드 분석
 
@@ -115,7 +113,7 @@ ISP는 IPsec 트래픽의 외부 헤더(1.1.100.x)만 보고 패킷을 중계하
 
 # 토폴로지 구성
 
-![Image](image_cbb08ee832ab.webp)
+![Image](image_b8cecd9a939856c12e2ebd53.webp)
 
 ## >> 라우터 IP 추가
 
@@ -224,7 +222,7 @@ end
 
 루프백 네트워크는 공유하지 않도록 설정
 
-![Image](image_46e110d667ec.webp)
+![Image](image_5be43087465a4938042db96f.webp)
 
 **VPN (OSPF 설정)**
 
@@ -252,7 +250,7 @@ end
 
 ## **>> 라우팅 - Static**
 
-![Image](image_2763ba0aa2cf.webp)
+![Image](image_c0cb6089f447e7d07b46f206.webp)
 
 **R1**
 
@@ -642,7 +640,7 @@ static으로 가져와서, reverse-route 로 내부망 라우터들에게 전달
 
 이 두 명령어 덕분에 R2측에 R3의 내부망을 Static으로 알 수 있고, R2의 내부망인 R1도 R2에게 리버스로 전달받은 R4의 IP 정보를 알 수 있는것임!
 
-![Image](image_d22d48d45bde.png)
+![Image](image_c57045969644aa00c27bf166.webp)
 
 패킷도 확인해보자
 
@@ -655,22 +653,22 @@ static으로 가져와서, reverse-route 로 내부망 라우터들에게 전달
 
 ### >>>> 핑테스트 확인
 
-![Image](image_76754c38d0f0.png)
+![Image](image_b9212622d7f907bf12ac9b06.webp)
 
 ### >>>> 암호화 확인
 
-![Image](image_b062c397657c.webp)
+![Image](image_4239db806c50670d45821b4d.webp)
 
 ### >>>> 지사 to 지사 통신 확인
 
-![Image](image_e0f4f5a3d1e5.webp)
+![Image](image_97151b7d1090b9f4995af1dd.webp)
 
 
 ## >> ISP 에게 라우팅도 안해줬는데, 어떻게 이게 가능할까?
 
 ### **>>>> “비밀은 ESP 헤더에 숨어있다”**
 
-![Image](image_3de571f1e746.webp)
+![Image](image_76229aded71c87a5911069a2.webp)
 
 ```bash
 결과적으로 “ISP에는 내부망 라우팅이 전혀 없어도, 외부(1.1.100.x) 구간만 연결 정보가 맞으면 캡슐화 트래픽이 흐르고, 서로 디폴트 라우트로 트래픽을 보내는 구조”이기에 HQ ↔ R1, HQ ↔ R2 통신이 가능해집니다.
@@ -686,7 +684,7 @@ static으로 가져와서, reverse-route 로 내부망 라우터들에게 전달
 
 ### **>>>> “ISP는 내부 대역을 전혀 몰라도 된다”**
 
-![Image](image_316cded0d3d2.webp)
+![Image](image_8abe71976d974db6b759e218.webp)
 
 **시나리오**
 
@@ -815,7 +813,7 @@ write memory
 archive config
 ```
 
-![Image](image_1cfce8745aea.webp)
+![Image](image_388306ed4bb44428003bf213.webp)
 
 
 ### >>>> 만약에 ftp가 작동하지 않는다면?
@@ -1064,7 +1062,7 @@ UDP/TCP 514 포트가 LISTEN 상태인지 확인합니다.
 
 ## >> 메인 아이디어
 
-![Image](image_06d2014a48d9.webp)
+![Image](image_54f0a12db89d58c37bb4cb34.webp)
 
 ```plain text
 이거 그냥 Branch 측에서 EEM 인식해서 보내는것보다,각 Branch 측에서 192.168.102.100 에 3초에 한번씩 핑만 보내다가, 핑이 안보내지는 시점부터 현재 시간을 기반으로 한 파일 하나 생성하고, 당시의 상태를 syslog등으로 기록하여 상태를 기록한다음에, 다시 192.168.102.100 으로 핑이 보내지는 시점에, 192.168.102.100 에 있는 ftp서버에, 그동안 기록되었던 파일을 보내는 스크립트를 작성하면 되는거 아닌가? 즉, 리눅스서버에 EEM과 비슷한 데몬을 만들면 되는거 아님?
@@ -1263,7 +1261,7 @@ sudo systemctl start branch_monitor.service
 htop
 ```
 
-![Image](image_378909cb9d17.webp)
+![Image](image_90a196c99da099fe6ee73b72.webp)
 
 ### **>>>> 모니터링**
 

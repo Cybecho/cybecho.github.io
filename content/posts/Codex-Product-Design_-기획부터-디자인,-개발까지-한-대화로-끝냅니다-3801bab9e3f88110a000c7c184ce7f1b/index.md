@@ -4,7 +4,7 @@ date: 2026-06-15T00:00:00.000Z
 draft: false
 tags: ["coding","agent"]
 series: ["AI Harness"]
-description: "Codex의 Product Design 플러그인은 기획부터 프로토타입 제작과 검수까지 한 대화에서 이어 주며, 이미지 에셋 생성과 세 가지 디자인 방향 제시, 자동 화면 비교·수정이 강점입니다. 초기 아이디어를 빠르게 클릭 가능한 앱으로 만들기에 유용하지만, 복잡한 로직과 출시 수준의 완성도는 사람의 보완이 필요합니다."
+description: "Codex의 Product Design 플러그인은 참고 자료와 디자인 맥락을 바탕으로 여러 프로토타입 방향을 제시하고, 선택한 안을 실행 가능한 앱으로 구현한 뒤 화면을 비교·수정해 공유까지 이어준다. 이미지 생성과 자체 검수가 강점이지만, 복잡한 제품 로직이나 출시 수준의 완성도를 대신하지는 못하므로 빠른 초안 제작 도구로 활용하는 것이 적절하다."
 featured_image: "image_831fe07854beed4bdbb86cd7.webp"
 notion_id: "3801bab9-e3f8-8110-a000-c7c184ce7f1b"
 ---
@@ -12,7 +12,7 @@ notion_id: "3801bab9-e3f8-8110-a000-c7c184ce7f1b"
 # Codex Product Design: 기획부터 디자인, 개발까지 한 대화로 끝냅니다
 
 > **Summary**
-> Codex의 Product Design 플러그인은 기획부터 프로토타입 제작과 검수까지 한 대화에서 이어 주며, 이미지 에셋 생성과 세 가지 디자인 방향 제시, 자동 화면 비교·수정이 강점입니다. 초기 아이디어를 빠르게 클릭 가능한 앱으로 만들기에 유용하지만, 복잡한 로직과 출시 수준의 완성도는 사람의 보완이 필요합니다.
+> Codex의 Product Design 플러그인은 참고 자료와 디자인 맥락을 바탕으로 여러 프로토타입 방향을 제시하고, 선택한 안을 실행 가능한 앱으로 구현한 뒤 화면을 비교·수정해 공유까지 이어준다. 이미지 생성과 자체 검수가 강점이지만, 복잡한 제품 로직이나 출시 수준의 완성도를 대신하지는 못하므로 빠른 초안 제작 도구로 활용하는 것이 적절하다.
 
 ---
 
@@ -99,4 +99,6 @@ flowchart LR
 정리하면 이렇습니다. Product Design 플러그인은 디자이너나 프론트엔드 개발자를 대신하려는 도구가 아닙니다. "참고 자료와 아이디어가 있는데, 클릭해볼 수 있는 선택지가 아직 없다"는 가장 느리고 재미없는 구간을 압축하는 도구입니다. 그 구간이 하루에서 커피 한 잔 마실 시간으로 줄었습니다. 검수까지 딸려오니 말이죠.
 
 혼자 만드는 사람, 작은 팀, `design.md`로 기준을 이미 적어둔 팀이라면 바로 써볼 만합니다. 반대로 출시용 로직, 픽셀 단위 완성도, 복잡한 상태 관리가 필요하다면 첫 초안으로 쓰고 마무리는 사람의 손으로 가져가면 됩니다. 1시간 안에 80%까지 가는 초안 엔진, 나머지 20%는 여전히 여러분의 몫입니다!
+
+원본 링크: [https://www.linkedin.com/posts/uijunpark_codex%EC%97%90%EC%84%9C-product-design-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8%EC%9D%84-%EC%A1%B0%EC%9A%A9%ED%9E%88-%EC%B6%9C%EC%8B%9C%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-ugcPost-7471921532362121217-8ouv/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via](https://www.linkedin.com/posts/uijunpark_codex%EC%97%90%EC%84%9C-product-design-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8%EC%9D%84-%EC%A1%B0%EC%9A%A9%ED%9E%88-%EC%B6%9C%EC%8B%9C%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-ugcPost-7471921532362121217-8ouv/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via)
 

@@ -5,8 +5,8 @@ draft: false
 tags: ["ProxMox"]
 series: ["Let's Homelab!"]
 description: "맥미니를 활용한 분산 컴퓨팅 설정 과정에서 Proxmox 설치 중 발생한 Ventoy 부팅 오류와 해결 방법, 초기 설정 및 클러스터 관리에 대한 단계별 안내가 포함되어 있다. 주요 문제로는 Secure Boot 관련 호환성 문제와 클러스터 노드 관리가 있으며, 여러 가지 해결책과 설정 방법이 제시된다."
+featured_image: "image_b78ec1a19538bd7a470d670e.webp"
 notion_id: "1d41bab9-e3f8-80bc-b09b-cd8bf1d9f0df"
-notion_url: "https://www.notion.so/1d41bab9e3f880bcb09bcd8bf1d9f0df"
 ---
 
 # 맥미니로 분산 컴퓨팅을 만들어보자
@@ -16,17 +16,21 @@ notion_url: "https://www.notion.so/1d41bab9e3f880bcb09bcd8bf1d9f0df"
 
 ---
 
+GitHub 저장소: [https://github.com/ventoy/Ventoy](https://github.com/ventoy/Ventoy)
+
+![Image](image_b78ec1a19538bd7a470d670e.webp)
+
 # 시스템 선정
 
 # 시스템 조립
 
-![Image](image_e36466b114ff.jpeg)
+![Image](image_b91edd119f53133606e06ac3.webp)
 
-![Image](image_58b44cf4761a.jpeg)
+![Image](image_88c1062db67f7e5aad10d2a9.webp)
 
-![Image](image_ea0aadb1eb96.jpeg)
+![Image](image_ad9b344f38ddcc3d334e8b59.webp)
 
-![Image](image_b09122a8e52a.jpeg)
+![Image](image_6d85484182bcf84496fec6f5.webp)
 
 
 # Proxmox설치
@@ -70,7 +74,7 @@ found ISO9660 FS but no, or wrong proxmox cd-id, skipping 이 몇번 반복되�
 no device with valid ISO found, please check your installation medium 에러가 발생한다.
 ```
 
-![Image](image_b4b34dc3a53d.png)
+![Image](image_4e355430da101512b994b93b.webp)
 
 
 

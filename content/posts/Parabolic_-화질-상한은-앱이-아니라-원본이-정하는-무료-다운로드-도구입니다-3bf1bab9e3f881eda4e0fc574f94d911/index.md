@@ -4,7 +4,7 @@ date: 2026-08-17T00:00:00.000Z
 draft: false
 tags: ["Util","Other"]
 series: ["Let's Open Source"]
-description: "Parabolic은 yt-dlp 기반의 무료 오픈소스 다운로드 도구로, 여러 사이트의 영상과 오디오를 다양한 포맷·화질로 내려받을 수 있습니다. 화질 상한은 원본 사이트가 제공하는 수준에 달려 있으며, Instagram도 지원하지만 로그인이나 쿠키 요구로 다운로드가 실패할 수 있습니다."
+description: "Parabolic은 yt-dlp 기반의 무료 오픈소스 다운로드 도구로, 링크를 붙여넣어 다양한 형식과 화질의 영상을 쉽게 받을 수 있습니다. 화질 상한은 원본 사이트가 제공하는 수준에 따라 달라지며, Instagram도 지원하지만 로그인이나 쿠키 요구로 다운로드가 실패할 수 있습니다."
 featured_image: "image_4b7c72c025b76724a9f3e0f1.webp"
 notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 ---
@@ -12,7 +12,7 @@ notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 # Parabolic: 화질 상한은 앱이 아니라 원본이 정하는 무료 다운로드 도구입니다
 
 > **Summary**
-> Parabolic은 yt-dlp 기반의 무료 오픈소스 다운로드 도구로, 여러 사이트의 영상과 오디오를 다양한 포맷·화질로 내려받을 수 있습니다. 화질 상한은 원본 사이트가 제공하는 수준에 달려 있으며, Instagram도 지원하지만 로그인이나 쿠키 요구로 다운로드가 실패할 수 있습니다.
+> Parabolic은 yt-dlp 기반의 무료 오픈소스 다운로드 도구로, 링크를 붙여넣어 다양한 형식과 화질의 영상을 쉽게 받을 수 있습니다. 화질 상한은 원본 사이트가 제공하는 수준에 따라 달라지며, Instagram도 지원하지만 로그인이나 쿠키 요구로 다운로드가 실패할 수 있습니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3bf1bab9-e3f8-81ed-a4e0-fc574f94d911"
 - Instagram도 지원 범위에 들어갑니다. 다만 로그인 요구로 실제 다운로드는 실패할 수 있습니다.
 ![Image](image_4b7c72c025b76724a9f3e0f1.webp)
 
+GitHub 저장소: [https://github.com/NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic)
 영상 하나 내려받으려고 검색하면 광고투성이 다운로드 사이트가 먼저 나오죠? Parabolic은 그 과정을 앱 하나로 끝내는 무료 오픈소스 도구입니다. 링크를 붙여넣고 화질을 고르면 됩니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=RcoWdmpfnHk)
@@ -57,4 +58,6 @@ flowchart TD
 ```
 
 Parabolic은 다운로드 사이트의 광고와 결제벽을 건너뛰는 가장 단정한 방법입니다. 개인 소장과 학습 목적 안에서, 원본이 주는 화질 그대로 가져오면 됩니다!
+
+원본 링크: [https://www.instagram.com/p/Db71osZEclx/](https://www.instagram.com/p/Db71osZEclx/)
 

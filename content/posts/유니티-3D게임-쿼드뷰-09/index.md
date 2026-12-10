@@ -18,6 +18,8 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=FBY_cmtCNHw&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=11)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=LUnZHdcOe_M)
+
 > 🔥 **Enemy A에 Enemy.cs 를 넣으면 다음과같은 에러가뜨는데,  자식들의 컴포넌트값까지 받아온다는 의미로 InChildren을 추가하면 정상적으로 meshRender를 불러옵니다**
 > ![Image](image_046aa57de07d0a4e282900de.webp)
 >
@@ -115,8 +117,6 @@ notion_id: "39ad5223-d16d-489b-a97d-4dcd626b0636"
 > ## 해결 : MeshObject에만 애니메이터가 있어야했는데 내가 둘 다 넣어서 충돌문제다
 >
 >
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=LUnZHdcOe_M)
 
 > 🔥 **`**MeshRenderer[]**` meshes;
 팔,다리 몸통별로 따로따로 메쉬렌더러를 가지고 있기 때문에 배열로 선언**

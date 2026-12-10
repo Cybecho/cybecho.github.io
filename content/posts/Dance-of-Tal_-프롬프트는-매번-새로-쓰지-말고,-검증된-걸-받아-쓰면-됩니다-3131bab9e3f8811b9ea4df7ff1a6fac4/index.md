@@ -4,7 +4,7 @@ date: 2026-02-26T00:00:00.000Z
 draft: false
 tags: ["prompt-engineering","skill"]
 series: ["AI Harness"]
-description: "AI 프롬프트에도 의존성 주입과 패키지 매니저가 생겼습니다. Dance of Tal은 거대한 프롬프트를 정체성(Tal)과 스킬(Dance)로 쪼개 레지스트리에 올립니다. 한 줄 설치로 검증된 작업 방식을 내 프로젝트에 꽂을 수 있고, 팀 전원이 같은 버전의 표준 컨텍스트를 씁니다. 한 번 발행된 자산은 같은 주소로 다시 발행할 수 없어, 팀과 CI가 같은 기준을 공유합니다."
+description: "Dance of Tal은 AI 프롬프트를 정체성과 규칙을 담은 Tal, 재사용 가능한 스킬인 Dance로 나눠 버전 관리와 재사용을 지원합니다. 팀은 검증된 자산을 같은 버전으로 설치해 일관된 작업 기준을 공유할 수 있으며, 외부 자산은 실행 전에 신뢰성과 내용을 확인해야 합니다."
 featured_image: "image_13e878d090be694f082813a8.webp"
 notion_id: "3131bab9-e3f8-811b-9ea4-df7ff1a6fac4"
 ---
@@ -12,7 +12,7 @@ notion_id: "3131bab9-e3f8-811b-9ea4-df7ff1a6fac4"
 # Dance of Tal: 프롬프트는 매번 새로 쓰지 말고, 검증된 걸 받아 쓰면 됩니다
 
 > **Summary**
-> AI 프롬프트에도 의존성 주입과 패키지 매니저가 생겼습니다. Dance of Tal은 거대한 프롬프트를 정체성(Tal)과 스킬(Dance)로 쪼개 레지스트리에 올립니다. 한 줄 설치로 검증된 작업 방식을 내 프로젝트에 꽂을 수 있고, 팀 전원이 같은 버전의 표준 컨텍스트를 씁니다. 한 번 발행된 자산은 같은 주소로 다시 발행할 수 없어, 팀과 CI가 같은 기준을 공유합니다.
+> Dance of Tal은 AI 프롬프트를 정체성과 규칙을 담은 Tal, 재사용 가능한 스킬인 Dance로 나눠 버전 관리와 재사용을 지원합니다. 팀은 검증된 자산을 같은 버전으로 설치해 일관된 작업 기준을 공유할 수 있으며, 외부 자산은 실행 전에 신뢰성과 내용을 확인해야 합니다.
 
 ---
 
@@ -27,7 +27,8 @@ notion_id: "3131bab9-e3f8-811b-9ea4-df7ff1a6fac4"
 
 문제는 실력이 아닙니다. 각자 AI에게 건네는 지시가 다르기 때문입니다. 한 명은 세 줄짜리 요청을 던지고, 다른 한 명은 규칙을 잔뜩 적어 넣습니다. AI는 시키는 대로 일하니까, 지시가 다르면 결과도 달라집니다!
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=FL0ONKo-kvc)
+에이전트 스킬과 서브에이전트, 언제 스킬로 묶어야 하는지 설명하는 영상
+</video>
 
 ## 프롬프트가 매번 달라지는 이유가 뭘까요?
 
@@ -88,4 +89,8 @@ sequenceDiagram
 남이 만든 자산을 그대로 믿으면 안 됩니다. 스킬은 코드를 실행할 수 있어서, 출처를 모르는 자산은 내용을 읽어보고 써야 합니다. Tal은 AI의 정체성을 정하는 파일이라, 잘못된 Tal을 팀 전체가 쓰면 잘못된 방향으로 다 같이 갑니다. 팀에서 쓸 Tal은 팀이 직접 만들고, 외부 자산은 검증한 뒤에 들이는 게 안전합니다!
 
 프롬프트는 이제 매번 새로 쓰는 글이 아니라, 받아 쓰고 버전을 잠그는 의존성입니다. 잘 만든 기준 하나가 팀 전체의 코드를 같은 방향으로 이끕니다!
+
+원본 링크: [https://www.threads.com/@vibe_ai_cat/post/DVNZSmQEmri?xmt=AQF0D1jJVXlQB-oPWbg2HJb3T2OIblXdaMdBYk_z6hEs35oMwmZNsBbhEDX79l6cl85BFNAK&slof=1](https://www.threads.com/@vibe_ai_cat/post/DVNZSmQEmri?xmt=AQF0D1jJVXlQB-oPWbg2HJb3T2OIblXdaMdBYk_z6hEs35oMwmZNsBbhEDX79l6cl85BFNAK&slof=1)
+
+원본 링크: [https://www.threads.com/@vibe_ai_cat/post/DVNZSmQEmri?xmt=AQF0D1jJVXlQB-oPWbg2HJb3T2OIblXdaMdBYk_z6hEs35oMwmZNsBbhEDX79l6cl85BFNAK&slof=1](https://www.threads.com/@vibe_ai_cat/post/DVNZSmQEmri?xmt=AQF0D1jJVXlQB-oPWbg2HJb3T2OIblXdaMdBYk_z6hEs35oMwmZNsBbhEDX79l6cl85BFNAK&slof=1)
 

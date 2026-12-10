@@ -4,7 +4,7 @@ date: 2026-01-02T00:37:00.000Z
 draft: false
 tags: ["Claude","skill","agent"]
 series: ["AI Harness"]
-description: "CC Workflow Studio는 VSCode에서 멀티에이전트 워크플로우를 시각적으로 설계하고, 이를 Claude Code의 스킬과 에이전트 파일로 내보내 실행하는 도구입니다. n8n처럼 일반 자동화를 실행하기보다 에이전트의 작업 흐름을 설계하는 데 초점을 두며, CLI와 MCP를 지원해 다양한 도구와 프로젝트에 연동할 수 있습니다. 워크플로우를 코드처럼 버전 관리하고 팀과 공유해 업무 지식과 절차를 실행 가능한 자산으로 만들 수 있습니다."
+description: "CC Workflow Studio는 VSCode에서 멀티에이전트 워크플로우를 시각적으로 설계하고, 이를 Claude Code의 스킬과 에이전트 파일로 내보내는 도구입니다. CLI와 MCP를 지원하며, n8n처럼 자동화를 실행하기보다 에이전트의 작업 방식을 설계하고 팀과 공유하는 데 초점을 둡니다."
 featured_image: "image_27da8425987c45f0754a0bc1.webp"
 notion_id: "2dc1bab9-e3f8-80eb-959c-d36a307b3ff4"
 ---
@@ -12,7 +12,7 @@ notion_id: "2dc1bab9-e3f8-80eb-959c-d36a307b3ff4"
 # CC Workflow Studio: 클로드 코드 워크플로우, 노드로 그린 그림이 그대로 스킬이 된다
 
 > **Summary**
-> CC Workflow Studio는 VSCode에서 멀티에이전트 워크플로우를 시각적으로 설계하고, 이를 Claude Code의 스킬과 에이전트 파일로 내보내 실행하는 도구입니다. n8n처럼 일반 자동화를 실행하기보다 에이전트의 작업 흐름을 설계하는 데 초점을 두며, CLI와 MCP를 지원해 다양한 도구와 프로젝트에 연동할 수 있습니다. 워크플로우를 코드처럼 버전 관리하고 팀과 공유해 업무 지식과 절차를 실행 가능한 자산으로 만들 수 있습니다.
+> CC Workflow Studio는 VSCode에서 멀티에이전트 워크플로우를 시각적으로 설계하고, 이를 Claude Code의 스킬과 에이전트 파일로 내보내는 도구입니다. CLI와 MCP를 지원하며, n8n처럼 자동화를 실행하기보다 에이전트의 작업 방식을 설계하고 팀과 공유하는 데 초점을 둡니다.
 
 ---
 
@@ -91,4 +91,6 @@ START에서 시작해 MCP Tool `github-get_pull_request`로 PR 정보를 가져�
 더 크게 보면, 업무 지식 자체가 코드가 되는 흐름입니다. "이 일은 어떻게 처리해야 하는가"를 담은 플로우와 스킬이 Git으로 관리되고 공유됩니다. 매뉴얼이 실행 가능한 파일이 되는 것입니다.
 
 PR 리뷰처럼 반복되는 일 하나를 골라 플로우를 그려보고 `.claude/commands`로 내보내 실행해보세요. 그림이 실제로 돌아가는지 확인하는 게 가장 빠른 평가입니다!
+
+원본 링크: [https://www.threads.com/@joshproductletter/post/DS6lH52Cczp?xmt=AQF00xWNr3LUTq6eg_jEu33SSDz20lTrUH0g5zUaodod0w](https://www.threads.com/@joshproductletter/post/DS6lH52Cczp?xmt=AQF00xWNr3LUTq6eg_jEu33SSDz20lTrUH0g5zUaodod0w)
 

@@ -21,9 +21,8 @@ notion_id: "3db1bab9-e3f8-810b-8136-d8b6fe3093fd"
 - 웹페이지 다섯 장을 한 번에 읽을 때도 1.87MB짜리 원본 대신 4.4KB짜리 표만 모델에게 건넵니다. 빠른 검색 엔진이 아니라, 이미 있던 엔진을 쓸 수 있게 만든 도구입니다.
 ![Image](image_c171d542bc25f1ab6242132b.webp)
 
+GitHub 저장소: [https://github.com/lidge-jun/aside-codemode](https://github.com/lidge-jun/aside-codemode)
 "이 함수, 어디서 쓰고 있지?" 에이전트에게 물으면 잠시 뒤 답이 옵니다. 그런데 그 답이 오기까지, 모델은 파일 수십 개를 통째로 읽었습니다. 찾는 건 한 줄인데, 읽는 건 수만 줄입니다. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Qf0EzOEall8)
 
 ## 에이전트는 어떻게 코드를 찾을까요?
 
@@ -88,4 +87,6 @@ codemode --doctor
 이 도구가 주는 것은 속도가 아니라 질문의 모양입니다. "파일 50개를 다 읽고 골라줘"가 아니라 "파일 5개의 경로만 알려줘"라는 질문을 에이전트가 할 수 있게 됩니다. 모델이 읽는 양이 줄면, 턴이 줄고, 답이 또렷해집니다.
 
 다만 51배라는 숫자는 운영자 보고라는 점을 잊지 않는 것이 좋습니다. 자기 폴더에서 직접 재보고, 그 수치가 내 작업에서도 나오는지 확인해 보는 것이 순서입니다. 엔진은 이미 컴퓨터 안에 있었습니다. 이제야 꺼내 쓸 수 있게 됐을 뿐입니다!
+
+원본 링크: [https://kr.linkedin.com/posts/byungjun-kim-19a87237b_github-lidge-junaside-codemode-activity-7505061761717293056-zJ_E](https://kr.linkedin.com/posts/byungjun-kim-19a87237b_github-lidge-junaside-codemode-activity-7505061761717293056-zJ_E)
 

@@ -21,9 +21,8 @@ notion_id: "31f1bab9-e3f8-812f-9144-d66b82ea2704"
 - 논의→계획→실행→검증, 여섯 단계 루프를 돌리면 품질이 처음부터 끝까지 유지됩니다.
 ![Image](image_c062d2132adcaa02468ab6f3.webp)
 
+GitHub 저장소: [https://github.com/open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
 큰 프로젝트를 Claude Code에 맡겼는데, 처음 3~4개 작업은 완벽하다가 어느 순간부터 엉뚱한 답이 나오기 시작하지 않으셨나요? 요구사항을 까먹고, 아까 정한 결정을 뒤집고, 코드는 점점 대충 짜집니다. 모델이 갑자기 멍청해진 걸까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=QgL-Z6YlHeA)
 
 ## 컨텍스트 로트, 조용히 찾아오는 품질 저하?
 
@@ -115,4 +114,6 @@ flowchart TD
 ## 맺음말
 
 모델이 멍청해진 게 아닙니다. 컨텍스트가 지친 겁니다. 일을 쪼개고, 새 컨텍스트에서 실행하고, 결정은 파일에 적어두면, 큰 프로젝트도 끝까지 같은 품질로 갑니다!
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DVqbzblCa--](https://www.threads.com/@unclejobs.ai/post/DVqbzblCa--)
 

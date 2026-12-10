@@ -21,9 +21,8 @@ notion_id: "3211bab9-e3f8-818e-bc85-d58b2f35a68a"
 - 소개 글이 조회수 2만을 넘긴 뒤, 현업에서 쓰던 분이 보낸 피드백 한 통이 이 목차 방식을 만들었습니다.
 ![Image](image_67336fd43741ce2f1a0a7fbc.webp)
 
+GitHub 저장소: [https://github.com/jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp)
 사업보고서 하나 열어보려고 했는데, 파일이 수십 MB라서 클로드가 멈춰버린 적 있으시죠? 공시는 보고 싶은데, 통째로 넘기면 응답 한도를 넘겨버리니까요. 이 글은 그 막힘을 목차부터 읽는 방식으로 푼 도구 이야기입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=-X6u8oZd3Qo)
 
 ## korea-stock-mcp는 뭘 해줄까요?
 
@@ -120,4 +119,6 @@ flowchart TD
 이 도구는 정보 제공이 목적이고, 투자 조언이 아닙니다. 공시와 주가 데이터를 가져와 정리해주는 역할까지가 이 도구의 몫입니다. 투자 결정은 본인의 책임입니다.
 
 현업 사용자의 피드백 한 통이 만든 목차 방식처럼, 쓰는 사람이 늘수록 도구는 계속 다듬어집니다. 공시 읽는 일이 막막했다면, 목차부터 물어보는 방식부터 써보면 어떨까요?
+
+원본 링크: [https://www.threads.com/@jjlabsio/post/DVyK1_6FBpl](https://www.threads.com/@jjlabsio/post/DVyK1_6FBpl)
 

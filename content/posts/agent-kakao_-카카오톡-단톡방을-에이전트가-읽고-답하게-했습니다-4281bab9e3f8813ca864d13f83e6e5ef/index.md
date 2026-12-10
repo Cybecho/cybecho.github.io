@@ -21,9 +21,8 @@ notion_id: "4281bab9-e3f8-813c-a864-d13f83e6e5ef"
 - 핵심은 기능보다 권한 경계입니다. 등록한 방만 접근하고, 전송 상태와 검증 실패를 여러 겹으로 막았습니다.
 ![Image](image_c7019f42df91b6e31e6168fb.webp)
 
+GitHub 저장소: [https://github.com/seunggabi/agent-kakao](https://github.com/seunggabi/agent-kakao)
 단톡방을 하루만 비워도 대화가 수백 줄씩 쌓이는 경험, 다들 있으시지 않습니까? 중요한 공지는 잡담 사이에 묻히고, 답장해야 할 말은 스크롤 위로 사라졌습니다. agent-kakao는 Claude Code 같은 AI 에이전트에게 그 밀린 대화를 읽히고, 찾고, 필요하면 답장까지 맡기려는 도구입니다! Windows와 macOS의 카카오톡 데스크톱 앱을 대상으로 하며, 현재 소개된 버전은 v1.2.2이고 MIT 라이선스로 공개됐습니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=zvL7rmP-eio)
 
 ## 무엇을 읽고 보낼 수 있습니까?
 
@@ -69,4 +68,6 @@ flowchart TD
 편리함과 별개로, agent-kakao는 카카오가 만든 공식 도구가 아닙니다. 카카오톡 자동화는 이용약관 위반으로 해석될 수 있고, 계정이 제한될 가능성도 있습니다. 따라서 본인 계정에서, 사람이 직접 쓰는 속도를 넘지 않는 범위에서 사용하는 것이 전제입니다.
 
 결국 이 도구의 가치는 카카오톡을 에이전트의 작업 공간으로 끌어온 데 있습니다! 다만 대화를 읽는 권한과 메시지를 보내는 권한을 분리하고, 기본값 변경까지 확인하는 태도가 함께 필요합니다. 자동 답장을 켜기 전에 허용 방과 읽기 전용 설정을 점검하는 일이 첫 번째 안전장치입니다.
+
+원본 링크: [https://www.threads.com/share/BBPS736Czs](https://www.threads.com/share/BBPS736Czs)
 

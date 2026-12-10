@@ -4,19 +4,21 @@ date: 2025-02-21T08:50:00.000Z
 draft: false
 tags: ["Docker"]
 series: ["Infra & Network"]
-description: "리눅스 격리에 사용되는 주요 기술은 chroot, namespace, cgroups이다. chroot는 파일 시스템 격리를 제공하고, namespace는 프로세스와 네트워크 자원을 독립적으로 관리하며, cgroups는 자원 사용량을 제한한다. 이 세 기술이 결합되어 현대의 컨테이너 기술이 형성되며, 각 컨테이너는 독립적으로 운영되면서 자원 한계를 설정할 수 있다."
+description: "리눅스 컨테이너는 chroot로 파일 시스템을, namespace로 프로세스와 네트워크 등 자원을 격리하고, cgroups로 CPU·메모리 등의 사용량을 제한합니다. 이 기술들이 결합되어 Docker, LXC, Podman 같은 컨테이너 환경의 기반을 이룹니다."
+featured_image: "image_8d0ddd5b2939eba3225a7461.webp"
 notion_id: "1a11bab9-e3f8-8020-ad74-e473e54bc888"
-notion_url: "https://www.notion.so/3-chroot-namespace-cgroups-1a11bab9e3f88020ad74e473e54bc888"
 ---
 
 # 리눅스 격리에 사용되는기술 3가지 (chroot , namespace , cgroups)
 
 > **Summary**
-> 리눅스 격리에 사용되는 주요 기술은 chroot, namespace, cgroups이다. chroot는 파일 시스템 격리를 제공하고, namespace는 프로세스와 네트워크 자원을 독립적으로 관리하며, cgroups는 자원 사용량을 제한한다. 이 세 기술이 결합되어 현대의 컨테이너 기술이 형성되며, 각 컨테이너는 독립적으로 운영되면서 자원 한계를 설정할 수 있다.
+> 리눅스 컨테이너는 chroot로 파일 시스템을, namespace로 프로세스와 네트워크 등 자원을 격리하고, cgroups로 CPU·메모리 등의 사용량을 제한합니다. 이 기술들이 결합되어 Docker, LXC, Podman 같은 컨테이너 환경의 기반을 이룹니다.
 
 ---
 
-![Image](image_045e2fce45b7.webp)
+![Image](image_8d0ddd5b2939eba3225a7461.webp)
+
+GitHub 저장소: [https://github.com/p8952/bocker](https://github.com/p8952/bocker)
 
 🔗 [https://github.com/p8952/bocker](https://github.com/p8952/bocker)
 

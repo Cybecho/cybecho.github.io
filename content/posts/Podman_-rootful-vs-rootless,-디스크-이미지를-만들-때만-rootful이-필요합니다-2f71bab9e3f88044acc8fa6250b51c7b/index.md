@@ -4,18 +4,21 @@ date: 2026-01-29T11:47:00.000Z
 draft: false
 tags: ["Docker","Infra"]
 series: ["Let's Bootc!"]
-description: "Podman의 rootful과 rootless는 컨테이너 프로세스를 누가 실행하느냐의 차이입니다. 컨테이너 안 root는 User namespace가 만든 착시로, 호스트에서는 일반 사용자 권한입니다. 디스크 이미지를 만들려면 커널 권한이 필요하므로 bootc-image-builder는 rootful이 필수입니다. 평소엔 rootless가 기본입니다."
+description: "Rootless Podman은 일반적인 개발과 컨테이너 작업에 충분하며 보안상 유리합니다. ISO나 디스크 이미지를 만들 때는 loopback 장치와 파일시스템 생성에 커널 권한이 필요하므로 rootful 모드를 사용해야 합니다."
+featured_image: "image_afaa8d30a5dfbdba2a08aa0c.webp"
 notion_id: "2f71bab9-e3f8-8044-acc8-fa6250b51c7b"
 ---
 
 # Podman: rootful vs rootless, 디스크 이미지를 만들 때만 rootful이 필요합니다
 
 > **Summary**
-> Podman의 rootful과 rootless는 컨테이너 프로세스를 누가 실행하느냐의 차이입니다. 컨테이너 안 root는 User namespace가 만든 착시로, 호스트에서는 일반 사용자 권한입니다. 디스크 이미지를 만들려면 커널 권한이 필요하므로 bootc-image-builder는 rootful이 필수입니다. 평소엔 rootless가 기본입니다.
+> Rootless Podman은 일반적인 개발과 컨테이너 작업에 충분하며 보안상 유리합니다. ISO나 디스크 이미지를 만들 때는 loopback 장치와 파일시스템 생성에 커널 권한이 필요하므로 rootful 모드를 사용해야 합니다.
 
 ---
 
 - Podman의 rootful과 rootless, 차이는 컨테이너 프로세스를 누가 실행하느냐입니다.
+GitHub 저장소: [https://github.com/podman-container-tools/podman](https://github.com/podman-container-tools/podman)
+
 - 컨테이너 안 root는 착시입니다. User namespace가 안의 UID 0을 호스트의 일반 사용자로 바꿔치기합니다.
 - 디스크 이미지를 만들려면 커널 권한이 필요합니다. 그래서 평소엔 rootless, ISO를 만들 때만 rootful입니다!
 ![Image](image_afaa8d30a5dfbdba2a08aa0c.webp)

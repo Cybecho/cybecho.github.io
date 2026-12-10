@@ -4,7 +4,7 @@ date: 2026-11-23T00:00:00.000Z
 draft: false
 tags: ["local-llm","보안","인사이트"]
 series: ["Self-Hosted AI"]
-description: "Inkling 2 Mini to otwarty, multimodalny model, który można uruchomić lokalnie i offline, choć zalecane zasoby są większe, niż sugeruje deklaracja o 16 GB pamięci. Społecznościowa wersja bez odmów usuwa zabezpieczenia, dlatego wymaga ostrożnego użycia i dodatkowych barier ochronnych, zwłaszcza przed udostępnieniem innym."
+description: "Inkling 2 Mini는 텍스트와 이미지를 처리하는 오픈 웨이트 로컬 모델로, 양자화 빌드는 노트북에서도 오프라인으로 실행할 수 있다고 소개됩니다. 커뮤니티 무검열 빌드는 거절 기능을 제거해 성능과 자유도를 내세우지만, 안전장치가 없으므로 통제된 환경에서 사용하고 별도의 보호책을 마련해야 합니다."
 featured_image: "image_0dd73c3cb7d24b5926bfabec.webp"
 notion_id: "4211bab9-e3f8-81e3-9572-ec88fb50bd25"
 ---
@@ -12,7 +12,7 @@ notion_id: "4211bab9-e3f8-81e3-9572-ec88fb50bd25"
 # Inkling 2 Mini: 거절을 지운 16GB 로컬 모델, 노트북에서 오프라인으로 돕니다
 
 > **Summary**
-> Inkling 2 Mini to otwarty, multimodalny model, który można uruchomić lokalnie i offline, choć zalecane zasoby są większe, niż sugeruje deklaracja o 16 GB pamięci. Społecznościowa wersja bez odmów usuwa zabezpieczenia, dlatego wymaga ostrożnego użycia i dodatkowych barier ochronnych, zwłaszcza przed udostępnieniem innym.
+> Inkling 2 Mini는 텍스트와 이미지를 처리하는 오픈 웨이트 로컬 모델로, 양자화 빌드는 노트북에서도 오프라인으로 실행할 수 있다고 소개됩니다. 커뮤니티 무검열 빌드는 거절 기능을 제거해 성능과 자유도를 내세우지만, 안전장치가 없으므로 통제된 환경에서 사용하고 별도의 보호책을 마련해야 합니다.
 
 ---
 
@@ -70,4 +70,6 @@ flowchart LR
 거절이 사라진 모델은 쓰는 사람의 기준이 곧 안전 장치입니다. 연구, 레드팀, 창작처럼 통제된 환경에서 쓸 때 의미가 있습니다. 최종 사용자에게 그대로 내보내면 안 됩니다. 내보내기 전에 직접 보호 장치를 얹어야 합니다.
 
 로컬에서 오프라인으로, 0원에, 거절 없이 돕니다. 그 자유가 곧 책임이라는 점만 잊지 않으면 됩니다! 모델을 고르는 일과 모델을 다스리는 일은 다른 일입니다!
+
+원본 링크: [https://x.com/0xcodila/status/2124532686068887573?a=AKMPW096tRl8gh1ab78&s=12](https://x.com/0xcodila/status/2124532686068887573?a=AKMPW096tRl8gh1ab78&s=12)
 

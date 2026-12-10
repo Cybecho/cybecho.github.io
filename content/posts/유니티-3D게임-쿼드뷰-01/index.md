@@ -4,19 +4,21 @@ date: 2023-02-05T00:00:00.000Z
 draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
-description: "플레이어를 생성하고 필요한 컴포넌트인 Rigidbody와 Collider를 설정하며, Input.GetAxisRaw()를 사용하여 캐릭터의 움직임을 제어한다. Collision Detection을 Continuous로 변경하여 충돌 버그를 방지하고, LookAt() 함수를 사용하여 캐릭터가 이동 방향을 바라보게 한다. 카메라를 따라오게 만들고, bool 연산자를 사용하여 코드의 간결성을 높인다. 애니메이션 트리거 설정 시 주의가 필요하다."
-featured_image: "image_9fc8cd33ff54.png"
+description: "리지드바디와 콜라이더를 활용한 플레이어 설정, 연속 충돌 감지, 입력값 정규화와 이동·회전 처리, 카메라 추적 및 bool·애니메이션 트리거 사용법을 정리했다."
+featured_image: "image_284d314918b3bcca90e3380d.webp"
 notion_id: "2e99bfee-f2da-4c76-ac8e-ecca4dc23fe6"
 ---
 
 # 유니티 3D게임 쿼드뷰 01
 
 > **Summary**
-> 플레이어를 생성하고 필요한 컴포넌트인 Rigidbody와 Collider를 설정하며, Input.GetAxisRaw()를 사용하여 캐릭터의 움직임을 제어한다. Collision Detection을 Continuous로 변경하여 충돌 버그를 방지하고, LookAt() 함수를 사용하여 캐릭터가 이동 방향을 바라보게 한다. 카메라를 따라오게 만들고, bool 연산자를 사용하여 코드의 간결성을 높인다. 애니메이션 트리거 설정 시 주의가 필요하다.
+> 리지드바디와 콜라이더를 활용한 플레이어 설정, 연속 충돌 감지, 입력값 정규화와 이동·회전 처리, 카메라 추적 및 bool·애니메이션 트리거 사용법을 정리했다.
 
 ---
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=WkMM7Uu2AoA&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=1)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=eZ8Dm809j4c&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=3)
 
 플레이어를 생성하고 기본적으로 필요한 컴포넌트들은
 
@@ -24,11 +26,11 @@ notion_id: "2e99bfee-f2da-4c76-ac8e-ecca4dc23fe6"
 
 `Collider`
 
-![Image](image_9fc8cd33ff54.png)
+![Image](image_284d314918b3bcca90e3380d.webp)
 
-![Image](image_c07619dca6d3.png)
+![Image](image_3153ffe7666f53c36d4fd4a3.webp)
 
-![Image](image_ef18a494b86b.png)
+![Image](image_520f7a907cc8d8039ebd0253.webp)
 
 
 > 🔥 ****캐릭터 움직이는 코드****
@@ -47,13 +49,13 @@ notion_id: "2e99bfee-f2da-4c76-ac8e-ecca4dc23fe6"
 
 > 🔥 **Edit - Project Settings - Input Manager**
 
-![Image](image_a94dcc9a164c.png)
+![Image](image_f112ad0cb58ede1477f85945.webp)
 
 
 > 🔥 **버그 뒤지게나서 뭔가했더니 역시나 대소문자 이슈였음**
-> ![Image](image_d824be482fbe.png)
+> ![Image](image_290df2cf7342f3d83a99a9ad.webp)
 >
-> ![Image](image_c599ae35790c.png)
+> ![Image](image_51aa19ce958fdfbdf4e38ad3.webp)
 >
 >
 >
@@ -97,8 +99,6 @@ notion_id: "2e99bfee-f2da-4c76-ac8e-ecca4dc23fe6"
 >
 >
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=eZ8Dm809j4c&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=3)
-
 > 🔥 **bool 연산자 사용시에 할 수 있는 문법**
 > ## `!bool`
 >
@@ -111,7 +111,7 @@ notion_id: "2e99bfee-f2da-4c76-ac8e-ecca4dc23fe6"
 >
 
 > 🔥 **실수다… 왜 애니메이션이 안뜨나 했더니 Trigger로 생성해야할걸 bool로 생성했다**
-> ![Image](image_e4e7a7406bf7.png)
+> ![Image](image_ae64e8764c6ebd8bacd73f05.webp)
 >
 >
 

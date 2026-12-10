@@ -4,7 +4,7 @@ date: 2026-03-29T00:00:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "Codex의 생산성을 높이려면 코드 생성만 맡기지 말고, 기존 디자인 시스템 재사용, 브라우저에서의 시각적 검증, 데이터 분석 절차, 평가 점수와 종료 조건을 포함한 반복 워크플로우로 활용해야 합니다. 프로젝트 규칙을 AGENTS.md에 기록하면 맥락과 기준을 매번 설명하지 않아도 일관되게 작업할 수 있습니다."
+description: "Codex는 코드 생성기로만 쓰기보다 기존 디자인 시스템을 재사용하고, 브라우저에서 결과를 검증하며, 명확한 평가 기준과 종료 조건을 둔 워크플로우로 활용해야 생산성이 높아집니다. 작업을 작은 단계로 나누고 프로젝트 규칙을 AGENTS.md에 기록하면, Codex가 맥락을 이해하고 일관되게 작업할 수 있습니다."
 featured_image: "image_81faea909bb2ef381f03f278.webp"
 notion_id: "3321bab9-e3f8-8113-ba27-ca79a5c17ec2"
 ---
@@ -12,7 +12,7 @@ notion_id: "3321bab9-e3f8-8113-ba27-ca79a5c17ec2"
 # Codex: 코드 생성기로 쓰면 손해입니다. 워크플로우로 써야 생산성이 됩니다
 
 > **Summary**
-> Codex의 생산성을 높이려면 코드 생성만 맡기지 말고, 기존 디자인 시스템 재사용, 브라우저에서의 시각적 검증, 데이터 분석 절차, 평가 점수와 종료 조건을 포함한 반복 워크플로우로 활용해야 합니다. 프로젝트 규칙을 AGENTS.md에 기록하면 맥락과 기준을 매번 설명하지 않아도 일관되게 작업할 수 있습니다.
+> Codex는 코드 생성기로만 쓰기보다 기존 디자인 시스템을 재사용하고, 브라우저에서 결과를 검증하며, 명확한 평가 기준과 종료 조건을 둔 워크플로우로 활용해야 생산성이 높아집니다. 작업을 작은 단계로 나누고 프로젝트 규칙을 AGENTS.md에 기록하면, Codex가 맥락을 이해하고 일관되게 작업할 수 있습니다.
 
 ---
 
@@ -21,9 +21,8 @@ notion_id: "3321bab9-e3f8-8113-ba27-ca79a5c17ec2"
 - 여기에 프로젝트 규칙을 문서로 적어두면, 매번 지시하지 않아도 맥락을 아는 실무자처럼 움직입니다.
 ![Image](image_81faea909bb2ef381f03f278.webp)
 
+GitHub 저장소: [https://github.com/openai/codex](https://github.com/openai/codex)
 스크린샷 하나 던져주고 "이대로 만들어 줘"라고 했는데, 어디서 본 듯한 기본 UI가 나왔던 적 있으시죠? 버튼은 멀쩡한데, 우리 서비스 같지가 않습니다. 문제는 모델 실력이 아니라 시키는 방식입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=hhdpnbfH6NU)
 
 ## 코드만 짜게 시키면, 왜 흔한 UI만 나올까요?
 
@@ -90,4 +89,6 @@ flowchart LR
 Codex는 매번 프롬프트로 지시하지 않아도 이 파일을 읽고 프로젝트의 맥락과 팀의 규칙을 따르며 자율적으로 움직입니다. 규칙을 문서로 적는 한 번의 수고가, 매번 설명하는 수고를 없애줍니다.
 
 코드 생성기와 워크플로우의 차이는, 무엇을 시키느냐가 아니라 어떻게 시키느냐에 있습니다. 기준을 주고, 눈으로 확인하게 하고, 끝을 정해주면, Codex는 지시받는 도구가 아니라 함께 일하는 동료가 됩니다.
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DWaYjyhiH8M?xmt=AQF0bKFAZwQgNmFk_W-s44n70MwosCoeQoOGxz525DmvXbIq28UkCAiIg8lfaHyxF9t7be7F&slof=1](https://www.threads.com/@choi.openai/post/DWaYjyhiH8M?xmt=AQF0bKFAZwQgNmFk_W-s44n70MwosCoeQoOGxz525DmvXbIq28UkCAiIg8lfaHyxF9t7be7F&slof=1)
 

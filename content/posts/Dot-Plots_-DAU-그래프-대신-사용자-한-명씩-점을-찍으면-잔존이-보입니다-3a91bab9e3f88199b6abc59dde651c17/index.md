@@ -4,7 +4,7 @@ date: 2026-07-26T00:00:00.000Z
 draft: false
 tags: ["인사이트","이론"]
 series: ["Business"]
-description: "Dot Plots visualizes each user’s key actions by day, revealing onboarding failures and retention patterns hidden by aggregate metrics like DAU. Teams can inspect all users at small scale or use samples at larger scale to spot behavioral differences and signs of churn."
+description: "Dot Plots visualizes each user’s core actions by day, revealing onboarding failures and retention patterns that aggregate metrics like DAU and MAU can hide. It is simple to build from event logs and can scale through sampling, helping teams spot issues such as inactive users or underused seats."
 featured_image: "image_4248b237e848c7a48a94067f.webp"
 notion_id: "3a91bab9-e3f8-8199-b6ab-c59dde651c17"
 ---
@@ -12,7 +12,7 @@ notion_id: "3a91bab9-e3f8-8199-b6ab-c59dde651c17"
 # Dot Plots: DAU 그래프 대신 사용자 한 명씩 점을 찍으면 잔존이 보입니다
 
 > **Summary**
-> Dot Plots visualizes each user’s key actions by day, revealing onboarding failures and retention patterns hidden by aggregate metrics like DAU. Teams can inspect all users at small scale or use samples at larger scale to spot behavioral differences and signs of churn.
+> Dot Plots visualizes each user’s core actions by day, revealing onboarding failures and retention patterns that aggregate metrics like DAU and MAU can hide. It is simple to build from event logs and can scale through sampling, helping teams spot issues such as inactive users or underused seats.
 
 ---
 
@@ -54,4 +54,8 @@ flowchart TD
 ```
 
 Dot Plots의 핵심은 새 지표가 아니라 시선의 이동입니다. 평균 뒤에 숨은 사용자 한 명 한 명을 다시 보는 것, 그게 잔존 문제를 찾는 가장 빠른 길입니다!
+
+원본 링크: [https://www.instagram.com/p/DbNvJIDkv8a/](https://www.instagram.com/p/DbNvJIDkv8a/)
+
+원본 링크: [https://www.instagram.com/p/DbNvJIDkv8a/](https://www.instagram.com/p/DbNvJIDkv8a/)
 

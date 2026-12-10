@@ -4,7 +4,7 @@ date: 2024-02-18T00:00:00.000Z
 draft: false
 tags: ["WINDOWS"]
 series: ["Dev Environment"]
-description: "GlazeWM은 Windows에서 i3와 유사한 윈도우 관리자로, Scoop을 통해 설치할 수 있다. 사용자는 GlazeWM과 Komorebi를 비교하며, GlazeWM이 더 쉽게 시작할 수 있다고 언급한다. 사용자 설정에 대한 정보와 함께 다양한 단축키 및 작업 공간 관리 방법이 제공된다."
+description: "GlazeWM은 Windows에서 i3와 비슷한 타일링 윈도우 환경을 제공하며, Scoop으로 설치할 수 있다. Komorebi, FancyWM, workspacer 등 대안과 사용자 설정을 소개하고, 작업 공간 전환·창 이동 및 크기 조절·레이아웃 변경 등을 위한 설정 예시와 단축키를 공유한다."
 featured_image: "image_07c7c4d54bd3c987c19a63e6.webp"
 notion_id: "e197a8a3-1658-4a1c-9fbe-25f3c16f1317"
 ---
@@ -12,11 +12,13 @@ notion_id: "e197a8a3-1658-4a1c-9fbe-25f3c16f1317"
 # GlazeWM 윈도우용 i3
 
 > **Summary**
-> GlazeWM은 Windows에서 i3와 유사한 윈도우 관리자로, Scoop을 통해 설치할 수 있다. 사용자는 GlazeWM과 Komorebi를 비교하며, GlazeWM이 더 쉽게 시작할 수 있다고 언급한다. 사용자 설정에 대한 정보와 함께 다양한 단축키 및 작업 공간 관리 방법이 제공된다.
+> GlazeWM은 Windows에서 i3와 비슷한 타일링 윈도우 환경을 제공하며, Scoop으로 설치할 수 있다. Komorebi, FancyWM, workspacer 등 대안과 사용자 설정을 소개하고, 작업 공간 전환·창 이동 및 크기 조절·레이아웃 변경 등을 위한 설정 예시와 단축키를 공유한다.
 
 ---
 
 ![Image](image_07c7c4d54bd3c987c19a63e6.webp)
+
+GitHub 저장소: [https://github.com/Cybecho/Windows_Setting](https://github.com/Cybecho/Windows_Setting)
 
 🔗 [https://github.com/glzr-io/glazewm](https://github.com/glzr-io/glazewm)
 

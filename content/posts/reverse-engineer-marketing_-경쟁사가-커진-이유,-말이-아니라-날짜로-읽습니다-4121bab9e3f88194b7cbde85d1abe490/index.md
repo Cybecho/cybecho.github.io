@@ -20,9 +20,8 @@ notion_id: "4121bab9-e3f8-8194-b7cb-de85d1abe490"
 - 복사할 것은 내 단계와 예산, 채널에 맞는 것만 골라야 합니다. 남의 브랜드 검색량이나 쌓인 링크는 가져올 수 없습니다.
 ![Image](image_09e4615056e18eed5119febd.webp)
 
+GitHub 저장소: [https://github.com/dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)
 경쟁사 사이트를 열어봤습니다. 어느 날 갑자기 검색 결과가 달라지고, 광고가 여기저기 보이고, 채용 공고가 쏟아집니다. 왜 쟤네만 잘될까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=y7SN4FK8noY)
 
 ## 프로필이 아니라 역사입니다 — 왜 날짜 순서인가요?
 
@@ -102,4 +101,6 @@ flowchart TD
 경쟁사의 성장 서사는 흉내 낼 이야기가 아니라 날짜로 검증할 수 있는 기록입니다. 곡선 하나와 움직임 목록에서 시작해, 묶음의 상승폭을 재고, 내 간격에 맞는 플레이 하나를 고릅니다!
 
 공개 스킬 저장소는 별 62,082개, 포크 9,064개(2026-11-23 기준, 깃허브 API 직접 확인), MIT 라이선스입니다. 무료 수집기만 쓰면 빠른 살펴보기는 0원으로 할 수 있고, 전체 분해의 유료 호출 상한은 기본 5달러입니다. 한 달에 한 번씩 다시 돌리면 새 움직임만 골라 보여주는 관찰 모드도 있습니다.
+
+원본 링크: [https://www.threads.com/share/_lKa0kW3W](https://www.threads.com/share/_lKa0kW3W)
 

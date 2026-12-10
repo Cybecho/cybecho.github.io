@@ -4,7 +4,7 @@ date: 2025-11-12T00:00:00.000Z
 draft: false
 tags: ["AI","rag","agent"]
 series: ["AI Harness"]
-description: "Gemini API File Search의 청킹과 임베딩과 벡터 DB 대행, 근거와 인용, 저장과 쿼리 임베딩 무료, 최초 인덱싱 비용과 무료 총량 및 파일 상한을 구분했습니다."
+description: "Gemini API File Search는 파일 업로드만으로 청킹, 임베딩, 벡터 저장과 검색을 처리하고 근거와 인용이 포함된 답변을 제공하는 관리형 RAG 서비스입니다. 저장과 쿼리 임베딩은 무료지만 최초 인덱싱과 검색된 청크의 입력 토큰에는 비용이 발생합니다. 간편한 도입과 자동 인용이 장점이며, 세밀한 청킹·랭킹 제어가 필요하다면 직접 구축이 적합합니다."
 featured_image: "image_139766dadd4a941a6a064172.webp"
 notion_id: "2a91bab9-e3f8-8198-befe-d7c4e1921ac2"
 ---
@@ -12,7 +12,7 @@ notion_id: "2a91bab9-e3f8-8198-befe-d7c4e1921ac2"
 # Gemini API File Search: 업로드만으로 시작하는 관리형 RAG입니다
 
 > **Summary**
-> Gemini API File Search의 청킹과 임베딩과 벡터 DB 대행, 근거와 인용, 저장과 쿼리 임베딩 무료, 최초 인덱싱 비용과 무료 총량 및 파일 상한을 구분했습니다.
+> Gemini API File Search는 파일 업로드만으로 청킹, 임베딩, 벡터 저장과 검색을 처리하고 근거와 인용이 포함된 답변을 제공하는 관리형 RAG 서비스입니다. 저장과 쿼리 임베딩은 무료지만 최초 인덱싱과 검색된 청크의 입력 토큰에는 비용이 발생합니다. 간편한 도입과 자동 인용이 장점이며, 세밀한 청킹·랭킹 제어가 필요하다면 직접 구축이 적합합니다.
 
 ---
 
@@ -55,4 +55,6 @@ flowchart LR
 ```
 
 작은 문서 묶음으로 먼저 시험하고 인용 품질을 확인한 뒤 범위를 넓히는 순서가 안전합니다.
+
+원본 링크: [https://share.google/TuDD4g12mA2KZEZYZ](https://share.google/TuDD4g12mA2KZEZYZ)
 

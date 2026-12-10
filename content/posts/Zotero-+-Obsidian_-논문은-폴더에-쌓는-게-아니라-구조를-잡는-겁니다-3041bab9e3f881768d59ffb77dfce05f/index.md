@@ -4,7 +4,7 @@ date: 2026-02-12T00:00:00.000Z
 draft: false
 tags: ["rag"]
 series: ["AI Harness"]
-description: "Zotero에 논문을 모으고 Obsidian에서 논문별 reading log를 작성해 폴더 단위로 유사점과 차이점을 파악하면, PDF를 쌓아두는 데 그치지 않고 구조적인 문헌 검토가 가능하다. AI 요약에는 PDF 원문 검색과 인용 발췌를 강제해 지어내기를 줄이고, 주제에 맞게 템플릿과 흐름을 조정해야 한다."
+description: "Zotero와 Obsidian을 연동해 논문마다 reading log를 작성하고, Zotero 폴더 구조에 따라 논문을 분류해 연구 간 유사점과 차이점을 파악합니다. RAG가 PDF 원문을 검색하고 인용을 강제해 신뢰도 높은 요약 보고서와 폴더 단위 리뷰를 만들 수 있으며, 템플릿과 흐름은 개인의 연구 주제에 맞게 조정해야 합니다."
 featured_image: "image_d9d267f4997c791e7197d2f0.webp"
 notion_id: "3041bab9-e3f8-8176-8d59-ffb77dfce05f"
 ---
@@ -12,7 +12,7 @@ notion_id: "3041bab9-e3f8-8176-8d59-ffb77dfce05f"
 # Zotero + Obsidian: 논문은 폴더에 쌓는 게 아니라 구조를 잡는 겁니다
 
 > **Summary**
-> Zotero에 논문을 모으고 Obsidian에서 논문별 reading log를 작성해 폴더 단위로 유사점과 차이점을 파악하면, PDF를 쌓아두는 데 그치지 않고 구조적인 문헌 검토가 가능하다. AI 요약에는 PDF 원문 검색과 인용 발췌를 강제해 지어내기를 줄이고, 주제에 맞게 템플릿과 흐름을 조정해야 한다.
+> Zotero와 Obsidian을 연동해 논문마다 reading log를 작성하고, Zotero 폴더 구조에 따라 논문을 분류해 연구 간 유사점과 차이점을 파악합니다. RAG가 PDF 원문을 검색하고 인용을 강제해 신뢰도 높은 요약 보고서와 폴더 단위 리뷰를 만들 수 있으며, 템플릿과 흐름은 개인의 연구 주제에 맞게 조정해야 합니다.
 
 ---
 
@@ -21,13 +21,13 @@ notion_id: "3041bab9-e3f8-8176-8d59-ffb77dfce05f"
 - 핵심은 인용을 강제하는 것입니다. 인용 부분을 발췌하게 하면 AI가 지어내는 내용이 줄어듭니다.
 ![Image](image_d9d267f4997c791e7197d2f0.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=hRCiuycpAIU)
+
 ## 논문 PDF 100편, 폴더에는 있는데 머릿속에는 없으시죠?
 
 논문 PDF를 폴더에 차곡차곡 모아뒀습니다. 50편, 100편, 숫자는 늘어납니다. 그런데 정작 글을 쓸 때가 되면 막막합니다. 어느 논문이 뭐라고 했는지, 이 논문과 저 논문이 어떻게 다른지, 머릿속에서 뒤죽박죽입니다. 다시 처음부터 읽어야 할까요? 이런 적 있으시죠?
 
 모으는 것과 정리하는 건 다른 일입니다. 폴더에 쌓는 건 저장이고, 구조를 잡는 건 따로 있습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=hRCiuycpAIU)
 
 ## 이 시스템, 뭘 하는 걸까요?
 
@@ -86,4 +86,6 @@ flowchart LR
 ## 논문 정리는 쌓는 게 아니라 구조를 잡는 일입니다
 
 논문을 모으는 데서 끝내지 마세요. 논문마다 reading log를 쓰고, 폴더 단위로 유사점과 차이점을 찾고, AI에게는 인용을 강제하세요. 그러면 PDF 100편이 폴더 속 파일이 아니라, 질문에 답하는 구조가 됩니다!
+
+원본 링크: [https://www.threads.com/@cactus.kimchi/post/DUm37rRDknp?xmt=AQF0Tbu6DSI6Jq1HiwXrcU8GgXsc1zADczh68omEE8wTzRi2O5ItDo5RyZiKDJeljKTDSQVz&slof=1](https://www.threads.com/@cactus.kimchi/post/DUm37rRDknp?xmt=AQF0Tbu6DSI6Jq1HiwXrcU8GgXsc1zADczh68omEE8wTzRi2O5ItDo5RyZiKDJeljKTDSQVz&slof=1)
 

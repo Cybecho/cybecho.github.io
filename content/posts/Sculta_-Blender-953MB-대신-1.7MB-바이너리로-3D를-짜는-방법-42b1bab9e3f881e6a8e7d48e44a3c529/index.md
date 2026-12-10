@@ -23,9 +23,8 @@ notion_id: "42b1bab9-e3f8-81e6-a8e7-d48e44a3c529"
 - MCP 서버와 CLI로 붙고, GLB·STL·STEP으로 내보낼 수 있습니다!
 ![Image](image_d519b82683dde7626dcb8a98.webp)
 
+GitHub 저장소: [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 에이전트한테 3D 부품 하나 만들어 달라고 하면, 보통은 거대한 3D 프로그램을 뒤에서 띄우는 것부터 시작합니다. 화면도 필요 없는데 설치 용량과 메모리부터 먹는 구조죠. 그 낭비를 정면으로 겨냥한 프로젝트가 나왔습니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=MgivPVniyLw)
 
 ## Blender를 통째로 줄인 걸까요?
 
@@ -54,4 +53,6 @@ flowchart TD
 에이전트 파이프라인에 3D를 넣고 싶다면 첫 시험 대상으로 삼을 만합니다. 화려한 장면보다 정확한 부품이 필요한 자리에서 빛나는 도구입니다!
 
 시험해 볼 때는 작은 부품부터 맡기는 편이 좋습니다. 치수가 정해진 플랜지나 케이스처럼 정답을 검사할 수 있는 과제에서 시작하면, 출력이 정확한지 바로 확인할 수 있습니다. 반대로 자유로운 조형이나 애니메이션이 필요한 작업은 여전히 기존 3D 도구의 자리입니다. 도구의 경계를 알고 쓰는 것이 중요합니다. 에이전트에게 3D까지 맡겨 보셨나요?
+
+원본 링크: [https://www.threads.com/share/BARh2LtAPW](https://www.threads.com/share/BARh2LtAPW)
 

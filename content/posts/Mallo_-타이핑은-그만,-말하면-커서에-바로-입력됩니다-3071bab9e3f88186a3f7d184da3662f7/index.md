@@ -4,7 +4,7 @@ date: 2026-02-15T00:00:00.000Z
 draft: false
 tags: ["harness"]
 series: ["AI Harness"]
-description: "Mallo는 단축키를 누르고 말하면 커서 위치에 음성을 바로 입력하는 맥용 받아쓰기 앱입니다. 로컬 Whisper 모델로 오프라인에서 작동하고, 전문용어 등록과 다양한 입력 앱을 지원하며, 구독 없이 한 번 결제로 사용할 수 있습니다."
+description: "Mallo는 단축키를 누르고 말하면 현재 커서 위치에 음성을 바로 입력하는 맥용 받아쓰기 앱입니다. 로컬 Whisper 모델로 오프라인에서도 사용할 수 있고, 음성은 기기에서 처리되며, 전문용어 표기와 다양한 입력 환경을 지원합니다. 구독 없이 한 번 결제하는 방식으로, AI 코딩 지시나 글 초안, 브레인스토밍을 말로 빠르게 입력하는 데 적합합니다."
 featured_image: "image_2271de33df2530c895bd4755.webp"
 notion_id: "3071bab9-e3f8-8186-a3f7-d184da3662f7"
 ---
@@ -12,7 +12,7 @@ notion_id: "3071bab9-e3f8-8186-a3f7-d184da3662f7"
 # Mallo: 타이핑은 그만, 말하면 커서에 바로 입력됩니다
 
 > **Summary**
-> Mallo는 단축키를 누르고 말하면 커서 위치에 음성을 바로 입력하는 맥용 받아쓰기 앱입니다. 로컬 Whisper 모델로 오프라인에서 작동하고, 전문용어 등록과 다양한 입력 앱을 지원하며, 구독 없이 한 번 결제로 사용할 수 있습니다.
+> Mallo는 단축키를 누르고 말하면 현재 커서 위치에 음성을 바로 입력하는 맥용 받아쓰기 앱입니다. 로컬 Whisper 모델로 오프라인에서도 사용할 수 있고, 음성은 기기에서 처리되며, 전문용어 표기와 다양한 입력 환경을 지원합니다. 구독 없이 한 번 결제하는 방식으로, AI 코딩 지시나 글 초안, 브레인스토밍을 말로 빠르게 입력하는 데 적합합니다.
 
 ---
 
@@ -26,8 +26,6 @@ notion_id: "3071bab9-e3f8-8186-a3f7-d184da3662f7"
 AI랑 하루 종일 코딩하다 보면 이런 순간이 옵니다. 머릿속에는 지시가 또렷한데, 손가락이 따라오지 않습니다. 프롬프트를 타이핑하는 동안 생각이 식고, 흐름이 끊깁니다!
 
 그래서 말로 하는 겁니다. 타이핑을 줄이는 게 아니라, 아예 말로 바꾸는 겁니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=vv8CijY15CQ)
 
 ## Mallo가 뭔가요?
 
@@ -104,4 +102,6 @@ flowchart LR
 ## 타이핑이 병목이면, 말로 바꾸면 됩니다
 
 타이핑 속도가 생각을 따라오지 못할 때가 있습니다. 그럴 때 말로 하면 됩니다. 단축키 하나면, 지금 커서가 있는 곳에 바로 입력됩니다. 로컬이라 오프라인에서도 되고, 한 번 결제면 평생 씁니다. AI 코딩할 때 프롬프트를 말로 넣는 흐름, 한 번 써보시면 타이핑으로 돌아가기 어려우실 겁니다!
+
+원본 링크: [https://www.threads.com/@wooing0306/post/DUvqCjMAPrl?xmt=AQF0VxuPvnwvQdlTYYwkfVD_Bsd0uaOPzYJAtsUJhB02cSN5DnigR5mkB23hN80MZx_1mxQK&slof=1](https://www.threads.com/@wooing0306/post/DUvqCjMAPrl?xmt=AQF0VxuPvnwvQdlTYYwkfVD_Bsd0uaOPzYJAtsUJhB02cSN5DnigR5mkB23hN80MZx_1mxQK&slof=1)
 

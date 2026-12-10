@@ -4,7 +4,7 @@ date: 2025-12-25T00:00:00.000Z
 draft: false
 tags: ["AI","skill","agent"]
 series: ["AI Harness"]
-description: "컨텍스트 엔지니어링은 에이전트의 제한된 주의 예산을 고려해 필요한 정보를 선별·압축하고, 불필요하거나 충돌하는 내용을 줄이는 기술입니다. 관련 스킬은 컨텍스트 큐레이션부터 메모리, 도구 설계, 에이전트 운영과 평가까지 다루며, 필요한 스킬만 선택적으로 활성화해 에이전트의 판단과 품질을 높입니다."
+description: "컨텍스트 엔지니어링은 모델의 제한된 주의 예산에 맞춰 필요한 정보만 선별·압축하고, 불필요하거나 충돌하는 맥락을 줄이는 기술입니다. 소개된 스킬 모음은 컨텍스트 큐레이션뿐 아니라 멀티 에이전트 구조, 메모리, 도구 설계, 운영 루프와 평가까지 다루며, 필요한 스킬만 선택적으로 불러와 에이전트의 품질을 높이는 절차를 제시합니다."
 featured_image: "image_ced9a7ba484527a9a73f3e71.webp"
 notion_id: "2d41bab9-e3f8-81cf-8329-fcc72340f381"
 ---
@@ -12,7 +12,7 @@ notion_id: "2d41bab9-e3f8-81cf-8329-fcc72340f381"
 # Agent Skills for Context Engineering: 무엇을 보여줄지 정하는 기술이 스킬이 됐습니다
 
 > **Summary**
-> 컨텍스트 엔지니어링은 에이전트의 제한된 주의 예산을 고려해 필요한 정보를 선별·압축하고, 불필요하거나 충돌하는 내용을 줄이는 기술입니다. 관련 스킬은 컨텍스트 큐레이션부터 메모리, 도구 설계, 에이전트 운영과 평가까지 다루며, 필요한 스킬만 선택적으로 활성화해 에이전트의 판단과 품질을 높입니다.
+> 컨텍스트 엔지니어링은 모델의 제한된 주의 예산에 맞춰 필요한 정보만 선별·압축하고, 불필요하거나 충돌하는 맥락을 줄이는 기술입니다. 소개된 스킬 모음은 컨텍스트 큐레이션뿐 아니라 멀티 에이전트 구조, 메모리, 도구 설계, 운영 루프와 평가까지 다루며, 필요한 스킬만 선택적으로 불러와 에이전트의 품질을 높이는 절차를 제시합니다.
 
 ---
 
@@ -59,4 +59,6 @@ flowchart TD
 ```
 
 결국 핵심은 지시를 더 길게 쓰는 일이 아닙니다. 모델이 지금 봐야 할 것만 정확히 보여주는 것, 그 선별 능력이 에이전트 품질을 결정합니다. 스킬 모음은 그 선별을 감이 아니라 절차로 바꾸는 교재입니다!
+
+원본 링크: [https://www.threads.com/@aicoffeechat/post/DSqyyFLEgys?xmt=AQF0fUdp3-6lX2pdNBEldK4T_IrxOhPvj7tJVEhvdpzQM9OIdhyNwtt_Wq1Nw4VLBlCco3M&slof=1](https://www.threads.com/@aicoffeechat/post/DSqyyFLEgys?xmt=AQF0fUdp3-6lX2pdNBEldK4T_IrxOhPvj7tJVEhvdpzQM9OIdhyNwtt_Wq1Nw4VLBlCco3M&slof=1)
 

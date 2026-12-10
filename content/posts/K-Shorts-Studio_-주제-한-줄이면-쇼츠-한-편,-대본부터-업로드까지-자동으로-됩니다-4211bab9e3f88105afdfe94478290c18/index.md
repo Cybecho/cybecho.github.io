@@ -4,7 +4,7 @@ date: 2026-11-24T00:00:00.000Z
 draft: false
 tags: ["video-generation","AI Generate"]
 series: ["AI Media"]
-description: "주제 한 줄만 입력하면 대본 작성부터 한국어 음성, 장면 이미지, 자막, 배경음악, 영상 렌더링까지 자동으로 이어지는 쇼츠 제작 프로그램입니다. 긴 영상을 쇼츠로 바꾸고 여러 편을 한 번에 만들며 유튜브 예약 업로드까지 되는데, 기본 무료 엔진은 API 키 없이도 쓸 수 있습니다. 다만 외부 AI를 쓰면 비용이 들고, 일부 기능은 별도 설정이 필요합니다."
+description: "K-Shorts Studio automates short-form video creation from a single topic, generating scripts, Korean narration, images, subtitles, and music, with batch production, long-video conversion, and scheduled YouTube publishing. It offers a free, modifiable basic engine, while external AI may incur costs; the Windows-only app requires additional setup for some features."
 featured_image: "image_29fdaebf1ee1f2dc8aabad61.webp"
 notion_id: "4211bab9-e3f8-8105-afdf-e94478290c18"
 ---
@@ -12,7 +12,7 @@ notion_id: "4211bab9-e3f8-8105-afdf-e94478290c18"
 # K-Shorts Studio: 주제 한 줄이면 쇼츠 한 편, 대본부터 업로드까지 자동으로 됩니다
 
 > **Summary**
-> 주제 한 줄만 입력하면 대본 작성부터 한국어 음성, 장면 이미지, 자막, 배경음악, 영상 렌더링까지 자동으로 이어지는 쇼츠 제작 프로그램입니다. 긴 영상을 쇼츠로 바꾸고 여러 편을 한 번에 만들며 유튜브 예약 업로드까지 되는데, 기본 무료 엔진은 API 키 없이도 쓸 수 있습니다. 다만 외부 AI를 쓰면 비용이 들고, 일부 기능은 별도 설정이 필요합니다.
+> K-Shorts Studio automates short-form video creation from a single topic, generating scripts, Korean narration, images, subtitles, and music, with batch production, long-video conversion, and scheduled YouTube publishing. It offers a free, modifiable basic engine, while external AI may incur costs; the Windows-only app requires additional setup for some features.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "4211bab9-e3f8-8105-afdf-e94478290c18"
 ![Image](image_29fdaebf1ee1f2dc8aabad61.webp)
 
 쇼츠 하나를 만들려면 손이 몇 번이나 갈까요? 주제를 정하고, 대본을 쓰고, 목소리를 녹음하고, 장면에 맞는 이미지를 찾고, 자막을 달고, 음악을 고르고, 렌더링을 돌립니다. 혼자서 하면 한 편에 한나절이 훌쩍 갑니다. 그래서 쇼츠를 매일 올리겠다는 다짐은 일주일을 못 넘기는 경우가 많습니다. 이 프로그램은 그 손길을 한 줄 입력으로 줄이겠다는 시도입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=KR3t_vMePn8)
 
 ## 주제 한 줄이 쇼츠 한 편이 되려면?
 
@@ -70,4 +68,6 @@ MIT 라이선스로 공개돼 자유롭게 수정하고 쓸 수 있습니다. �
 한 가지 더 확인할 점이 있습니다. 윈도우 데스크톱 프로그램이라 윈도우 10·11에서 돌아가고, `Electron` + `React` + `TypeScript`로 만들어졌으며 렌더링에는 `FFmpeg`과 `libass`를 씁니다. 맥이나 리눅스에서는 쓸 수 없습니다.
 
 2026년 여름쯤 만들어 두었던 프로그램이 11월에 무료로 공개됐습니다. 주제 한 줄로 시작해서 업로드 예약까지 이어지는 흐름, 쇼츠를 꾸준히 만드는 일의 무게를 덜어주는 도구입니다. 매일 올릴 주제만 있다면, 나머지는 맡겨볼 만합니다!
+
+원본 링크: [https://lnkd.in/p/gJY8kECX](https://lnkd.in/p/gJY8kECX)
 

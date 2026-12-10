@@ -22,8 +22,6 @@ notion_id: "2051bab9-e3f8-8008-8f53-c3d82731a42c"
 
 🔗 [https://granularsynthesis.info/MODELL-5](https://granularsynthesis.info/MODELL-5)
 
-🔗 [https://www.youtube.com/watch?v=Wzz3OySvkn0](https://www.youtube.com/watch?v=Wzz3OySvkn0)
-
 🎥 [동영상 보기](https://www.youtube.com/watch?v=tvZ1oZea7C8&t=478s)
 
 ## 무엇에 대해 이야기할까?

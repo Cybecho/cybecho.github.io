@@ -4,7 +4,7 @@ date: 2026-06-09T00:00:00.000Z
 draft: false
 tags: ["blog-monetization"]
 series: ["블로그 수익 글쓰기"]
-description: "서치콘솔의 생성형 AI 보고서는 AI 오버뷰와 AI 모드에서 발생한 사이트 노출 수를 페이지·국가·기기·날짜별로 보여주지만, 클릭이나 검색어는 제공하지 않습니다. 클릭과 쿼리는 기존 성과 보고서에서 확인해야 하며, 두 보고서의 노출 수를 더하면 중복 집계됩니다."
+description: "서치콘솔의 생성형 AI 보고서는 AI 오버뷰와 AI 모드에서 발생한 사이트 노출을 페이지·국가·기기·날짜별로 보여주지만 클릭, 검색어, 순위는 제공하지 않습니다. AI 노출은 기존 성과 보고서의 웹 검색 데이터에 포함되므로 중복 집계하지 말고, 기존 보고서에서 같은 페이지의 클릭과 검색어를 함께 확인해야 합니다."
 featured_image: "image_6763f3400acf59e22a28cfe8.webp"
 notion_id: "37a1bab9-e3f8-81c2-b8db-f71ff459e3ac"
 ---
@@ -12,7 +12,7 @@ notion_id: "37a1bab9-e3f8-81c2-b8db-f71ff459e3ac"
 # 서치콘솔에 생성형 AI 보고서가 생겼습니다. 보이는 건 노출뿐입니다
 
 > **Summary**
-> 서치콘솔의 생성형 AI 보고서는 AI 오버뷰와 AI 모드에서 발생한 사이트 노출 수를 페이지·국가·기기·날짜별로 보여주지만, 클릭이나 검색어는 제공하지 않습니다. 클릭과 쿼리는 기존 성과 보고서에서 확인해야 하며, 두 보고서의 노출 수를 더하면 중복 집계됩니다.
+> 서치콘솔의 생성형 AI 보고서는 AI 오버뷰와 AI 모드에서 발생한 사이트 노출을 페이지·국가·기기·날짜별로 보여주지만 클릭, 검색어, 순위는 제공하지 않습니다. AI 노출은 기존 성과 보고서의 웹 검색 데이터에 포함되므로 중복 집계하지 말고, 기존 보고서에서 같은 페이지의 클릭과 검색어를 함께 확인해야 합니다.
 
 ---
 
@@ -88,4 +88,6 @@ flowchart TB
 AI 기능에 내 사이트를 안 보이게 하고 싶다면요? 서치콘솔 **설정**에서 생성형 AI 항목을 찾아 제외로 바꾸면 됩니다. 다만 제외하면 AI 오버뷰, AI 모드, 디스커버의 생성형 AI 기능에서 내 콘텐츠가 전부 빠지고, 그쪽 트래픽과 노출도 같이 멈춥니다. 며칠 지나야 반영됩니다. 끌지 말지는 노출 수치를 보고 나서 정해도 늦지 않습니다!
 
 노출이 보이기 시작했으니, 이제는 그 노출이 클릭으로 이어지는지를 기존 보고서와 겹쳐서 볼 차례입니다.
+
+원본 링크: [https://www.linkedin.com/posts/yongjoonyang_%EB%8C%80%EB%B0%95-%EC%86%8C%EC%8B%9D-%EA%B5%AC%EA%B8%80%EC%84%9C%EC%B9%98%EC%BD%98%EC%86%94%EC%97%90%EB%8F%84-ai-%EA%B0%80%EC%8B%9C%EC%84%B1-%EB%B3%B4%EA%B3%A0%EC%84%9C-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B0%80-%EC%83%9D%EA%B9%81%EB%8B%88%EB%8B%A4-%EB%B0%A9%EA%B8%88-share-7467807575204368385-](https://www.linkedin.com/posts/yongjoonyang_%EB%8C%80%EB%B0%95-%EC%86%8C%EC%8B%9D-%EA%B5%AC%EA%B8%80%EC%84%9C%EC%B9%98%EC%BD%98%EC%86%94%EC%97%90%EB%8F%84-ai-%EA%B0%80%EC%8B%9C%EC%84%B1-%EB%B3%B4%EA%B3%A0%EC%84%9C-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B0%80-%EC%83%9D%EA%B9%81%EB%8B%88%EB%8B%A4-%EB%B0%A9%EA%B8%88-share-7467807575204368385-)*nH*/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via
 

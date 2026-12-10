@@ -5,8 +5,8 @@ draft: false
 tags: ["ubuntu"]
 series: ["Let's Linux!"]
 description: "Fedora에서 키보드 리맵핑을 위한 keyd와 AutoKey 설치 및 설정 방법을 설명하며, capslock과 방향키를 매핑하는 방법을 포함하고 있습니다. 관련 링크와 설치 명령어도 제공됩니다."
+featured_image: "image_3c023a8bf3e0fa37e9dd5b8f.webp"
 notion_id: "68b0551f-e780-4f81-be65-d987ca9ae47e"
-notion_url: "https://www.notion.so/Fedora-68b0551fe7804f81be65d987ca9ae47e"
 ---
 
 # Fedora 키보드 리맵핑
@@ -15,6 +15,13 @@ notion_url: "https://www.notion.so/Fedora-68b0551fe7804f81be65d987ca9ae47e"
 > Fedora에서 키보드 리맵핑을 위한 keyd와 AutoKey 설치 및 설정 방법을 설명하며, capslock과 방향키를 매핑하는 방법을 포함하고 있습니다. 관련 링크와 설치 명령어도 제공됩니다.
 
 ---
+
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+
+![Image](image_3c023a8bf3e0fa37e9dd5b8f.webp)
+
+![Image](image_614e204488600b529230b4aa.webp)
 
 [https://elsainmac.tistory.com/917](https://elsainmac.tistory.com/917)
 

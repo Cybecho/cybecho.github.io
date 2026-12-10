@@ -21,9 +21,8 @@ notion_id: "3c01bab9-e3f8-8116-9370-eddad5befb8e"
 - 템플릿 저장소와 스킬을 쓰면 샌드박스에서 편집·빌드·테스트를 하고, 막히는 부분만 GitHub와 제한된 Actions로 보완합니다.
 ![Image](image_b00eddfe11683c059324933c.webp)
 
+GitHub 저장소: [https://github.com/Osteoporosis/luna-chat-coder](https://github.com/Osteoporosis/luna-chat-coder)
 Codex 한도가 바닥났는데 급하게 고쳐야 할 코드가 생긴 적 있으시죠? 채팅창을 열면 답은 해주는데, 정작 저장소에 있는 코드를 직접 고쳐주지는 않잖아요. 웹 채팅에도 코드를 실행하는 작업 공간이 있다는 사실, 알고 계셨나요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=hhdpnbfH6NU)
 
 ## 웹 채팅에도 작업 공간이 있습니다. 그런데 인터넷이 막혀 있습니다!
 
@@ -91,4 +90,6 @@ sequenceDiagram
 한도가 아까워서 손을 놓고 있었다면, 채팅창부터 다시 열어보세요. 이미 있는 도구를 이어 붙이는 것만으로도 코딩 에이전트에 꽤 가까워집니다.
 
 도구는 새로 살 필요가 없습니다. 있는 것을 이어 붙이는 것만으로도 충분할 때가 많습니다.
+
+원본 링크: [https://news.hada.io/topic?id=32606](https://news.hada.io/topic?id=32606)
 

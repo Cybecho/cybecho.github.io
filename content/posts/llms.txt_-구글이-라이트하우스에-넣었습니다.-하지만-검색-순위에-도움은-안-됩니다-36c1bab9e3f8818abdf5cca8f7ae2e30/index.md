@@ -4,7 +4,7 @@ date: 2026-05-26T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "llms.txt는 AI 에이전트가 사이트의 핵심 구조와 페이지를 빠르게 파악하도록 돕는 선택적 안내 파일입니다. 구글 라이트하우스에 검사가 추가됐지만, 파일이 없어도 감점되지 않으며 구글 검색 순위에도 영향을 주지 않습니다. 순위 개선이 아닌 에이전트의 사이트 이해를 돕기 위해 만들고, 사이트가 바뀌면 함께 업데이트하면 됩니다."
+description: "llms.txt는 AI 에이전트가 사이트의 핵심 구조와 콘텐츠를 빠르게 파악하도록 돕는 선택적 마크다운 파일입니다. 구글 라이트하우스는 이를 점검하지만, 파일이 없어도 감점하지 않으며 구글 검색 순위에도 영향을 주지 않습니다. 순위 목적이 아니라 에이전트의 사이트 이해를 돕기 위해 만들고, 사이트 변경에 맞춰 최신 상태로 유지하면 됩니다."
 featured_image: "image_4c7ae90058c82360a493eb33.webp"
 notion_id: "36c1bab9-e3f8-818a-bdf5-cca8f7ae2e30"
 ---
@@ -12,7 +12,7 @@ notion_id: "36c1bab9-e3f8-818a-bdf5-cca8f7ae2e30"
 # llms.txt: 구글이 라이트하우스에 넣었습니다. 하지만 검색 순위에 도움은 안 됩니다
 
 > **Summary**
-> llms.txt는 AI 에이전트가 사이트의 핵심 구조와 페이지를 빠르게 파악하도록 돕는 선택적 안내 파일입니다. 구글 라이트하우스에 검사가 추가됐지만, 파일이 없어도 감점되지 않으며 구글 검색 순위에도 영향을 주지 않습니다. 순위 개선이 아닌 에이전트의 사이트 이해를 돕기 위해 만들고, 사이트가 바뀌면 함께 업데이트하면 됩니다.
+> llms.txt는 AI 에이전트가 사이트의 핵심 구조와 콘텐츠를 빠르게 파악하도록 돕는 선택적 마크다운 파일입니다. 구글 라이트하우스는 이를 점검하지만, 파일이 없어도 감점하지 않으며 구글 검색 순위에도 영향을 주지 않습니다. 순위 목적이 아니라 에이전트의 사이트 이해를 돕기 위해 만들고, 사이트 변경에 맞춰 최신 상태로 유지하면 됩니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "36c1bab9-e3f8-818a-bdf5-cca8f7ae2e30"
 - 그래도 에이전트가 사이트 구조를 파악하는 시간을 줄여주니, 만드는 데 15분이면 충분합니다.
 ![Image](image_4c7ae90058c82360a493eb33.webp)
 
+GitHub 저장소: [https://github.com/AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt)
 내 사이트 주소 뒤에 `/llms.txt`를 붙여서 쳐본 적 있으시죠? 직접 확인해 보니 제 블로그도 404가 떴습니다. 요즘은 이 파일이 없으면 AI 노출에서 뒤처진다는 말이 돌고 있으니까요. 그런데 2026년 5월, 구글이 이 파일을 라이트하우스 검사 항목에 넣은 건 사실입니다. 다만 그 사실이 의미하는 바는, 돌고 있는 말과는 조금 다릅니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=ogIUBEDe2OU)
@@ -101,4 +102,6 @@ flowchart TD
 다만 한 가지는 기억해야 합니다. 파일은 살아 있어야 합니다. 사이트가 바뀌는데 파일이 옛날 모습 그대로면, 에이전트에게 낡은 지도를 쥐여주는 셈이니까요. 만들었으면 바꿀 때마다 함께 고쳐야 합니다.
 
 라이트하우스에 들어갔다는 건 구글이 에이전트 시대를 염두에 두기 시작했다는 신호입니다. 다만 그 신호를 순위 보증서로 읽으면 안 됩니다! 파일 하나 만드는 건 15분짜리 일이고, 진짜 노출은 여전히 크롤링 가능한 좋은 페이지에서 나옵니다.
+
+원본 링크: [https://www.linkedin.com/mwlite/feed/posts/ksytiger_%EA%B5%AC%EA%B8%80%EC%9D%B4-%EA%B3%B5%EC%8B%9D%EC%A0%81%EC%9C%BC%EB%A1%9C-llmstxt%EB%A5%BC-%EC%9D%B8%EC%A0%95%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-1-llmstxt%EB%8A%94-share-7464881980057227265-6Gao/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link](https://www.linkedin.com/mwlite/feed/posts/ksytiger_%EA%B5%AC%EA%B8%80%EC%9D%B4-%EA%B3%B5%EC%8B%9D%EC%A0%81%EC%9C%BC%EB%A1%9C-llmstxt%EB%A5%BC-%EC%9D%B8%EC%A0%95%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-1-llmstxt%EB%8A%94-share-7464881980057227265-6Gao/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link)
 

@@ -4,7 +4,7 @@ date: 2026-12-01T00:00:00.000Z
 draft: false
 tags: ["AI","agent","ProxMox"]
 series: ["Let's Homelab!"]
-description: "집 서버에 프로젝트별 VM과 Claude Code 에이전트를 상시 실행하는 개발 공장 구축 사례를 정리했습니다. VLAN 격리, 비밀정보 프록시, 이슈 기반 작업과 정기 작업 권한 설계까지 담았습니다."
+description: "집 서버의 Proxmox에서 프로젝트별 VM과 VLAN을 분리해 Claude Code 에이전트를 안전하게 운영하는 개발 공장 사례입니다. 비밀정보 프록시와 별도 배포 서비스를 통해 키를 보호하고, 이슈 기반 작업과 검토 절차를 적용하며, VM은 필요할 때 재생성하고 프로젝트 지식은 저장소에 보존합니다. 핵심은 모델보다 격리와 검토 설계입니다."
 featured_image: "image_842fb2d42b7a07bf10e808ae.webp"
 notion_id: "4291bab9-e3f8-8105-9819-c01b63223640"
 ---
@@ -12,7 +12,7 @@ notion_id: "4291bab9-e3f8-8105-9819-c01b63223640"
 # 집 서버에 만든 소프트웨어 개발 공장, 에이전트는 격리된 VM에서 일합니다
 
 > **Summary**
-> 집 서버에 프로젝트별 VM과 Claude Code 에이전트를 상시 실행하는 개발 공장 구축 사례를 정리했습니다. VLAN 격리, 비밀정보 프록시, 이슈 기반 작업과 정기 작업 권한 설계까지 담았습니다.
+> 집 서버의 Proxmox에서 프로젝트별 VM과 VLAN을 분리해 Claude Code 에이전트를 안전하게 운영하는 개발 공장 사례입니다. 비밀정보 프록시와 별도 배포 서비스를 통해 키를 보호하고, 이슈 기반 작업과 검토 절차를 적용하며, VM은 필요할 때 재생성하고 프로젝트 지식은 저장소에 보존합니다. 핵심은 모델보다 격리와 검토 설계입니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "4291bab9-e3f8-8105-9819-c01b63223640"
 ![Image](image_842fb2d42b7a07bf10e808ae.webp)
 
 노트북에서 에이전트를 여러 개 돌리면 발열과 배터리부터 먼저 지치죠? 이 사례는 그 작업을 집의 상시 가동 머신으로 옮긴 기록입니다. 리퍼비시 Dell Optiplex Micro 7010에 13세대 i5와 RAM 32GB를 얹고 Proxmox를 깔았습니다. 프로젝트마다 별도 VM을 주고, VPN으로 어디서든 접속해 에이전트에게 일을 맡기는 구조입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=GWydKZ8udfo)
 
 ## 에이전트를 어떻게 격리합니까?
 
@@ -63,4 +61,6 @@ flowchart TD
 ```
 
 프로젝트 지식은 VM이 아니라 저장소에 남깁니다. 짧은 학습은 `AGENTS.md`에, 길면 `docs/` 아래 문서에 기록합니다. VM을 버려도 지식은 남는 셈입니다. 시스템의 99%를 바이브 코딩으로 만들었다는 고백까지 포함해, 이 사례의 결론은 분명합니다. 에이전트 공장의 핵심은 모델이 아니라 격리와 검토 설계입니다!
+
+원본 링크: [https://www.google.com/url?opi=89978449&q=https://news.hada.io/topic%3Fid%3D38118&sa=U&ved=2ahUKEwj72qffnrGYAxU_hq8BHWoRO54Q3cgJegQIDBAP&usg=AOvVaw0bpaqaUkXH0qC6k1UaT4XD](https://www.google.com/url?opi=89978449&q=https%3A%2F%2Fnews.hada.io%2Ftopic%3Fid%3D38118&sa=U&ved=2ahUKEwj72qffnrGYAxU_hq8BHWoRO54Q3cgJegQIDBAP&usg=AOvVaw0bpaqaUkXH0qC6k1UaT4XD)
 

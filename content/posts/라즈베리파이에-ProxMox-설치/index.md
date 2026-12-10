@@ -4,25 +4,27 @@ date: 2025-03-05T15:19:00.000Z
 draft: false
 tags: ["ProxMox"]
 series: ["Let's Homelab!"]
-description: "라즈베리파이에 Proxmox를 설치하는 방법을 설명하며, 시스템 준비, 컴퓨터 이름 설정, 관리자 비밀번호 생성, Pimox 설치 및 재부팅 단계를 포함합니다. 설치 후 웹 브라우저를 통해 Proxmox에 접근할 수 있으며, 현재 실험 단계이므로 중요한 작업에는 사용하지 않는 것이 좋습니다."
+description: "라즈베리파이 4B의 우분투 라이트에 Pimox 7을 설치해 Proxmox를 실행하는 절차를 안내합니다. 시스템 업데이트, 호스트명·네트워크 설정, 설치 및 재부팅 후 웹 인터페이스 접속 방법을 소개하며, 설치 후 무선랜이 초기화될 수 있고 Pimox가 실험 단계이므로 중요한 작업에는 사용하지 않는 것이 좋다고 설명합니다."
+featured_image: "image_3b33546d80384515ab69f755.webp"
 notion_id: "1ad1bab9-e3f8-8097-b72c-f26d7149316e"
-notion_url: "https://www.notion.so/ProxMox-1ad1bab9e3f88097b72cf26d7149316e"
 ---
 
 # 라즈베리파이에 ProxMox 설치
 
 > **Summary**
-> 라즈베리파이에 Proxmox를 설치하는 방법을 설명하며, 시스템 준비, 컴퓨터 이름 설정, 관리자 비밀번호 생성, Pimox 설치 및 재부팅 단계를 포함합니다. 설치 후 웹 브라우저를 통해 Proxmox에 접근할 수 있으며, 현재 실험 단계이므로 중요한 작업에는 사용하지 않는 것이 좋습니다.
+> 라즈베리파이 4B의 우분투 라이트에 Pimox 7을 설치해 Proxmox를 실행하는 절차를 안내합니다. 시스템 업데이트, 호스트명·네트워크 설정, 설치 및 재부팅 후 웹 인터페이스 접속 방법을 소개하며, 설치 후 무선랜이 초기화될 수 있고 Pimox가 실험 단계이므로 중요한 작업에는 사용하지 않는 것이 좋다고 설명합니다.
 
 ---
 
 🔗 [https://youtu.be/-hT231RiHMY?si=XAEybWfokJz7Jzpq](https://youtu.be/-hT231RiHMY?si=XAEybWfokJz7Jzpq)
 
+GitHub 저장소: [https://github.com/pimox/pimox7](https://github.com/pimox/pimox7)
+
 🔗 [https://github.com/pimox/pimox7](https://github.com/pimox/pimox7)
 
-![Image](image_af073d9d6105.webp)
+![Image](image_3b33546d80384515ab69f755.webp)
 
-![Image](image_6421697f7ea3.png)
+![Image](image_b4f31500c0bc182d17d92184.webp)
 
 라즈베리파이 4B에 Proxmox를 설치하는 방법을 알아보겠습니다. 먼저 환경을 설명하자면, 라즈베리파이에는 64비트 우분투 라이트가 설치되어 있고 IP 주소는 192.168.45.42입니다.
 

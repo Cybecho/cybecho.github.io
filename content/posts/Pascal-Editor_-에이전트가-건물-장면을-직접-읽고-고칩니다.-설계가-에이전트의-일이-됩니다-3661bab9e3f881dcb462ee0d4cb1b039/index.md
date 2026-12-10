@@ -4,7 +4,7 @@ date: 2026-05-20T00:00:00.000Z
 draft: false
 tags: ["mcp","agent"]
 series: ["AI Harness"]
-description: "Pascal Editor는 AI 에이전트가 MCP를 통해 건물의 3D 장면을 읽고 편집·검증·저장할 수 있는 오픈소스 건축 편집기입니다. 로컬 우선으로 작업을 저장하며, 3D 스캔을 참고해 편집 가능한 모델을 만들고 IFC 파일도 가져올 수 있습니다. MIT 라이선스로 공개됐고, 블렌더 연동과 건물 내부 워크스루 등은 향후 방향으로 소개됩니다."
+description: "Pascal Editor 是一款开源、本地优先的 3D 建筑编辑器，支持 AI 代理通过 MCP 读取、编辑、验证和保存建筑场景。它可将扫描数据和 IFC 文件转为可编辑模型，并支持自托管及 Blender 集成。"
 featured_image: "image_892e0f5baead8688b0192190.webp"
 notion_id: "3661bab9-e3f8-81dc-b462-ee0d4cb1b039"
 ---
@@ -12,7 +12,7 @@ notion_id: "3661bab9-e3f8-81dc-b462-ee0d4cb1b039"
 # Pascal Editor: 에이전트가 건물 장면을 직접 읽고 고칩니다. 설계가 에이전트의 일이 됩니다
 
 > **Summary**
-> Pascal Editor는 AI 에이전트가 MCP를 통해 건물의 3D 장면을 읽고 편집·검증·저장할 수 있는 오픈소스 건축 편집기입니다. 로컬 우선으로 작업을 저장하며, 3D 스캔을 참고해 편집 가능한 모델을 만들고 IFC 파일도 가져올 수 있습니다. MIT 라이선스로 공개됐고, 블렌더 연동과 건물 내부 워크스루 등은 향후 방향으로 소개됩니다.
+> Pascal Editor 是一款开源、本地优先的 3D 建筑编辑器，支持 AI 代理通过 MCP 读取、编辑、验证和保存建筑场景。它可将扫描数据和 IFC 文件转为可编辑模型，并支持自托管及 Blender 集成。
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3661bab9-e3f8-81dc-b462-ee0d4cb1b039"
 - 스캔 데이터를 밑에 깔고 편집 가능한 건물로 다시 그리는 스캔-투-BIM까지, 설계가 에이전트의 일이 됩니다.
 ![Image](image_892e0f5baead8688b0192190.webp)
 
+GitHub 저장소: [https://github.com/pascalorg/editor](https://github.com/pascalorg/editor)
 설계 도면을 AI한테 맡긴다면, 어디까지 맡길 수 있을까요? 벽 하나 옮기는 것까지일까요? 아니면 건물 전체를 읽고, 고치고, 검증하는 것까지일까요? 이 편집기는 후자를 노립니다. 사람이 그리는 3D 건축 편집기인데, 에이전트가 같은 장면을 직접 만지는 게 기본값입니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=7_PAXkAp2ec)
@@ -83,4 +84,6 @@ flowchart LR
 별 25,676개, 포크 3,197개입니다. 2025년 10월에 공개돼 MIT 라이선스로 풀렸습니다. React Three Fiber와 WebGPU로 만들었고, 터보레포 모노레포에 코어·뷰어·편집기 세 패키지로 나뉩니다. 코어가 장면 구조와 상태를 맡고, 뷰어가 3D 렌더링을 맡고, 편집기가 도구와 상호작용을 얹습니다. 역할이 나뉘어 있으니, 뷰어만 떼어내 내 앱에 심을 수도 있습니다.
 
 건물을 그리는 일이 사람의 손에서 에이전트의 손으로 넘어가고 있습니다. 다음에 지을 집, 에이전트에게 먼저 읽혀 보시는 건 어떨까요?
+
+원본 링크: [https://github.com/pascalorg/editor](https://github.com/pascalorg/editor)
 

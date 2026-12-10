@@ -4,7 +4,7 @@ date: 2026-03-02T00:00:00.000Z
 draft: false
 tags: ["local-llm"]
 series: ["Self-Hosted AI"]
-description: "llmfit은 CPU·RAM·GPU 등 컴퓨터 사양을 분석해 실행 가능한 LLM을 적합도, 속도, 품질, 컨텍스트 기준으로 추천하는 터미널 도구입니다. 메모리에 들어가는 가장 높은 품질의 양자화를 골라 다운로드 전 적합성을 확인할 수 있으며, 성능 예측은 실제 벤치마크로 검증할 수 있습니다. 모델 실행은 Ollama나 llama.cpp 같은 별도 런타임이 담당합니다."
+description: "llmfit은 컴퓨터의 CPU·메모리·GPU를 검사해 실행 가능한 로컬 LLM을 적합도·속도·품질·컨텍스트 기준으로 추천하고, 메모리에 들어가는 가장 높은 품질의 양자화를 골라줍니다. 모델을 다운로드하거나 실행하지 않고 사양과 성능을 추정하며, 실제 속도는 벤치마크로 확인할 수 있습니다."
 featured_image: "image_6a0d2982a7cda5ea45da289f.webp"
 notion_id: "3171bab9-e3f8-81c8-8bb8-f7d45b69d354"
 ---
@@ -12,7 +12,7 @@ notion_id: "3171bab9-e3f8-81c8-8bb8-f7d45b69d354"
 # llmfit: 내 컴퓨터에서 돌아가는 LLM, 다운로드 전에 먼저 골라줍니다
 
 > **Summary**
-> llmfit은 CPU·RAM·GPU 등 컴퓨터 사양을 분석해 실행 가능한 LLM을 적합도, 속도, 품질, 컨텍스트 기준으로 추천하는 터미널 도구입니다. 메모리에 들어가는 가장 높은 품질의 양자화를 골라 다운로드 전 적합성을 확인할 수 있으며, 성능 예측은 실제 벤치마크로 검증할 수 있습니다. 모델 실행은 Ollama나 llama.cpp 같은 별도 런타임이 담당합니다.
+> llmfit은 컴퓨터의 CPU·메모리·GPU를 검사해 실행 가능한 로컬 LLM을 적합도·속도·품질·컨텍스트 기준으로 추천하고, 메모리에 들어가는 가장 높은 품질의 양자화를 골라줍니다. 모델을 다운로드하거나 실행하지 않고 사양과 성능을 추정하며, 실제 속도는 벤치마크로 확인할 수 있습니다.
 
 ---
 
@@ -21,13 +21,15 @@ notion_id: "3171bab9-e3f8-81c8-8bb8-f7d45b69d354"
 - 다운로드는 나중입니다. 받기 전에 "돌아가는지"부터 확인하는 게 핵심입니다.
 ![Image](image_6a0d2982a7cda5ea45da289f.webp)
 
+GitHub 저장소: [https://github.com/AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=zf8jpD77sKY)
+
 ## 로컬 모델 받았는데, 안 돌아가거나 기어간 적 있으시죠?
 
 로컬 LLM을 돌려보려고 모델 하나를 받았습니다. 용량은 되겠지 싶었는데, 실행하자마자 메모리가 모자란다고 멈춥니다. 작은 모델로 바꾸니 돌아가긴 하는데, 토큰이 한 글자씩 기어갑니다. 이런 적 있으시죠?
 
 문제는 모델이 아니라 순서입니다. 받는 게 먼저가 아니라, 내 하드웨어에 맞는지를 먼저 아는 게 순서입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=zf8jpD77sKY)
 
 ## llmfit은 뭘 하는 도구일까요?
 
@@ -92,4 +94,6 @@ flowchart LR
 ## 맺음말
 
 로컬 LLM의 첫 번째 병목은 모델이 아니라, 내 하드웨어에 대한 정보입니다. 받기 전에 맞는지를 아는 것만으로, 다운로드와 시행착오가 크게 줄어듭니다. `llmfit`은 그 "맞는지"를 한 번의 명령으로 알려주는 도구입니다!
+
+원본 링크: [https://www.threads.com/@hyperexecutor/post/DVXvWiNleLS?xmt=AQF0hdQMsZPHcuxtwYReB0idnmXCZjV3DzAf2Nevfks-t0g4j7p3jjq8G5IVz4Z-KXbnX54&slof=1](https://www.threads.com/@hyperexecutor/post/DVXvWiNleLS?xmt=AQF0hdQMsZPHcuxtwYReB0idnmXCZjV3DzAf2Nevfks-t0g4j7p3jjq8G5IVz4Z-KXbnX54&slof=1)
 

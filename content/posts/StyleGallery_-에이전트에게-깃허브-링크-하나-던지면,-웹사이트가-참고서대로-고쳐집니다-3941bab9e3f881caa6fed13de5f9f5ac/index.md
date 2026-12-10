@@ -4,7 +4,7 @@ date: 2026-07-05T00:00:00.000Z
 draft: false
 tags: ["agent","skill"]
 series: ["AI Harness"]
-description: "StyleGallery는 에이전트가 활용할 수 있도록 46개의 레이아웃 패턴과 여섯 개 디자인 영역의 참고 지식을 제공하며, 검색·읽기·검증 절차를 통해 웹사이트 개선을 돕습니다. 웹사이트 컴파일 기능은 별도 비공개 저장소에 대한 접근 권한이 필요합니다."
+description: "StyleGallery는 에이전트가 활용할 수 있도록 46개의 레이아웃 패턴과 여섯 개 디자인 지식 영역을 제공하며, 검색·읽기·적용·검증 과정을 지원합니다. 웹사이트 컴파일과 변경 전후 비교 기능도 있지만 컴파일러는 별도 비공개 저장소에 있어 권한이 필요하며, 참고 기준을 제공할 뿐 실제 구현은 에이전트가 수행합니다."
 featured_image: "image_b71eee16e0280655eccedf12.webp"
 notion_id: "3941bab9-e3f8-81ca-a6fe-d13de5f9f5ac"
 ---
@@ -12,7 +12,7 @@ notion_id: "3941bab9-e3f8-81ca-a6fe-d13de5f9f5ac"
 # StyleGallery: 에이전트에게 깃허브 링크 하나 던지면, 웹사이트가 참고서대로 고쳐집니다
 
 > **Summary**
-> StyleGallery는 에이전트가 활용할 수 있도록 46개의 레이아웃 패턴과 여섯 개 디자인 영역의 참고 지식을 제공하며, 검색·읽기·검증 절차를 통해 웹사이트 개선을 돕습니다. 웹사이트 컴파일 기능은 별도 비공개 저장소에 대한 접근 권한이 필요합니다.
+> StyleGallery는 에이전트가 활용할 수 있도록 46개의 레이아웃 패턴과 여섯 개 디자인 지식 영역을 제공하며, 검색·읽기·적용·검증 과정을 지원합니다. 웹사이트 컴파일과 변경 전후 비교 기능도 있지만 컴파일러는 별도 비공개 저장소에 있어 권한이 필요하며, 참고 기준을 제공할 뿐 실제 구현은 에이전트가 수행합니다.
 
 ---
 
@@ -21,11 +21,10 @@ notion_id: "3941bab9-e3f8-81ca-a6fe-d13de5f9f5ac"
 - 다만 웹사이트 컴파일러는 별도 비공개 저장소라, 누구나 바로 쓸 수 있는 건 아니라는 점은 알고 써야 합니다.
 ![Image](image_b71eee16e0280655eccedf12.webp)
 
+GitHub 저장소: [https://github.com/changeroa/StyleGallery](https://github.com/changeroa/StyleGallery)
 "우리 사이트, 어딘가 아쉽지 않으세요?"
 
 에이전트에게 "예쁘게 고쳐줘"라고 시켜본 적 있으시죠? 돌아온 화면은 멀쩡한데, 어디서 본 듯한 평균적인 화면이었습니다. 문제는 에이전트에게 취향이 없어서가 아닙니다. 참고할 기준이 없었기 때문입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=TErjuicvK_c)
 
 ## StyleGallery, 도대체 뭘까요?
 
@@ -94,4 +93,6 @@ flowchart LR
 또 하나, 이 저장소는 기준을 주는 곳이지 에이전트 대신 만들어주는 곳이 아닙니다. 빌드 주체는 지금 쓰는 에이전트 그대로입니다. 링크를 던지는 행위는 시작일 뿐, 무엇을 참고하고 어떻게 검증할지까지 지시해야 진짜 개선이 됩니다!
 
 그래서 이 글의 결론은 단순합니다. 에이전트에게 웹사이트를 맡길 때, 감으로 고치라고 하지 말고 참고서를 건네세요. 기준이 있으면 결과도 달라집니다.
+
+원본 링크: [https://www.threads.com/@iyen.io/post/DaYycGHk1mp?xmt=AQG0SdJvQ-8RYmRsgt1SC88ZK2nVUvmTNfv7qwH5xJAbTzYIuVgWKZaNquG_XxM9W2rdAonU&slof=1](https://www.threads.com/@iyen.io/post/DaYycGHk1mp?xmt=AQG0SdJvQ-8RYmRsgt1SC88ZK2nVUvmTNfv7qwH5xJAbTzYIuVgWKZaNquG_XxM9W2rdAonU&slof=1)
 

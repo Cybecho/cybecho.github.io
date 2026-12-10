@@ -4,7 +4,7 @@ date: 2026-03-10T00:00:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "BridgeMind는 음성으로 코딩 에이전트를 조작하는 데스크톱 워크스페이스로, 구독자가 AI 모델 사용료를 별도로 부담합니다. 제품을 만드는 과정을 실시간 방송하고 수익을 투명하게 공개해 콘텐츠를 마케팅과 고객 유입에 연결하며, 구독 수익을 창출합니다. 핵심은 도구 자체보다 제작 과정과 성과를 공개해 신뢰를 쌓고 제품과 콘텐츠를 하나로 묶는 전략입니다."
+description: "BridgeMind는 음성으로 코딩 에이전트를 조작하는 데스크톱 워크스페이스이며, 구독료와 별도로 AI 사용료가 듭니다. 핵심 전략은 제품을 만드는 과정을 실시간 방송하고 수익을 투명하게 공개해 콘텐츠를 마케팅과 영업으로 연결하는 것입니다. 바이브 코딩의 수익화에는 도구보다 꾸준한 제작과 공개가 중요합니다."
 featured_image: "image_1e2012c2d19943d4283d640e.webp"
 notion_id: "31f1bab9-e3f8-8149-99ff-c407e7141cd7"
 ---
@@ -12,7 +12,7 @@ notion_id: "31f1bab9-e3f8-8149-99ff-c407e7141cd7"
 # BridgeMind: 바이브 코딩으로 백만 달러를 노리는 법, 제품이 곧 방송입니다
 
 > **Summary**
-> BridgeMind는 음성으로 코딩 에이전트를 조작하는 데스크톱 워크스페이스로, 구독자가 AI 모델 사용료를 별도로 부담합니다. 제품을 만드는 과정을 실시간 방송하고 수익을 투명하게 공개해 콘텐츠를 마케팅과 고객 유입에 연결하며, 구독 수익을 창출합니다. 핵심은 도구 자체보다 제작 과정과 성과를 공개해 신뢰를 쌓고 제품과 콘텐츠를 하나로 묶는 전략입니다.
+> BridgeMind는 음성으로 코딩 에이전트를 조작하는 데스크톱 워크스페이스이며, 구독료와 별도로 AI 사용료가 듭니다. 핵심 전략은 제품을 만드는 과정을 실시간 방송하고 수익을 투명하게 공개해 콘텐츠를 마케팅과 영업으로 연결하는 것입니다. 바이브 코딩의 수익화에는 도구보다 꾸준한 제작과 공개가 중요합니다.
 
 ---
 
@@ -82,4 +82,6 @@ flowchart LR
 도구는 따라 살 수 있습니다. 하지만 매일 몇 시간씩 제품을 만들며 방송하는 끈기는 사서 쓸 수 없습니다. 이 채널이 파는 건 사실 도구가 아니라, 그 끈기를 보여주는 방식입니다!
 
 바이브 코딩의 진짜 수익화는 코드가 아니라, 코드를 만드는 과정을 보여주는 데서 시작됩니다.
+
+원본 링크: [https://www.threads.com/@zarvan_kim/post/DVrBXvzE_1B?xmt=AQF0BN_SW8_iixzcYtcA1rWl0eCFuu-ajP6o_6Z1bY5p0f6NLPJVXepyORSJP_XTcIg-M0XH&slof=1](https://www.threads.com/@zarvan_kim/post/DVrBXvzE_1B?xmt=AQF0BN_SW8_iixzcYtcA1rWl0eCFuu-ajP6o_6Z1bY5p0f6NLPJVXepyORSJP_XTcIg-M0XH&slof=1)
 

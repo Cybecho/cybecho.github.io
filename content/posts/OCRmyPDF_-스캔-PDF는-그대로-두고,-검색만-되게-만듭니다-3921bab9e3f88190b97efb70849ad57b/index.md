@@ -21,9 +21,8 @@ notion_id: "3921bab9-e3f8-8190-b97e-fb70849ad57b"
 - 기본 출력은 장기 보관용 PDF/A이고, 인식은 `Tesseract` 엔진이 맡아 100개 넘는 언어를 처리합니다.
 ![Image](image_70c5facb8e1f1396f5e792b2.webp)
 
+GitHub 저장소: [https://github.com/ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
 스캐너로 넘긴 계약서 PDF에서 "위약금"이라는 단어를 찾으려고 Ctrl+F를 눌러본 적 있으시죠? 화면에는 글자가 또렷하게 보이는데, 검색창은 "찾을 수 없음"만 되돌려줍니다. PDF가 글자를 담고 있는 게 아니라, 글자 사진을 통째로 품고 있기 때문입니다. 종이 뭉치를 스캔하면 생기는 흔한 장면입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=Np6XyPKvJI4)
 
 ## 왜 검색이 안 될까요?
 
@@ -106,4 +105,6 @@ flowchart LR
 ## 그래서, 스캔 PDF는 어떻게 다루면 될까요?
 
 스캔 PDF의 문제는 글자가 없어서가 아니라, 글자가 숨어 있어서 생깁니다. `OCRmyPDF`는 그 숨은 글자를 사진 아래에 깔아두는, 단순하고 정확한 해법을 씁니다. 한 줄 명령으로 수천 장의 스캔 문서가 검색 가능한 기록이 됩니다. 오래된 서류 뭉치를 다시 꺼내야 할 때, 이 한 줄을 떠올리면 됩니다.
+
+원본 링크: [https://discuss.pytorch.kr/t/ocrmypdf-pdf/11047](https://discuss.pytorch.kr/t/ocrmypdf-pdf/11047)
 

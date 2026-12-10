@@ -5,7 +5,7 @@ draft: false
 tags: ["prompt-engineering"]
 series: ["AI Harness"]
 description: "ChatGPT 관련 추천 익스텐션 목록: WebChatGPT (인터넷 액세스), Chat GPT Optimizer (복사 붙여넣기), 프롬프트 지니 (자동 번역기), ChatGPT for Search Engines (검색 결과 통합), ChatGPT to Notion (결과 저장), ChatGPT Writer (신속한 글 작성), YouTube Summary with ChatGPT (영상 요약), AIPRM for ChatGPT (질문 공유)."
-featured_image: "image_efea6a2861a9.png"
+featured_image: "image_f3cb0b1de2edb8de45f14c4e.webp"
 notion_id: "f55e6aa8-5675-4f89-b0c3-d7bc63d656a3"
 ---
 
@@ -18,7 +18,7 @@ notion_id: "f55e6aa8-5675-4f89-b0c3-d7bc63d656a3"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=Xs-lqxU_PiQ)
 
-![Image](image_efea6a2861a9.png)
+![Image](image_f3cb0b1de2edb8de45f14c4e.webp)
 
 > 1️⃣ ****WebChatGPT: 인터넷 액세스가 가능한 ChatGPT****
 > 웹에서 관련 결과를 사용하여 ChatGPT 프롬프트를 향상시킵니다.
@@ -76,6 +76,4 @@ notion_id: "f55e6aa8-5675-4f89-b0c3-d7bc63d656a3"
 >
 >
 >
-
-🔗 [https://youtu.be/mpnh1YTT66w](https://youtu.be/mpnh1YTT66w)
 

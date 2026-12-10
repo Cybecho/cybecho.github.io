@@ -4,7 +4,7 @@ date: 2026-02-19T00:00:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "클로드 코드 팀 기능은 리더 한 명과 여러 팀원이 각자 pane에서 일하는 구조다. tmux session-created 훅에 환경변수를 주입하면 팀원만 대체 모델로 실행할 수 있고, 리더는 오퍼스를 그대로 쓴다. API 키 방식 모델은 키만 넣으면 되고, OAuth 방식 모델은 로컬 프록시 서버를 사이에 둔다."
+description: "클로드 코드 팀에서 리더는 오퍼스 같은 고성능 모델을, 팀원은 가성비 모델을 사용하면 비용을 절감할 수 있습니다. tmux의 세션 생성 훅으로 팀원에게만 대체 모델의 환경변수를 주입하고 리더는 해당 변수를 바로 제거해 원래 모델을 유지합니다. OAuth 모델은 로컬 프록시로 연결할 수 있으며, 실험 기능인 만큼 소규모로 먼저 테스트하고 프록시를 외부에 공개하지 않는 것이 좋습니다."
 featured_image: "image_91ced2f073a4c8d4d59a77cb.webp"
 notion_id: "30c1bab9-e3f8-8156-9f91-ea5b626353ab"
 ---
@@ -12,7 +12,7 @@ notion_id: "30c1bab9-e3f8-8156-9f91-ea5b626353ab"
 # 클로드 코드 팀, 비싼 모델은 리더 한 명이면 충분합니다
 
 > **Summary**
-> 클로드 코드 팀 기능은 리더 한 명과 여러 팀원이 각자 pane에서 일하는 구조다. tmux session-created 훅에 환경변수를 주입하면 팀원만 대체 모델로 실행할 수 있고, 리더는 오퍼스를 그대로 쓴다. API 키 방식 모델은 키만 넣으면 되고, OAuth 방식 모델은 로컬 프록시 서버를 사이에 둔다.
+> 클로드 코드 팀에서 리더는 오퍼스 같은 고성능 모델을, 팀원은 가성비 모델을 사용하면 비용을 절감할 수 있습니다. tmux의 세션 생성 훅으로 팀원에게만 대체 모델의 환경변수를 주입하고 리더는 해당 변수를 바로 제거해 원래 모델을 유지합니다. OAuth 모델은 로컬 프록시로 연결할 수 있으며, 실험 기능인 만큼 소규모로 먼저 테스트하고 프록시를 외부에 공개하지 않는 것이 좋습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "30c1bab9-e3f8-8156-9f91-ea5b626353ab"
 - tmux의 session-created 훅에 환경변수를 주입하면, 팀원만 다른 모델로 실행할 수 있습니다.
 - 리더는 오퍼스로 두고 팀원은 가성비 모델로 돌리면, 팀 전체 비용을 크게 아낄 수 있습니다.
 ![Image](image_91ced2f073a4c8d4d59a77cb.webp)
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=S-sYlFiGFv8)
 
 터미널에 클로드 코드 세션을 여러 개 띄워 놓고, 각각 다른 일을 시켜 본 적 있으시죠? 그런데 팀원 전원이 가장 비싼 모델로 돌아가면 요금이 눈에 띄게 불어납니다! 리더만 비싼 모델로 두고, 팀원은 역할에 맞는 모델로 나누면 어떨까요?
 
@@ -82,4 +80,6 @@ flowchart TD
 첫째, 아직 실험 기능입니다. 설정이 바뀌거나 동작이 달라질 수 있으니, 중요한 작업 전에 먼저 작은 팀으로 시험해 보는 게 안전합니다. 둘째, tmux 모드는 모든 터미널에서 되는 게 아닙니다. 일부 통합 터미널에서는 pane 분할이 안 될 수 있습니다. 셋째, 프록시 서버는 내 컴퓨터에서 도는 로컬 서버입니다. 외부에 공개하지 않고, 로컬에서만 쓰는 게 원칙입니다.
 
 이 구조가 주는 교훈은 단순합니다. 팀을 짤 때 전원을 같은 모델로 맞출 필요가 없습니다. 판단이 필요한 자리는 비싼 모델이 맡고, 반복 작업은 가성비 모델이 맡으면 됩니다. 리더 한 명만 오퍼스면, 팀 전체가 돌아갑니다!
+
+원본 링크: [https://www.threads.com/@trading.inventory/post/DU8HmETkpQ1?xmt=AQF08DZo9qjoMywBCRzUUdY95ppFx48lqKP-QeSugpediyNnB3M6FXKxHUH6ziI6XrKqFII&slof=1](https://www.threads.com/@trading.inventory/post/DU8HmETkpQ1?xmt=AQF08DZo9qjoMywBCRzUUdY95ppFx48lqKP-QeSugpediyNnB3M6FXKxHUH6ziI6XrKqFII&slof=1)
 

@@ -4,7 +4,7 @@ date: 2026-08-11T10:05:00.000Z
 draft: false
 tags: ["video-generation"]
 series: ["AI Media"]
-description: "Diffusion Studio는 편집을 JSX 코드로 저장해 코딩 에이전트와 사람이 같은 프로젝트를 이어서 작업할 수 있는 오픈소스 영상 편집기입니다. 말로 요청하면 에이전트가 컷 편집, 필러 워드 제거, 자막과 모션 그래픽 제작, 영상 분석 및 렌더링을 수행하며, 아직 초기 단계라 사용 전 저장소 문서를 확인하는 것이 좋습니다."
+description: "Diffusion Studio는 영상 편집을 JSX 코드로 저장해 코딩 에이전트가 컷 편집, 자막, 모션 그래픽, 영상 분석과 렌더링을 수행하도록 지원하는 오픈소스 편집기입니다. 사람도 캔버스에서 결과를 확인하고 수정할 수 있어 에이전트와 함께 작업을 이어갈 수 있으며, 아직 초기 단계이므로 사용 전 저장소 문서를 확인하는 것이 좋습니다."
 featured_image: "image_066d47d6f82b769f0bd3c4b2.webp"
 notion_id: "3b91bab9-e3f8-81b0-9753-d73476d5459d"
 ---
@@ -12,7 +12,7 @@ notion_id: "3b91bab9-e3f8-81b0-9753-d73476d5459d"
 # Diffusion Studio: 에이전트에게 영상 편집을 맡기면, 타임라인이 코드가 됩니다
 
 > **Summary**
-> Diffusion Studio는 편집을 JSX 코드로 저장해 코딩 에이전트와 사람이 같은 프로젝트를 이어서 작업할 수 있는 오픈소스 영상 편집기입니다. 말로 요청하면 에이전트가 컷 편집, 필러 워드 제거, 자막과 모션 그래픽 제작, 영상 분석 및 렌더링을 수행하며, 아직 초기 단계라 사용 전 저장소 문서를 확인하는 것이 좋습니다.
+> Diffusion Studio는 영상 편집을 JSX 코드로 저장해 코딩 에이전트가 컷 편집, 자막, 모션 그래픽, 영상 분석과 렌더링을 수행하도록 지원하는 오픈소스 편집기입니다. 사람도 캔버스에서 결과를 확인하고 수정할 수 있어 에이전트와 함께 작업을 이어갈 수 있으며, 아직 초기 단계이므로 사용 전 저장소 문서를 확인하는 것이 좋습니다.
 
 ---
 
@@ -21,9 +21,12 @@ notion_id: "3b91bab9-e3f8-81b0-9753-d73476d5459d"
 - 기존 편집기와 가장 큰 차이는 편집의 저장 방식입니다. 타임라인이 아니라 코드가 원본이라, 사람과 에이전트가 같은 프로젝트를 오가며 작업합니다.
 ![Image](image_066d47d6f82b769f0bd3c4b2.webp)
 
+GitHub 저장소: [https://github.com/diffusionstudio/editor](https://github.com/diffusionstudio/editor)
+GitHub 저장소: [https://github.com/diffusionstudio/editor](https://github.com/diffusionstudio/editor)
 유튜브 영상 하나를 편집하는 데 몇 시간이 걸리시나요? 말 더듬은 구간을 자르고, 자막을 달고, 소셜용 짧은 클립까지 뽑으려면 타임라인 앞에서 보내는 시간이 끝이 없습니다. 그런데 이 반복 작업을 말 한마디로 넘길 수 있다면 어떨까요?
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=xTuL739hyWY)
+코딩 에이전트가 실제 타임라인을 직접 편집하는 모습을 보여주는 영상입니다
+</video>
 
 ## 에이전트는 왜 영상 편집을 못 했을까요?
 
@@ -88,4 +91,8 @@ sequenceDiagram
 이 프로젝트는 `MPL-2.0` 라이선스의 오픈소스입니다. 편집, 내보내기, 에이전트 워크플로까지 무료로 쓸 수 있습니다. 다만 아직 초기 단계의 프로젝트라는 점은 알고 써야 합니다. 문서와 예제 구성이 계속 바뀌고 있으니, 시작 전에 저장소의 문서부터 확인하는 편이 좋습니다.
 
 영상 편집의 다음 주인공은 마우스가 아니라 말입니다. 타임라인을 코드로 바꾸는 순간, 편집은 에이전트에게 맡길 수 있는 일이 됐습니다!
+
+원본 링크: [https://github.com/diffusionstudio/editor](https://github.com/diffusionstudio/editor)
+
+원본 링크: [https://github.com/diffusionstudio/editor](https://github.com/diffusionstudio/editor)
 

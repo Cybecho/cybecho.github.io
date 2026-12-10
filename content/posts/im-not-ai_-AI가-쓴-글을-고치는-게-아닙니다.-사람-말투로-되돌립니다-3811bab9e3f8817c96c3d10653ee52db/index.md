@@ -21,9 +21,8 @@ notion_id: "3811bab9-e3f8-817c-96c3-d10653ee52db"
 - 변경률이 30%를 넘으면 경고하고 50%를 넘으면 멈춥니다. 과하게 고치지 않는 게 이 스킬의 철칙입니다.
 ![Image](image_7ae2bb9712b8dccb527caf1f.webp)
 
+GitHub 저장소: [https://github.com/epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai)
 AI로 초안을 뽑아놓고 다시 읽어본 적 있으시죠? 내용은 맞는데 어딘가 번역한 듯한 문장, "결론적으로"로 시작하는 문단, 첫째·둘째·셋째로 줄줄이 이어지는 나열이 눈에 밟힙니다. 읽는 사람은 두 줄 만에 알아챕니다. 이 글, AI가 썼구나 하고요!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=y-qz-qZBhGc)
 
 ## AI 티, 도대체 어디서 날까요?
 
@@ -85,4 +84,6 @@ flowchart TD
 숫자도 눈에 띕니다. 2026년 4월 24일 공개된 이 스킬은 2026년 6월 중순엔 별 3천 개를 앞둔 수준이었는데, 2026년 11월 23일 기준 **별 6,715개, 포크 737개**까지 늘었습니다. 다섯 달 만에 두 배가 넘었습니다. 라이선스는 MIT이고, 마지막 업데이트는 2026년 11월 17일이었습니다.
 
 AI 티를 지우는 일은 탐지기를 속이는 기술이 아닙니다. 글을 읽는 사람에게 "이 글, 사람이 썼네"라는 느낌을 돌려주는 일입니다. 그 느낌은 문장을 다시 쓰는 데서 오는 게 아니라, 티가 나는 곳만 정확히 골라 걷어내는 데서 옵니다!
+
+원본 링크: [https://www.linkedin.com/posts/seung-hyun-lee-a95584313_ai%EA%B0%80-%EC%93%B4-%EA%B8%80%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B2%83%EC%B2%98%EB%9F%BC-%EC%9C%A4%EB%AC%B8%ED%95%B4%EC%A3%BC%EB%8A%94-%EC%8A%A4%ED%82%AC-im-not-ai-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%8A%A4%ED%83%80-share-7471848552810364928-Ea-0/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link](https://www.linkedin.com/posts/seung-hyun-lee-a95584313_ai%EA%B0%80-%EC%93%B4-%EA%B8%80%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B2%83%EC%B2%98%EB%9F%BC-%EC%9C%A4%EB%AC%B8%ED%95%B4%EC%A3%BC%EB%8A%94-%EC%8A%A4%ED%82%AC-im-not-ai-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%8A%A4%ED%83%80-share-7471848552810364928-Ea-0/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=copy_link)
 

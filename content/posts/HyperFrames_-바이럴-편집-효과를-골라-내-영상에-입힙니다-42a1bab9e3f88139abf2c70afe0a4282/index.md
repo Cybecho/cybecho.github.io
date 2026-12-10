@@ -4,7 +4,7 @@ date: 2026-12-03T00:00:00.000Z
 draft: false
 tags: ["AI","video-generation","agent"]
 series: ["AI Media"]
-description: "Hyper Effects는 바이럴 영상 스타일을 고르고 영상을 올리면 AI 에이전트가 컷, 자막, 타이포와 움직임을 적용해 숏폼을 빠르게 제작합니다. 편집 기술의 부담을 줄이고 완성된 스타일에서 시작할 수 있지만, 콘텐츠의 차별화와 효과의 적절한 선택은 여전히 창작자의 몫입니다."
+description: "Hyper Effects는 인기 숏폼 영상의 편집 스타일을 효과로 재현해, 효과 선택과 영상 업로드만으로 컷·자막·타이포·움직임을 자동 적용합니다. 편집 기술의 장벽을 낮추고 제작 속도를 높이지만, 결과를 차별화하려면 내용과 기획이 중요합니다."
 featured_image: "image_9a0d8191579bf363b8c53b29.webp"
 notion_id: "42a1bab9-e3f8-8139-abf2-c70afe0a4282"
 ---
@@ -12,7 +12,7 @@ notion_id: "42a1bab9-e3f8-8139-abf2-c70afe0a4282"
 # HyperFrames: 바이럴 편집 효과를 골라 내 영상에 입힙니다
 
 > **Summary**
-> Hyper Effects는 바이럴 영상 스타일을 고르고 영상을 올리면 AI 에이전트가 컷, 자막, 타이포와 움직임을 적용해 숏폼을 빠르게 제작합니다. 편집 기술의 부담을 줄이고 완성된 스타일에서 시작할 수 있지만, 콘텐츠의 차별화와 효과의 적절한 선택은 여전히 창작자의 몫입니다.
+> Hyper Effects는 인기 숏폼 영상의 편집 스타일을 효과로 재현해, 효과 선택과 영상 업로드만으로 컷·자막·타이포·움직임을 자동 적용합니다. 편집 기술의 장벽을 낮추고 제작 속도를 높이지만, 결과를 차별화하려면 내용과 기획이 중요합니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "42a1bab9-e3f8-8139-abf2-c70afe0a4282"
 - 편집 기술을 배우지 않아도 수준 높은 숏폼을 만들 수 있다는 것이 핵심 주장입니다.
 ![Image](image_9a0d8191579bf363b8c53b29.webp)
 
+GitHub 저장소: [https://github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 숏폼을 보다 보면 이런 생각이 들죠. 저 자막이랑 전환, 어떻게 만든 걸까요? 이제는 효과를 고르고 촬영 영상을 올리면 에이전트가 그 스타일로 편집합니다. HyperFrames가 공개한 Hyper Effects가 바로 그 기능입니다. 웹과 데스크톱 앱에서 쓸 수 있습니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=iqb5Rd6KKr8)
@@ -54,4 +55,6 @@ flowchart TD
 ```
 
 결론은 이렇습니다. Hyper Effects는 편집을 없애는 기능이 아니라, 편집의 시작점을 바꾸는 기능입니다. 같은 효과라도 자막의 문장과 컷의 호흡이 다르면 결과는 전혀 달라집니다. 빈 타임라인 앞에서 멈추는 대신, 완성된 스타일에서 출발해 내 것으로 다듬는 쪽이 훨씬 빠릅니다!
+
+원본 링크: [https://www.threads.com/share/BAY_XsmQid](https://www.threads.com/share/BAY_XsmQid)
 

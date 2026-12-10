@@ -4,19 +4,19 @@ date: 2025-12-27T15:01:00.000Z
 draft: false
 tags: ["harness"]
 series: ["AI Harness"]
-description: "Typeless는 AI 음성 받아쓰기 도구로, 사용자가 말하는 내용을 자연스러운 글로 변환하여 불필요한 부분을 자동으로 제거하고, 상황에 맞는 톤으로 조절합니다. 모든 음성 데이터는 사용자 컴퓨터에 저장되며, 100개 이상의 언어를 지원합니다. 특별한 설정 없이 다양한 애플리케이션에서 사용 가능하며, 키보드를 대체하는 것이 아니라 생각하는 속도로 글을 쓸 수 있는 새로운 방법을 제공합니다."
-featured_image: "image_2e8f522bc36d.png"
+description: "Typeless는 AI 음성 받아쓰기 도구로, 말을 맥락에 맞게 다듬어 자연스러운 글로 변환하고 앱에 따라 톤을 조절해 이메일·메신저·문서 작성 등을 돕는다. 다양한 언어를 지원하고 음성 데이터를 기기에 저장한다고 소개되며, 생각하는 속도로 글을 쓸 수 있는 편리한 대안을 제공한다."
+featured_image: "image_ef52f7b154df8c3a831db341.webp"
 notion_id: "2d61bab9-e3f8-8030-a5fc-e89c4bde097e"
 ---
 
 # Typeless 이제 키보드가 필요 없다 이거뭐냐 ㄷㄷ 왜케 편함
 
 > **Summary**
-> Typeless는 AI 음성 받아쓰기 도구로, 사용자가 말하는 내용을 자연스러운 글로 변환하여 불필요한 부분을 자동으로 제거하고, 상황에 맞는 톤으로 조절합니다. 모든 음성 데이터는 사용자 컴퓨터에 저장되며, 100개 이상의 언어를 지원합니다. 특별한 설정 없이 다양한 애플리케이션에서 사용 가능하며, 키보드를 대체하는 것이 아니라 생각하는 속도로 글을 쓸 수 있는 새로운 방법을 제공합니다.
+> Typeless는 AI 음성 받아쓰기 도구로, 말을 맥락에 맞게 다듬어 자연스러운 글로 변환하고 앱에 따라 톤을 조절해 이메일·메신저·문서 작성 등을 돕는다. 다양한 언어를 지원하고 음성 데이터를 기기에 저장한다고 소개되며, 생각하는 속도로 글을 쓸 수 있는 편리한 대안을 제공한다.
 
 ---
 
-![Image](image_2e8f522bc36d.png)
+![Image](image_ef52f7b154df8c3a831db341.webp)
 
 ## **Typeless: 생각하는 속도로 쓰는 새로운 방법**
 
@@ -49,4 +49,6 @@ notion_id: "2d61bab9-e3f8-8030-a5fc-e89c4bde097e"
 **Typeless 공식 웹사이트**: [https://www.typeless.com](https://www.typeless.com)
 
 **MOGE AI 소개 페이지**: [https://moge.ai/ko/product/typeless](https://moge.ai/ko/product/typeless)
+
+원본 링크: [https://www.typeless.com/](https://www.typeless.com/)
 

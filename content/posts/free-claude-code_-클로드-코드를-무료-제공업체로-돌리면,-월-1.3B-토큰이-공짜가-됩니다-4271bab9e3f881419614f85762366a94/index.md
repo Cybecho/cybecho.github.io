@@ -21,9 +21,8 @@ notion_id: "4271bab9-e3f8-8141-9614-f85762366a94"
 - 티어별 라우팅과 자동 재시도로, 비용 없이 코딩 에이전트를 계속 돌릴 수 있습니다.
 ![Image](image_d66d569407a0d6108b8bd44e.webp)
 
+GitHub 저장소: [https://github.com/Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
 코딩 에이전트를 쓰다 보면 구독료가 먼저 눈에 들어옵니다. 매달 고정으로 나가는 요금이 부담스러워서, 쓸 때마다 계산기를 두드리게 됩니다. 그런데 무료 제공업체의 한도를 합산하면 월 1.3B 토큰이 넘는 분량이 나온다면 어떨까요? 공짜로 쓸 수 있는 길이 있다면, 먼저 구조를 뜯어보는 것이 순서입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=K8lVHiFnN2A)
 
 ## 무료인데, 어떻게 1.3B 토큰이 나올까요?
 
@@ -69,4 +68,6 @@ sequenceDiagram
 ```
 
 무료 제공업체 61곳이라는 숫자는 인상적입니다. 그런데 숫자의 의미는 목록의 크기가 아니라, 한 곳이 막혀도 다음이 있다는 구조에 있습니다. 구조를 이해하고 쓰면 무료 티어도 도구로 쓸 수 있습니다. 반대로 구조를 모르고 쓰면, 한도가 바뀌는 날 작업이 멈춥니다! 무료의 조건을 알고 쓰는 것이 먼저입니다!
+
+원본 링크: [https://x.com/ninja____1/status/2120043758532411495?a=mBcRzkwQvBNEdzGea3c&s=12](https://x.com/ninja____1/status/2120043758532411495?a=mBcRzkwQvBNEdzGea3c&s=12)
 

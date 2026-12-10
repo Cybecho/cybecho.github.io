@@ -4,7 +4,7 @@ date: 2026-02-16T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["Let's Open Source"]
-description: "MonoSketch는 설치·계정·서버 없이 브라우저에서 ASCII 다이어그램을 그리는 무료 오픈소스 도구입니다. 결과물이 순수 텍스트라 문서나 코드에 쉽게 붙여넣고 Git으로 버전 관리할 수 있으며, 사각형·텍스트·선 도구와 자동 저장, 무한 캔버스 등 편집 기능을 제공합니다."
+description: "MonoSketch es una aplicación web gratuita y de código abierto para crear diagramas con caracteres ASCII, sin instalación, cuenta ni servidor. Permite dibujar y editar diagramas que se copian como texto, se integran fácilmente en documentos y código y se pueden gestionar con Git. Está pensada para explicar estructuras y flujos, y planea añadir funciones de agrupación, dibujo libre y colaboración."
 featured_image: "image_4107f52f8b0304a86e150d6b.webp"
 notion_id: "3091bab9-e3f8-81fa-94c3-fac68728b7ca"
 ---
@@ -12,11 +12,13 @@ notion_id: "3091bab9-e3f8-81fa-94c3-fac68728b7ca"
 # MonoSketch: 다이어그램은 그림이 아니라 텍스트로 그립니다
 
 > **Summary**
-> MonoSketch는 설치·계정·서버 없이 브라우저에서 ASCII 다이어그램을 그리는 무료 오픈소스 도구입니다. 결과물이 순수 텍스트라 문서나 코드에 쉽게 붙여넣고 Git으로 버전 관리할 수 있으며, 사각형·텍스트·선 도구와 자동 저장, 무한 캔버스 등 편집 기능을 제공합니다.
+> MonoSketch es una aplicación web gratuita y de código abierto para crear diagramas con caracteres ASCII, sin instalación, cuenta ni servidor. Permite dibujar y editar diagramas que se copian como texto, se integran fácilmente en documentos y código y se pueden gestionar con Git. Está pensada para explicar estructuras y flujos, y planea añadir funciones de agrupación, dibujo libre y colaboración.
 
 ---
 
 - MonoSketch는 ASCII 문자만으로 다이어그램을 그리는 웹 앱입니다. 설치도, 서버도, 계정도 필요 없습니다.
+GitHub 저장소: [https://github.com/tuanchauict/MonoSketch](https://github.com/tuanchauict/MonoSketch)
+
 - 사각형·텍스트·선 세 가지 도구로 회로도부터 시스템 구조도까지 그릴 수 있고, 결과물은 순수 텍스트입니다.
 - 텍스트라서 README, 코드 주석, 문서, 메신저 어디에나 붙여넣을 수 있고, Git으로 버전 관리까지 됩니다.
 ![Image](image_4107f52f8b0304a86e150d6b.webp)
@@ -24,8 +26,6 @@ notion_id: "3091bab9-e3f8-81fa-94c3-fac68728b7ca"
 이런 적 있으시죠? 시스템 구조를 설명하려고 다이어그램 도구를 켰는데, 로그인하고 템플릿 고르고 내보내기 형식을 정하다가 정작 설명하려던 내용이 뭔지 까먹은 적 말입니다. 그림 한 장 그리려고 계정부터 만들어야 하는 게, 번거롭지 않나요?
 
 MonoSketch는 그 번거로움을 아예 없애버린 도구입니다. 브라우저에서 바로 열리는 클라이언트-온리 웹 앱인데, ASCII 문자만으로 다이어그램을 그립니다. 서버로 데이터를 보내지 않으니까, 그린 내용은 내 기기에만 머무릅니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=jCd6XfWLZsg)
 
 ## MonoSketch, 도대체 뭘까요?
 
@@ -96,4 +96,6 @@ flowchart LR
 ## 맺음말
 
 다이어그램은 꼭 그림 파일일 필요가 없습니다. 텍스트로 그리면 다이어그램은 문서가 되고, 코멘트가 되고, 커밋이 됩니다. MonoSketch는 그걸 가장 가볍게 해주는 도구입니다!
+
+원본 링크: [https://news.hada.io/topic?id=26675](https://news.hada.io/topic?id=26675)
 

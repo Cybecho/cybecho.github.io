@@ -21,9 +21,8 @@ notion_id: "3a31bab9-e3f8-811c-8cd1-c8b91d79a29b"
 - Rust 단일 실행 파일에 S3 호환 스토리지와 ClickHouse만 있으면 직접 띄울 수 있습니다.
 ![Image](image_81ad26599ceb52acf1bf69ff.webp)
 
+GitHub 저장소: [https://github.com/rkstgr/papermake](https://github.com/rkstgr/papermake)
 매달 청구서를 만들어야 하는 팀이 있습니다. 양식은 정해져 있는데, 만들 때마다 디자이너에게 부탁하거나 워드 파일을 복사해서 숫자를 고칩니다. 그러다 보면 어느 파일이 최신 양식인지 헷갈리고, 고객에게 나간 청구서가 어떤 데이터로 만들어졌는지 아무도 모르게 됩니다. 이런 적 있으시죠?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=rg46Mz74ssU)
 
 ## PDF 만드는 일이 왜 이렇게 번거로울까요?
 
@@ -105,4 +104,6 @@ flowchart LR
 문서는 한 번 만들고 끝나는 물건이 아닙니다. 양식은 바뀌고, 데이터는 쌓이고, 누가 어떤 버전으로 만들었는지 묻게 됩니다. Papermake는 그 질문에 답할 수 있게 만드는 도구입니다. 템플릿을 발행하고, API로 부르고, 기록으로 증명하는 흐름이 문서 만드는 일의 무게를 확 줄여줍니다!
 
 청구서 양식 하나라도 버전으로 관리해 본 적 있으시다면, 이 도구가 왜 나왔는지 바로 감이 오실 겁니다.
+
+원본 링크: [https://news.hada.io/topic?id=31432](https://news.hada.io/topic?id=31432)
 

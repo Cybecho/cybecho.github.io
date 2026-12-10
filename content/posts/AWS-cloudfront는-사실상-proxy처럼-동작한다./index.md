@@ -4,21 +4,27 @@ date: 2025-05-23T08:44:00.000Z
 draft: false
 tags: ["AWS"]
 series: ["Infra & Network"]
-description: "CloudFront는 리버스 프록시 역할을 하여 S3와 ALB 간의 요청을 안전하게 처리하고 혼합 콘텐츠 문제를 해결한다. 사용자 요청은 CloudFront의 단일 HTTPS 주소로 전달되며, 경로에 따라 S3 또는 ALB로 라우팅된다. 이를 통해 보안 문제를 해결하고 API 주소를 단순화하여 시스템의 안정성과 관리 용이성을 높였다."
+description: "CloudFront는 S3와 ALB를 원본으로 두고 경로별로 요청을 라우팅해 정적 페이지와 API를 하나의 HTTPS 주소로 제공합니다. 브라우저는 /api/* 요청도 같은 출처로 보내므로 혼합 콘텐츠와 CORS 문제를 줄일 수 있으며, CloudFront는 리버스 프록시처럼 요청을 전달하고 응답을 돌려줍니다."
+featured_image: "image_819b6f8df7d3f1fd90f7acfc.webp"
 notion_id: "1fc1bab9-e3f8-80b4-b86c-edd496d6edea"
-notion_url: "https://www.notion.so/AWS-cloudfront-proxy-1fc1bab9e3f880b4b86cedd496d6edea"
 ---
 
 # AWS cloudfront는 사실상 proxy처럼 동작한다.
 
 > **Summary**
-> CloudFront는 리버스 프록시 역할을 하여 S3와 ALB 간의 요청을 안전하게 처리하고 혼합 콘텐츠 문제를 해결한다. 사용자 요청은 CloudFront의 단일 HTTPS 주소로 전달되며, 경로에 따라 S3 또는 ALB로 라우팅된다. 이를 통해 보안 문제를 해결하고 API 주소를 단순화하여 시스템의 안정성과 관리 용이성을 높였다.
+> CloudFront는 S3와 ALB를 원본으로 두고 경로별로 요청을 라우팅해 정적 페이지와 API를 하나의 HTTPS 주소로 제공합니다. 브라우저는 /api/* 요청도 같은 출처로 보내므로 혼합 콘텐츠와 CORS 문제를 줄일 수 있으며, CloudFront는 리버스 프록시처럼 요청을 전달하고 응답을 돌려줍니다.
 
 ---
 
-![Image](image_e10901924e3f.webp)
+![Image](image_819b6f8df7d3f1fd90f7acfc.webp)
+
+![Image](image_5afc032d4d6b4576ab4ca2af.webp)
 
 # 초기 문제상황
+
+![Image](image_e47a84fa784953cc9b58110a.webp)
+
+![Image](image_06b99617a6908b7989be41b9.webp)
 
 로컬 환경에서 RDS 데이터베이스 연결 테스트를 실행했을 때는 "DB 서버에 성공적으로 연결되었고, 데이터베이스 'mgz_sbu_db'(이)가 존재합니다."라는 메시지와 함께 정상적으로 작동했습니다.
 
@@ -92,9 +98,9 @@ sequenceDiagram
 
 ## 문제 상황 및 해결 과정 요약
 
-![Image](image_a14f96358c24.webp)
+![Image](image_2550d0dd3f973991f6fa97fd.webp)
 
-![Image](image_88fa8fbd224c.webp)
+![Image](image_e6b4e047a9d5d4bc40986955.webp)
 
 ```json
 해결법을 찾았다!
@@ -201,4 +207,6 @@ CloudFront는  **매우 효과적인 프록시(Proxy) 서버 역할**을 수행�
 **결론적으로, CloudFront는 단순한 CDN을 넘어서서 요청 흐름을 제어하고 보안 및 성능을 향상시키는 강력한 리버스 프록시이자 애플리케이션 딜리버리 컨트롤러로 활용되고 있습니다.**
 
 `apiUrl = '/api/check_db.php';`와 같은 상대 경로 사용이 가능한 이유는 브라우저가 현재 페이지(`https://dynamic-sbu.choi-tae-ho.shop/index_login.html`)와 같은 호스트로 요청을 보내고, CloudFront가 이를 내부적으로 처리하기 때문입니다.
+
+원본 링크: [Untitled](https://app.notion.com/p/1fc1bab9e3f8804d9f80cba1ecc42ab9#1fc1bab9e3f88054bc9dfb0fb74ca7c6)
 

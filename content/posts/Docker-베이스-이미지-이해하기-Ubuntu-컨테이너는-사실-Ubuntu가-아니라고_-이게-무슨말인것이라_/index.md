@@ -4,20 +4,22 @@ date: 2026-01-21T08:13:00.000Z
 draft: false
 tags: ["Docker"]
 series: ["Infra & Network"]
-description: "Docker 컨테이너는 호스트의 Linux 커널을 공유하며, 사용자 공간 도구만 포함된 구조로, Ubuntu 컨테이너도 실제로는 호스트 커널 위에서 동작한다. VM과의 주요 차이는 가상화 방식에 있으며, 컨테이너는 빠른 시작과 낮은 메모리 오버헤드를 제공한다. 베이스 이미지는 최소한의 사용자 공간 구성 요소만 포함하고, 커널과 드라이버는 포함되지 않는다. 보안과 운영 측면에서 호스트 패치 유지가 중요하며, 컨테이너는 경량 VM이 아니라 고급 격리를 가진 프로세스이다."
+description: "Docker 컨테이너는 별도의 운영체제나 커널을 실행하는 것이 아니라 호스트 커널을 공유하고, 베이스 이미지의 사용자 공간 파일과 도구를 사용한다. 이 구조 덕분에 컨테이너는 빠르고 가벼우며 자원을 효율적으로 공유하지만, 격리는 VM보다 약해 호스트 커널의 보안과 호환성에 유의해야 한다. 베이스 이미지는 애플리케이션의 호환성, 크기, 보안 요구에 맞춰 선택한다."
+featured_image: "image_a2e3e9aed4b0591051ccb5a9.webp"
 notion_id: "2ef1bab9-e3f8-8099-8ec7-e172746d08d5"
-notion_url: "https://www.notion.so/Docker-Ubuntu-Ubuntu-2ef1bab9e3f880998ec7e172746d08d5"
 ---
 
 # Docker 베이스 이미지 이해하기 - Ubuntu 컨테이너는 사실 Ubuntu가 아니라고? 이게 무슨말인것이라?
 
 > **Summary**
-> Docker 컨테이너는 호스트의 Linux 커널을 공유하며, 사용자 공간 도구만 포함된 구조로, Ubuntu 컨테이너도 실제로는 호스트 커널 위에서 동작한다. VM과의 주요 차이는 가상화 방식에 있으며, 컨테이너는 빠른 시작과 낮은 메모리 오버헤드를 제공한다. 베이스 이미지는 최소한의 사용자 공간 구성 요소만 포함하고, 커널과 드라이버는 포함되지 않는다. 보안과 운영 측면에서 호스트 패치 유지가 중요하며, 컨테이너는 경량 VM이 아니라 고급 격리를 가진 프로세스이다.
+> Docker 컨테이너는 별도의 운영체제나 커널을 실행하는 것이 아니라 호스트 커널을 공유하고, 베이스 이미지의 사용자 공간 파일과 도구를 사용한다. 이 구조 덕분에 컨테이너는 빠르고 가벼우며 자원을 효율적으로 공유하지만, 격리는 VM보다 약해 호스트 커널의 보안과 호환성에 유의해야 한다. 베이스 이미지는 애플리케이션의 호환성, 크기, 보안 요구에 맞춰 선택한다.
 
 ---
 
 
-![Image](image_eb7909e7f9c4.webp)
+![Image](image_a2e3e9aed4b0591051ccb5a9.webp)
+
+![Image](image_a792041530e7ade0d79ef7c7.webp)
 
 ## [주제 1: Docker 컨테이너의 근본적 정체성 - "Ubuntu 실행"의 실체]
 
@@ -25,7 +27,7 @@ notion_url: "https://www.notion.so/Docker-Ubuntu-Ubuntu-2ef1bab9e3f880998ec7e172
 
 이 사실은 컨테이너 기술의 핵심 원리를 드러낸다. 컨테이너는 호스트의 Linux 커널을 공유하면서 해당 배포판의 사용자 공간 도구(바이너리, 라이브러리, 설정 파일)만 레이어로 얹는 구조다. 커널 관점에서 "Ubuntu 컨테이너"와 "Debian 컨테이너"는 구분되지 않으며, 둘 다 단순히 시스템 콜을 수행하는 프로세스일 뿐이다. 호스트가 Debian 커널을 구동 중이라면 Ubuntu 컨테이너를 실행해도 실제로는 Debian 커널 위에서 동작하는 것이다.
 
-![Image](image_7d2a953cefb7.webp)
+![Image](image_69f3d74c0363ba718de841da.webp)
 
 
 ---
@@ -36,7 +38,7 @@ VM과 컨테이너의 근본적 차이는 가상화 대상에 있다. VM은 하�
 
 주요 차이점을 정량적으로 비교하면, 부팅 시간에서 VM은 수 분이 소요되는 반면 컨테이너는 밀리초 단위로 시작된다. 메모리 오버헤드의 경우 VM은 개당 512MB에서 4GB를 소비하지만 컨테이너는 1MB에서 10MB 수준이다. 디스크 사용량 역시 VM이 10GB에서 100GB인 데 비해 컨테이너 이미지는 10MB에서 500MB 범위다. 격리 수준 측면에서 VM은 하드웨어 레벨 격리를 제공하고 컨테이너는 프로세스 레벨 격리를 제공한다. 성능 면에서 VM은 약 5~10%의 오버헤드가 발생하나 컨테이너는 네이티브에 가까운 성능을 보인다.
 
-![Image](image_8de1392a77b2.webp)
+![Image](image_3d7f831fbaaca16d2f728c19.webp)
 
 ---
 
@@ -46,7 +48,7 @@ VM과 컨테이너의 근본적 차이는 가상화 대상에 있다. VM은 하�
 
 필수 바이너리로는 `/bin/bash`(셸), `/bin/ls`(파일 목록), `/bin/cat`(파일 표시), `/usr/bin/apt`(패키지 관리자), `/usr/bin/dpkg`(Debian 패키지 도구) 등이 있다. 공유 라이브러리에는 glibc를 포함한 C 라이브러리(`/lib/x86_64-linux-gnu/libc.so.6`)와 `libpthread.so.0`, `libm.so.6` 등 필수 라이브러리가 해당한다. 설정 파일로는 `/etc/apt/sources.list`(패키지 저장소), `/etc/passwd`(사용자 데이터베이스), `/etc/resolv.conf`(DNS 설정, 통상 호스트에서 마운트) 등이 있다. 패키지 데이터베이스는 `/var/lib/dpkg/status`(설치된 패키지)와 `/var/lib/apt/lists/`(사용 가능한 패키지 캐시)로 구성된다.
 
-![Image](image_715cc58bffbb.webp)
+![Image](image_ecf4cb499119e691b9c40597.webp)
 
 
 ---
@@ -59,7 +61,7 @@ Linux syscall ABI의 안정성 덕분에 glibc 2.31(Ubuntu 20.04)에서 컴파�
 
 단, 호환성이 깨지는 예외 상황도 존재한다. 컨테이너가 커널에 없는 기능을 요구하는 경우(예: io_uring은 커널 5.1+ 필요), 특정 커널 모듈 의존성이 있는 경우(Wireguard는 wireguard 커널 모듈 필요, NVIDIA 컨테이너는 nvidia 커널 드라이버 필요), 호스트가 seccomp나 capability 제한으로 컨테이너에 필요한 시스템 콜을 차단하는 경우가 해당한다.
 
-![Image](image_e58069d937f8.webp)
+![Image](image_19f692d3049d3675746f3373.webp)
 
 
 ---
@@ -76,7 +78,7 @@ Linux syscall ABI의 안정성 덕분에 glibc 2.31(Ubuntu 20.04)에서 컴파�
 
 넷째, 커널을 통한 메모리 공유가 이루어진다. 커널의 페이지 캐시가 공유되어 50개 컨테이너가 동일 파일을 읽을 때 커널은 한 번만 캐시한다. 동일한 공유 라이브러리를 사용할 경우에도 copy-on-write로 메모리 페이지가 공유될 수 있다.
 
-![Image](image_5d270f6954ec.webp)
+![Image](image_1c6c3f7b95616321b206a2b6.webp)
 
 
 ---
@@ -93,7 +95,7 @@ Linux syscall ABI의 안정성 덕분에 glibc 2.31(Ubuntu 20.04)에서 컴파�
 
 따라서 16GB VM에서 실제 워크로드 실행 시 실용적 한계는 경량 컨테이너(API, 워커)가 50~100개, 중간 컨테이너(DB, 캐시)가 10~30개, 대형 컨테이너(ML 모델, JVM 앱)가 5~10개 정도다.
 
-![Image](image_77e8a10964f7.webp)
+![Image](image_47064a614076d0883cdbc178.webp)
 
 ---
 
@@ -103,7 +105,7 @@ Linux syscall ABI의 안정성 덕분에 glibc 2.31(Ubuntu 20.04)에서 컴파�
 
 glibc와 musl의 차이는 실무에서 중요하다. Alpine에서 glibc용으로 컴파일된 바이너리를 실행하면 `/lib/x86_64-linux-gnu/libc.so.6` 파일 없음 오류가 발생할 수 있다.
 
-![Image](image_1ab6ab36b83d.webp)
+![Image](image_5b5a469e64a276bac54a595f.webp)
 
 
 ---
@@ -116,7 +118,7 @@ glibc와 musl의 차이는 실무에서 중요하다. Alpine에서 glibc용으�
 
 핵심 트레이드오프는 VM보다 약한 격리다. 컨테이너가 커널을 공유하므로 커널 익스플로잇이 모든 컨테이너에 영향을 미친다. 그러나 대부분의 워크로드에서 이 트레이드오프는 밀리초 단위 시작 시간, 최소한의 메모리 오버헤드, 대규모 밀도, 네이티브에 가까운 성능이라는 이점으로 정당화된다.
 
-![Image](image_87efafdc8903.webp)
+![Image](image_2dacb9ba3c9eee4e26af588b.webp)
 
 
 ---
@@ -133,8 +135,12 @@ glibc와 musl의 차이는 실무에서 중요하다. Alpine에서 glibc용으�
 
 "더 많은 컨테이너가 항상 더 많은 메모리를 의미한다"도 정확하지 않다. 공유 레이어와 커널 페이지 캐싱으로 컨테이너가 종종 효율적으로 메모리를 공유한다.
 
-![Image](image_79ee5bfdf178.webp)
+![Image](image_21c55b01d1af109ae530fc0e.webp)
 
 
 ---
+
+원본 링크: [https://news.hada.io/topic?id=25997](https://news.hada.io/topic?id=25997)
+
+원본 링크: [https://news.hada.io/topic?id=25997](https://news.hada.io/topic?id=25997)
 

@@ -3,19 +3,21 @@ title: "cursor 완전삭제"
 date: 2024-04-06T14:09:00.000Z
 draft: false
 series: ["Dev Environment"]
-description: "WSL2에서 cursor 문제를 해결하기 위해 cursor 프로그램을 삭제하고 관련 디렉토리를 비운 후, 특정 코드를 복사하여 cursor를 대체하면 정상적으로 작동한다."
-featured_image: "image_78903691ac25.png"
+description: "Cursor를 완전히 삭제하려면 프로그램을 제거한 뒤 Roaming, Local\\Programs, Local\\cursor-updater의 Cursor 디렉토리를 비우면 된다. WSL2에서 cursor . 실행 시 발생하는 문제는 안내된 스크립트로 Cursor의 resources/app/bin/cursor 파일을 교체해 해결할 수 있다."
+featured_image: "image_dc63ae7161c921402fd21507.webp"
 notion_id: "04331296-b3eb-46a6-a516-2085118c1cd1"
 ---
 
 # cursor 완전삭제
 
 > **Summary**
-> WSL2에서 cursor 문제를 해결하기 위해 cursor 프로그램을 삭제하고 관련 디렉토리를 비운 후, 특정 코드를 복사하여 cursor를 대체하면 정상적으로 작동한다.
+> Cursor를 완전히 삭제하려면 프로그램을 제거한 뒤 Roaming, Local\Programs, Local\cursor-updater의 Cursor 디렉토리를 비우면 된다. WSL2에서 cursor . 실행 시 발생하는 문제는 안내된 스크립트로 Cursor의 resources/app/bin/cursor 파일을 교체해 해결할 수 있다.
 
 ---
 
-![Image](image_78903691ac25.png)
+![Image](image_dc63ae7161c921402fd21507.webp)
+
+GitHub 저장소: [https://github.com/getcursor/cursor](https://github.com/getcursor/cursor)
 
 힙스터 병이 있어서 잘 돌아가는 vs code 냅두고 cursor 사용중인데,
 
@@ -49,7 +51,7 @@ C:\Users\SBU\AppData\Local\cursor-updater
 
 🔗 [https://github.com/getcursor/cursor/issues/807](https://github.com/getcursor/cursor/issues/807)
 
-![Image](image_e4fad52661dd.png)
+![Image](image_dd8846070679437464d621da.webp)
 
 cursor . 했을때 위 문제 생김..
 

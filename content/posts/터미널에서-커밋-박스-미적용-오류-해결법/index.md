@@ -4,7 +4,7 @@ date: 2023-06-21T00:00:00.000Z
 draft: false
 tags: ["Git","AWS","shell"]
 series: ["Let's Git"]
-description: "MacBook Pro에서 커밋이 기여도 그래프에 표시되지 않는 문제를 해결하기 위해, GitHub 계정의 이메일 주소와 로컬 Git 이메일 주소를 일치시켜야 합니다. 이를 위해 설정에서 이메일 주소를 확인하고, 터미널에서 git config --global user.email 명령어로 로컬 이메일을 확인한 후, 일치하도록 변경해야 합니다."
+description: "GitHub 기여도 그래프에 커밋이 표시되지 않는다면, 저장소와 브랜치 조건을 확인하고 로컬 Git 이메일이 GitHub 계정에 등록된 이메일과 일치하는지 확인하세요. git config --global user.email로 현재 이메일을 확인하고, 필요하면 git config --global user.email \"YOUR_GITHUB_EMAIL_ADDRESS\"로 변경한 뒤 커밋을 푸시하면 됩니다."
 featured_image: "image_b7fb08e870a0.png"
 notion_id: "e13d33b8-ddfa-4201-8b7e-72cad16ab217"
 ---
@@ -12,7 +12,7 @@ notion_id: "e13d33b8-ddfa-4201-8b7e-72cad16ab217"
 # 터미널에서 커밋 박스 미적용 오류 해결법
 
 > **Summary**
-> MacBook Pro에서 커밋이 기여도 그래프에 표시되지 않는 문제를 해결하기 위해, GitHub 계정의 이메일 주소와 로컬 Git 이메일 주소를 일치시켜야 합니다. 이를 위해 설정에서 이메일 주소를 확인하고, 터미널에서 git config --global user.email 명령어로 로컬 이메일을 확인한 후, 일치하도록 변경해야 합니다.
+> GitHub 기여도 그래프에 커밋이 표시되지 않는다면, 저장소와 브랜치 조건을 확인하고 로컬 Git 이메일이 GitHub 계정에 등록된 이메일과 일치하는지 확인하세요. git config --global user.email로 현재 이메일을 확인하고, 필요하면 git config --global user.email "YOUR_GITHUB_EMAIL_ADDRESS"로 변경한 뒤 커밋을 푸시하면 됩니다.
 
 ---
 
@@ -24,6 +24,7 @@ notion_id: "e13d33b8-ddfa-4201-8b7e-72cad16ab217"
 
 ![Image](image_b7fb08e870a0.png)
 
+GitHub 저장소: [https://github.com/settings/profile](https://github.com/settings/profile)
 기여도는 내 기여도에 포함되지 않습니다.
 
 [GitHub의 문서를](https://docs.github.com/en/enterprise/2.16/user/github/setting-up-and-managing-your-github-profile/why-are-my-contributions-not-showing-up-on-my-profile#contributions-that-are-counted) 훑어본 후 커밋이 아래 조건을 충족하는 경우에만 표시된다는 것을 알았습니다.

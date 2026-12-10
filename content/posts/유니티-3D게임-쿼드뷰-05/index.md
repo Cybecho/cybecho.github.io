@@ -16,8 +16,6 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 
 ---
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=afPF_fOOG68)
-
 🎥 [동영상 보기](https://www.youtube.com/watch?v=Zfoyagdz1y0&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=6)
 
 > 🔥 **무기기본설정 코드**
@@ -289,8 +287,6 @@ notion_id: "297ca482-365a-43d6-8672-d9a0288c6047"
 > >
 >
 >
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=dynN70kyD9A&list=PLO-mt5Iu5TeYkrBzWKuTCl6IUm_bA6BKy&index=8)
 
 > 🔥 **리지드바디끼리 부딪혀서 플레이어가 자동으로 회전하는 현상 픽스**
 > Transform이동이기때문에 Rigidbody를 제어할 수 없어서 따로 제작해줘야한다

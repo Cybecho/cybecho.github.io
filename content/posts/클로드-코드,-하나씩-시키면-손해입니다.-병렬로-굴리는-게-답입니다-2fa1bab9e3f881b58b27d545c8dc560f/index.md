@@ -4,7 +4,7 @@ date: 2026-02-01T00:00:00.000Z
 draft: false
 tags: ["coding","skill"]
 series: ["AI Harness"]
-description: "클로드 코드 창시자가 공개한 실전 사용 팁 10가지를 정리했습니다. 병렬 작업이 최고의 생산성 팁으로, 3~5개 git worktree에 각각 Claude 세션을 띄워 동시에 굴립니다. 복잡한 일은 계획 모드로 시작하고, 반복되는 일은 스킬로 고정하고, 규칙은 CLAUDE.md에 쌓아 실수를 줄입니다. 버그 수정·데이터 분석·학습까지 Claude에게 맡기는 방법도 다룹니다."
+description: "Claude Code 생산성을 높이려면 여러 git worktree에서 작업을 병렬로 진행하고, 복잡한 일은 계획부터 세우며, 반복 작업은 스킬로 만들고 규칙은 CLAUDE.md에 축적해야 합니다. 명확한 프롬프트로 구현과 검증을 맡기고, 버그 수정·데이터 분석·학습에도 활용하면 반복 작업과 수작업을 줄일 수 있습니다."
 featured_image: "image_2d0816102d7d8d4b5a6385ff.webp"
 notion_id: "2fa1bab9-e3f8-81b5-8b27-d545c8dc560f"
 ---
@@ -12,7 +12,7 @@ notion_id: "2fa1bab9-e3f8-81b5-8b27-d545c8dc560f"
 # 클로드 코드, 하나씩 시키면 손해입니다. 병렬로 굴리는 게 답입니다
 
 > **Summary**
-> 클로드 코드 창시자가 공개한 실전 사용 팁 10가지를 정리했습니다. 병렬 작업이 최고의 생산성 팁으로, 3~5개 git worktree에 각각 Claude 세션을 띄워 동시에 굴립니다. 복잡한 일은 계획 모드로 시작하고, 반복되는 일은 스킬로 고정하고, 규칙은 CLAUDE.md에 쌓아 실수를 줄입니다. 버그 수정·데이터 분석·학습까지 Claude에게 맡기는 방법도 다룹니다.
+> Claude Code 생산성을 높이려면 여러 git worktree에서 작업을 병렬로 진행하고, 복잡한 일은 계획부터 세우며, 반복 작업은 스킬로 만들고 규칙은 CLAUDE.md에 축적해야 합니다. 명확한 프롬프트로 구현과 검증을 맡기고, 버그 수정·데이터 분석·학습에도 활용하면 반복 작업과 수작업을 줄일 수 있습니다.
 
 ---
 
@@ -86,4 +86,6 @@ flowchart LR
 학습에도 씁니다. 출력 스타일을 바꾸면 Claude가 변경 사항의 이유를 설명해줍니다. 익숙하지 않은 코드는 시각적 프레젠테이션이나 ASCII 다이어그램으로 설명하도록 요청합니다. 이해한 내용을 설명하면 빈틈을 채우는 추가 질문을 하고 결과를 저장하는 간격 반복 학습 스킬도 만들 수 있습니다.
 
 클로드 코드를 쓰는 방식이 곧 생산성입니다. 하나씩 시키던 습관을 버리고, 병렬로 굴리고, 계획부터 세우고, 반복되는 건 스킬로 고정하면 도구가 달라집니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DSo7XGVD1M0?xmt=AQF0NKK7S1Vebjpk-mKoySWYIr7DR4B9JmAYqHNNb82ZpQ6cRFRAyeAB600cK2TUciQSNso&slof=1](https://www.threads.com/@choi.openai/post/DSo7XGVD1M0?xmt=AQF0NKK7S1Vebjpk-mKoySWYIr7DR4B9JmAYqHNNb82ZpQ6cRFRAyeAB600cK2TUciQSNso&slof=1)
 

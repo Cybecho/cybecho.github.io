@@ -4,7 +4,7 @@ date: 2026-02-09T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "Shannon은 웹 앱과 API를 실제로 공격해 취약점을 입증하고, 확인된 결과만 보고하는 오픈소스 자율 AI 펜테스터입니다. XBOW 벤치마크에서 96.15%의 성공률을 기록했으며 CI/CD에 연동할 수 있지만, 허가된 비운영 환경에서만 사용하고 결과는 사람이 검토해야 합니다."
+description: "Shannon은 소스 코드를 분석하고 실제 익스플로잇으로 취약점을 검증해 증명된 결과만 보고하는 오픈소스 AI 펜테스터입니다. XBOW 벤치마크에서 96.15%의 성공률을 기록했으며 CI/CD 연동도 지원하지만, 허가된 샌드박스·스테이징 환경에서만 사용하고 결과는 사람이 검토해야 합니다."
 featured_image: "image_0fee5e9b64d6c4b7b252d0bc.webp"
 notion_id: "3011bab9-e3f8-81f9-bb7c-ea9e8c46fb91"
 ---
@@ -12,7 +12,7 @@ notion_id: "3011bab9-e3f8-81f9-bb7c-ea9e8c46fb91"
 # Shannon: 경고가 아니라 익스플로잇으로 증명하는 AI 보안 테스트입니다
 
 > **Summary**
-> Shannon은 웹 앱과 API를 실제로 공격해 취약점을 입증하고, 확인된 결과만 보고하는 오픈소스 자율 AI 펜테스터입니다. XBOW 벤치마크에서 96.15%의 성공률을 기록했으며 CI/CD에 연동할 수 있지만, 허가된 비운영 환경에서만 사용하고 결과는 사람이 검토해야 합니다.
+> Shannon은 소스 코드를 분석하고 실제 익스플로잇으로 취약점을 검증해 증명된 결과만 보고하는 오픈소스 AI 펜테스터입니다. XBOW 벤치마크에서 96.15%의 성공률을 기록했으며 CI/CD 연동도 지원하지만, 허가된 샌드박스·스테이징 환경에서만 사용하고 결과는 사람이 검토해야 합니다.
 
 ---
 
@@ -21,13 +21,15 @@ notion_id: "3011bab9-e3f8-81f9-bb7c-ea9e8c46fb91"
 - XBOW 벤치마크에서 96.15%의 성공률을 기록했고, 한 줄 명령으로 실행하면 1~1.5시간 만에 전문가급 보고서가 완성됩니다.
 ![Image](image_0fee5e9b64d6c4b7b252d0bc.webp)
 
+GitHub 저장소: [https://github.com/KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=sy-8YLVzPyk)
+
 ## 주말에 앱을 완성했는데, 보안은 누가 확인하나요?
 
 AI 코딩 도구로 주말에 앱 하나를 완성했습니다. 동작도 잘 됩니다. 그런데 이 앱, 보안은 괜찮을까요? 누가 뚫어보기 전에는 모릅니다. 이런 적 있으시죠?
 
 코드를 짜는 속도는 빨라졌습니다. 그런데 보안 테스트는 여전히 1년에 한 번입니다. 그 사이 364일은 위험한 상태로 돌아간다는 뜻입니다. Shannon은 바로 이 간격을 메우는 도구입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=sy-8YLVzPyk)
 
 ## Shannon, AI가 직접 해킹하는 보안 테스트입니다
 
@@ -102,4 +104,6 @@ Shannon은 실제로 공격을 실행하는 도구입니다. 자기 소유이거
 ## 코드를 짜는 속도만큼, 보안도 빨라져야 합니다
 
 코드를 짜는 속도가 빨라졌으면, 보안 테스트도 같은 속도로 돌아가야 합니다. 1년에 한 번 받는 보안 점검이 아니라, 배포마다 자동으로 뚫어보는 테스트 말입니다. Shannon은 그 빈자리를 메우는 시도입니다. 경고가 아니라 증명으로 말하는 보안 테스트, 그게 이 도구가 던지는 질문입니다!
+
+원본 링크: [https://www.threads.com/@dev_seochan/post/DUfwKfxkT6Z?xmt=AQF0hbsULPlIe8rqXzk8qzxe1_LMKHIOJ3tdDVoI1PhZUwARH3YRsYAHh6XNhFku6HCrQv8&slof=1](https://www.threads.com/@dev_seochan/post/DUfwKfxkT6Z?xmt=AQF0hbsULPlIe8rqXzk8qzxe1_LMKHIOJ3tdDVoI1PhZUwARH3YRsYAHh6XNhFku6HCrQv8&slof=1)
 

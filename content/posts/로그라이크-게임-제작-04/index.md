@@ -66,5 +66,3 @@ void StopToWall()
 
 ## 화면 밖을 벗어난 카메라를 제어하는 방법
 
-🎥 [동영상 보기](https://youtu.be/mWqX8GxeCBk)
-

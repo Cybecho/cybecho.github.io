@@ -21,9 +21,8 @@ notion_id: "3361bab9-e3f8-81da-a823-cb785da0f009"
 - 여러 봇을 한 그룹에 넣어 협업시키고, 스케줄 실행과 셸 명령까지 폰에서 굴릴 수 있습니다.
 ![Image](image_16e7c35052b6f7efb0161e29.webp)
 
+GitHub 저장소: [https://github.com/kstost/cokacdir](https://github.com/kstost/cokacdir)
 지하철에서 빌드가 깨졌다는 알림이 떴습니다. 노트북은 집에 있고, 손에는 폰만 있습니다. 이럴 때 폰으로 "로그 보고 고쳐줘"라고 말할 수 있다면 어떨까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=jGuzXshuFrQ)
 
 ## cokacdir, 도대체 뭘까요?
 
@@ -105,4 +104,6 @@ Claude Code나 Codex를 이미 구독 중인 분께 가장 잘 맞습니다. 코
 다만 한 가지는 짚고 넘어가야 합니다. 실제 작업은 폰이 아니라 에이전트가 설치된 머신에서 돌아갑니다. 텔레그램은 리모컨이고, 머신이 꺼지면 봇도 멈춥니다. 상시 실행 설정을 해두는 게 먼저입니다. 그리고 셸 명령까지 되는 봇인 만큼, 봇 대화는 나만 쓸 수 있게 잠그는 게 먼저입니다!
 
 에이전트를 새로 사는 시대는 지났습니다. 이미 내는 구독에 텔레그램 리모컨 하나 다는 것만으로, 코딩 에이전트는 주머니 안으로 들어옵니다.
+
+원본 링크: [https://share.google/r4ijacxFgVO0L0CgS](https://share.google/r4ijacxFgVO0L0CgS)
 

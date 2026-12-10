@@ -4,7 +4,7 @@ date: 2023-03-23T00:00:00.000Z
 draft: false
 tags: ["Git","ubuntu","GCP"]
 series: ["Let's Git"]
-description: "구글 클라우드를 이용한 커밋 자동화 API 제작 방법을 설명하며, 무료 계정 생성, 서버 구축, git 설치 및 자동 커밋 스크립트 작성, 스케줄링 방법을 포함합니다. 또한, 토큰 인증 방식을 통해 깃허브에 로그인하고, 특정 주기마다 파일을 생성하여 자동으로 커밋하는 방법도 안내합니다."
+description: "Google Cloud의 무료 Ubuntu 서버에 Git 저장소를 연결하고, 스크립트와 crontab을 설정해 정기적으로 파일을 생성하고 변경 사항을 커밋·푸시하는 방법을 소개한다. GitHub 토큰 인증, 실행 권한과 절대 경로 설정, 스케줄링 및 문제 해결 방법도 안내한다."
 featured_image: "image_689a39f3657d251692843d45.webp"
 notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 ---
@@ -12,11 +12,13 @@ notion_id: "de7dbe88-7e27-4d64-93b6-46269b476e7d"
 # github 커밋 자동화 프로그램
 
 > **Summary**
-> 구글 클라우드를 이용한 커밋 자동화 API 제작 방법을 설명하며, 무료 계정 생성, 서버 구축, git 설치 및 자동 커밋 스크립트 작성, 스케줄링 방법을 포함합니다. 또한, 토큰 인증 방식을 통해 깃허브에 로그인하고, 특정 주기마다 파일을 생성하여 자동으로 커밋하는 방법도 안내합니다.
+> Google Cloud의 무료 Ubuntu 서버에 Git 저장소를 연결하고, 스크립트와 crontab을 설정해 정기적으로 파일을 생성하고 변경 사항을 커밋·푸시하는 방법을 소개한다. GitHub 토큰 인증, 실행 권한과 절대 경로 설정, 스케줄링 및 문제 해결 방법도 안내한다.
 
 ---
 
 ![Image](image_689a39f3657d251692843d45.webp)
+
+GitHub 저장소: [https://github.com/HelloZOOO/TestRepo.git](https://github.com/HelloZOOO/TestRepo.git)
 
 > 📚 **목차**
 >

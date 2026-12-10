@@ -4,19 +4,21 @@ date: 2024-12-15T12:55:00.000Z
 draft: false
 tags: ["ubuntu"]
 series: ["Let's Linux!"]
-description: "RDP를 통해 리눅스 XFCE 데스크탑 환경에 원격으로 접속하는 방법을 설명합니다. Xorg, XRDP, XFCE 설치 및 설정, GNOME 원격 설정 비활성화, 방화벽 설정, Jump Desktop 및 Windows 원격 데스크탑 클라이언트 설정을 포함하여 문제 해결 방법도 안내합니다."
+description: "XRDP와 XFCE를 설치하고 설정해 Linux 데스크톱에 RDP로 원격 접속하는 방법을 안내합니다. GNOME 원격 데스크톱 비활성화, 방화벽 설정, Jump Desktop 및 Windows 원격 데스크톱 연결 방법과 접속 문제 해결 방법도 설명합니다."
+featured_image: "image_2ce82888fa6192528397572f.webp"
 notion_id: "15d1bab9-e3f8-80b3-a07e-e634f87cf817"
-notion_url: "https://www.notion.so/Linux-RDP-JumpDesktop-15d1bab9e3f880b3a07ee634f87cf817"
 ---
 
 # Linux + RDP + JumpDesktop 를 이용한 리눅스 원격 환경 구성
 
 > **Summary**
-> RDP를 통해 리눅스 XFCE 데스크탑 환경에 원격으로 접속하는 방법을 설명합니다. Xorg, XRDP, XFCE 설치 및 설정, GNOME 원격 설정 비활성화, 방화벽 설정, Jump Desktop 및 Windows 원격 데스크탑 클라이언트 설정을 포함하여 문제 해결 방법도 안내합니다.
+> XRDP와 XFCE를 설치하고 설정해 Linux 데스크톱에 RDP로 원격 접속하는 방법을 안내합니다. GNOME 원격 데스크톱 비활성화, 방화벽 설정, Jump Desktop 및 Windows 원격 데스크톱 연결 방법과 접속 문제 해결 방법도 설명합니다.
 
 ---
 
-![Image](image_dcdb4ca67998.webp)
+![Image](image_2ce82888fa6192528397572f.webp)
+
+GitHub 저장소: [https://github.com/neutrinolabs/xrdp](https://github.com/neutrinolabs/xrdp)
 
 # RDP를 이용한 XFCE 환경의 원격 데스크탑 구축기
 

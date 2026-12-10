@@ -4,19 +4,19 @@ date: 2024-06-22T14:20:00.000Z
 draft: false
 tags: ["WINDOWS"]
 series: ["Tips"]
-description: "Firefox shyfox 테마 설치 방법은 GitHub 링크를 따라 기본 프로필 디렉토리에 필요한 파일을 넣는 것이며, 배경 이미지는 wallpaper.png로 이름을 변경하여 chrome 폴더에 넣어야 합니다. 또한, floating 검색창 기능은 userChrome.css에서 해당 줄을 제거하여 비활성화할 수 있습니다."
+description: "Firefox에 ShyFox 테마를 적용하려면 GitHub 안내에 따라 Firefox 프로필 폴더에 profile 디렉토리와 user.json을 넣는다. 배경 이미지는 wallpaper.png로 저장해 chrome 폴더에 넣고, 플로팅 검색창은 userChrome.css에서 shy-floating-search.css 가져오기 줄을 삭제해 끌 수 있다."
+featured_image: "image_ada458895095ed0802c6714f.webp"
 notion_id: "0a766503-311c-4566-b280-3f8adfe8c9e0"
-notion_url: "https://www.notion.so/Firefox-shyfox-0a766503311c4566b2803f8adfe8c9e0"
 ---
 
 # Firefox shyfox 테마 적용하기
 
 > **Summary**
-> Firefox shyfox 테마 설치 방법은 GitHub 링크를 따라 기본 프로필 디렉토리에 필요한 파일을 넣는 것이며, 배경 이미지는 wallpaper.png로 이름을 변경하여 chrome 폴더에 넣어야 합니다. 또한, floating 검색창 기능은 userChrome.css에서 해당 줄을 제거하여 비활성화할 수 있습니다.
+> Firefox에 ShyFox 테마를 적용하려면 GitHub 안내에 따라 Firefox 프로필 폴더에 profile 디렉토리와 user.json을 넣는다. 배경 이미지는 wallpaper.png로 저장해 chrome 폴더에 넣고, 플로팅 검색창은 userChrome.css에서 shy-floating-search.css 가져오기 줄을 삭제해 끌 수 있다.
 
 ---
 
-![Image](image_a7fd93acc0e0.webp)
+![Image](image_ada458895095ed0802c6714f.webp)
 
 # 설치방법
 
@@ -56,5 +56,5 @@ This information can be found in the README on GitHub.
 Go to userChrome.css and remove line with import shy-floating-search.css
 ```
 
-![Image](image_b6615e055070.webp)
+![Image](image_dfc703c3cf3127edf1df70f0.webp)
 

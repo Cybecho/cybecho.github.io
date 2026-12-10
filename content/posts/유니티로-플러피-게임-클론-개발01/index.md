@@ -18,21 +18,19 @@ notion_id: "a3bc9908-85bd-4f8e-921f-13019d832dd9"
 
 ![Image](image_1f89ae66b07224bd2f221274.png)
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=EqoU1PodQQ4&t=460s)
-
 # [VS Code 자동완성 안될때 해결방법](https://nicotina04.tistory.com/233#:~:text=%EC%83%81%EB%8B%A8%20%EB%A9%94%EB%89%B4%EC%97%90%EC%84%9C%20Edit%20%3E%20Preferences,%EB%AA%87%20%EB%B6%84%20%EB%8C%80%EA%B8%B0%ED%95%98%EB%8F%84%EB%A1%9D%20%ED%95%9C%EB%8B%A4)
 
 ## 이미지 레이어 순서
 
-![Image](image_b09ade2a0260.png)
+![Image](image_54ded01b2147963d332595b3.webp)
 
 ## 이미지 타일화
 
-![Image](image_185e5acdeea4.png)
+![Image](image_7054a88e2f845da96b6b7c91.webp)
 
 ## 애니메이션 커브설정
 
-![Image](image_7248a9a68745.png)
+![Image](image_1f2ef7990b2307e035eca996.webp)
 
 ## 오브젝트 물리법칙적용
 
@@ -46,11 +44,11 @@ notion_id: "a3bc9908-85bd-4f8e-921f-13019d832dd9"
 
 `Capsule Colider 2D - Direction 방향설정 - Edit Colider`**   **
 
-![Image](image_352e144f0490.png)
+![Image](image_51e2a99f443549ed71de6659.webp)
 
 ## 코드 에디터 설정
 
-![Image](image_75a28f616ef2.png)
+![Image](image_ada23341edda6ad8d5bb4dda.webp)
 
 # 코딩부분
 
@@ -154,7 +152,7 @@ Prefab을 만드는 방법은 그냥 Hieararchy에 올라가있는 오브젝트�
 > 🔥 **사용방법**
 > 제네레이터 내부에서 컴포넌트 추가하고 스크립트 내에서 public으로 GameObject자료형을 가진 변수 설정
 >
-> ![Image](image_caf67ce2fea9.png)
+> ![Image](image_985f1686c2106ccad56412ce.webp)
 >
 > 그 후 하이하이어라키에서 생산할 프리팹을 드래그앤 드롭 혹은 직접 선택하여 변수내부에 할당 가능
 >

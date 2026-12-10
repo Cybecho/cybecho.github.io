@@ -4,7 +4,7 @@ date: 2026-01-18T04:57:00.000Z
 draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
-description: "다양한 KDE 테마 설정을 소개하며, 각 테마는 독특한 특징을 가지고 있습니다. 예를 들어, 페도라와 윈도우를 통합한 설정, 최신 쿠분투 기반의 현대적인 UI, 밸브의 디자인 언어를 반영한 게이밍 테마, 실험적인 레이아웃을 가진 독창적인 설정, 극단적인 단순함을 추구하는 흑백 테마, 윈도우 에어로 테마의 현대적 변형, 그리고 90년대 복고풍 감성을 담은 설정이 포함됩니다."
+description: "Fedora, Kubuntu, Valve, 미니멀리즘, 에어로, 복고풍 등 다양한 스타일의 KDE 데스크톱 설정 7가지를 소개하며, 각 설정의 특징과 참고 링크를 제공한다."
 featured_image: "image_369a0b2093910c60c99e25fd.webp"
 notion_id: "2ec1bab9-e3f8-80aa-9134-d0dbda286c97"
 ---
@@ -12,11 +12,13 @@ notion_id: "2ec1bab9-e3f8-80aa-9134-d0dbda286c97"
 # 맛도리 KDE RICING 모음집.
 
 > **Summary**
-> 다양한 KDE 테마 설정을 소개하며, 각 테마는 독특한 특징을 가지고 있습니다. 예를 들어, 페도라와 윈도우를 통합한 설정, 최신 쿠분투 기반의 현대적인 UI, 밸브의 디자인 언어를 반영한 게이밍 테마, 실험적인 레이아웃을 가진 독창적인 설정, 극단적인 단순함을 추구하는 흑백 테마, 윈도우 에어로 테마의 현대적 변형, 그리고 90년대 복고풍 감성을 담은 설정이 포함됩니다.
+> Fedora, Kubuntu, Valve, 미니멀리즘, 에어로, 복고풍 등 다양한 스타일의 KDE 데스크톱 설정 7가지를 소개하며, 각 설정의 특징과 참고 링크를 제공한다.
 
 ---
 
 ### 1. Fedora Like MAC OS
+
+GitHub 저장소: [https://github.com/vinceliuice/MacTahoe-kde](https://github.com/vinceliuice/MacTahoe-kde)
 
 페도라와 윈도우를 동시에 사용하는 유저를 위한 설정입니다. 두 운영체제 사이의 시각적 이질감을 줄이고, 작업 효율을 높이는 깔끔한 레이아웃이 특징입니다.
 

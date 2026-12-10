@@ -4,7 +4,7 @@ date: 2026-01-11T07:54:00.000Z
 draft: false
 tags: ["agent","coding"]
 series: ["AI Harness"]
-description: "‘RepoMirror’ 팀은 코딩 에이전트를 무한 루프에서 실행하여 여러 코드베이스를 자동으로 포팅하는 실험을 진행했습니다. 이 과정에서 1,000개 이상의 커밋과 6개의 포팅된 코드베이스가 생성되었으며, 간단한 지시로 에이전트가 작업을 수행하도록 했습니다. 프롬프트의 길이가 짧을수록 성능이 향상되었고, 새로운 도구인 RepoMirror를 통해 다양한 소스와 타깃 레포를 설정할 수 있게 되었습니다."
+description: "Claude Code를 간단한 프롬프트와 무한 반복으로 실행해 여러 코드베이스를 자동 포팅·개발한 실험으로, 1,000개 이상의 커밋과 6개의 포팅 결과를 얻었다. 긴 지시보다 간결한 프롬프트가 효과적이었으며, 이를 반복 실행하도록 RepoMirror 도구를 만들었다."
 featured_image: "image_f9b4a1cb310850dd3111bc24.webp"
 notion_id: "2e51bab9-e3f8-80ca-865a-c8f7266e108f"
 ---
@@ -12,11 +12,13 @@ notion_id: "2e51bab9-e3f8-80ca-865a-c8f7266e108f"
 # AI를 무한루프한 경험 공유
 
 > **Summary**
-> ‘RepoMirror’ 팀은 코딩 에이전트를 무한 루프에서 실행하여 여러 코드베이스를 자동으로 포팅하는 실험을 진행했습니다. 이 과정에서 1,000개 이상의 커밋과 6개의 포팅된 코드베이스가 생성되었으며, 간단한 지시로 에이전트가 작업을 수행하도록 했습니다. 프롬프트의 길이가 짧을수록 성능이 향상되었고, 새로운 도구인 RepoMirror를 통해 다양한 소스와 타깃 레포를 설정할 수 있게 되었습니다.
+> Claude Code를 간단한 프롬프트와 무한 반복으로 실행해 여러 코드베이스를 자동 포팅·개발한 실험으로, 1,000개 이상의 커밋과 6개의 포팅 결과를 얻었다. 긴 지시보다 간결한 프롬프트가 효과적이었으며, 이를 반복 실행하도록 RepoMirror 도구를 만들었다.
 
 ---
 
 ![Image](image_f9b4a1cb310850dd3111bc24.webp)
+
+GitHub 저장소: [https://github.com/repomirrorhq/repomirror](https://github.com/repomirrorhq/repomirror)
 
 🔗 [https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com](https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com)
 
@@ -43,4 +45,6 @@ notion_id: "2e51bab9-e3f8-80ca-865a-c8f7266e108f"
 
 - 여러 소스/타깃 레포를 이런 방식으로 셋업하기 위해 `npx repomirror init --source-dir ... --target-dir ... --instructions "예: React→Vue 포팅"` 형태의 CLI를 만들었다고 설명합니다.
 - `init` 후에는 `.repomirror/` 디렉터리와 `prompt.md`, `sync.sh`, `ralph.sh`가 생기며, `npx repomirror sync`로 단일 반복, `npx repomirror sync-forever`로 무한 루프를 돌릴 수 있다고 안내합니다.
+
+원본 링크: [https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com](https://github.com/repomirrorhq/repomirror/blob/main/repomirror.md?ref=ghuntley.com)
 

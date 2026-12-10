@@ -4,7 +4,7 @@ date: 2026-06-09T00:00:00.000Z
 draft: false
 tags: ["agent","harness"]
 series: ["AI Harness"]
-description: "멀티 에이전트의 가치는 역할극이 아니라 컨텍스트 분리, 병렬 조사, 독립 검토, 권한 분리처럼 작업 구조가 나뉠 때 생깁니다. 기본적으로는 기준과 장기 기억을 가진 메인 에이전트 하나가 필요할 때만 임시 워커를 불러 쓰고 결과를 검수하는 방식이 더 단순하고 효율적입니다."
+description: "멀티 에이전트의 효과는 페르소나를 늘리는 데서가 아니라, 컨텍스트 분담·병렬 조사·독립 검토·권한 분리처럼 작업을 명확히 나눌 때 생깁니다. 선호와 기준, 장기 기억을 가진 메인 에이전트가 필요할 때만 임시 워커를 호출하고 결과를 직접 검수하는 방식이 더 단순하고 효율적입니다."
 featured_image: "image_73017549c4f1c6d4b9cb5436.webp"
 notion_id: "37a1bab9-e3f8-8128-abe3-ea2e4edc7f87"
 ---
@@ -12,7 +12,7 @@ notion_id: "37a1bab9-e3f8-8128-abe3-ea2e4edc7f87"
 # AI팀은 허상입니다. 메인 에이전트 하나가 프로세스를 돌려야 합니다
 
 > **Summary**
-> 멀티 에이전트의 가치는 역할극이 아니라 컨텍스트 분리, 병렬 조사, 독립 검토, 권한 분리처럼 작업 구조가 나뉠 때 생깁니다. 기본적으로는 기준과 장기 기억을 가진 메인 에이전트 하나가 필요할 때만 임시 워커를 불러 쓰고 결과를 검수하는 방식이 더 단순하고 효율적입니다.
+> 멀티 에이전트의 효과는 페르소나를 늘리는 데서가 아니라, 컨텍스트 분담·병렬 조사·독립 검토·권한 분리처럼 작업을 명확히 나눌 때 생깁니다. 선호와 기준, 장기 기억을 가진 메인 에이전트가 필요할 때만 임시 워커를 호출하고 결과를 직접 검수하는 방식이 더 단순하고 효율적입니다.
 
 ---
 
@@ -101,4 +101,6 @@ AI 에이전트는 "가상의 직원"이라기보다 필요할 때 생성되는 
 그래서 오늘부로 AI 팀원들은 대부분 해고했습니다. 아니, 프리랜서로 전환이 맞겠네요. 필요할 때만 부르고, 일 끝나면 퇴근시키는 방식으로요. AI 조직을 만드는 게 목표가 아니라, 일이 잘 굴러가게 만드는 게 목표니까요!
 
 AI 조직도를 그리는 데 시간을 쓰기 전에, 메인 에이전트 하나가 내 기준을 얼마나 알고 있는지부터 물어봐야겠습니다.
+
+원본 링크: [https://www.linkedin.com/posts/seojonghun_%EC%98%A4%EB%8A%98-%EC%A0%9C%EA%B0%80-%ED%95%B4%EA%B3%A0%ED%95%9C-%ED%8C%80%EC%9B%90%EB%93%A4%EC%9E%85%EB%8B%88%EB%8B%A4-%EC%9E%98%EA%B0%80-%EC%97%A0%EB%A7%88%EB%A6%AC%EC%84%9C%EC%B9%98-%ED%8F%B4%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AF%B8%EC%89%98-ugcPost-7469412461041844224-Eg2e/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via](https://www.linkedin.com/posts/seojonghun_%EC%98%A4%EB%8A%98-%EC%A0%9C%EA%B0%80-%ED%95%B4%EA%B3%A0%ED%95%9C-%ED%8C%80%EC%9B%90%EB%93%A4%EC%9E%85%EB%8B%88%EB%8B%A4-%EC%9E%98%EA%B0%80-%EC%97%A0%EB%A7%88%EB%A6%AC%EC%84%9C%EC%B9%98-%ED%8F%B4%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AF%B8%EC%89%98-ugcPost-7469412461041844224-Eg2e/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACQ9mFQB1y2wAKGLzr_hbnCz7W2wJumJmJI&utm_campaign=share_via)
 

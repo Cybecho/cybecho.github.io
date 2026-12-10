@@ -21,9 +21,8 @@ notion_id: "3d91bab9-e3f8-81e1-96f1-fb4c2ea06794"
 - 다이어그램은 다섯 가지에서 열 가지로 늘었고, 변경 전후 비교와 저장소 진단까지 파일 하나에 담깁니다.
 ![Image](image_4d247d76f4769fdd27f577b5.webp)
 
+GitHub 저장소: [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
 "아키텍처 그림 한 장 보여주세요." 에이전트에게 이렇게 부탁한 적 있으시죠? 몇 분 뒤 근사한 그림이 나옵니다. 그런데 자세히 보면 이상합니다. 없는 서비스가 있고, 실제로는 통하지 않는 화살표가 있습니다. 그림은 예쁜데, 믿을 수가 없는 겁니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=iuJszJuiuSg)
 
 ## 아키텍처 그림, 왜 믿기 어려울까요?
 
@@ -74,4 +73,6 @@ flowchart LR
 한 가지, 주의할 점이 있습니다. 다이어그램이 인터랙티브 HTML이라 깃허브 README 안에서는 그대로 재생되지 않습니다. README에 넣을 그림이 필요하면 Mermaid가 여전히 편합니다. 용도에 맞게 고르면 됩니다!
 
 그림이 예쁜 것과 그림을 믿을 수 있는 것은 다른 문제입니다. archify는 그 둘을 한 번에 잡으려고, 에이전트와 검증 게이트 사이에 선을 그었습니다. 다음에 아키텍처를 설명해야 할 때, 그림 한 장을 보여주는 대신 검증받은 지도 한 장을 건네보는 건 어떨까요?
+
+원본 링크: [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
 

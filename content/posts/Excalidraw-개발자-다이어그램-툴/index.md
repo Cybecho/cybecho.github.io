@@ -4,7 +4,7 @@ date: 2023-07-30T00:00:00.000Z
 draft: false
 tags: ["obsidian"]
 series: ["Tips"]
-description: "Excalidraw는 개발자들이 쉽게 다이어그램을 그릴 수 있는 도구로, 직관적인 UI와 다양한 라이브러리를 제공하며, 오픈소스 프로젝트로도 활용 가능하다. 그러나 폰트 변경이 불가능하다는 단점이 있다."
+description: "Excalidraw는 손그림 느낌의 멋진 다이어그램을 쉽게 만들 수 있는 무료 오픈소스 도구로, 웹에서 바로 사용하거나 라이브러리의 도형과 아이콘을 활용할 수 있습니다. 도형·화살표·텍스트 작성과 이미지 첨부를 지원하며, 셀프 호스팅과 React 연동도 가능합니다. 다만 폰트 선택이 제한적이고 한글 표시가 아쉬우며, 옵시디언에서는 별도 글꼴 설정으로 이를 보완할 수 있습니다."
 featured_image: "image_8ae200f7b84cf46e240ae3b6.webp"
 notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 ---
@@ -12,7 +12,7 @@ notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 #  Excalidraw 개발자 다이어그램 툴
 
 > **Summary**
-> Excalidraw는 개발자들이 쉽게 다이어그램을 그릴 수 있는 도구로, 직관적인 UI와 다양한 라이브러리를 제공하며, 오픈소스 프로젝트로도 활용 가능하다. 그러나 폰트 변경이 불가능하다는 단점이 있다.
+> Excalidraw는 손그림 느낌의 멋진 다이어그램을 쉽게 만들 수 있는 무료 오픈소스 도구로, 웹에서 바로 사용하거나 라이브러리의 도형과 아이콘을 활용할 수 있습니다. 도형·화살표·텍스트 작성과 이미지 첨부를 지원하며, 셀프 호스팅과 React 연동도 가능합니다. 다만 폰트 선택이 제한적이고 한글 표시가 아쉬우며, 옵시디언에서는 별도 글꼴 설정으로 이를 보완할 수 있습니다.
 
 ---
 
@@ -35,6 +35,8 @@ notion_id: "7cb30c5e-770e-4971-b422-ccb1404f0ec9"
 
 ![Image](image_6c145d371d33abead8d8c7ad.webp)
 
+GitHub 저장소: [https://github.com/excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)
+GitHub 저장소: [https://github.com/excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)
 이미지들은 Excalidraw의 라이브러리에서 가져와서 사용하였습니다.
 
 ### 예시2. Sequence Diagram

@@ -4,7 +4,7 @@ date: 2026-01-06T01:12:00.000Z
 draft: false
 tags: ["RHEL/Fedora/Rocky","Arch","ubuntu"]
 series: ["Let's Linux!"]
-description: "Termux와 proot-distro를 이용해 Android에서 루팅 없이 Debian XFCE 데스크톱 환경을 구축하는 방법을 설명하며, 한글 입력을 지원한다. 설치 과정, 시스템 설정, 환경 구성, 실행 및 종료 스크립트 작성, 문제 해결 방법 등을 포함하여 완전한 Linux GUI 환경을 사용할 수 있도록 안내한다."
+description: "Termux, proot-distro, Termux:X11, Debian, XFCE, PulseAudio, and fcitx5 enable a rooted-free Linux desktop with Korean input on Android. The guide covers app installation, system and environment setup, desktop launch and shutdown scripts, display optimization, troubleshooting, and optional software."
 featured_image: "image_9d0e39c2d131d3aa845394a4.webp"
 notion_id: "2e01bab9-e3f8-800f-a707-efb81b953afb"
 ---
@@ -12,11 +12,13 @@ notion_id: "2e01bab9-e3f8-800f-a707-efb81b953afb"
 # 안드로이드에서 Linux GUI환경을 사용해보자
 
 > **Summary**
-> Termux와 proot-distro를 이용해 Android에서 루팅 없이 Debian XFCE 데스크톱 환경을 구축하는 방법을 설명하며, 한글 입력을 지원한다. 설치 과정, 시스템 설정, 환경 구성, 실행 및 종료 스크립트 작성, 문제 해결 방법 등을 포함하여 완전한 Linux GUI 환경을 사용할 수 있도록 안내한다.
+> Termux, proot-distro, Termux:X11, Debian, XFCE, PulseAudio, and fcitx5 enable a rooted-free Linux desktop with Korean input on Android. The guide covers app installation, system and environment setup, desktop launch and shutdown scripts, display optimization, troubleshooting, and optional software.
 
 ---
 
 ![Image](image_9d0e39c2d131d3aa845394a4.webp)
+
+GitHub 저장소: [https://github.com/termux/termux-app](https://github.com/termux/termux-app)
 
 # Android에서 Linux GUI 환경 구축 완전 가이드
 

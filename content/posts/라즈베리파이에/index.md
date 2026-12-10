@@ -16,6 +16,9 @@ notion_id: "2331bab9-e3f8-801f-af43-e085b9c24e07"
 
 ---
 
+GitHub 저장소: [https://github.com/CreepsoOff/GooglePhotosRevanced](https://github.com/CreepsoOff/GooglePhotosRevanced)
+GitHub 저장소: [https://github.com/rvaiya/keyd](https://github.com/rvaiya/keyd)
+
 ![Image](image_db053b1dcab5f6896697a930.png)
 
 # 라즈베리파이에서 안드로이드를 애초에 깔수가 있을까?

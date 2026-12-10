@@ -4,7 +4,7 @@ date: 2026-02-19T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "Open Interpreter은 로컬 파일을 직접 읽고 수정해 PDF 양식 작성, 영수증 경비 정산, 회의록 반영 같은 반복 업무를 처리하는 오픈소스 AI 에이전트입니다. 터미널 코딩 에이전트와 데스크톱 앱을 제공하며, 샌드박스와 승인 절차로 중요한 작업을 안전하게 검토할 수 있습니다."
+description: "Open Interpreter는 로컬 파일을 직접 검색하고 수정해 PDF 양식 작성, 영수증 경비 정산, 회의록 반영 등을 수행하는 오픈소스 AI 에이전트입니다. 터미널 에이전트와 데스크톱 앱을 제공하며, 샌드박스와 승인 절차로 파일 전송·삭제·덮어쓰기 같은 작업을 보호합니다."
 featured_image: "image_793ae9ffb43c3ef08333be33.webp"
 notion_id: "30c1bab9-e3f8-8173-be31-e59a8bcfd79c"
 ---
@@ -12,7 +12,7 @@ notion_id: "30c1bab9-e3f8-8173-be31-e59a8bcfd79c"
 # Open Interpreter: PDF 양식 채우기부터 경비 정산까지, AI가 내 파일로 직접 처리합니다
 
 > **Summary**
-> Open Interpreter은 로컬 파일을 직접 읽고 수정해 PDF 양식 작성, 영수증 경비 정산, 회의록 반영 같은 반복 업무를 처리하는 오픈소스 AI 에이전트입니다. 터미널 코딩 에이전트와 데스크톱 앱을 제공하며, 샌드박스와 승인 절차로 중요한 작업을 안전하게 검토할 수 있습니다.
+> Open Interpreter는 로컬 파일을 직접 검색하고 수정해 PDF 양식 작성, 영수증 경비 정산, 회의록 반영 등을 수행하는 오픈소스 AI 에이전트입니다. 터미널 에이전트와 데스크톱 앱을 제공하며, 샌드박스와 승인 절차로 파일 전송·삭제·덮어쓰기 같은 작업을 보호합니다.
 
 ---
 
@@ -88,4 +88,6 @@ flowchart LR
 2023년 7월에 시작된 오픈소스 프로젝트로, 저장소 별이 6만 8천 개를 넘었습니다. 아파치 2.0 라이선스라 무료로 쓸 수 있습니다. 최근에는 러스트로 다시 쓰인 버전이 나왔고, 모델별 맞춤 하네스와 샌드박스, 스킬·MCP 연동까지 갖췄습니다.
 
 PDF 양식 채우기, 영수증 정산, 회의록 반영. 반복되는 문서 작업이 말 한 마디로 끝나는 시대, 이미 와 있습니다!
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DU8B5xIj5BC?xmt=AQF0P6iqAP8d_WXUD_JYwlT4EFl6-AQdvXm401fiIHkmf93RNtNIGw1bFs1D2Th0Zs8ft40B&slof=1](https://www.threads.com/@choi.openai/post/DU8B5xIj5BC?xmt=AQF0P6iqAP8d_WXUD_JYwlT4EFl6-AQdvXm401fiIHkmf93RNtNIGw1bFs1D2Th0Zs8ft40B&slof=1)
 

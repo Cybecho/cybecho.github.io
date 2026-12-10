@@ -4,7 +4,7 @@ date: 2026-11-25T00:00:00.000Z
 draft: false
 tags: ["mcp","agent","phone-automation"]
 series: ["AI Harness"]
-description: "리눅스에서 아이폰을 AI 에이전트가 직접 조종하는 도구가 나왔습니다. Rust 단일 바이너리로 MCP 서버가 되고, iOS 27 이상은 네이티브 제어라 Apple ID도 서명도 필요 없으며, iOS 17~26은 WebDriverAgent 경로를 씁니다. MCP 도구는 18개이고 브라우저 컨트롤 페이지에서 실시간 화면을 볼 수 있으며, 결제처럼 민감한 행동은 사람이 승인해야 합니다."
+description: "리눅스와 맥에서 아이폰을 AI 에이전트가 제어할 수 있는 Rust 기반 MCP 도구입니다. iOS 27 이상은 네이티브 방식으로, iOS 17~26은 WebDriverAgent로 작동하며, 화면 확인과 탭·스와이프 등 18개 도구를 제공합니다. 결제나 삭제 같은 민감한 작업은 사람의 승인이 필요하고, 브라우저 컨트롤 페이지에서 실시간으로 화면을 확인할 수 있습니다."
 featured_image: "image_894b489d08d26de35a97f85b.webp"
 notion_id: "4231bab9-e3f8-81e6-a710-e3a244ec867b"
 ---
@@ -12,7 +12,7 @@ notion_id: "4231bab9-e3f8-81e6-a710-e3a244ec867b"
 # iphone-control: 맥 없이 리눅스에서 아이폰을 AI 에이전트가 조종합니다
 
 > **Summary**
-> 리눅스에서 아이폰을 AI 에이전트가 직접 조종하는 도구가 나왔습니다. Rust 단일 바이너리로 MCP 서버가 되고, iOS 27 이상은 네이티브 제어라 Apple ID도 서명도 필요 없으며, iOS 17~26은 WebDriverAgent 경로를 씁니다. MCP 도구는 18개이고 브라우저 컨트롤 페이지에서 실시간 화면을 볼 수 있으며, 결제처럼 민감한 행동은 사람이 승인해야 합니다.
+> 리눅스와 맥에서 아이폰을 AI 에이전트가 제어할 수 있는 Rust 기반 MCP 도구입니다. iOS 27 이상은 네이티브 방식으로, iOS 17~26은 WebDriverAgent로 작동하며, 화면 확인과 탭·스와이프 등 18개 도구를 제공합니다. 결제나 삭제 같은 민감한 작업은 사람의 승인이 필요하고, 브라우저 컨트롤 페이지에서 실시간으로 화면을 확인할 수 있습니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "4231bab9-e3f8-81e6-a710-e3a244ec867b"
 - MCP 도구가 18개, 브라우저에서 실시간 화면을 보는 컨트롤 페이지까지 있습니다. 결제처럼 민감한 행동은 사람이 승인해야 합니다.
 ![Image](image_894b489d08d26de35a97f85b.webp)
 
+GitHub 저장소: [https://github.com/Derrors/iphone-control](https://github.com/Derrors/iphone-control)
 아이폰 자동화를 떠올리면 맥과 Xcode부터 생각나지 않으시나요? 그런데 리눅스 머신에 아이폰을 USB로 꽂고, AI 에이전트에게 말을 걸면 화면을 직접 만지는 도구가 나왔습니다!
 
 ## 맥 없이 아이폰을 조종한다고요?
@@ -81,4 +82,6 @@ sequenceDiagram
 설정이 끝나면 새 세션을 열고 "시계를 열고 스톱워치를 시작해 줘"라고 말하면 됩니다. 브라우저에서 실시간 화면을 보며 직접 만지고 싶으면 컨트롤 페이지를 띄우면 됩니다. 60fps 가까운 화면을 보며 마우스로 탭하고, AI에게 작업을 맡길 수도 있습니다.
 
 맥 없이 아이폰을 에이전트 손에 맡기는 길, 이제 바이너리 하나면 충분합니다.
+
+원본 링크: [https://github.com/Derrors/iphone-control](https://github.com/Derrors/iphone-control)
 

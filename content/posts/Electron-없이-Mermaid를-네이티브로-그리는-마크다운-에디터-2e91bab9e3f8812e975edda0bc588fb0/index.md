@@ -4,7 +4,7 @@ date: 2026-01-15T00:00:00.000Z
 draft: false
 tags: ["coding"]
 series: ["Dev Environment"]
-description: "Ferrite는 Rust와 egui로 만든 가벼운 네이티브 마크다운 에디터로, 브라우저 없이 Mermaid 다이어그램 11종을 렌더링합니다. 코드 전체가 AI로 생성되고 사람이 검토한 투명한 실험이며, 멀티 커서·코드 폴딩과 SVG·PNG 내보내기 등을 추가할 계획입니다."
+description: "Ferrite는 Rust와 egui로 만든 가볍고 빠른 네이티브 마크다운 에디터로, 브라우저 없이 Mermaid 다이어그램 11종을 렌더링합니다. Rust 코드 1만 5천 줄 이상이 AI로 생성되고 사람이 검토한 실험이며, 향후 렌더러 분리와 SVG·PNG 내보내기, 멀티 커서 및 코드 폴딩 지원을 계획하고 있습니다."
 featured_image: "image_03e71cec0fd50f9da27cbe7d.webp"
 notion_id: "2e91bab9-e3f8-812e-975e-dda0bc588fb0"
 ---
@@ -12,18 +12,23 @@ notion_id: "2e91bab9-e3f8-812e-975e-dda0bc588fb0"
 # Ferrite: Electron 없이 Mermaid를 네이티브로 그리는 마크다운 에디터
 
 > **Summary**
-> Ferrite는 Rust와 egui로 만든 가벼운 네이티브 마크다운 에디터로, 브라우저 없이 Mermaid 다이어그램 11종을 렌더링합니다. 코드 전체가 AI로 생성되고 사람이 검토한 투명한 실험이며, 멀티 커서·코드 폴딩과 SVG·PNG 내보내기 등을 추가할 계획입니다.
+> Ferrite는 Rust와 egui로 만든 가볍고 빠른 네이티브 마크다운 에디터로, 브라우저 없이 Mermaid 다이어그램 11종을 렌더링합니다. Rust 코드 1만 5천 줄 이상이 AI로 생성되고 사람이 검토한 실험이며, 향후 렌더러 분리와 SVG·PNG 내보내기, 멀티 커서 및 코드 폴딩 지원을 계획하고 있습니다.
 
 ---
 
 - Ferrite는 Rust와 egui로 만든 네이티브 마크다운 에디터로, Electron 없이 켜자마자 뜨고 Mermaid 다이어그램 11종을 브라우저 없이 그립니다.
+GitHub 저장소: [https://github.com/OlaProeis/Ferrite](https://github.com/OlaProeis/Ferrite)
+
+GitHub 저장소: [https://github.com/OlaProeis/Ferrite](https://github.com/OlaProeis/Ferrite)
+
 - 핵심은 두 가지입니다. 네이티브의 속도, 그리고 코드 100%를 AI가 만들고 사람이 검토하는 투명한 실험입니다.
 - 아직 갈 길이 멉니다. v0.3.0에서 Mermaid를 독립 crate로 떼어내고, 커스텀 위젯으로 멀티 커서와 코드 폴딩을 풀 계획입니다.
 ![Image](image_03e71cec0fd50f9da27cbe7d.webp)
 
 마크다운 에디터, 다들 뭐 쓰세요? 무거운 노트 앱을 오래 쓰다 보면, 가끔 이런 생각이 듭니다. "좀 더 가볍고, 딱 필요한 것만 있는 에디터는 없을까?" 하고요. 그런데 이건 조금 달랐습니다. 다이어그램을 그리는 방식이요! 공개 직후 해커뉴스 첫 페이지에 올랐고, 댓글도 160개 넘게 달렸습니다.
 
-🎥 [동영상 보기](https://www.youtube.com/watch?v=oiVy7NDm-WM)
+Diagrams as Code with Mermaid, GitHub, and Visual Studio Code
+</video>
 
 ## Ferrite, 도대체 뭘까요?
 
@@ -75,4 +80,8 @@ v0.3.0 계획이 이미 나와 있습니다. 약 7천 줄짜리 Mermaid 렌더�
 ## 그래서, 써볼 만할까요?
 
 기준은 하나입니다. 다이어그램을 자주 그리는 분이라면, 한번 깔아보고 Mermaid 블록 하나를 넣어보는 겁니다. 그 그림이 미리보기에서 바로 뜨면, 이 에디터의 매력을 아실 겁니다!
+
+원본 링크: [https://news.hada.io/topic?id=25772](https://news.hada.io/topic?id=25772)
+
+원본 링크: [https://news.hada.io/topic?id=25772](https://news.hada.io/topic?id=25772)
 

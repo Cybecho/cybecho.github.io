@@ -2,11 +2,11 @@
 title: "해킨토시 - 윈도우 랩탑에 MAC OS 설치 "
 date: 2023-11-07T00:00:00.000Z
 draft: false
-tags: ["WINDOWS", "MAC"]
+tags: ["WINDOWS","MAC"]
 series: ["Don't Hate Windows!"]
 description: "윈도우 랩탑에 MAC OS를 설치하는 방법에 대한 가이드로, 해킨토시 설치를 위한 다양한 방법과 리소스를 제공한다. 사용자는 부품 선택, 웹 검색, 해외 가이드를 참고하여 설치를 진행할 수 있으며, DELL XPS 13 9360 및 Lenovo T480과 같은 특정 모델에 대한 설치 팁과 링크도 포함되어 있다."
+featured_image: "image_3d2b04fa64f9f817345d8049.webp"
 notion_id: "98ccd932-77fc-489a-9908-fc688fda44ed"
-notion_url: "https://www.notion.so/MAC-OS-98ccd93277fc489a9908fc688fda44ed"
 ---
 
 # 해킨토시 - 윈도우 랩탑에 MAC OS 설치 
@@ -16,7 +16,7 @@ notion_url: "https://www.notion.so/MAC-OS-98ccd93277fc489a9908fc688fda44ed"
 
 ---
 
-![Image](image_ec54ae889989.webp)
+![Image](image_3d2b04fa64f9f817345d8049.webp)
 
 🔗 [https://dortania.github.io/OpenCore-Install-Guide/](https://dortania.github.io/OpenCore-Install-Guide/)
 
@@ -36,9 +36,9 @@ notion_url: "https://www.notion.so/MAC-OS-98ccd93277fc489a9908fc688fda44ed"
 
 [엑스팔육 : EFI빌드 - 1 페이지 (x86.co.kr)](https://x86.co.kr/?_filter=search&act=&vid=&mid=efi&category=&search_target=title_content&search_keyword=a320mh)
 
-![Image](image_3820952faeb3.png)
+![Image](<https://x86.co.kr/files/attach/images/223309/406/252/008/581486df461748908388f4400d02ea66.png>)
 
-![Image](image_4f65d2620d64.png)
+![Image](<https://x86.co.kr/files/attach/images/223309/406/252/008/9a1ed70eb239e669b594e52bdb19fa22.png>)
 
 방법2. 본인의 메인보드와 cpu등으로 웹검색 합니다.
 
@@ -85,16 +85,12 @@ ex) dortania's opencore guide
 
 🔗 [https://youtu.be/lEBk_i6on2E?si=0uv4qz5Hh72YlidY](https://youtu.be/lEBk_i6on2E?si=0uv4qz5Hh72YlidY)
 
-🔗 [https://www.youtube.com/watch?v=Ybr4tT9rVkg](https://www.youtube.com/watch?v=Ybr4tT9rVkg)
-
 🔗 [https://www.youtube.com/watch?v=r-o6OK8Q9hI](https://www.youtube.com/watch?v=r-o6OK8Q9hI)
 
 </details>
 
 <details>
 <summary>MAC OS 14</summary>
-
-🔗 [https://www.youtube.com/watch?v=BRqFtjJY9gU&t=188s](https://www.youtube.com/watch?v=BRqFtjJY9gU&t=188s)
 
 </details>
 
@@ -103,10 +99,6 @@ ex) dortania's opencore guide
 
 <details>
 <summary>램 업그레이드</summary>
-
-🔗 [https://www.youtube.com/watch?v=Zcd9qih1120](https://www.youtube.com/watch?v=Zcd9qih1120)
-
-🔗 [https://www.youtube.com/watch?v=sS5BTeHX8r8](https://www.youtube.com/watch?v=sS5BTeHX8r8)
 
 🔗 [https://ko.ifixit.com/Guide/Lenovo+ThinkPad+T480+RAM+Replacement/139943](https://ko.ifixit.com/Guide/Lenovo+ThinkPad+T480+RAM+Replacement/139943)
 
@@ -137,8 +129,6 @@ ex) dortania's opencore guide
 
 <details>
 <summary>트랙패드 감도 좋게</summary>
-
-🔗 [https://www.youtube.com/watch?v=s5ehk9RletA](https://www.youtube.com/watch?v=s5ehk9RletA)
 
 </details>
 

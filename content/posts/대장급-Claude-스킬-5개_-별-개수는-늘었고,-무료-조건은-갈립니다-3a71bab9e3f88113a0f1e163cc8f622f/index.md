@@ -4,7 +4,7 @@ date: 2026-07-24T00:00:00.000Z
 draft: false
 tags: ["AI","skill","Claude"]
 series: ["AI Harness"]
-description: "Claude 스킬 5종은 개발, 영상 제작, 마케팅, UI/UX 작업을 돕는 인기 도구로, 별 수와 기능이 다양합니다. 대부분 기본 사용은 무료지만 라이선스, 대기업 이용, 유료 연동, 토큰 비용 등 조건이 다르므로 목적에 맞춰 하나씩 설치하고 비용과 효과를 확인하는 것이 좋습니다."
+description: "별이 많이 달린 Claude 스킬 5개로 Superpowers와 claude-mem은 개발 흐름과 기억을 돕고, Remotion은 React로 영상을 만들며, Marketing Skills와 UI/UX Pro Max는 마케팅과 디자인을 지원합니다. 대부분 무료로 시작할 수 있지만 회사 규모, 토큰 사용료, 유료 연동과 확장 기능에 따라 비용이 달라지므로 필요한 스킬을 하나씩 설치해 효과와 조건을 확인하는 것이 좋습니다."
 featured_image: "image_4a92eccdd840f87457496cb2.webp"
 notion_id: "3a71bab9-e3f8-8113-a0f1-e163cc8f622f"
 ---
@@ -12,7 +12,7 @@ notion_id: "3a71bab9-e3f8-8113-a0f1-e163cc8f622f"
 # 대장급 Claude 스킬 5개: 별 개수는 늘었고, 무료 조건은 갈립니다
 
 > **Summary**
-> Claude 스킬 5종은 개발, 영상 제작, 마케팅, UI/UX 작업을 돕는 인기 도구로, 별 수와 기능이 다양합니다. 대부분 기본 사용은 무료지만 라이선스, 대기업 이용, 유료 연동, 토큰 비용 등 조건이 다르므로 목적에 맞춰 하나씩 설치하고 비용과 효과를 확인하는 것이 좋습니다.
+> 별이 많이 달린 Claude 스킬 5개로 Superpowers와 claude-mem은 개발 흐름과 기억을 돕고, Remotion은 React로 영상을 만들며, Marketing Skills와 UI/UX Pro Max는 마케팅과 디자인을 지원합니다. 대부분 무료로 시작할 수 있지만 회사 규모, 토큰 사용료, 유료 연동과 확장 기능에 따라 비용이 달라지므로 필요한 스킬을 하나씩 설치해 효과와 조건을 확인하는 것이 좋습니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "3a71bab9-e3f8-8113-a0f1-e163cc8f622f"
 ![Image](image_4a92eccdd840f87457496cb2.webp)
 
 스킬이 수만 개 공개돼 있으면 뭘 먼저 붙여야 할지 막막하죠? 별이 많이 붙은 다섯 개를 골라 저장소와 라이선스를 직접 확인해 봤습니다. 숫자는 소개 영상보다 더 커졌고, 무료 조건은 생각보다 갈립니다.
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=IoqpBKrNaZI)
 
 ## 개발 흐름을 바꾸는 둘
 
@@ -62,4 +60,6 @@ flowchart LR
 ```
 
 다섯 개 모두 별값은 합니다. 다만 무료라는 말 뒤의 조건표까지 읽어야 진짜 비용이 보입니다. 이름으로 검색해 하나씩 붙이는 것부터 시작하십시오!
+
+원본 링크: [https://www.instagram.com/p/DaxEFgUESSY/](https://www.instagram.com/p/DaxEFgUESSY/)
 

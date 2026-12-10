@@ -4,7 +4,7 @@ date: 2026-07-20T00:00:00.000Z
 draft: false
 tags: ["browser-automation"]
 series: ["AI Harness"]
-description: "Outer Loop는 SSH를 아는 브라우저입니다. 탭 하나가 서버 하나에 연결돼, 원격 포트와 소켓에 바로 닿습니다. 기존 ssh -L 포트 포워딩은 노트북을 닫으면 끊기고, 로컬 포트를 기기의 누구나 쓸 수 있습니다. Outer Loop는 비밀번호로 보호된 프록시 하나로 바꿉니다. 핸드폰에서는 QR 코드 하나로 서버를 넘겨받고, VPN만 쓰는 방식보다 포트를 열지 않아 인증 단계가 사라집니다."
+description: "Outer Loop to przeglądarka obsługująca SSH, która łączy się z serwerami i udostępnia działające na nich aplikacje, takie jak Jupyter, TensorBoard czy RStudio. Zastępuje osobne tunele portów chronionym hasłem proxy, obsługuje gniazda i potoki oraz ułatwia bezpieczny dostęp także z telefonu, choć pozostaje we wczesnej fazie rozwoju."
 featured_image: "image_63e9a129add7f7ce8073a44c.webp"
 notion_id: "3a31bab9-e3f8-813e-81e7-d883c9551c71"
 ---
@@ -12,7 +12,7 @@ notion_id: "3a31bab9-e3f8-813e-81e7-d883c9551c71"
 # Outer Loop: 브라우저가 SSH를 알면, 서버 앱이 그냥 열립니다
 
 > **Summary**
-> Outer Loop는 SSH를 아는 브라우저입니다. 탭 하나가 서버 하나에 연결돼, 원격 포트와 소켓에 바로 닿습니다. 기존 ssh -L 포트 포워딩은 노트북을 닫으면 끊기고, 로컬 포트를 기기의 누구나 쓸 수 있습니다. Outer Loop는 비밀번호로 보호된 프록시 하나로 바꿉니다. 핸드폰에서는 QR 코드 하나로 서버를 넘겨받고, VPN만 쓰는 방식보다 포트를 열지 않아 인증 단계가 사라집니다.
+> Outer Loop to przeglądarka obsługująca SSH, która łączy się z serwerami i udostępnia działające na nich aplikacje, takie jak Jupyter, TensorBoard czy RStudio. Zastępuje osobne tunele portów chronionym hasłem proxy, obsługuje gniazda i potoki oraz ułatwia bezpieczny dostęp także z telefonu, choć pozostaje we wczesnej fazie rozwoju.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "3a31bab9-e3f8-813e-81e7-d883c9551c71"
 ![Image](image_63e9a129add7f7ce8073a44c.webp)
 
 서버에 SSH로 들어가 주피터 노트북을 띄운 적 있으시죠? 터미널을 하나 더 열고 `ssh -N -L 8888:localhost:8888` 같은 명령을 칩니다. 토큰을 복사해 브라우저에 붙여넣고, `localhost:8888`로 들어갑니다. 그런데 노트북을 덮었다 열면 연결이 끊기기 일쑤입니다. 이 과정을 매번 반복하는 게 익숙해졌다는 게, 사실은 이상한 일 아닐까요?
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=TFx5G_Cwgjc)
 
 ## 브라우저가 SSH를 알면 뭐가 달라질까요?
 
@@ -105,4 +103,6 @@ flowchart TD
 공개 토론에서 "결국 HTTP 서버를 SSH로 프록시하는 일 아니냐"는 지적도 있었습니다. 맞는 말입니다. 새 프로토콜이 아니라, 터널링을 브라우저 안에 넣어 안전하고 편하게 만든 것이 가치입니다!
 
 그래도 방향은 분명합니다. 서버를 검은 화면으로만 보지 않고, SSH를 아는 브라우저로 쓰는 관점 자체가 새롭습니다. 터미널을 버리라는 얘기가 아닙니다. 서버에 닿는 방법이 하나 더 생겼다는 얘기입니다. SSH로 들어갈 수 있으면, 그래픽 셸도 그냥 열립니다.
+
+원본 링크: [https://news.hada.io/topic?id=30977](https://news.hada.io/topic?id=30977)
 

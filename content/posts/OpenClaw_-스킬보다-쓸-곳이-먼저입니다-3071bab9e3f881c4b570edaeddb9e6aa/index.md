@@ -4,7 +4,7 @@ date: 2026-02-15T00:00:00.000Z
 draft: false
 tags: ["agent"]
 series: ["AI Harness"]
-description: "OpenClaw의 핵심 병목은 스킬이 아니라 일상에서 활용할 곳을 찾는 것입니다. 소셜 미디어, 생산성, 연구 등 6개 분야의 42가지 활용 사례 중 반복되는 일 하나를 골라 하루 동안 시험해 보고, 스킬 코드와 권한을 확인한 뒤 효과가 있으면 점차 확장하세요."
+description: "OpenClaw의 활용에서 핵심은 스킬보다 일상에서 쓸 곳을 찾는 것입니다. 아침 브리핑, 뉴스 요약, 회의록, 서버 관리, 논문 조사 등 42가지 사례 중 반복되는 일 하나를 골라 하루 동안 시험하고, 코드와 권한을 확인한 뒤 효과가 있으면 활용 범위를 넓히면 됩니다."
 featured_image: "image_975dcf9afdc3ff9176718af5.webp"
 notion_id: "3071bab9-e3f8-81c4-b570-edaeddb9e6aa"
 ---
@@ -12,7 +12,7 @@ notion_id: "3071bab9-e3f8-81c4-b570-edaeddb9e6aa"
 # OpenClaw: 스킬보다 쓸 곳이 먼저입니다
 
 > **Summary**
-> OpenClaw의 핵심 병목은 스킬이 아니라 일상에서 활용할 곳을 찾는 것입니다. 소셜 미디어, 생산성, 연구 등 6개 분야의 42가지 활용 사례 중 반복되는 일 하나를 골라 하루 동안 시험해 보고, 스킬 코드와 권한을 확인한 뒤 효과가 있으면 점차 확장하세요.
+> OpenClaw의 활용에서 핵심은 스킬보다 일상에서 쓸 곳을 찾는 것입니다. 아침 브리핑, 뉴스 요약, 회의록, 서버 관리, 논문 조사 등 42가지 사례 중 반복되는 일 하나를 골라 하루 동안 시험하고, 코드와 권한을 확인한 뒤 효과가 있으면 활용 범위를 넓히면 됩니다.
 
 ---
 
@@ -21,13 +21,15 @@ notion_id: "3071bab9-e3f8-81c4-b570-edaeddb9e6aa"
 - 고르는 기준은 거창함이 아니라 내 하루입니다. 한 가지부터 골라 하루만 써보고, 되면 넓히면 됩니다.
 ![Image](image_975dcf9afdc3ff9176718af5.webp)
 
+GitHub 저장소: [https://github.com/openclaw/openclaw](https://github.com/openclaw/openclaw)
+
+🎥 [동영상 보기](https://www.youtube.com/watch?v=YbqVHLqpBbc)
+
 ## AI 에이전트를 깔았는데, 뭘 시켜야 할지 모르겠으시죠?
 
 서버에 AI 에이전트를 설치했습니다. 텔레그램이랑 연결도 끝냈습니다. 그런데 막상 채팅창을 열고 보니, 뭐라고 말해야 할지 모르겠습니다. "안녕하세요" 말고는 떠오르는 게 없습니다. 이런 적 있으시죠?
 
 이게 흔한 풍경입니다. 설치는 10분이면 끝나는데, 쓸 곳을 찾는 데는 몇 주가 걸립니다. 도구 자체가 문제가 아닙니다. 쓸 곳 목록이 없는 게 문제입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=YbqVHLqpBbc)
 
 ## OpenClaw, 챗봇이 아니라 상주 비서입니다
 
@@ -105,4 +107,6 @@ flowchart TD
 ## 쓸 곳 목록이 있으면, 에이전트는 비서가 됩니다
 
 설치는 시작이 아니라 준비였습니다. 쓸 곳 목록이 생기면 에이전트는 그때부터 비서가 됩니다. 42가지가 다 필요한 건 아닙니다. 내 하루에 맞는 한 가지면 충분합니다. 그 한 가지가 매일 10분을 아껴준다면, 일주일이면 한 시간이 생깁니다. 작은 자동화가 쌓이는 게, 결국 24시간 비서의 정체입니다!
+
+원본 링크: [https://www.threads.com/@feelfree_ai/post/DUtl9nwglm1?xmt=AQF0DamXWHiSaVywCfPsJwHmklu5lfg-AHPJXyEcw8kcy3y1_HBUHpicgCfozi9QQ03pgg5c&slof=1](https://www.threads.com/@feelfree_ai/post/DUtl9nwglm1?xmt=AQF0DamXWHiSaVywCfPsJwHmklu5lfg-AHPJXyEcw8kcy3y1_HBUHpicgCfozi9QQ03pgg5c&slof=1)
 

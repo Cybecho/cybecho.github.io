@@ -4,7 +4,7 @@ date: 2026-02-21T00:00:00.000Z
 draft: false
 tags: ["harness"]
 series: ["AI Harness"]
-description: "just-bash는 TypeScript로 구현한 가상 Bash 환경으로, 에이전트가 메모리 파일시스템에서 70개 이상의 명령어를 실행하도록 해 실제 디스크 접근을 막습니다. 네트워크와 실행 한도를 제어하며, 가벼운 로컬 개발에 적합하지만 VM 수준의 격리를 제공하지는 않습니다."
+description: "just-bash는 TypeScript로 구현한 가상 Bash 환경으로, 에이전트가 실제 디스크에 접근하지 않고 메모리 파일시스템에서 70개 이상의 명령어를 실행하게 합니다. 네트워크 차단과 실행 한도로 위험을 줄이며, 다양한 파일시스템과 도구 연동을 지원합니다. 다만 VM 수준의 격리는 아니므로 실제 격리나 바이너리 실행이 필요하면 VM 샌드박스를 사용해야 합니다."
 featured_image: "image_91f866dde50e9673bd34ef59.webp"
 notion_id: "30e1bab9-e3f8-8194-94b1-c36f0ccc83bf"
 ---
@@ -12,11 +12,13 @@ notion_id: "30e1bab9-e3f8-8194-94b1-c36f0ccc83bf"
 # just-bash: 에이전트에게 셸을 주되, 디스크에는 닿지 않게 하는 게 답입니다
 
 > **Summary**
-> just-bash는 TypeScript로 구현한 가상 Bash 환경으로, 에이전트가 메모리 파일시스템에서 70개 이상의 명령어를 실행하도록 해 실제 디스크 접근을 막습니다. 네트워크와 실행 한도를 제어하며, 가벼운 로컬 개발에 적합하지만 VM 수준의 격리를 제공하지는 않습니다.
+> just-bash는 TypeScript로 구현한 가상 Bash 환경으로, 에이전트가 실제 디스크에 접근하지 않고 메모리 파일시스템에서 70개 이상의 명령어를 실행하게 합니다. 네트워크 차단과 실행 한도로 위험을 줄이며, 다양한 파일시스템과 도구 연동을 지원합니다. 다만 VM 수준의 격리는 아니므로 실제 격리나 바이너리 실행이 필요하면 VM 샌드박스를 사용해야 합니다.
 
 ---
 
 # just-bash: 에이전트에게 셸을 주되, 디스크에는 닿지 않게 하는 게 답입니다
+
+GitHub 저장소: [https://github.com/vercel-labs/just-bash](https://github.com/vercel-labs/just-bash)
 
 - just-bash는 TypeScript로 다시 만든 가상 Bash 환경입니다. 에이전트가 셸 명령을 실행해도 실제 디스크에는 닿지 않습니다.
 - 메모리 안 파일시스템 위에서 70개가 넘는 명령어가 돌아가고, 네트워크는 기본 차단, 무한 루프는 한도로 막습니다.
@@ -92,4 +94,6 @@ CLI도 있습니다. `just-bash -c`로 명령 한 줄을 실행하고, `--json`�
 에이전트에게 셸을 주는 일이 두렵다면, 셸을 가짜로 만들면 됩니다. 디스크에 닿지 않는 셸에서 마음껏 연습시키고, 진짜 격리가 필요할 때만 VM으로 옮기면 됩니다!
 
 ![Image](image_53334e2a7e177bfaf1308abf.webp)
+
+원본 링크: [https://news.hada.io/topic?id=26829](https://news.hada.io/topic?id=26829)
 

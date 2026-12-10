@@ -2,21 +2,25 @@
 title: "i3wm rice"
 date: 2024-02-10T03:37:00.000Z
 draft: false
-tags: ["ubuntu", "Arch"]
+tags: ["ubuntu","Arch"]
 series: ["Let's Linux!"]
-description: "i3-gaps는 이제 i3에 통합되어 더 이상 사용할 필요가 없으며, Ubuntu에서는 4.20.1 버전만 사용할 수 있습니다. 다양한 사용자 설정과 도구들, 예를 들어 Polybar 테마와 Picom을 통해 윈도우 반투명 및 라운드 효과를 적용할 수 있습니다. 여러 링크를 통해 사용자 세팅과 관련된 자료를 제공하고 있습니다."
+description: "i3wm 꾸미기에 활용할 수 있는 Polybar, Rofi, Picom 등의 도구와 Ubuntu 설정 및 다양한 사용자 테마 사례를 소개합니다. i3-gaps는 i3에 병합되었지만 Ubuntu에서는 버전 호환성에 주의해야 합니다."
+featured_image: "image_48f39545b49f0ad6cf9bd076.webp"
 notion_id: "0a926bef-b694-49a9-a4d1-618d38822f49"
-notion_url: "https://www.notion.so/i3wm-rice-0a926befb69449a9a4d1618d38822f49"
 ---
 
 # i3wm rice
 
 > **Summary**
-> i3-gaps는 이제 i3에 통합되어 더 이상 사용할 필요가 없으며, Ubuntu에서는 4.20.1 버전만 사용할 수 있습니다. 다양한 사용자 설정과 도구들, 예를 들어 Polybar 테마와 Picom을 통해 윈도우 반투명 및 라운드 효과를 적용할 수 있습니다. 여러 링크를 통해 사용자 세팅과 관련된 자료를 제공하고 있습니다.
+> i3wm 꾸미기에 활용할 수 있는 Polybar, Rofi, Picom 등의 도구와 Ubuntu 설정 및 다양한 사용자 테마 사례를 소개합니다. i3-gaps는 i3에 병합되었지만 Ubuntu에서는 버전 호환성에 주의해야 합니다.
 
 ---
 
-![Image](image_143eaaf28fc8.webp)
+![Image](image_48f39545b49f0ad6cf9bd076.webp)
+
+GitHub 저장소: [https://github.com/RitabrataDas343/i3_Ricing](https://github.com/RitabrataDas343/i3_Ricing)
+
+🔗 [https://www.youtube.com/watch?v=t6Klg7CvUxA](https://www.youtube.com/watch?v=t6Klg7CvUxA)
 
 🔗 [https://www.youtube.com/watch?v=6xqjA6vhqR8](https://www.youtube.com/watch?v=6xqjA6vhqR8)
 
@@ -45,8 +49,6 @@ notion_url: "https://www.notion.so/i3wm-rice-0a926befb69449a9a4d1618d38822f49"
 🔗 [https://github.com/jbenden/i3-gaps-rounded](https://github.com/jbenden/i3-gaps-rounded)
 
 🔗 [https://github.com/yshui/picom](https://github.com/yshui/picom)
-
-🔗 [https://www.youtube.com/watch?v=t6Klg7CvUxA](https://www.youtube.com/watch?v=t6Klg7CvUxA)
 
 ## 유저 세팅
 

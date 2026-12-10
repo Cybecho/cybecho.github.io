@@ -4,17 +4,21 @@ date: 2023-12-01T00:00:00.000Z
 draft: false
 tags: ["Arch"]
 series: ["Let's Linux!"]
-description: "아치 리눅스 설치를 위한 다양한 튜토리얼과 리소스를 제공하며, 설치 과정에서 발생할 수 있는 문제와 해결 방법도 안내합니다. 여러 링크를 통해 빠른 설치 방법과 VMware에서의 설치 방법을 제시하고, 특정 오류에 대한 해결책도 논의합니다."
+description: "아치 리눅스 설치를 위한 튜토리얼과 VMware·i3 설치 자료, ThinkPad X201의 부팅 및 터미널 오류 관련 참고 링크를 모아두었다. 설치 방법은 자주 바뀌므로 최신 튜토리얼을 확인하고, 오류는 USB 이미지나 낮은 해상도 문제일 가능성을 살펴볼 것을 권한다."
+featured_image: "image_3a17f702dd52994a376e4947.webp"
 notion_id: "ec1402ab-723d-41db-b6e7-511400cb7401"
-notion_url: "https://www.notion.so/ec1402ab723d41dbb6e7511400cb7401"
 ---
 
 # 아치 리눅스 설치
 
 > **Summary**
-> 아치 리눅스 설치를 위한 다양한 튜토리얼과 리소스를 제공하며, 설치 과정에서 발생할 수 있는 문제와 해결 방법도 안내합니다. 여러 링크를 통해 빠른 설치 방법과 VMware에서의 설치 방법을 제시하고, 특정 오류에 대한 해결책도 논의합니다.
+> 아치 리눅스 설치를 위한 튜토리얼과 VMware·i3 설치 자료, ThinkPad X201의 부팅 및 터미널 오류 관련 참고 링크를 모아두었다. 설치 방법은 자주 바뀌므로 최신 튜토리얼을 확인하고, 오류는 USB 이미지나 낮은 해상도 문제일 가능성을 살펴볼 것을 권한다.
 
 ---
+
+GitHub 저장소: [https://github.com/Ventto/mons](https://github.com/Ventto/mons)
+
+![Image](image_3a17f702dd52994a376e4947.webp)
 
 > 💡 **이 방법이 성공함**
 > ---
@@ -55,8 +59,6 @@ notion_url: "https://www.notion.so/ec1402ab723d41dbb6e7511400cb7401"
 🔗 [https://bbs.archlinux.org/viewtopic.php?id=77815](https://bbs.archlinux.org/viewtopic.php?id=77815)
 
 🔗 [https://forum.acronis.com/forum/acronis-true-image-home-forum-older-versions/solved-sh-cant-access-tty-job-control-turned?ckattempt=1](https://forum.acronis.com/forum/acronis-true-image-home-forum-older-versions/solved-sh-cant-access-tty-job-control-turned?ckattempt=1)
-
-🔗 [https://youtu.be/VbeSMuY-Mb4?si=py6p3RichZlTJEng](https://youtu.be/VbeSMuY-Mb4?si=py6p3RichZlTJEng)
 
 🔗 [https://superuser.com/questions/976827/arch-linux-fails-to-tty](https://superuser.com/questions/976827/arch-linux-fails-to-tty)
 

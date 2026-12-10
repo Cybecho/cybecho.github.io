@@ -4,7 +4,7 @@ date: 2026-12-02T00:00:00.000Z
 draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["Self-Hosted AI"]
-description: "오픈소스 OCR 모델 여덟 개를 점수, 출력 형식, 필기, 라이선스로 비교했습니다. LightOnOCR-3와 Chandra OCR 2의 점수 차이 해석부터 문서 종류별 선택 기준까지 담았습니다."
+description: "오픈소스 OCR 모델은 리더보드 점수보다 문서 종류와 필요한 출력 형식에 맞춰 골라야 합니다. 필기·양식, 위치 정보, 라이선스, 속도와 비용을 고려해 후보 두 개를 같은 문서로 직접 비교하는 것이 가장 정확합니다."
 featured_image: "image_1a087e0336971a5b64c3f90e.webp"
 notion_id: "4291bab9-e3f8-8130-aa75-f36887bd59f8"
 ---
@@ -12,7 +12,7 @@ notion_id: "4291bab9-e3f8-8130-aa75-f36887bd59f8"
 # 오픈소스 OCR 모델 고르기, 1등 점수보다 입력 문서가 먼저입니다
 
 > **Summary**
-> 오픈소스 OCR 모델 여덟 개를 점수, 출력 형식, 필기, 라이선스로 비교했습니다. LightOnOCR-3와 Chandra OCR 2의 점수 차이 해석부터 문서 종류별 선택 기준까지 담았습니다.
+> 오픈소스 OCR 모델은 리더보드 점수보다 문서 종류와 필요한 출력 형식에 맞춰 골라야 합니다. 필기·양식, 위치 정보, 라이선스, 속도와 비용을 고려해 후보 두 개를 같은 문서로 직접 비교하는 것이 가장 정확합니다.
 
 ---
 
@@ -22,8 +22,6 @@ notion_id: "4291bab9-e3f8-8130-aa75-f36887bd59f8"
 ![Image](image_1a087e0336971a5b64c3f90e.webp)
 
 PDF를 Markdown으로 바꾸려고 OCR 모델을 찾다가, 이름만 열 개가 넘어서 멈춘 적 있으시죠? 요즘 강한 오픈 OCR은 GPU 한 장에서 도는 1B에서 5B 규모의 비전-언어 모델입니다. 문제는 순위가 아니라 용도입니다. 같은 모델도 영어 PDF, 손글씨 양식, 스탬프 찍힌 아카이브에서는 전혀 다르게 동작합니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=KZIVydFpZNM)
 
 ## 점수표는 어떻게 읽어야 할까요?
 
@@ -63,4 +61,6 @@ flowchart LR
 ```
 
 결론은 이렇습니다. OCR 모델 선택은 리더보드 1등을 외우는 일이 아니라, 내 문서의 실패 방식을 먼저 정하는 일입니다. 후보를 두 개로 좁히고 같은 페이지로 겨뤄 보십시오. 그 한 번의 비교가 점수표 열 줄보다 정확합니다!
+
+원본 링크: [https://share.google/vOIYokv1xVyLHo4nA](https://share.google/vOIYokv1xVyLHo4nA)
 

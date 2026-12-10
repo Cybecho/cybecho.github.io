@@ -4,7 +4,7 @@ date: 2023-02-16T00:00:00.000Z
 draft: false
 tags: ["Python"]
 series: ["Let's Macro"]
-description: "URL을 키매핑하여 웹사이트 이동을 반자동화하는 프로그램에 대한 내용으로, 파이썬 코드 재시작 방법과 관련된 코드 예시가 포함되어 있습니다. 매크로 개발과 진심 글쓰기를 주제로 하며, Tkinter를 사용한 최상위 창 만들기 및 모니터 해상도 얻기와 관련된 참고 코드도 제공됩니다."
+description: "URL Co-Pilot은 키 매핑을 활용해 웹사이트 이동을 반자동화하는 파이썬 프로그램입니다. 프로그램 재시작, 최상위 창 설정, 모니터 해상도 확인 방법과 아이콘을 포함한 실행 파일 빌드 명령을 소개합니다."
 featured_image: "image_e9af06b34086cd0369b9eb58.webp"
 notion_id: "f3776e74-adb9-4a5b-a8bd-baecbc987170"
 ---
@@ -12,11 +12,13 @@ notion_id: "f3776e74-adb9-4a5b-a8bd-baecbc987170"
 # URL Co-Pilot Ver1 : 다모아 사이보그화
 
 > **Summary**
-> URL을 키매핑하여 웹사이트 이동을 반자동화하는 프로그램에 대한 내용으로, 파이썬 코드 재시작 방법과 관련된 코드 예시가 포함되어 있습니다. 매크로 개발과 진심 글쓰기를 주제로 하며, Tkinter를 사용한 최상위 창 만들기 및 모니터 해상도 얻기와 관련된 참고 코드도 제공됩니다.
+> URL Co-Pilot은 키 매핑을 활용해 웹사이트 이동을 반자동화하는 파이썬 프로그램입니다. 프로그램 재시작, 최상위 창 설정, 모니터 해상도 확인 방법과 아이콘을 포함한 실행 파일 빌드 명령을 소개합니다.
 
 ---
 
 🔗 [https://github.com/HelloZOOO/URL-co-pilot](https://github.com/HelloZOOO/URL-co-pilot)
+
+GitHub 저장소: [https://github.com/HelloZOOO/URL-co-pilot](https://github.com/HelloZOOO/URL-co-pilot)
 
 ![Image](image_e9af06b34086cd0369b9eb58.webp)
 

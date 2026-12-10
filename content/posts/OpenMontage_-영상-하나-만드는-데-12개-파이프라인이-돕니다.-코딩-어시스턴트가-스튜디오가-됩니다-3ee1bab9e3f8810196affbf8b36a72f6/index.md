@@ -4,7 +4,7 @@ date: 2026-10-04T00:00:00.000Z
 draft: false
 tags: ["video-generation","agent"]
 series: ["AI Media"]
-description: "OpenMontage는 AI 코딩 어시스턴트를 영상 제작 스튜디오로 바꾸는 오픈소스 시스템으로, 말 한 마디로 시작하면 조사부터 대본, 자산 생성, 편집, 합성까지 12개 파이프라인이 나눠 맡습니다. 파이프라인마다 흐름은 같습니다. 조사, 제안, 대본, 장면 계획, 자산, 편집, 합성 순서로 가고, 각 단계마다 감독 스킬이 에이전트에게 방법을 가르치며, 대본을 쓰기 전에 웹을 15번 넘게 검색해 최신 정보를 모읍니다. 키가 없어도 만들 수 있습니다. 로컬 음성 합성과 무료 영상 자료, 오픈소스 합성 도구로 실제 영상까지 완성하고, 60초 단편이 1.33달러 수준으로 만들어지며 비용은 실행 전에 미리 확인합니다."
+description: "OpenMontage transforma un asistente de programación en un estudio de producción de vídeo con 12 flujos de trabajo que cubren desde la investigación hasta la edición y composición. Puede crear vídeos con herramientas locales y gratuitas o proveedores de pago, e incorpora supervisión en tiempo real, controles de costes, aprobaciones y verificaciones de calidad."
 featured_image: "image_1ff4e38e4804f497655ce5b2.webp"
 notion_id: "3ee1bab9-e3f8-8101-96af-fbf8b36a72f6"
 ---
@@ -12,7 +12,7 @@ notion_id: "3ee1bab9-e3f8-8101-96af-fbf8b36a72f6"
 # OpenMontage: 영상 하나 만드는 데 12개 파이프라인이 돕니다. 코딩 어시스턴트가 스튜디오가 됩니다
 
 > **Summary**
-> OpenMontage는 AI 코딩 어시스턴트를 영상 제작 스튜디오로 바꾸는 오픈소스 시스템으로, 말 한 마디로 시작하면 조사부터 대본, 자산 생성, 편집, 합성까지 12개 파이프라인이 나눠 맡습니다. 파이프라인마다 흐름은 같습니다. 조사, 제안, 대본, 장면 계획, 자산, 편집, 합성 순서로 가고, 각 단계마다 감독 스킬이 에이전트에게 방법을 가르치며, 대본을 쓰기 전에 웹을 15번 넘게 검색해 최신 정보를 모읍니다. 키가 없어도 만들 수 있습니다. 로컬 음성 합성과 무료 영상 자료, 오픈소스 합성 도구로 실제 영상까지 완성하고, 60초 단편이 1.33달러 수준으로 만들어지며 비용은 실행 전에 미리 확인합니다.
+> OpenMontage transforma un asistente de programación en un estudio de producción de vídeo con 12 flujos de trabajo que cubren desde la investigación hasta la edición y composición. Puede crear vídeos con herramientas locales y gratuitas o proveedores de pago, e incorpora supervisión en tiempo real, controles de costes, aprobaciones y verificaciones de calidad.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3ee1bab9-e3f8-8101-96af-fbf8b36a72f6"
 - 키가 없어도 만들 수 있습니다. 로컬 음성 합성과 무료 영상 자료, 오픈소스 합성 도구로 실제 영상까지 완성하고, 비용은 실행 전에 미리 확인합니다.
 ![Image](image_1ff4e38e4804f497655ce5b2.webp)
 
+GitHub 저장소: [https://github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)
 유튜브에 올릴 영상 하나 만들려고요. 그런데 대본 쓰고, 목소리 녹음하고, 자료 찾고, 편집하고, 자막 넣는 일이 산더미처럼 쌓여 있지 않으셨나요? 한 명이 다 하려면 하루가 모자랍니다!
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=dyGjMasaZKs)
@@ -98,4 +99,6 @@ OpenMontage는 그 위에 시스템 전체가 얹혀 있습니다. 12개 파이�
 설치는 간단합니다. 파이썬 3.10 이상, `FFmpeg`, 노드 22 이상을 준비하고, 프로젝트를 받아 설치 명령 한 번이면 됩니다. 그다음 코딩 어시스턴트에 만들고 싶은 영상을 말로 설명하면 됩니다. "신경망이 배우는 방식을 설명하는 60초 애니메이션을 만들어줘"처럼요.
 
 영상 제작이 원래 전문가 팀의 일이었다면, 이제는 말 한 마디로 시작하는 일이 됐습니다. 스튜디오를 통째로 빌리는 대신, 스튜디오를 내 컴퓨터에 들이는 쪽이 더 빠릅니다!
+
+원본 링크: [https://github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)
 

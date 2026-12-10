@@ -4,7 +4,7 @@ date: 2026-08-08T00:00:00.000Z
 draft: false
 tags: ["mcp","browser-automation"]
 series: ["AI Harness"]
-description: "WebMCP는 웹사이트가 대시보드 스위치 하나로 브라우저 AI 에이전트용 구조화된 도구를 제공하도록 하는 프리뷰 기능입니다. 코드를 수정하거나 별도 API 서버를 구축할 필요 없이 페이지의 기능을 에이전트가 직접 호출할 수 있으며, 콘텐츠 크리덴셜과 사이트 MCP 서버 연동 팩이 제공됩니다. 아직 개발자 프리뷰이자 표준 초안 단계로 브라우저 지원은 제한적입니다."
+description: "WebMCP는 document.modelContext를 통해 웹사이트가 브라우저 AI 에이전트에 구조화된 도구를 제공하는 표준으로, 대시보드에서 스위치를 켜면 코드 변경 없이 엣지에서 브리지를 주입해 적용할 수 있습니다. 콘텐츠 크리덴셜과 사이트 MCP 서버 도구 팩이 제공되며, 현재는 개발자 프리뷰이자 제한적인 브라우저 지원 단계입니다."
 featured_image: "image_92178b702960b49f9a9e9925.webp"
 notion_id: "3b61bab9-e3f8-8166-b0ec-c0dffe067c3c"
 ---
@@ -12,7 +12,7 @@ notion_id: "3b61bab9-e3f8-8166-b0ec-c0dffe067c3c"
 # WebMCP: 대시보드 스위치 하나로 웹사이트가 에이전트용 도구가 됩니다
 
 > **Summary**
-> WebMCP는 웹사이트가 대시보드 스위치 하나로 브라우저 AI 에이전트용 구조화된 도구를 제공하도록 하는 프리뷰 기능입니다. 코드를 수정하거나 별도 API 서버를 구축할 필요 없이 페이지의 기능을 에이전트가 직접 호출할 수 있으며, 콘텐츠 크리덴셜과 사이트 MCP 서버 연동 팩이 제공됩니다. 아직 개발자 프리뷰이자 표준 초안 단계로 브라우저 지원은 제한적입니다.
+> WebMCP는 document.modelContext를 통해 웹사이트가 브라우저 AI 에이전트에 구조화된 도구를 제공하는 표준으로, 대시보드에서 스위치를 켜면 코드 변경 없이 엣지에서 브리지를 주입해 적용할 수 있습니다. 콘텐츠 크리덴셜과 사이트 MCP 서버 도구 팩이 제공되며, 현재는 개발자 프리뷰이자 제한적인 브라우저 지원 단계입니다.
 
 ---
 
@@ -21,6 +21,7 @@ notion_id: "3b61bab9-e3f8-8166-b0ec-c0dffe067c3c"
 - 이미지 출처를 읽는 콘텐츠 크리덴셜 팩과, 사이트 자체 MCP 서버를 연결하는 사이트 MCP 서버 팩이 먼저 들어갔습니다.
 ![Image](image_92178b702960b49f9a9e9925.webp)
 
+GitHub 저장소: [https://github.com/webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp)
 쇼핑몰에 AI 에이전트가 들어왔다고 상상해 보세요. 상품을 찾고, 장바구니에 담고, 결제까지 해야 합니다. 그런데 에이전트 앞에는 사람용 화면만 있습니다. 버튼 위치를 추측하고, 스크롤하고, 클릭하고, 틀리면 다시 시도합니다. 토큰은 길 찾기에 쓰이고, 사이트는 트래픽도 관계도 가져가지 못합니다. 이 장면이 익숙하시죠?
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=mmUDU25isiA)
@@ -79,4 +80,6 @@ sequenceDiagram
 기대만큼 조심할 점도 있습니다. WebMCP는 아직 개발자 프리뷰이고, 표준 자체도 W3C 커뮤니티 그룹의 초안 단계입니다. Chrome 146에서 실험적으로 들어갔고, 브라우저 지원도 넓지 않습니다. 도구를 직접 손으로 다는 일은 작은 프로젝트였는데, 이번 프리뷰는 그 일을 스위치 하나로 줄였다는 데 의미가 있습니다. 사람은 승인 권한을 그대로 쥐고, 사이트 운영자는 트래픽과 사용자 관계를 그대로 가져갑니다. 검색엔진을 위한 최적화를 넘어, AI가 읽고 고르고 직접 행동하는 웹을 위한 최적화가 인프라 단계로 들어오고 있습니다!
 
 웹사이트를 에이전트에게 열어주는 일은 이제 코드 공사가 아니라 스위치 하나가 됐습니다. 남은 질문은 어떤 도구를 내놓을지, 그뿐입니다.
+
+원본 링크: [https://www.threads.com/@choi.openai/post/DbvnT66E7V6?xmt=AQG0tpgfhcbUgCSRsjvzCun9L9aUU2Z9ewjVqFx3XR_AgY9AoSZlU6mYIcF9yNopOowyu7a8&slof=1&hpir=1&http_ref=eyJ0cyI6MTc4NjE3NTk0NjAwMCwiciI6IiJ9](https://www.threads.com/@choi.openai/post/DbvnT66E7V6?xmt=AQG0tpgfhcbUgCSRsjvzCun9L9aUU2Z9ewjVqFx3XR_AgY9AoSZlU6mYIcF9yNopOowyu7a8&slof=1&hpir=1&http_ref=eyJ0cyI6MTc4NjE3NTk0NjAwMCwiciI6IiJ9)
 

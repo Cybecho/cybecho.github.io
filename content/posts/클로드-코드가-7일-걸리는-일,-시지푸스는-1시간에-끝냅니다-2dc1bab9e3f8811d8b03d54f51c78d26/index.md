@@ -4,7 +4,7 @@ date: 2026-01-09T00:00:00.000Z
 draft: false
 tags: ["agent","harness"]
 series: ["AI Harness"]
-description: "Oh My OpenCode는 여러 AI 에이전트가 디자인, 코딩, 리뷰, 문서 작업을 동시에 수행하고 오류가 나면 스스로 복구하며 완료까지 반복하는 OpenCode 플러그인입니다. 무료 모델로도 사용할 수 있으며, 반복적이고 복잡한 작업을 효율적으로 처리하는 것이 핵심입니다."
+description: "Oh-My-OpenCode는 여러 AI 에이전트가 디자인, 구현, 문서 작성, 코드 리뷰를 동시에 맡고 오류를 스스로 복구하며 작업을 끝까지 이어가는 OpenCode 플러그인입니다. 무료 모델로도 사용할 수 있으며, 반복적이고 복잡한 개발 작업의 시간을 줄이는 데 강점이 있습니다."
 featured_image: "image_18e8bc35e1c0c953af4bf5e8.webp"
 notion_id: "2dc1bab9-e3f8-811d-8b03-d54f51c78d26"
 ---
@@ -12,11 +12,13 @@ notion_id: "2dc1bab9-e3f8-811d-8b03-d54f51c78d26"
 # Oh My OpenCode: 클로드 코드가 7일 걸리는 일, 시지푸스는 1시간에 끝냅니다
 
 > **Summary**
-> Oh My OpenCode는 여러 AI 에이전트가 디자인, 코딩, 리뷰, 문서 작업을 동시에 수행하고 오류가 나면 스스로 복구하며 완료까지 반복하는 OpenCode 플러그인입니다. 무료 모델로도 사용할 수 있으며, 반복적이고 복잡한 작업을 효율적으로 처리하는 것이 핵심입니다.
+> Oh-My-OpenCode는 여러 AI 에이전트가 디자인, 구현, 문서 작성, 코드 리뷰를 동시에 맡고 오류를 스스로 복구하며 작업을 끝까지 이어가는 OpenCode 플러그인입니다. 무료 모델로도 사용할 수 있으며, 반복적이고 복잡한 개발 작업의 시간을 줄이는 데 강점이 있습니다.
 
 ---
 
 - 클로드 코드가 7일 걸리는 일을 시지푸스는 1시간에 끝낸다는 사용자 후기가 나왔습니다. 핵심은 속도가 아니라, 끝까지 멈추지 않는 에이전트 팀입니다.
+🎥 [동영상 보기](https://www.youtube.com/watch?v=uuV1DcvObsg)
+
 - 디자인·코드 리뷰·문서·UI를 여러 에이전트가 동시에 맡고, 에러가 나면 스스로 복구하고 다시 시도합니다.
 - 설치는 OpenCode를 내려받아 플러그인을 추가하는 게 전부이고, 무료 모델로도 쓸 수 있습니다.
 ![Image](image_18e8bc35e1c0c953af4bf5e8.webp)
@@ -24,8 +26,6 @@ notion_id: "2dc1bab9-e3f8-811d-8b03-d54f51c78d26"
 ## 혼자 코딩하는데, 옆에 팀이 생겼습니다?
 
 혼자 코딩하다 보면, 설계하고 구현하고 문서 쓰고 리뷰까지 혼자 다 해야 할 때가 있죠. 손은 두 개인데 할 일은 네다섯 개입니다. 그런데 OpenCode 안에 여러 명의 AI 개발자를 동시에 굴리는 구조가 있다면 어떨까요? "클로드 코드가 3개월짜리 일을 7일에 해준다면, 시지푸스는 1시간에 해준다." 과장처럼 들리죠? 그런데 이건 과장이 아니라 구조의 차이였습니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=uuV1DcvObsg)
 
 ## 플러그인이 아니라, 에이전트 팀입니다
 
@@ -75,4 +75,6 @@ flowchart LR
 OmO의 본질은 "빠른 플러그인"이 아닙니다. 멈추지 않는 에이전트 팀입니다. 여러 명이 동시에 일하고, 에러를 스스로 복구하고, 끝까지 갑니다. 그 결과가 7일짜리 일을 1시간으로 줄인 후기입니다.
 
 작은 일 하나부터 맡겨보면, 이 팀이 뭔지 바로 알 수 있습니다.
+
+원본 링크: [https://www.threads.com/@unclejobs.ai/post/DS_JClgE_UP?xmt=AQF09ehMfC38OHpia6C28uooJ-wgmPT0i2FceylGG5WaHnrKl71IO1YdnG0aK-LUUwvQpgYT&slof=1](https://www.threads.com/@unclejobs.ai/post/DS_JClgE_UP?xmt=AQF09ehMfC38OHpia6C28uooJ-wgmPT0i2FceylGG5WaHnrKl71IO1YdnG0aK-LUUwvQpgYT&slof=1)
 

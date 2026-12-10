@@ -4,7 +4,7 @@ date: 2026-02-12T00:00:00.000Z
 draft: false
 tags: ["browser-automation"]
 series: ["AI Harness"]
-description: "논문 수백 편을 효율적으로 수집하려면 DOI를 출발점으로 삼아 Crossref에서 목록을 확보하고, 출판사 API를 먼저 시도한 뒤 Unpaywall로 공개 버전을 찾는 파이프라인을 구성합니다. 두 방법이 실패할 경우에만 robots.txt를 준수하며 브라우저 자동화를 사용하고, 코드를 작성하기 전에 전체 흐름과 개념을 먼저 정리하는 것이 중요합니다."
+description: "논문 수백 편을 효율적으로 수집하려면 DOI를 출발점으로 출판사 API를 먼저 이용하고, 실패하면 Unpaywall에서 공개된 OA 버전을 찾으며, 마지막 수단으로 robots.txt를 준수하는 브라우저 자동화를 사용합니다. 코드를 작성하기 전에 각 단계와 실패 시 대안을 포함한 파이프라인을 정리하는 것이 중요합니다."
 featured_image: "image_326bd8e95d9f546161e1517c.webp"
 notion_id: "3051bab9-e3f8-8125-9ec7-d0414315d785"
 ---
@@ -12,7 +12,7 @@ notion_id: "3051bab9-e3f8-8125-9ec7-d0414315d785"
 # 논문 수백 편, 손으로 받지 말고 DOI부터 API 순서대로 흘려보내면 됩니다
 
 > **Summary**
-> 논문 수백 편을 효율적으로 수집하려면 DOI를 출발점으로 삼아 Crossref에서 목록을 확보하고, 출판사 API를 먼저 시도한 뒤 Unpaywall로 공개 버전을 찾는 파이프라인을 구성합니다. 두 방법이 실패할 경우에만 robots.txt를 준수하며 브라우저 자동화를 사용하고, 코드를 작성하기 전에 전체 흐름과 개념을 먼저 정리하는 것이 중요합니다.
+> 논문 수백 편을 효율적으로 수집하려면 DOI를 출발점으로 출판사 API를 먼저 이용하고, 실패하면 Unpaywall에서 공개된 OA 버전을 찾으며, 마지막 수단으로 robots.txt를 준수하는 브라우저 자동화를 사용합니다. 코드를 작성하기 전에 각 단계와 실패 시 대안을 포함한 파이프라인을 정리하는 것이 중요합니다.
 
 ---
 
@@ -21,13 +21,13 @@ notion_id: "3051bab9-e3f8-8125-9ec7-d0414315d785"
 - 코드를 맡기기 전에 파이프라인과 개념을 먼저 정리하는 게, 자동화의 첫걸음입니다.
 ![Image](image_326bd8e95d9f546161e1517c.webp)
 
+🎥 [동영상 보기](https://www.youtube.com/watch?v=fTtc4QWMYzE)
+
 ## 논문 100편, 하나씩 다운받아 본 적 있으시죠?
 
 논문 목록을 받았는데, 한 편씩 사이트에 들어가 PDF를 받는 일. 처음 몇 편은 괜찮습니다. 그런데 열 편, 스무 편이 넘어가면 손이 먼저 지칩니다. 페이월에 막히는 것도 있고요. 이런 적 있으시죠?
 
 그래서 자동 크롤링 시스템을 만든다는 발상입니다. 그런데 코드를 바로 짜는 게 먼저가 아닙니다. 파이프라인과 개념을 먼저 정리하는 게 먼저입니다!
-
-🎥 [동영상 보기](https://www.youtube.com/watch?v=fTtc4QWMYzE)
 
 ## 먼저 알아야 할 구조, 출판사·저널·문헌은 어떻게 나뉠까요?
 
@@ -90,4 +90,6 @@ sequenceDiagram
 이 정리의 핵심은 코드가 아닙니다. 코드를 맡기기 전에 전체 파이프라인과 개념을 먼저 정리한 점입니다. 정석부터 우회, 최후 수단까지 순서가 정해져 있으니, 각 단계가 실패했을 때 다음으로 넘어가면 됩니다.
 
 논문 자동 크롤링은 긁는 기술이 아니라 물어보는 순서입니다. 되는 곳부터 차례로 물어보는 파이프라인, 그게 이 시스템의 뼈대입니다!
+
+원본 링크: [https://www.threads.com/@j.g_y_/post/DUowWbok0EE?xmt=AQF0wmN4OLahmHOayHZ3QDIZD1DFG1MqIFYRe0dLnqX2pf0zzNTClDGB9dMIVn-sHP4zqw4m&slof=1](https://www.threads.com/@j.g_y_/post/DUowWbok0EE?xmt=AQF0wmN4OLahmHOayHZ3QDIZD1DFG1MqIFYRe0dLnqX2pf0zzNTClDGB9dMIVn-sHP4zqw4m&slof=1)
 
