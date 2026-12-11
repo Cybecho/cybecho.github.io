@@ -5,7 +5,7 @@ draft: false
 tags: ["WINDOWS","MAC"]
 series: ["Don't Hate Windows!"]
 description: "윈도우 랩탑에 MAC OS를 설치하는 방법에 대한 가이드로, 해킨토시 설치를 위한 다양한 방법과 리소스를 제공한다. 사용자는 부품 선택, 웹 검색, 해외 가이드를 참고하여 설치를 진행할 수 있으며, DELL XPS 13 9360 및 Lenovo T480과 같은 특정 모델에 대한 설치 팁과 링크도 포함되어 있다."
-featured_image: "image_28a21f6c3a3d395b3795ba23.webp"
+featured_image: "image_bb0cd0cbc9bdc6c683953a40.webp"
 notion_id: "98ccd932-77fc-489a-9908-fc688fda44ed"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "98ccd932-77fc-489a-9908-fc688fda44ed"
 
 ---
 
-![Image](image_28a21f6c3a3d395b3795ba23.webp)
+![Image](image_bb0cd0cbc9bdc6c683953a40.webp)
 
 🔗 [https://dortania.github.io/OpenCore-Install-Guide/](https://dortania.github.io/OpenCore-Install-Guide/)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC","WINDOWS","Arch"]
 series: ["Dev Environment"]
 description: "VS Code에서 Vibrancy 확장을 사용해 창을 투명하게 설정하는 방법과 Windows, Linux, macOS별 설치 안내를 제공한다. 설치 손상 경고는 확장이 체크섬 확인 파일을 수정하면서 발생하며 무시하거나 체크섬 수정 확장으로 해결할 수 있다. 테마·투명도 설정, 활성화 및 비활성화 절차와 운영체제별 문제 해결 방법도 안내한다."
-featured_image: "image_da54b542d4731bee437db208.webp"
+featured_image: "image_dfe6178636a9f81a9bb3b28f.webp"
 notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "3738fece-05c5-471d-83f6-3f99a0edf40a"
 
 ---
 
-![Image](image_da54b542d4731bee437db208.webp)
+![Image](image_dfe6178636a9f81a9bb3b28f.webp)
 
 ## 윈도우,Linux는 아래 링크 따라하면 돼
 
