@@ -9,9 +9,8 @@
       </p>
     </div>
 
-    <!-- 포스트 리스트 -->
-    {{ $pages := where .Site.RegularPages "Type" "posts" }}
-    {{ $paginator := .Paginate $pages }}
+    <!-- 포스트 리스트. Paginator는 baseof에서 먼저 만들어 둔다. -->
+    {{ $paginator := .Paginator }}
 
     {{ if $paginator.Pages }}
     <div class="www_sectiontitle">Recent Posts</div>

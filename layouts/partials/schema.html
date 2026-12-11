@@ -1,0 +1,91 @@
+{{- $p := .Page -}}
+{{- if not .Skip -}}
+{{- $pageNum := 1 -}}
+{{- if $p.Store.Get "seoPaged" -}}
+  {{- $pageNum = $p.Paginator.PageNumber -}}
+{{- end -}}
+{{- $type := "WebPage" -}}
+{{- if and $p.IsHome (le $pageNum 1) -}}
+  {{- $type = "WebSite" -}}
+{{- else if .IsArticle -}}
+  {{- $type = "BlogPosting" -}}
+{{- end -}}
+{{- $schema := dict
+  "@context" "https://schema.org"
+  "@type" $type
+  "name" .Name
+  "headline" .Name
+  "description" .Desc
+  "url" .URL
+  "inLanguage" "ko-KR"
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" .URL)
+  "isPartOf" (dict "@type" "WebSite" "name" $p.Site.Title "url" $p.Site.BaseURL)
+-}}
+{{- if .IsArticle -}}
+  {{- $seriesName := "" -}}
+  {{- $seriesURL := "" -}}
+  {{- with $p.Params.series -}}
+    {{- $name := . -}}
+    {{- if reflect.IsSlice . -}}
+      {{- $name = index . 0 -}}
+    {{- end -}}
+    {{- if ne (trim (printf "%s" $name) " ") "" -}}
+      {{- $seriesName = printf "%s" $name -}}
+      {{- range $key, $tax := site.Taxonomies.series -}}
+        {{- if and (not $seriesURL) (or (eq (lower $tax.Page.Title) (lower $name)) (eq (urlize $tax.Page.Title) (urlize $name)) (eq $key (urlize $name))) -}}
+          {{- $seriesURL = $tax.Page.Permalink -}}
+          {{- $seriesName = $tax.Page.Title -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $articleSection := $seriesName -}}
+  {{- if not $articleSection -}}
+    {{- $articleSection = $p.Section -}}
+  {{- end -}}
+  {{- $published := $p.Date -}}
+  {{- $modified := $p.Lastmod -}}
+  {{- if or (not $modified) $modified.IsZero -}}
+    {{- $modified = $published -}}
+  {{- end -}}
+  {{- $schema = merge $schema (dict
+    "author" (dict "@type" "Person" "name" $p.Site.Params.author.name "url" $p.Site.BaseURL)
+    "publisher" (dict
+      "@type" "Organization"
+      "name" $p.Site.Title
+      "logo" (dict "@type" "ImageObject" "url" ($p.Site.Params.author.avatar | absURL))
+    )
+    "datePublished" ($published.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" ($modified.Format "2006-01-02T15:04:05Z07:00")
+    "wordCount" $p.WordCount
+    "articleSection" $articleSection
+  ) -}}
+  {{- with $p.Params.tags -}}
+    {{- $schema = merge $schema (dict "keywords" .) -}}
+  {{- end -}}
+  {{- with .Image -}}
+    {{- $schema = merge $schema (dict "image" .) -}}
+  {{- end -}}
+  {{- $crumbs := slice (dict "name" "홈" "item" ("/" | absURL)) -}}
+  {{- if eq $p.Section "archives" -}}
+    {{- $crumbs = $crumbs | append (dict "name" "아카이브" "item" ("/archives/" | absURL)) -}}
+  {{- end -}}
+  {{- if and (eq $p.Section "posts") $seriesName $seriesURL -}}
+    {{- $crumbs = $crumbs | append (dict "name" $seriesName "item" $seriesURL) -}}
+  {{- end -}}
+  {{- $crumbs = $crumbs | append (dict "name" $p.Title "item" $p.Permalink) -}}
+  {{- $elements := slice -}}
+  {{- range $i, $c := $crumbs -}}
+    {{- $elements = $elements | append (dict "@type" "ListItem" "position" (add $i 1) "name" $c.name "item" $c.item) -}}
+  {{- end -}}
+  {{- $breadcrumb := dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "itemListElement" $elements
+  -}}
+<script type="application/ld+json">{{ $schema | jsonify (dict "indent" "  ") | safeJS }}</script>
+<script type="application/ld+json">{{ $breadcrumb | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- else -}}
+<script type="application/ld+json">{{ $schema | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end -}}
+{{- end -}}

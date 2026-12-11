@@ -1,0 +1,45 @@
+{{/* gotmplfmt-ignore-all */ -}}
+{{- /* Thin URLs stay out of the sitemap: single-post tags, the magic-search tool, and the /posts/ redirect. */ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{ range where .Pages "Sitemap.Disable" "ne" true }}
+    {{- $include := true -}}
+    {{- if not .Permalink -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- $path := .RelPermalink | default "" -}}
+    {{- if or (eq $path "/posts/") (eq $path "/posts") (eq $path "/magic-search/") (eq $path "/magic-search") -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- if and $include (eq .Kind "section") (eq .Section "posts") -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- if and $include (or (eq .Section "magic-search") (eq .Type "magic-search")) -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- if and $include (eq .Kind "term") -}}
+      {{- $plural := "" -}}
+      {{- with .Data.Plural }}{{ $plural = . }}{{ end -}}
+      {{- if or (eq .Type "tags") (eq $plural "tags") (eq .Section "tags") -}}
+        {{- if lt (len .Pages) 2 -}}
+          {{- $include = false -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $include -}}
+      {{- $loc := replace .Permalink "#" "%23" | htmlEscape -}}
+  <url>
+    <loc>{{ $loc }}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .AllTranslations }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.Locale }}"
+                href="{{ replace .Permalink "#" "%23" | htmlEscape }}"
+                />{{ end }}{{ end }}
+  </url>
+    {{- end -}}
+  {{ end }}
+</urlset>
