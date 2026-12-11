@@ -110,6 +110,17 @@ test('external asset warnings keep good body and force retry without advancing t
  const last=await syncNotionDatabase(args);assert.equal(last.skipped,1);assert.equal(attempts,3);assert.equal(last.asset_warnings,0);
 });
 
+test('static pages outside content/posts survive a successful sync', async t => {
+ const f=fixture(t);
+ const privacy=path.join(f.root,'content/privacy.md');
+ const about=path.join(f.root,'content/about.md');
+ fs.writeFileSync(privacy,'privacy policy\n');
+ fs.writeFileSync(about,'about\n');
+ await syncNotionDatabase({...f,notion:client([page()]),databaseId:'db',renderer,logger});
+ assert.equal(fs.readFileSync(privacy,'utf8'),'privacy policy\n');
+ assert.equal(fs.readFileSync(about,'utf8'),'about\n');
+ assert.equal(fs.existsSync(path.join(f.root,'content/posts/privacy.md')),false);
+});
 test('malformed image reference (bare filename) warns and drops the image instead of failing the sync', async t => {
   const { createRenderer } = require('../scripts/notion-renderer');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'renderer-test-'));

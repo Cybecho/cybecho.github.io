@@ -1,0 +1,89 @@
+{{ define "main" }}
+{{/* Static page. Notion sync writes only content/posts, so this layout and content/privacy.md stay in place. */}}
+<div class="content-box">
+  <div class="main-content privacy-page">
+    {{ if .Title }}
+    <div class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</div>
+    {{ end }}
+    <div class="www_text">
+      {{ .Content }}
+    </div>
+  </div>
+</div>
+
+<style>
+  .privacy-page {
+    padding: 0;
+    max-width: 100%;
+    width: 100%;
+    font-family: "Georgia", "Palatino", "Times", "Roman", serif;
+    overflow-x: hidden;
+  }
+
+  .privacy-page .www_text {
+    font-family: "Georgia", "Palatino", "Times", "Roman", serif;
+    font-size: 12pt;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .privacy-page .www_text h2,
+  .privacy-page .www_text h3 {
+    margin-top: 1.4em;
+    margin-bottom: 8px;
+    color: #000000;
+    font-weight: bold;
+    font-family: "Georgia", "Palatino", "Times", "Roman", serif;
+  }
+
+  .privacy-page .www_text h2 {
+    font-size: 18pt;
+    color: #606090;
+    border-bottom: 1px solid #DDDDDD;
+    padding-bottom: 2px;
+  }
+
+  .privacy-page .www_text h3 {
+    font-size: 14pt;
+  }
+
+  .privacy-page .www_text p {
+    margin: 8px 0;
+    overflow-wrap: break-word;
+  }
+
+  .privacy-page .www_text a {
+    color: #0000EE;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+  }
+
+  .privacy-page .www_text a:visited {
+    color: #551A8B;
+  }
+
+  .privacy-page .www_text ul {
+    margin: 8px 0;
+    padding-left: 1.4em;
+  }
+
+  .privacy-page .www_text li {
+    margin-bottom: 4px;
+  }
+
+  .privacy-page .www_text blockquote {
+    border-left: 3px solid #999999;
+    margin: 12px 0;
+    padding: 4px 12px;
+    color: #000000;
+  }
+
+  .privacy-page .www_text code {
+    background: #EEEEEE;
+    padding: 1px 4px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10pt;
+  }
+</style>
+{{ end }}
