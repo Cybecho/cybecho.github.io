@@ -93,6 +93,9 @@ jobs:
           test -s public/index.xml
           test -s public/index.json
           test -s public/sitemap.xml
+          test -s public/privacy/index.html
+          grep -q '개인정보처리방침' public/privacy/index.html
+          grep -q 'privacy/' public/index.html
           bytes=$(du -sb public | cut -f1)
           echo "Pages output: $bytes bytes" | tee -a "$GITHUB_STEP_SUMMARY"
           cat "$RUNNER_TEMP/asset-audit.json" >> "$GITHUB_STEP_SUMMARY"
@@ -133,7 +136,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Keep the job alive longer than deploy-pages' 20-minute sync budget.
+    timeout-minutes: 30
     needs: build
     permissions:
       contents: read
@@ -153,3 +157,6 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Default 600000 ms (10 minutes) aborted run 897 in syncing_files.
+          timeout: 1200000

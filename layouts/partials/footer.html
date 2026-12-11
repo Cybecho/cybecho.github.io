@@ -1,0 +1,39 @@
+<footer class="www_footer site-footer">
+  <a href="/privacy/"{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/privacy/index.html") }} aria-current="page"{{ end }}>개인정보처리방침</a>
+</footer>
+
+<style>
+  .site-footer {
+    width: 100%;
+    max-width: 1400px;
+    margin: 28px auto 0;
+    padding: 12px 16px 32px;
+    border-top: 1px solid #CCCCCC;
+    background: #FFFFFF;
+    box-sizing: border-box;
+    font-family: "Georgia", "Palatino", "Times", "Roman", serif;
+    font-size: 10pt;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .site-footer a {
+    color: #0000EE;
+    text-decoration: underline;
+  }
+
+  .site-footer a:visited {
+    color: #551A8B;
+  }
+
+  .site-footer a:hover {
+    color: #0000EE;
+    background: #E0E0E0;
+  }
+
+  .site-footer a[aria-current="page"] {
+    color: #000000;
+    font-weight: bold;
+    background: #E0E0E0;
+  }
+</style>
