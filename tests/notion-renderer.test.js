@@ -78,6 +78,35 @@ test('download is atomic, follows relative redirect, rejects failures, bounds ti
   assert.deepEqual(fs.readdirSync(dir),['image.png']);
  }
 });
+test('part file stays closed and unlinked before a size-limit rejection', async t => {
+ const dir=temp(t); const dest=path.join(dir,'image.png'); fs.writeFileSync(dest,'keep');
+ let markOpen, releaseOpen;
+ const openCalled=new Promise(resolve=>{markOpen=resolve;});
+ const openGate=new Promise(resolve=>{releaseOpen=resolve;});
+ t.after(()=>releaseOpen());
+ const delayedFs={
+  open(file,flags,mode,callback){markOpen(); openGate.then(()=>fs.open(file,flags,mode,callback));},
+  close:fs.close.bind(fs), write:fs.write.bind(fs), writev:fs.writev.bind(fs)
+ };
+ const server=http.createServer((req,res)=>res.end(Buffer.alloc(32,1)));
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ t.after(()=>{server.closeAllConnections();server.close();});
+ const outcome=downloadImage(`http://127.0.0.1:${server.address().port}/big`,dest,{maxBytes:2,fs:delayedFs}).then(()=>'resolved',error=>error);
+ const opened=await Promise.race([openCalled.then(()=>'opened'), new Promise(resolve=>setTimeout(()=>resolve('timeout'),500))]);
+ assert.equal(opened,'opened');
+ const early=await Promise.race([
+  outcome.then(()=>'settled'),
+  new Promise(resolve=>setImmediate(()=>resolve('pending')))
+ ]);
+ assert.equal(early,'pending');
+ releaseOpen();
+ const error=await outcome;
+ assert.match(error.message,/size limit/);
+ assert.equal(fs.readFileSync(dest,'utf8'),'keep');
+ assert.deepEqual(fs.readdirSync(dir),['image.png']);
+ await new Promise(resolve=>setTimeout(resolve,30));
+ assert.deepEqual(fs.readdirSync(dir),['image.png']);
+});
 
 function legacyName(url) { return 'image_'+require('node:crypto').createHash('md5').update(url).digest('hex').slice(0,12)+'.png'; }
 const imagePage = url => client(async()=>response([{type:'image',image:{external:{url}}}]));
