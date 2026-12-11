@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","이론"]
 series: ["Essays"]
 description: "수학과 코딩 AI에 대한 집중은 자기 개선 사이클을 만들기 위한 전략이라는 해석이 제시됩니다. AI가 코딩 능력을 바탕으로 학습 코드와 아키텍처, 데이터 파이프라인을 개선해 더 똑똑해질 수 있지만, 이 주장은 검증된 내부 전략이나 벤치마크가 아닌 해석이며 사이클의 지속 여부와 한계는 아직 확인되지 않았습니다."
-featured_image: "https://cybecho.github.io/covers/post509-diagram.webp"
+featured_image: "image_d41aa83819393a11184e023e.webp"
 notion_id: "4301bab9-e3f8-81e3-8889-fda1caf71e06"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-81e3-8889-fda1caf71e06"
 - 오픈AI와 앤트로픽, 구글이 수학과 코딩 AI에 올인한 이유가 재귀적 자기 개선이라는 해석이 소개됐습니다.
 - 코딩 능력이 좋아지면 AI가 자기 학습 코드와 아키텍처, 데이터 파이프라인까지 직접 개선한다는 주장입니다.
 - 이 글은 수치나 벤치마크 근거가 없는 주장과 해석 소개 수준이라는 점을 먼저 밝힙니다!
-![Image](<https://cybecho.github.io/covers/post509-diagram.webp>)
+![Image](image_d41aa83819393a11184e023e.webp)
 
 왜 하필 수학과 코딩일까요? 거대 모델 경쟁이 치열한데도 세 회사가 같은 분야에 힘을 쏟는다면, 그 선택 뒤에 공통된 계산이 있을 수 있습니다! 세 회사가 같은 시기에 같은 분야를 고른 배경을 해석을 통해 살펴봤습니다.
 

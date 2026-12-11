@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Util"]
 series: ["AI Harness"]
 description: "피클은 Paseo와 ngrok 터널, Bearer 토큰을 이용해 집 PC의 파일과 로그인된 브라우저에 연결하고 로컬 자동화 작업을 실행할 수 있습니다. 다만 토큰이 PC 접근의 열쇠가 되므로 안전하게 전달하고, 필요한 포트만 열며, 사용 후 폐기해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post513-diagram.webp"
+featured_image: "image_21f0807d01526fe45e912f5d.webp"
 notion_id: "4311bab9-e3f8-8151-8cbd-d8b32a71013e"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-8151-8cbd-d8b32a71013e"
 - 피클은 클라우드에서 돌아가 내 PC 파일과 로컬 크롬을 직접 만지지 못합니다.
 - Paseo 설치와 ngrok 터널, Bearer 토큰 한 줄로 집 PC를 피클에 연결하는 방법이 소개됐습니다.
 - 붙이면 피클이 내 PC의 파이썬 자동화 스크립트를 직접 고쳐 실행하고 로그인 세션이 유지되는 작업까지 대신 돌립니다!
-![Image](<https://cybecho.github.io/covers/post513-diagram.webp>)
+![Image](image_21f0807d01526fe45e912f5d.webp)
 
 집 PC에 있는 파일과 로그인된 브라우저를 클라우드 에이전트에게 맡기고 싶었던 적이 있으신가요? 피클은 클라우드에서 돌아가기 때문에 내 PC 안쪽을 직접 만지지 못한다는 한계부터 짚고 들어갑니다!
 

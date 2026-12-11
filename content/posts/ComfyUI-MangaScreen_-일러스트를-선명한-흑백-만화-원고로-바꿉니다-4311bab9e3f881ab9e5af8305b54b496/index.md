@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","image-generation","생성형 이미지"]
 series: ["AI Media"]
 description: "ComfyUI-MangaScreen은 선과 명암을 분리해 일러스트를 선명한 흑백 만화 원고로 변환하는 커스텀 노드입니다. Qwen-Image 편집을 활용하는 전체 워크플로우와 편집 모델 없이 CPU에서도 쓸 수 있는 가벼운 워크플로우를 제공합니다."
-featured_image: "https://cybecho.github.io/covers/post516-diagram.webp"
+featured_image: "image_5ea5bbad983d0cfc68d736a2.webp"
 notion_id: "4311bab9-e3f8-81ab-9e5a-f8305b54b496"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-81ab-9e5a-f8305b54b496"
 - 일러스트를 깔끔한 흑백 만화 페이지로 바꾸는 ComfyUI 커스텀 노드가 공개됐습니다.
 - 일반 하프톤과 달리 선을 따로 분리해 뭉개지지 않게 처리한다고 합니다.
 - Qwen-Image 편집과 함께 쓰는 전체 버전, 편집 모델 없는 가벼운 버전이 있습니다!
-![Image](<https://cybecho.github.io/covers/post516-diagram.webp>)
+![Image](image_5ea5bbad983d0cfc68d736a2.webp)
 
 GitHub 저장소: [https://github.com/ashukae/ComfyUI-MangaScreen](https://github.com/ashukae/ComfyUI-MangaScreen)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Claude","skill","video-generation"]
 series: ["AI Media"]
 description: "Claude Code 스킬 11종으로 촬영 없이 릴스 애니메이션을 코드로 제작할 수 있습니다. 빠른 스킬 8종은 JSON 명세에서 세로형 MP4를 렌더링하고, 설명형 엔진 2종은 대본·음성·자막 타이밍과 장면 제작까지 지원합니다. macOS와 Linux를 중심으로 설치할 수 있으며, MIT 라이선스로 공개됐습니다."
-featured_image: "https://cybecho.github.io/covers/post497-diagram.webp"
+featured_image: "image_ef94e70993a34fc8c1651f0e.webp"
 notion_id: "42e1bab9-e3f8-81f5-afd6-f64916bf5453"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42e1bab9-e3f8-81f5-afd6-f64916bf5453"
 - 촬영 소재 없이 릴스용 애니메이션을 만드는 Claude Code 스킬 11종이 공개됐습니다.
 - 빠른 스킬 8종은 작은 JSON 명세에서 1080x1920 MP4를 렌더링합니다.
 - 설명형 엔진 2종은 음성과 자막 타이밍까지 코드로 만드는 본격 작업입니다!
-![Image](<https://cybecho.github.io/covers/post497-diagram.webp>)
+![Image](image_ef94e70993a34fc8c1651f0e.webp)
 
 숏폼을 만들려다 소재 촬영과 편집에서 막힌 적이 있으신가요? 이 저장소는 그 과정을 코드로 바꿉니다. 예를 들어 지도 경로 스킬에 집에서 체육관까지 2.8km라고 입력하면 Claude가 명세를 쓰고, 내 컴퓨터에서 렌더링하고, 인스타그램 안전 영역까지 확인한 결과물을 내놓습니다!
 

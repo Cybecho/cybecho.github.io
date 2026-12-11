@@ -5,7 +5,7 @@ draft: false
 tags: ["blog-monetization","인사이트"]
 series: ["블로그 수익 글쓰기"]
 description: "인스타그램 캐러셀은 독자의 고민을 짚고 꾸준히 발행하는 것이 중요하지만, 불안과 갈등을 부추기는 방식은 단기 반응을 얻더라도 신뢰와 계정의 장기적인 성장에 해가 될 수 있습니다. 수익 관련 수치는 검증되지 않았으므로 원리만 선별해 적용해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post503-diagram.webp"
+featured_image: "image_6f78d8a9d8a516a7c6f7d6ce.webp"
 notion_id: "42f1bab9-e3f8-81eb-93aa-cfac26f20f60"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42f1bab9-e3f8-81eb-93aa-cfac26f20f60"
 - 인스타그램 캐러셀 수익을 유지했다는 주장과 함께 앞부분에서 네 가지 팁이 소개됐습니다.
 - 핵심은 사람들이 듣고 싶은 말을 하고, 결핍을 건드리고, 어렵게 만들지 않는 것입니다.
 - 다만 갈등을 부추기는 방식은 수익과 별개로 비판적으로 봐야 합니다!
-![Image](<https://cybecho.github.io/covers/post503-diagram.webp>)
+![Image](image_6f78d8a9d8a516a7c6f7d6ce.webp)
 
 카드뉴스 형태의 캐러셀을 꾸준히 올리는데 조회수가 제자리인 경험, 콘텐츠를 만들어 본 분이라면 익숙하실 것입니다. 원문은 인스타그램 캐러셀로 석 달 동안 월 100만 원 수준의 수익을 유지했다는 주장과 함께 그 방법을 소개했습니다. 확인 가능한 앞부분에는 네 가지 팁이 담겨 있었는데, 어디까지 따라 해도 될까요? 그중 일부는 새겨들을 만하고 일부는 거리를 두고 봐야 합니다.
 

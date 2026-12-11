@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","Util","인사이트"]
 series: ["Infra & Network"]
 description: "Cloudflare는 망 사용료 구조 때문에 무료·유료 플랜 모두 한국 트래픽의 서울·인천 엣지 연결을 보장하지 않아 응답이 느릴 수 있습니다. 대안으로 CloudFront를 사용하면 서울 엣지에서 10~20ms 응답을 기대하면서 AWS Shield와 원본 방화벽 설정으로 방어를 유지할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post508-diagram.webp"
+featured_image: "image_fae139f04d1c77a004590873.webp"
 notion_id: "4301bab9-e3f8-8180-acef-e2a231a94ece"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-8180-acef-e2a231a94ece"
 - Cloudflare 무료 플랜에서 한국 트래픽이 인천 엣지가 아니라 일본과 미국으로 우회되며 첫 응답이 500ms를 넘었습니다.
 - 원인은 요금제가 아니라 망 사용료 구조라서, 유료 요금제로 올려도 한국 엣지 연결이 보장되지 않았습니다.
 - 대안은 AWS CloudFront 무료 티어로 서울 엣지를 제한 없이 열어 10~20ms를 내는 구조입니다!
-![Image](<https://cybecho.github.io/covers/post508-diagram.webp>)
+![Image](image_fae139f04d1c77a004590873.webp)
 
 사이트가 한국에서만 유독 느리게 느껴진 적이 있으신가요? 프록시를 켰는데도 첫 응답이 한참 걸린다면, 문제는 서버 성능이 아니라 트래픽이 어디를 거쳐 오는지일 수 있습니다!
 

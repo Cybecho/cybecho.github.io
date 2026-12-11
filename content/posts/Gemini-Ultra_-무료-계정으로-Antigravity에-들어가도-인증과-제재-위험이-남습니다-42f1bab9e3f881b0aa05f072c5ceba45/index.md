@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","보안","Util"]
 series: ["Security"]
 description: "무료 Gemini Ultra 계정으로 Antigravity에 로그인했다는 사례가 있지만, QR·문자 인증 장벽과 반복 인증 실패 위험이 있습니다. 인증 우회 도구가 공유되고 있으나, 비공식 계정 생성이나 혜택 남용은 구독 회수와 다중 계정 제재로 이어질 수 있어 공식 요금제와 인증 경로를 이용하는 것이 안전합니다."
-featured_image: "https://cybecho.github.io/covers/post502-diagram.webp"
+featured_image: "image_af3e7a1f1dd9e99bfa2d4635.webp"
 notion_id: "42f1bab9-e3f8-81b0-aa05-f072c5ceba45"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42f1bab9-e3f8-81b0-aa05-f072c5ceba45"
 - 무료로 얻은 Gemini Ultra 계정으로 Antigravity 로그인에 성공했다는 사례가 공유됐습니다.
 - 막힌 지점은 요금제가 아니라 QR 스캔과 문자 인증으로 이어지는 계정 검증이었습니다.
 - 우회 도구가 퍼지고 있지만, 구독 회수와 다중 계정 제재 위험이 함께 커지고 있습니다!
-![Image](<https://cybecho.github.io/covers/post502-diagram.webp>)
+![Image](image_af3e7a1f1dd9e99bfa2d4635.webp)
 
 비싼 요금제를 공짜로 얻었는데 정작 로그인 문 앞에서 막히면 어떨까요? 최근 중국어 게시글은 0원으로 얻은 Gemini Ultra로 Antigravity에 로그인했고, 사용량 표시도 정상이었다고 전했습니다. 핵심 도구로 GitHub에 공개된 QR 다운그레이드 인증 도우미가 언급됐습니다!
 

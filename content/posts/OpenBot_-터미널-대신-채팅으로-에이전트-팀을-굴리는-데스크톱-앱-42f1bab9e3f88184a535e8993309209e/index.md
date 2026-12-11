@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "OpenBot은 여러 AI 에이전트를 채팅과 채널 중심으로 관리하는 데스크톱 앱으로, 에이전트별 작업공간과 기록을 로컬에 보관하고 서로 작업을 넘길 수 있습니다. 기존 ChatGPT·Claude·Gemini·Grok 요금제나 API 키를 연결해 사용할 수 있으며, 터미널보다 대화형으로 에이전트를 지휘하고 싶을 때 적합합니다."
-featured_image: "https://cybecho.github.io/covers/post500-diagram.webp"
+featured_image: "image_e85e7fd3d43cdcdfc5f1d9d6.webp"
 notion_id: "42f1bab9-e3f8-8184-a535-e8993309209e"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42f1bab9-e3f8-8184-a535-e8993309209e"
 - OpenBot은 내 컴퓨터에서 여러 AI 에이전트를 팀처럼 굴리는 데스크톱 앱입니다.
 - Orca와 Herdr가 터미널·워크트리 중심이라면, OpenBot은 채팅과 채널 중심입니다.
 - 이미 내는 ChatGPT·Claude·Gemini·Grok 요금제를 그대로 쓰는 점이 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post500-diagram.webp>)
+![Image](image_e85e7fd3d43cdcdfc5f1d9d6.webp)
 
 에이전트를 여러 개 돌리다 보면 터미널 탭이 화면을 가득 채웁니다. 누가 일하고 있고 누가 멈췄는지 확인하는 일만으로도 피곤해지지 않으십니까? 원본 글은 Orca나 Herdr를 쓰는 사람 중 조금 더 채팅에 가깝고 쉬운 인터페이스를 원하는 사람에게 OpenBot을 권했습니다. 브라우저·컴퓨터 사용 연동이 번거롭다는 불만도 함께 언급했습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["agent","phone-automation","mcp"]
 series: ["AI Harness"]
 description: "agent-iphone permite controlar iPhones reales desde Linux, macOS o Windows mediante CLI y MCP, usando marcas numeradas para identificar elementos en pantalla y evitar estimar coordenadas. Ofrece conexión USB o Wi-Fi, funciona sin jailbreak ni hardware adicional y prioriza la seguridad con controles de solo lectura, permisos explícitos e intervención humana en autenticaciones y operaciones financieras."
-featured_image: "https://cybecho.github.io/covers/post504-diagram.webp"
+featured_image: "image_b5421603c238589e97fabca7.webp"
 notion_id: "4301bab9-e3f8-8125-b91b-e3fa33be4a58"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-8125-b91b-e3fa33be4a58"
 - 실제 iPhone을 Linux에서 USB나 Wi-Fi로 제어하는 CLI와 MCP 서버가 공개됐습니다.
 - 화면 요소를 번호 표식으로 바꿔 에이전트가 좌표 추측 없이 탭하게 합니다.
 - 기본값은 읽기 전용이고 인증과 금융 동작에는 사람 개입 장치가 있습니다!
-![Image](<https://cybecho.github.io/covers/post504-diagram.webp>)
+![Image](image_b5421603c238589e97fabca7.webp)
 
 AI 에이전트에게 실제 폰을 맡기려면 보통 Mac과 Xcode, 개발자 계정부터 떠오르지 않으신가요? 이 프로젝트는 그 전제를 정면으로 부정합니다. iOS 27 이상 실제 iPhone이나 iPad를 Linux, macOS, Windows에서 USB 또는 루트 없는 Wi-Fi CoreDevice 연결로 제어한다고 소개합니다. 탈옥도, WebDriverAgent도, 추가 하드웨어도 필요 없다고 명시합니다!
 

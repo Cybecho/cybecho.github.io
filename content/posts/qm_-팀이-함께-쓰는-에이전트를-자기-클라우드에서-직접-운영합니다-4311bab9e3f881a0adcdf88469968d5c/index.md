@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "qm은 Slack과 웹에서 팀이 함께 사용하는 셀프호스트 에이전트 하네스로, 사람·채널·공유 채팅별로 메모리와 파일, 권한, 샌드박스를 격리합니다. 코어와 Postgres를 자체 인프라에서 운영하고, Docker나 클라우드 템플릿으로 배포할 수 있으며, 기본 보안 설정은 Auto입니다. 다만 격리는 정식 멀티테넌트 보안 경계가 아닙니다."
-featured_image: "https://cybecho.github.io/covers/post511-diagram.webp"
+featured_image: "image_8d7b33dc662a3a5c93e1a0c5.webp"
 notion_id: "4311bab9-e3f8-81a0-adcd-f88469968d5c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-81a0-adcd-f88469968d5c"
 - Slack과 웹에서 팀이 함께 쓰는 멀티플레이어 에이전트 하네스가 공개됐습니다.
 - 사람과 채널, 공유 채팅마다 메모리와 파일, 권한이 격리된 스코프가 주어집니다.
 - 코어와 Postgres, 샌드박스를 자기 인프라에서 돌리는 셀프호스트 방식입니다!
-![Image](<https://cybecho.github.io/covers/post511-diagram.webp>)
+![Image](image_8d7b33dc662a3a5c93e1a0c5.webp)
 
 GitHub 저장소: [https://github.com/yc-software/qm](https://github.com/yc-software/qm)
 

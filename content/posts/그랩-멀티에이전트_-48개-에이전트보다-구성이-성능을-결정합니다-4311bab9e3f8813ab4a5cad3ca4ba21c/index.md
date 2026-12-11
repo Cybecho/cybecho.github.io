@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "멀티에이전트 개발의 성능은 에이전트 수보다 역할 구성과 운영 설계에 달려 있습니다. Claude Code는 에이전트를 실행하는 도구이며, 인지 부하를 줄이려면 역할 설계, Context 사용량 최적화, 안정적인 운영과 시행착오 반영이 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post514-diagram.webp"
+featured_image: "image_e80824642c6564e68f9b1b66.webp"
 notion_id: "4311bab9-e3f8-813a-b4a5-cad3ca4ba21c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-813a-b4a5-cad3ca4ba21c"
 - 그랩의 멀티에이전트 운영 노하우를 다룬 무료 웨비나가 2025년 12월 8일 월요일 20시부터 21시 30분까지 열렸습니다.
 - 핵심 전제는 Claude Code가 에이전트가 아니라 에이전트를 실행하는 에이전틱 코딩 도구라는 점입니다.
 - 48개 에이전트와 함께하는 개발 워크플로우와 인지 부하를 줄이는 시스템 설계가 주제로 다뤄졌습니다!
-![Image](<https://cybecho.github.io/covers/post514-diagram.webp>)
+![Image](image_e80824642c6564e68f9b1b66.webp)
 
 에이전트를 많이 돌리면 개발이 빨라질 거라고 기대한 적이 있으신가요? 그런데 막상 여러 개를 함께 굴리면 무엇을 시켜야 할지부터 헷갈리기 시작한다는 점이, 이 웨비나의 출발점이었습니다! 숫자만 보면 대단해 보이지만, 실제로 어떻게 굴리는지가 더 궁금해지는 주제입니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","mcp"]
 series: ["AI Harness"]
 description: "Monid의 Free Social API는 하나의 키로 레딧·틱톡·유튜브 데이터를 무료로 읽을 수 있게 하며, 시간당 50회와 하루 200회의 소셜 호출 한도가 있습니다. 카드 등록 없이 시작할 수 있지만 상한을 넘으면 유료 호출당 과금으로 전환되므로 한도와 잔액을 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post506-diagram.webp"
+featured_image: "image_1b238fcafd78f3ba8995a96b.webp"
 notion_id: "4301bab9-e3f8-81e3-a937-d35d8f275672"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-81e3-a937-d35d8f275672"
 - Free Social API는 Monid가 내놓은 레딧·틱톡·유튜브 무료 읽기 창구입니다.
 - 무료 조건은 시간당 50회, 하루 200회까지로 상한이 분명합니다.
 - 카드 등록 없이 시작할 수 있지만, 무제한 무료는 아닙니다!
-![Image](<https://cybecho.github.io/covers/post506-diagram.webp>)
+![Image](image_1b238fcafd78f3ba8995a96b.webp)
 
 요즘 뜨는 게시물과 후킹 문구를 보려면 플랫폼마다 들어가서 눈으로 훑어야 합니다. 그 일을 AI 에이전트에게 맡길 수 있다면 어떨까요? 원본 글은 Free Social API를 에이전트에게 던져주라고 소개했고, 구매 카드 등록 없이 무료라고 강조했습니다. 영상에도 구독이 없다는 문구와 취소선 처리된 Pro 요금제가 등장했습니다.
 

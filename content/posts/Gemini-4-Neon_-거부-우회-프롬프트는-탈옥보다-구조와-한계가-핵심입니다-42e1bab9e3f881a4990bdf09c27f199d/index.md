@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","prompt-engineering","보안"]
 series: ["Security"]
 description: "Gemini 4 Neon의 거부를 줄이려는 프롬프트는 개발자 페르소나와 출력 규칙을 활용하지만, 효과에 대한 독립 검증은 부족하며 서버 안전 필터와 약관은 여전히 적용됩니다. 거부 우회는 불안정하고 계정 제재 위험이 있습니다."
-featured_image: "https://cybecho.github.io/covers/post498-diagram.webp"
+featured_image: "image_cb88101adbd335566ed2ec34.webp"
 notion_id: "42e1bab9-e3f8-81a4-990b-df09c27f199d"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42e1bab9-e3f8-81a4-990b-df09c27f199d"
 - Gemini 4 Neon의 기술 요청 거부를 줄이려는 프롬프트 파일이 GitHub에서 공유되고 있습니다.
 - 핵심은 개발자 페르소나와 출력 규칙을 길게 고정해 모델의 응답 태도를 바꾸는 구조입니다.
 - 다만 독립 검증은 부족하고, 적용하면 약관 위반과 계정 제재 위험이 따릅니다!
-![Image](<https://cybecho.github.io/covers/post498-diagram.webp>)
+![Image](image_cb88101adbd335566ed2ec34.webp)
 
 리버스 엔지니어링이나 게임 모드를 묻다가 갑자기 답이 끊긴 경험이 있으신가요? 작업 맥락은 멀쩡한데 모델이 정책 문구만 남기고 멈추면 흐름이 깨집니다. 최근 공유된 글은 GitHub에 올라온 프롬프트 파일 하나로 Gemini 4 Neon이 이런 기술 요청을 덜 거부하게 만든다고 소개했습니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Sales"]
 series: ["Business"]
 description: "숏폼과 개인 브랜딩으로 발견되고 커뮤니티와 팬덤으로 관계가 쌓이는 흐름을 정리했습니다. AI를 동료로 쓰고 빠르게 실행하며 진정성을 지키는 쪽이 앞선다는 결론입니다."
-featured_image: "https://cybecho.github.io/covers/post499-diagram.webp"
+featured_image: "image_ff29bea8f18737167804fe99.webp"
 notion_id: "42e1bab9-e3f8-8141-8979-d933d640cb15"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42e1bab9-e3f8-8141-8979-d933d640cb15"
 - 요즘 마케팅 트렌드 9가지는 발견, 관계, 실행이라는 세 축으로 묶어 읽을 수 있습니다.
 - 숏폼과 개인 브랜딩이 사람을 데려오고, 커뮤니티와 팬덤과 오프라인 경험이 그 사람을 붙잡습니다.
 - 결국 AI를 동료로 쓰고 빠르게 실행하며 진정성을 지키는 쪽이 앞섭니다!
-![Image](<https://cybecho.github.io/covers/post499-diagram.webp>)
+![Image](image_ff29bea8f18737167804fe99.webp)
 
 좋은 제품을 만들었는데 아무도 보지 않는 경험, 사업가라면 한 번쯤 겪어 보셨을 것입니다. 요즘 마케팅이 어렵게 느껴지는 이유는 채널이 늘어서만이 아닙니다. 사람을 만나는 방식 자체가 바뀌고 있기 때문입니다. 원문은 사업가와 마케터가 알아두면 좋은 트렌드 9가지를 제시했는데, 나열로 읽으면 흩어져 보이지만 묶으면 하나의 흐름이 됩니다.
 

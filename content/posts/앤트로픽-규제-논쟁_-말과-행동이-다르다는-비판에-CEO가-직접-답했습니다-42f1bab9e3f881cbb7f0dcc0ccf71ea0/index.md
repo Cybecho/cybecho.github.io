@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Claude","인사이트"]
 series: ["Business"]
 description: "앤트로픽 CEO 다리오 아모데이는 규제 지지와 실제 행동이 다르다는 비판에 대해, SB 1047에 조건부 지지와 수정안을 제안했으며 유출된 연방 법안 초안을 충분히 검토하지 않은 책임을 인정했습니다. 내부 위험 평가와 의무 감사 등 다섯 가지 규제 약속을 제시했지만, 진정성은 앞으로의 입법 행동과 로비 기록으로 검증해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post501-diagram.webp"
+featured_image: "image_3cfeaa14748c50f67d301f9f.webp"
 notion_id: "42f1bab9-e3f8-81cb-b7f0-dcc0ccf71ea0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "42f1bab9-e3f8-81cb-b7f0-dcc0ccf71ea0"
 - 앤트로픽은 말과 행동이 다르다는 비판에 최고경영자 다리오 아모데이가 직접 긴 답글로 반박했습니다.
 - 핵심 쟁점은 캘리포니아 SB 1047부터 유출된 연방 법안 초안까지, 규제 지지와 실제 로비가 어긋났는가입니다.
 - 답글은 실수를 인정하면서도 정치적으로 가능한 가장 강한 규제를 밀어 왔다는 주장입니다!
-![Image](<https://cybecho.github.io/covers/post501-diagram.webp>)
+![Image](image_3cfeaa14748c50f67d301f9f.webp)
 
 안전을 말하는 회사가 정작 안전 법안 앞에서는 한발 물러선다면 어떻게 봐야 할까요? 2026년 12월 7일, 다리오 아모데이는 그런 비판에 직접 답글을 올렸습니다. 연재가 전한 내용과 공개 보도를 맞춰 보면, 논쟁은 한 번의 실수가 아니라 3년에 걸친 규제 싸움의 기록에 가깝습니다.
 

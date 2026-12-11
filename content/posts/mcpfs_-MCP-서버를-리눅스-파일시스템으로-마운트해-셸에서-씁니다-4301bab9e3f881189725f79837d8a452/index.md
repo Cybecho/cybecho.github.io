@@ -5,7 +5,7 @@ draft: false
 tags: ["mcp","agent","Infra"]
 series: ["AI Harness"]
 description: "mcpfs는 MCP 서버를 리눅스 파일시스템으로 마운트해 도구를 실행 가능한 스크립트로, 자원과 스킬을 일반 파일로 제공하므로 셸에서 MCP 기능을 바로 사용할 수 있습니다. 여러 서버를 하나의 마운트에서 통합할 수 있지만, 개발자 데모이므로 신뢰하는 서버에서만 사용해야 하며 일부 대화형 기능은 지원하지 않습니다."
-featured_image: "https://cybecho.github.io/covers/post505-diagram.webp"
+featured_image: "image_169e8ad36acf5120069236d4.webp"
 notion_id: "4301bab9-e3f8-8118-9725-f79837d8a452"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-8118-9725-f79837d8a452"
 - mcpfs는 MCP 서버를 리눅스 파일시스템으로 마운트해 도구와 자원을 파일처럼 다루게 합니다.
 - 도구는 실행 가능한 스크립트가 되고, 자원과 스킬은 일반 파일로 열립니다.
 - 호스트 클라이언트를 새로 짜지 않고 셸 도구로 MCP를 쓰는 발상이 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post505-diagram.webp>)
+![Image](image_169e8ad36acf5120069236d4.webp)
 
 MCP 서버를 하나 붙일 때마다 호스트와 클라이언트 배선이 귀찮았던 적 있으신가요? 같은 기능을 REST API로도 만들고 MCP로도 만들어야 하고, 터미널에서는 결국 `curl`로 부르게 됩니다. 오픈AI가 공개한 mcpfs는 이 배선을 파일시스템으로 바꿔 버립니다.
 

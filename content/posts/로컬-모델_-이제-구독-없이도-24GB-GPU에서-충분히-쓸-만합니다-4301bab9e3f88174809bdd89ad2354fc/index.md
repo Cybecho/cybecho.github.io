@@ -5,7 +5,7 @@ draft: false
 tags: ["local-llm","AI","인사이트"]
 series: ["Self-Hosted AI"]
 description: "Qwen3.8-27B와 Inkling 2 Mini가 양자화와 8비트 KV 캐시로 24GB GPU에서 20만 토큰 넘는 문맥을 쓰는 구조를 정리했습니다. 약 1,000달러대 소비자용 GPU로 시작할 수 있지만 병렬 실행과 속도 한계도 함께 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post507-diagram.webp"
+featured_image: "image_608babd7585c8d755502c1a1.webp"
 notion_id: "4301bab9-e3f8-8174-809b-dd89ad2354fc"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-8174-809b-dd89ad2354fc"
 - Qwen3.8-27B와 Inkling 2 Mini가 양자화하면 24GB GPU에서 돌아간다고 합니다.
 - 8비트 KV 캐시로 20만 토큰이 넘는 문맥을 쓸 수 있다고 합니다.
 - 약 1,000달러대 소비자용 GPU로 시작할 수 있는 로컬 추론 시대가 열렸습니다!
-![Image](<https://cybecho.github.io/covers/post507-diagram.webp>)
+![Image](image_608babd7585c8d755502c1a1.webp)
 
 매달 구독료를 내면서도 정작 쓰는 모델은 몇 가지로 정해져 있지 않으신가요? 이 에세이는 Qwen3.8-27B가 나온 뒤 유료 구독 사용을 줄인 경험을 전합니다. 로컬 모델이 어느 수준까지 왔는지, 어디까지가 한계인지 정리했습니다! 구독료는 매달 나가는데 정작 무거운 작업은 가끔만 맡기는 분이라면, 한 번쯤 따져볼 만한 선택지입니다.
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","skill"]
 series: ["AI Harness"]
 description: "Gemini 4 Neon 개발팀 구성에 활용할 GitHub 저장소 19개가 스킬, 브라우저, 안드로이드, UI, 비전, 문서 분야로 소개됐으며, 확인된 항목은 Gemini CLI와 에이전트 스킬이다. Gemini CLI의 현재 지원 범위와 모델 호환성을 README에서 확인하고, 실제 사용 환경에 맞는 도구부터 시험하는 것이 좋다."
-featured_image: "https://cybecho.github.io/covers/post510-diagram.webp"
+featured_image: "image_1030e8a4e6d2984b3595e806.webp"
 notion_id: "4301bab9-e3f8-815a-ae94-db3f19fc5e56"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4301bab9-e3f8-815a-ae94-db3f19fc5e56"
 - Gemini 4 Neon 사용자를 위해 스킬과 브라우저, 안드로이드, UI, 비전, 문서 분야의 GitHub 저장소 19개를 모은 글이 공유됐습니다.
 - 첫 항목은 터미널에서 Gemini를 쓰는 `Gemini CLI`이며, 에이전트가 사람처럼 코딩하게 돕는 에이전트 스킬도 소개됐습니다.
 - 13단계 플레이북 원문은 이번에 직접 읽지 못했으니, 확인된 항목만 근거로 정리했습니다!
-![Image](<https://cybecho.github.io/covers/post510-diagram.webp>)
+![Image](image_1030e8a4e6d2984b3595e806.webp)
 
 GitHub 저장소: [https://github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
 

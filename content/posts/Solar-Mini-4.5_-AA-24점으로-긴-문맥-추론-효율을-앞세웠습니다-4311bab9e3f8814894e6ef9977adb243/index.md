@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["Self-Hosted AI"]
 description: "Solar Mini 4.5는 34억이 아닌 340억 파라미터 중 토큰마다 30억 개를 사용하는 MoE 구조와 하이브리드 어텐션으로 긴 문맥 처리의 효율을 높였습니다. B200에서 초당 458토큰을 기록하고 입력 100만 토큰당 0.10달러로, 성능과 비용 면에서 경쟁력을 보이지만 환각률도 고려해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post512-diagram.webp"
+featured_image: "image_15eefba62ddaf76431944398.webp"
 notion_id: "4311bab9-e3f8-8148-94e6-ef9977adb243"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-8148-94e6-ef9977adb243"
 - 업스테이지 Solar Mini 4.5가 12월 3일 API로 공개됐고, AA 종합 지수 24점으로 한국 AI 연구소 모델 중 최고를 기록했습니다.
 - 전체 340억 파라미터 중 토큰마다 30억 개만 쓰는 MoE 구조에 하이브리드 어텐션을 얹었습니다.
 - B200 한 장에서 6만 4천 토큰 입력 기준 초당 458토큰을 내며 가격도 입력 100만 토큰당 0.10달러입니다!
-![Image](<https://cybecho.github.io/covers/post512-diagram.webp>)
+![Image](image_15eefba62ddaf76431944398.webp)
 
 긴 문서를 통째로 넣어 달라고 하면 모델이 느려지거나 비싸진 경험이 있으신가요? 이 모델은 긴 문맥을 싸고 빠르게 처리하는 쪽으로 구조 자체를 설계했다는 설명입니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "sleepytoken은 남은 AI 구독 사용량으로 메모와 TODO의 밀린 일을 밤새 진행하는 도구입니다. AI 에이전트가 한도에 걸리면 진행 메모를 남겨 다른 에이전트가 이어받고, 결과는 파일이나 브랜치와 아침 보고서로 확인할 수 있습니다. 사용 전에는 CLI 로그인, PC 전원 유지, 추가 과금 설정 해제를 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post515-diagram.webp"
+featured_image: "image_c44b97fa8f39e52ede010817.webp"
 notion_id: "4311bab9-e3f8-8140-9701-f51269e5a228"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4311bab9-e3f8-8140-9701-f51269e5a228"
 - AI 구독료를 내고 남은 사용량을 자는 동안 밀린 일에 써먹는 도구 sleepytoken이 소개됐습니다.
 - 메모와 TODO, 이전 에이전트 대화에서 미뤄둔 아이디어를 골라 명세를 만들고 구현까지 진행합니다.
 - 한 에이전트가 한도에 걸리면 진행 메모를 남겨 다른 에이전트가 이어받는 방식으로 밤새 일을 돌립니다!
-![Image](<https://cybecho.github.io/covers/post515-diagram.webp>)
+![Image](image_c44b97fa8f39e52ede010817.webp)
 
 GitHub 저장소: [https://github.com/erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 
