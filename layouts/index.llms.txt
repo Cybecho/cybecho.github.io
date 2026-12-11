@@ -12,10 +12,13 @@
 
 {{ .Site.Params.subtitle }}
 
+각 글(`/posts/<slug>/`)과 아카이브(`/archives/<slug>/`)는 같은 경로의 `index.md`로도 제공됩니다. AI 에이전트는 글 URL 끝에 `index.md`를 붙여 제목, canonical URL, 날짜, 시리즈, 태그, 요약, 본문 Markdown을 읽을 수 있습니다.
+
 ## 안내
 
 - [홈]({{ $base }}): 최신 글 목록
 - [Sitemap]({{ $base }}sitemap.xml): 색인용 canonical URL 목록
+- 글 Markdown 원문: 글 또는 아카이브 URL 끝에 `index.md`를 붙입니다. 예: `{{ $base }}posts/<slug>/index.md`
 - [RSS]({{ $base }}index.xml): 최신 글 피드
 - [시리즈]({{ $base }}series/): 주제별 글 모음
 - [아카이브]({{ $base }}archives/): 프로젝트와 주요 작업물
@@ -29,7 +32,7 @@
 - [아카이브]({{ $base }}archives/): 프로젝트 및 주요 작업물 허브
 {{ range $archives }}
 {{- $title := replace (replace .Title "[" "［") "]" "］" -}}
-{{- $line := .Params.description | default .Summary | plainify | replaceRE `\s+` " " -}}
+{{- $line := .Params.description | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " -}}
 {{- $line = strings.TrimSpace $line | truncate 140 -}}
 {{- $line = replace (replace $line "[" "［") "]" "］" -}}
 {{- $tags := "" -}}
@@ -42,7 +45,7 @@
 ## 글
 {{ range $posts }}
 {{- $title := replace (replace .Title "[" "［") "]" "］" -}}
-{{- $line := .Params.description | default .Summary | plainify | replaceRE `\s+` " " -}}
+{{- $line := .Params.description | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " -}}
 {{- $line = strings.TrimSpace $line | truncate 140 -}}
 {{- $line = replace (replace $line "[" "［") "]" "］" -}}
 {{- $tags := "" -}}

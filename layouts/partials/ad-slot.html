@@ -1,0 +1,42 @@
+{{- $ads := site.Params.ads -}}
+{{- $name := .name | default "" -}}
+{{- $client := "" -}}
+{{- $slot := "" -}}
+{{- if $ads -}}
+  {{- $client = $ads.adsenseClient | default "" | strings.TrimSpace -}}
+  {{- if eq $name "top" -}}
+    {{- $slot = $ads.slotTop | default "" | strings.TrimSpace -}}
+  {{- else if eq $name "bottom" -}}
+    {{- $slot = $ads.slotBottom | default "" | strings.TrimSpace -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $ads $ads.enabled $client $slot -}}
+<div class="ad-slot" aria-label="광고">
+  <span class="ad-slot-label">광고</span>
+  <ins class="adsbygoogle"
+    style="display:block"
+    data-ad-client="{{ $client }}"
+    data-ad-slot="{{ $slot }}"
+    data-ad-format="auto"
+    data-full-width-responsive="true"></ins>
+</div>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<style>
+  .ad-slot {
+    min-height: 280px;
+    overflow: hidden;
+    margin: 12px 0;
+    border: 1px solid #eeeeee;
+    background: #fafafa;
+  }
+  .ad-slot-label {
+    display: block;
+    font-family: Georgia, Palatino, "Times New Roman", serif;
+    font-size: 9pt;
+    color: #888888;
+    padding: 2px 6px;
+  }
+</style>
+{{- end -}}

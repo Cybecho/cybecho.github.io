@@ -110,6 +110,22 @@ test('external asset warnings keep good body and force retry without advancing t
  const last=await syncNotionDatabase(args);assert.equal(last.skipped,1);assert.equal(attempts,3);assert.equal(last.asset_warnings,0);
 });
 
+test('affiliate registry and go adapter survive a successful sync', async t => {
+ const f=fixture(t);
+ const files=[
+  ['data/affiliates.yaml','slug: placeholder-coupang\nenabled: false\n'],
+  ['content/go/_content.gotmpl','{{ .AddPage }}\n'],
+  ['content/go/_index.md','---\ntitle: go\n---\n'],
+ ];
+ for (const [rel,body] of files) {
+  const file=path.join(f.root,rel);
+  fs.mkdirSync(path.dirname(file),{recursive:true});
+  fs.writeFileSync(file,body);
+ }
+ await syncNotionDatabase({...f,notion:client([page()]),databaseId:'db',renderer,logger});
+ for (const [rel,body] of files) assert.equal(fs.readFileSync(path.join(f.root,rel),'utf8'),body);
+ assert.equal(fs.existsSync(path.join(f.root,'content/posts/go')),false);
+});
 test('static pages outside content/posts survive a successful sync', async t => {
  const f=fixture(t);
  const privacy=path.join(f.root,'content/privacy.md');

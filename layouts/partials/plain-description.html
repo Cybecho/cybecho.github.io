@@ -1,0 +1,11 @@
+{{- $desc := "" -}}
+{{- with .Params.description -}}
+  {{- $desc = . | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- end -}}
+{{- if not $desc -}}
+  {{- $summary := .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- if $summary -}}
+    {{- $desc = $summary -}}
+  {{- end -}}
+{{- end -}}
+{{- return $desc -}}

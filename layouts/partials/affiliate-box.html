@@ -1,0 +1,122 @@
+{{- $page := . -}}
+{{- if and $page.IsPage (or (eq $page.Section "posts") (eq $page.Section "archives")) -}}
+{{- $pageSlug := "" -}}
+{{- with $page.File -}}
+  {{- $pageSlug = .TranslationBaseName -}}
+  {{- if or (eq $pageSlug "index") (eq $pageSlug "_index") -}}
+    {{- $pageSlug = path.Base (path.Dir .Path) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pageTags := slice -}}
+{{- with $page.Params.tags -}}
+  {{- $raw := . -}}
+  {{- if not (reflect.IsSlice .) -}}{{- $raw = slice . -}}{{- end -}}
+  {{- range $raw -}}
+    {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
+    {{- if $label -}}{{- $pageTags = $pageTags | append $label -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $pageSeries := slice -}}
+{{- with $page.Params.series -}}
+  {{- $raw := . -}}
+  {{- if not (reflect.IsSlice .) -}}{{- $raw = slice . -}}{{- end -}}
+  {{- range $raw -}}
+    {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
+    {{- if $label -}}{{- $pageSeries = $pageSeries | append $label -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $matched := slice -}}
+{{- $seen := slice -}}
+{{- range hugo.Data.affiliates -}}
+  {{- if and (eq .enabled true) (lt (len $matched) 3) -}}
+    {{- $item := . -}}
+    {{- $slug := printf "%s" $item.slug | strings.TrimSpace -}}
+    {{- $url := printf "%s" $item.url | strings.TrimSpace -}}
+    {{- $urlBad := findRE `[[:space:]"'<>\\]` $url -}}
+    {{- if and $slug (hasPrefix $url "https://") (not $urlBad) (not (in $seen $slug)) -}}
+      {{- $wanted := slice -}}
+      {{- with $item.post_slugs -}}
+        {{- range . -}}
+          {{- $id := printf "%s" . | strings.TrimSpace -}}
+          {{- if $id -}}{{- $wanted = $wanted | append $id -}}{{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $itemSeries := slice -}}
+      {{- with $item.series -}}
+        {{- range . -}}
+          {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
+          {{- if $label -}}{{- $itemSeries = $itemSeries | append $label -}}{{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $itemTags := slice -}}
+      {{- with $item.tags -}}
+        {{- range . -}}
+          {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
+          {{- if $label -}}{{- $itemTags = $itemTags | append $label -}}{{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $seriesHit := intersect $itemSeries $pageSeries -}}
+      {{- $tagHit := intersect $itemTags $pageTags -}}
+      {{- if or (in $wanted $pageSlug) (gt (len $seriesHit) 0) (gt (len $tagHit) 0) -}}
+        {{- $seen = $seen | append $slug -}}
+        {{- $matched = $matched | append $item -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $matched -}}
+<aside class="affiliate-box" aria-label="제휴 링크">
+  <p class="affiliate-kicker">관련 자료</p>
+  <ul class="affiliate-list">
+    {{- range $matched }}
+    {{- $slug := printf "%s" .slug | strings.TrimSpace -}}
+    <li>
+      <a href="{{ printf "/go/%s/" $slug | relURL }}" rel="sponsored noopener noreferrer" target="_blank">{{ .title }}</a>
+      {{- with (printf "%s" .description | strings.TrimSpace) }}
+      <span class="affiliate-desc">{{ . }}</span>
+      {{- end }}
+      {{- with (printf "%s" .disclosure | strings.TrimSpace) }}
+      <span class="affiliate-item-note">{{ . }}</span>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ul>
+  <p class="affiliate-disclosure">이 영역의 제휴 링크를 통해 구매가 이루어지면 소정의 수수료를 제공받을 수 있습니다. <a href="{{ "/privacy/" | relURL }}">개인정보처리방침</a></p>
+</aside>
+<style>
+  .affiliate-box {
+    font-family: Georgia, Palatino, "Times New Roman", serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #333333;
+    border-top: 1px solid #dddddd;
+    margin: 18px 0 8px;
+    padding-top: 10px;
+  }
+  .affiliate-kicker {
+    font-size: 9pt;
+    letter-spacing: 0.04em;
+    color: #666666;
+    margin: 0 0 6px;
+  }
+  .affiliate-list {
+    margin: 0 0 8px;
+    padding-left: 1.2em;
+  }
+  .affiliate-list li {
+    margin: 0 0 6px;
+  }
+  .affiliate-desc,
+  .affiliate-item-note {
+    display: block;
+    color: #555555;
+    font-size: 10pt;
+  }
+  .affiliate-disclosure {
+    font-size: 9pt;
+    color: #666666;
+    margin: 0;
+  }
+</style>
+{{- end -}}
+{{- end -}}

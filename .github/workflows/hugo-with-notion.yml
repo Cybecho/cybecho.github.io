@@ -42,15 +42,15 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
 
-      - name: Run regression tests
-        run: npm test
-
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
           # Last verified production build: Actions run 42788037284.
           hugo-version: '0.169.0'
           extended: true
+
+      - name: Run regression tests
+        run: npm test
 
       - name: Reject outdated production source
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -96,6 +96,37 @@ jobs:
           test -s public/privacy/index.html
           grep -q '개인정보처리방침' public/privacy/index.html
           grep -q 'privacy/' public/index.html
+          test -s public/llms.txt
+          grep -q 'index.md' public/llms.txt
+          test -n "$(find public/posts -name index.md -print -quit)"
+          test -n "$(find public/archives -name index.md -print -quit)"
+          ! grep -E '<loc>[^<]*/go/' public/sitemap.xml
+          ! grep -E '<loc>[^<]*/index\.md' public/sitemap.xml
+          ! grep -E '<loc>[^<]*\.md</loc>' public/sitemap.xml
+          test ! -d public/go
+          if grep -R --include='*.html' -l -e 'pagead2.googlesyndication.com' -e 'adsbygoogle' -e 'ad-slot' public >/dev/null; then
+            echo '::error::Ad markup rendered while ads.enabled is false.'
+            exit 1
+          fi
+          python3 - << 'PY'
+          import json, pathlib, re, sys
+          html = pathlib.Path("public/posts/윈도우-win-+-l-비활성화-하기/index.html").read_text(encoding="utf-8")
+          tags = re.findall(r"<meta\b[^>]*>", html)
+          key = r"(?:description|og:description|twitter:description)"
+          metas = [tag for tag in tags if re.search(rf"\b(?:name|property|itemprop)=(?:\"{key}\"|'{key}'|{key})(?![\w:-])", tag)]
+          if len(metas) < 4:
+              sys.exit(f"expected description metas, found {len(metas)}")
+          blob = "\n".join(metas)
+          if "&#34;" in blob or "&amp;#34;" in blob:
+              sys.exit("description meta still contains a broken quote entity")
+          scripts = re.findall(r"<script\b[^>]*ld\+json[^>]*>(.*?)</script>", html, re.S)
+          article = next((script for script in scripts if "BlogPosting" in script), "")
+          if not article or "&#34;" in article or "&amp;#34;" in article:
+              sys.exit("JSON-LD description still contains a broken quote entity")
+          parsed = json.loads(article)
+          if parsed.get("@type") != ["BlogPosting", "TechArticle"]:
+              sys.exit(f"unexpected JSON-LD type: {parsed.get('@type')}")
+          PY
           bytes=$(du -sb public | cut -f1)
           echo "Pages output: $bytes bytes" | tee -a "$GITHUB_STEP_SUMMARY"
           cat "$RUNNER_TEMP/asset-audit.json" >> "$GITHUB_STEP_SUMMARY"

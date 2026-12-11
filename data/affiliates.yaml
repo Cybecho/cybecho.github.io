@@ -1,0 +1,59 @@
+# Affiliate link registry.
+#
+# This file is the only source for /go/<slug>/ redirects and the post
+# recommendation box. Notion sync writes content/posts/ and
+# .notion_cache_git.json only, so entries here are never overwritten by sync.
+#
+# enabled: false entries are templates. They do not generate a redirect page
+# and do not appear on posts. Set enabled to true only after url is a real
+# https destination you have reviewed. Do not commit partner tracking ids
+# before that link is ready to publish.
+#
+# Required when enabled:
+#   slug        lowercase kebab-case, [a-z0-9-]
+#   title       link text
+#   partner     coupang, aliexpress, amazon, saas, official, or another label
+#   url         https URL with no spaces
+#   category    short grouping label sent with the affiliate_click event
+# Optional:
+#   description, disclosure, tags, series, post_slugs
+#
+# A post shows up to 3 enabled entries, in this file's order, when any of
+# these match: post_slugs (exact directory slug), series (case-insensitive),
+# or tags (case-insensitive).
+
+- slug: placeholder-coupang
+  title: "쿠팡 파트너스 예시 (비활성)"
+  description: "실제 쿠팡 파트너스 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
+  partner: coupang
+  url: ""
+  category: shopping
+  tags: []
+  series: []
+  post_slugs: []
+  disclosure: ""
+  enabled: false
+
+- slug: placeholder-aliexpress
+  title: "AliExpress 예시 (비활성)"
+  description: "실제 AliExpress 제휴 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
+  partner: aliexpress
+  url: ""
+  category: shopping
+  tags: []
+  series: []
+  post_slugs: []
+  disclosure: ""
+  enabled: false
+
+- slug: placeholder-amazon
+  title: "Amazon 예시 (비활성)"
+  description: "실제 Amazon 제휴 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
+  partner: amazon
+  url: ""
+  category: shopping
+  tags: []
+  series: []
+  post_slugs: []
+  disclosure: ""
+  enabled: false

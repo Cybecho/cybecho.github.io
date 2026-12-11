@@ -1,7 +1,7 @@
 {{- $.Scratch.Add "searchIndex" slice -}}
 {{- range where .Site.RegularPages "Type" "posts" -}}
   {{- $content := .Plain | htmlUnescape | plainify -}}
-  {{- $summary := .Description | default .Summary | plainify -}}
+  {{- $summary := .Description | default .Summary | plainify | htmlUnescape -}}
   {{- $tags := "" -}}
   {{- if .Params.tags -}}
     {{- $tags = delimit .Params.tags ", " -}}
