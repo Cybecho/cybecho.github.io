@@ -124,8 +124,23 @@ mainSections = ["posts"]
     tabWidth = 2
     guessSyntax = true
 
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "llms"]
+
+# Tag overlap for "관련 글". includeNewer is required so newer posts are linked too.
+[related]
+  includeNewer = true
+  threshold = 1
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
 
 [taxonomies]
   series = 'series'

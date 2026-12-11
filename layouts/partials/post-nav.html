@@ -1,0 +1,97 @@
+{{- $current := . -}}
+{{- if and $current.IsPage (or (eq $current.Section "posts") (eq $current.Section "archives")) $current.Site.Params.ShowPostNavLinks -}}
+{{- /* Default list order is date descending: Next is older, Prev is newer. */ -}}
+{{- $older := $current.NextInSection -}}
+{{- $newer := $current.PrevInSection -}}
+{{- $seriesBlocks := slice -}}
+{{- $seriesNames := slice -}}
+{{- with $current.Params.series -}}
+  {{- if reflect.IsSlice . -}}
+    {{- $seriesNames = . -}}
+  {{- else -}}
+    {{- $seriesNames = slice . -}}
+  {{- end -}}
+{{- end -}}
+{{- range $seriesNames -}}
+  {{- $name := . -}}
+  {{- if ne (trim (printf "%s" $name) " ") "" -}}
+    {{- $seriesPage := "" -}}
+    {{- range $key, $tax := site.Taxonomies.series -}}
+      {{- if and (not $seriesPage) (or (eq (lower $tax.Page.Title) (lower $name)) (eq (urlize $tax.Page.Title) (urlize $name)) (eq $key (urlize $name))) -}}
+        {{- $seriesPage = $tax.Page -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $seriesPosts := where site.RegularPages "Params.series" "intersect" (slice $name) -}}
+    {{- $seriesPosts = $seriesPosts.ByDate -}}
+    {{- $total := len $seriesPosts -}}
+    {{- /* Index assignment inside range is unreliable; keep it on the page store. */ -}}
+    {{- $current.Store.Set "seriesIndex" -1 -}}
+    {{- range $i, $sp := $seriesPosts -}}
+      {{- if eq $sp.Permalink $current.Permalink -}}
+        {{- $current.Store.Set "seriesIndex" $i -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $currentIndex := $current.Store.Get "seriesIndex" -}}
+    {{- $windowStart := 0 -}}
+    {{- $windowEnd := $total -}}
+    {{- if ge $currentIndex 0 -}}
+      {{- if gt $total 12 -}}
+        {{- $windowStart = sub $currentIndex 4 -}}
+        {{- if lt $windowStart 0 -}}{{- $windowStart = 0 -}}{{- end -}}
+        {{- $windowEnd = add $currentIndex 5 -}}
+        {{- if gt $windowEnd $total -}}{{- $windowEnd = $total -}}{{- end -}}
+      {{- end -}}
+    {{- else if gt $total 12 -}}
+      {{- $windowEnd = 8 -}}
+    {{- end -}}
+    {{- $links := slice -}}
+    {{- range $i, $sp := $seriesPosts -}}
+      {{- if and (ge $i $windowStart) (lt $i $windowEnd) (ne $sp.RelPermalink $current.RelPermalink) -}}
+        {{- $links = $links | append $sp -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $seriesBlocks = $seriesBlocks | append (dict "name" $name "page" $seriesPage "links" $links "total" $total) -}}
+  {{- end -}}
+{{- end -}}
+{{- $related := slice -}}
+{{- if $current.Params.tags -}}
+  {{- $pool := where site.RegularPages "Section" "in" (slice "posts" "archives") -}}
+  {{- range ($pool.Related $current) -}}
+    {{- if and (lt (len $related) 5) (ne .RelPermalink $current.RelPermalink) (or (eq .Section "posts") (eq .Section "archives")) -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if or $older $newer $seriesBlocks $related -}}
+<nav class="post-nav" aria-label="다른 글">
+  <div class="www_sectiontitle">다른 글</div>
+  <div class="www_text">
+    {{- with $older }}
+    <p class="post-nav-prev"><strong>이전 글:</strong> <a rel="prev" href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="post-nav-date">({{ .Date.Format "2006-01-02" }})</span></p>
+    {{- end }}
+    {{- with $newer }}
+    <p class="post-nav-next"><strong>다음 글:</strong> <a rel="next" href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="post-nav-date">({{ .Date.Format "2006-01-02" }})</span></p>
+    {{- end }}
+    {{- range $seriesBlocks }}
+    <p class="post-nav-series"><strong>시리즈:</strong>
+      {{- if .page }}
+      <a href="{{ .page.RelPermalink }}">{{ .name }}</a>
+      {{- else }}
+      {{ .name }}
+      {{- end }}
+      <span class="post-nav-date">({{ .total }}편)</span>
+    </p>
+    {{- range .links }}
+    <p class="post-nav-series-link"><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="post-nav-date">({{ .Date.Format "2006-01-02" }})</span></p>
+    {{- end }}
+    {{- end }}
+    {{- if $related }}
+    <p><strong>관련 글</strong></p>
+    {{- range $related }}
+    <p class="post-nav-related"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+    {{- end }}
+    {{- end }}
+  </div>
+</nav>
+{{- end }}
+{{- end }}

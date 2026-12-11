@@ -1,0 +1,33 @@
+{{- /*
+  Absolute image URL for og:image / twitter:image / JSON-LD.
+  A raw "#" in a slug is a URL fragment, so clients request only the path
+  before it (e.g. /posts/c) and 404. Encode "#" before absURL, and again on
+  resource permalinks that still contain a raw "#".
+*/ -}}
+{{- $page := .Page -}}
+{{- $src := printf "%s" (.Src | default "") -}}
+{{- $url := "" -}}
+{{- if ne (trim $src " ") "" -}}
+  {{- $encodedSrc := replace $src "#" "%23" -}}
+  {{- $encodedSrc = replace $encodedSrc " " "%20" -}}
+  {{- if or (strings.HasPrefix $src "http://") (strings.HasPrefix $src "https://") -}}
+    {{- $url = $encodedSrc | absURL -}}
+  {{- else if strings.HasPrefix $src "/" -}}
+    {{- /* Root-relative paths are joined after encoding so "#" is not a fragment. */ -}}
+    {{- $url = $encodedSrc | absURL -}}
+  {{- else -}}
+    {{- /* Page-bundle permalinks percent-encode "#"; resource .Permalink does not, and drops the path after it. */ -}}
+    {{- $base := $page.Permalink -}}
+    {{- if and $base (not (strings.HasSuffix $base "/")) -}}
+      {{- $base = printf "%s/" $base -}}
+    {{- end -}}
+    {{- with $page.Resources.GetMatch $src -}}
+      {{- $url = printf "%s%s" $base .Name -}}
+    {{- else -}}
+      {{- $url = printf "%s%s" $base $encodedSrc -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $url = replace $url "#" "%23" -}}
+  {{- $url = replace $url " " "%20" -}}
+{{- end -}}
+{{- return $url -}}

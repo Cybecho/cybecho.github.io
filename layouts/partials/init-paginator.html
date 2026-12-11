@@ -1,0 +1,22 @@
+{{- /*
+  Paginate before <head> renders. Hugo's .Permalink stays on page 1 for every
+  pager, so canonical / og:url / JSON-LD need the pager URL while the paginator
+  already exists. List templates must reuse .Paginator instead of calling
+  .Paginate again (the first call is cached and a second call errors).
+*/ -}}
+{{- if .IsHome -}}
+  {{- $pager := .Paginate (where site.RegularPages "Type" "posts") -}}
+  {{- .Store.Set "seoPaged" $pager.PageNumber -}}
+{{- else if eq .Kind "term" -}}
+  {{- $plural := "" -}}
+  {{- with .Data.Plural }}{{ $plural = . }}{{ end -}}
+  {{- if or (eq .Type "tags") (eq $plural "tags") (eq .Section "tags") -}}
+    {{- $pager := .Paginate .Pages -}}
+    {{- .Store.Set "seoPaged" $pager.PageNumber -}}
+  {{- end -}}
+{{- else if and (eq .Kind "section") (ne .Section "posts") (ne .Section "archives") -}}
+  {{- if .Pages -}}
+    {{- $pager := .Paginate .Pages -}}
+    {{- .Store.Set "seoPaged" $pager.PageNumber -}}
+  {{- end -}}
+{{- end -}}

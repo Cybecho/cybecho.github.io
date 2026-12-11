@@ -1,86 +1,115 @@
+{{- partial "init-paginator.html" . -}}
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
 <html lang="ko">
 
 <head>
-    {{/* 설명 폴백: 글 설명 → 페이지 요약 → 사이트 부제 */}}
-    {{- $desc := .Site.Params.subtitle -}}
-    {{- if .Description -}}
-        {{- $desc = .Description -}}
-    {{- else if and (not .IsHome) .IsPage -}}
-        {{- $desc = .Summary | plainify | strings.Chomp | truncate 160 -}}
+    {{- $isArticle := and .IsPage (or (eq .Section "posts") (eq .Section "archives")) -}}
+    {{- $isPostsRedirect := and (eq .Kind "section") (eq .Section "posts") -}}
+    {{- $pageNum := 1 -}}
+    {{- $pageURL := .Permalink -}}
+    {{- if .Store.Get "seoPaged" -}}
+        {{- $pageNum = .Paginator.PageNumber -}}
+        {{- $pageURL = .Paginator.URL | absURL -}}
+    {{- end -}}
+    {{- if $isPostsRedirect -}}
+        {{- $pageURL = "/" | absURL -}}
+    {{- end -}}
+    {{/* 설명 폴백: 프론트매터 description → 본문 요약(plain text) → 사이트 부제 */}}
+    {{- $desc := "" -}}
+    {{- with .Params.description -}}
+        {{- $desc = . | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- end -}}
+    {{- if not $desc -}}
+        {{- $summary := .Summary | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
+        {{- if $summary -}}
+            {{- $desc = $summary | truncate 160 -}}
+        {{- else -}}
+            {{- $desc = .Site.Params.subtitle | plainify | strings.TrimSpace -}}
+        {{- end -}}
     {{- end -}}
     {{/* 대표 이미지: featured_image → 본문 첫 이미지 → 작가 아바타 폴백 */}}
     {{- $img := "" -}}
     {{- if .Params.featured_image -}}
-        {{- $featured := .Params.featured_image -}}
-        {{- if or (strings.HasPrefix $featured "http://") (strings.HasPrefix $featured "https://") (strings.HasPrefix $featured "/") -}}
-            {{- $img = $featured | absURL -}}
-        {{- else -}}
-            {{- with .Resources.GetMatch $featured -}}
-                {{- $img = .Permalink -}}
-            {{- else -}}
-                {{- $img = $featured | absURL -}}
-            {{- end -}}
-        {{- end -}}
+        {{- $img = partial "image-url.html" (dict "Page" . "Src" .Params.featured_image) -}}
     {{- else if .IsPage -}}
         {{- $matches := findRESubmatch `<img[^>]*src="([^"]+)"` .Content -}}
         {{- if $matches -}}
-            {{- $src := index (index $matches 0) 1 -}}
-            {{- if or (strings.HasPrefix $src "http://") (strings.HasPrefix $src "https://") (strings.HasPrefix $src "/") -}}
-                {{- $img = $src | absURL -}}
-            {{- else -}}
-                {{- with .Resources.GetMatch $src -}}
-                    {{- $img = .Permalink -}}
-                {{- else -}}
-                    {{- $img = $src | absURL -}}
-                {{- end -}}
-            {{- end -}}
+            {{- $img = partial "image-url.html" (dict "Page" . "Src" (index (index $matches 0) 1)) -}}
         {{- end -}}
     {{- end -}}
     {{- if not $img -}}
-        {{- if .Site.Params.author.avatar -}}
-            {{- $img = .Site.Params.author.avatar | absURL -}}
+        {{- with .Site.Params.author.avatar -}}
+            {{- $img = partial "image-url.html" (dict "Page" $ "Src" .) -}}
         {{- end -}}
+    {{- end -}}
+    {{- $socialTitle := .Site.Title -}}
+    {{- $docTitle := .Site.Title -}}
+    {{- if not .IsHome -}}
+        {{- $socialTitle = .Title -}}
+        {{- $docTitle = printf "%s - %s" .Title .Site.Title -}}
+    {{- end -}}
+    {{- if gt $pageNum 1 -}}
+        {{- $socialTitle = printf "%s – %d페이지" $socialTitle $pageNum -}}
+        {{- if .IsHome -}}
+            {{- $docTitle = $socialTitle -}}
+        {{- else -}}
+            {{- $docTitle = printf "%s – %d페이지 - %s" .Title $pageNum .Site.Title -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $schemaName := $socialTitle -}}
+    {{- if $isArticle -}}
+        {{- $schemaName = .Title -}}
     {{- end -}}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+    <title>{{ $docTitle | htmlEscape }}</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="{{ $desc }}">
+    <meta name="description" content="{{ $desc | htmlEscape }}">
     <meta name="author" content="{{ .Site.Params.author.name }}">
     <meta name="keywords" content="{{ if .Params.tags }}{{ delimit .Params.tags ", " }}{{ else if .Site.Params.keywords }}{{ delimit .Site.Params.keywords ", " }}{{ else }}프로그래밍, 개발, 기술블로그, Hugo, GitHub{{ end }}">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="{{ .Permalink }}">
+    <meta name="robots" content="{{ if $isPostsRedirect }}noindex, follow{{ else }}index, follow{{ end }}">
+    {{- if $isPostsRedirect }}
+    <meta http-equiv="refresh" content="0; url={{ $pageURL | htmlEscape }}">
+    {{- end }}
+    <link rel="canonical" href="{{ $pageURL | htmlEscape }}">
+    {{- if .Store.Get "seoPaged" }}
+    {{- with .Paginator.Prev }}
+    <link rel="prev" href="{{ .URL | absURL }}">
+    {{- end }}
+    {{- with .Paginator.Next }}
+    <link rel="next" href="{{ .URL | absURL }}">
+    {{- end }}
+    {{- end }}
 
     <!-- Schema.org for Google -->
-    <meta itemprop="name" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-    <meta itemprop="description" content="{{ $desc }}">
+    <meta itemprop="name" content="{{ $socialTitle | htmlEscape }}">
+    <meta itemprop="description" content="{{ $desc | htmlEscape }}">
     {{ with $img }}
     <meta itemprop="image" content="{{ . }}">{{ end }}
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+    <meta property="og:title" content="{{ $socialTitle | htmlEscape }}">
     <meta property="og:description"
-        content="{{ $desc }}">
-    <meta property="og:type" content="{{ if .IsHome }}website{{ else if .IsPage }}article{{ else }}website{{ end }}">
-    <meta property="og:url" content="{{ .Permalink }}">
+        content="{{ $desc | htmlEscape }}">
+    <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ $pageURL | htmlEscape }}">
     <meta property="og:site_name" content="{{ .Site.Title }}">
     <meta property="og:locale" content="ko_KR">
     {{ with $img }}
     <meta property="og:image" content="{{ . }}">{{ end }}
-    {{ if .Date }}
+    {{ if and $isArticle .Date }}
     <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
-    {{ if .Lastmod }}
+    {{ if and $isArticle .Lastmod }}
     <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
     {{ with .Params.tags }}{{ range . }}
     <meta property="article:tag" content="{{ . }}">{{ end }}{{ end }}
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="{{ if $img }}summary_large_image{{ else }}summary{{ end }}">
-    <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+    <meta name="twitter:title" content="{{ $socialTitle | htmlEscape }}">
     <meta name="twitter:description"
-        content="{{ $desc }}">
+        content="{{ $desc | htmlEscape }}">
     {{ with $img }}
     <meta name="twitter:image" content="{{ . }}">{{ end }}
 
@@ -103,49 +132,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "{{ if .IsHome }}WebSite{{ else }}{{ if eq .Type "posts" }}BlogPosting{{ else }}WebPage{{ end }}{{ end }}",
-    "name": "{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}",
-    "headline": "{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}",
-    "description": "{{ $desc }}",
-    "url": "{{ .Permalink }}",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "{{ .Permalink }}"
-    },
-    {{ if eq .Type "posts" }}
-    "author": {
-      "@type": "Person",
-      "name": "{{ .Site.Params.author.name }}",
-      "url": "{{ .Site.BaseURL }}"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "{{ .Site.Title }}",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "{{ .Site.Params.author.avatar | absURL }}"
-      }
-    },
-    "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
-    "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
-    {{ with $img }}
-    "image": "{{ . }}",
-    {{ end }}
-    {{ if .Params.tags }}
-    "keywords": [{{ range $i, $tag := .Params.tags }}{{ if $i }}, {{ end }}"{{ $tag }}"{{ end }}],
-    {{ end }}
-    {{ end }}
-    "inLanguage": "ko-KR",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "{{ .Site.Title }}",
-      "url": "{{ .Site.BaseURL }}"
-    }
-  }
-  </script>
+    {{- partial "schema.html" (dict "Page" . "Desc" $desc "URL" $pageURL "Name" $schemaName "Image" $img "IsArticle" $isArticle "Skip" $isPostsRedirect) -}}
 
     <!-- Google Search Console Verification -->
     {{ with .Site.Params.googleSiteVerification }}

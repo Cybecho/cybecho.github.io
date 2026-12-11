@@ -7,9 +7,8 @@
       <p>{{ .Title }} 태그가 포함된 {{ len .Pages }}개의 글</p>
     </div>
 
-    <!-- 포스트 리스트 -->
-    {{ $pages := .Pages }}
-    {{ $paginator := .Paginate $pages }}
+    <!-- 포스트 리스트. Paginator는 baseof에서 먼저 만들어 둔다. -->
+    {{ $paginator := .Paginator }}
 
     {{ if $paginator.Pages }}
     <div class="www_sectiontitle">Posts</div>

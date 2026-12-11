@@ -1,0 +1,54 @@
+{{- $base := .Site.BaseURL -}}
+{{- $seriesRows := slice -}}
+{{- range $key, $tax := site.Taxonomies.series -}}
+  {{- $seriesRows = $seriesRows | append (dict "title" $tax.Page.Title "url" $tax.Page.Permalink "count" $tax.Count) -}}
+{{- end -}}
+{{- $seriesRows = sort $seriesRows "count" "desc" -}}
+{{- $archives := (where site.RegularPages "Section" "archives").ByDate.Reverse -}}
+{{- $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+# {{ .Site.Title }}
+
+> Hands-on engineering notes from {{ $base }}: homelab and self-hosted servers, hardware modding, Linux/Windows/macOS troubleshooting, and development and AI engineering guides. 홈랩·서버 구축, 하드웨어 개조, 리눅스/윈도우/macOS 트러블슈팅, 개발·AI 엔지니어링 실습을 다루는 한국어 기술 블로그입니다.
+
+{{ .Site.Params.subtitle }}
+
+## 안내
+
+- [홈]({{ $base }}): 최신 글 목록
+- [Sitemap]({{ $base }}sitemap.xml): 색인용 canonical URL 목록
+- [RSS]({{ $base }}index.xml): 최신 글 피드
+- [시리즈]({{ $base }}series/): 주제별 글 모음
+- [아카이브]({{ $base }}archives/): 프로젝트와 주요 작업물
+- [태그]({{ $base }}tags/): 주제 태그
+
+## 시리즈
+{{ range $seriesRows }}- [{{ .title }}]({{ .url }}): {{ .count }}편
+{{ end }}
+## 아카이브
+
+- [아카이브]({{ $base }}archives/): 프로젝트 및 주요 작업물 허브
+{{ range $archives }}
+{{- $title := replace (replace .Title "[" "［") "]" "］" -}}
+{{- $line := .Params.description | default .Summary | plainify | replaceRE `\s+` " " -}}
+{{- $line = strings.TrimSpace $line | truncate 140 -}}
+{{- $line = replace (replace $line "[" "［") "]" "］" -}}
+{{- $tags := "" -}}
+{{- with .Params.tags }}{{ $tags = delimit . ", " }}{{ end -}}
+{{- $note := .Date.Format "2006-01-02" -}}
+{{- with $tags }}{{ $note = printf "%s · tags: %s" $note . }}{{ end -}}
+{{- with $line }}{{ $note = printf "%s · %s" $note . }}{{ end -}}
+{{ printf "- [%s](%s): %s" $title .Permalink $note }}
+{{ end }}
+## 글
+{{ range $posts }}
+{{- $title := replace (replace .Title "[" "［") "]" "］" -}}
+{{- $line := .Params.description | default .Summary | plainify | replaceRE `\s+` " " -}}
+{{- $line = strings.TrimSpace $line | truncate 140 -}}
+{{- $line = replace (replace $line "[" "［") "]" "］" -}}
+{{- $tags := "" -}}
+{{- with .Params.tags }}{{ $tags = delimit . ", " }}{{ end -}}
+{{- $note := .Date.Format "2006-01-02" -}}
+{{- with $tags }}{{ $note = printf "%s · tags: %s" $note . }}{{ end -}}
+{{- with $line }}{{ $note = printf "%s · %s" $note . }}{{ end -}}
+{{ printf "- [%s](%s): %s" $title .Permalink $note }}
+{{ end }}
