@@ -1,0 +1,257 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+
+const repo = path.resolve(__dirname, '..');
+const hugo = process.env.HUGO_BINARY || 'hugo';
+const sourcePost = '윈도우-win-+-L-비활성화-하기';
+const publishedPost = '윈도우-win-+-l-비활성화-하기';
+
+function metaTags(html, key) {
+  const k = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(`<meta\\b(?=[^>]*\\b(?:name|property)=(?:"${k}"|'${k}'|${k}(?![\\w:-])))[^>]*>`, 'gi');
+  return html.match(re) || [];
+}
+
+function attr(tag, name) {
+  const match = tag.match(new RegExp(`\\b${name}=(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`));
+  assert.ok(match, tag);
+  return match[1] ?? match[2] ?? match[3];
+}
+
+function build(t, { ads = false } = {}) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'geo-test-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const content = path.join(root, 'content');
+  const data = path.join(root, 'data');
+  const dest = path.join(root, 'public');
+  fs.mkdirSync(path.join(content, 'go'), { recursive: true });
+  fs.mkdirSync(data);
+  fs.cpSync(path.join(repo, 'content/go/_content.gotmpl'), path.join(content, 'go/_content.gotmpl'));
+  fs.cpSync(path.join(repo, 'content/go/_index.md'), path.join(content, 'go/_index.md'));
+  fs.mkdirSync(path.join(content, 'posts', sourcePost), { recursive: true });
+  fs.cpSync(
+    path.join(repo, 'content/posts', sourcePost, 'index.md'),
+    path.join(content, 'posts', sourcePost, 'index.md')
+  );
+  fs.mkdirSync(path.join(content, 'posts/slug-only'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/slug-only/index.md'), `---
+title: "Slug only"
+date: 2024-02-02
+description: "Only the slug matches."
+tags: ["zzz"]
+---
+
+Slug only body.
+`);
+  fs.mkdirSync(path.join(content, 'posts/tag-page'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/tag-page/index.md'), `---
+title: "Tag page"
+date: 2024-03-03
+tags: ["Widgets"]
+---
+
+Tag page body.
+`);
+  fs.mkdirSync(path.join(content, 'posts/series-page'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/series-page/index.md'), `---
+title: "Series page"
+date: 2024-04-04
+series: ["Fixture Series"]
+tags: ["zzz"]
+---
+
+Series page body.
+`);
+  fs.mkdirSync(path.join(content, 'posts/quiet'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/quiet/index.md'), `---
+title: "Quiet page"
+date: 2024-05-05
+tags: ["zzz"]
+---
+
+Quiet body with "quotes".
+`);
+  fs.mkdirSync(path.join(content, 'archives'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'archives/sample-archive.md'), `---
+title: "Archive sample"
+date: 2024-06-06
+description: "Archive \\"quoted\\" summary."
+tags: ["zzz"]
+---
+
+Archive body with "quotes".
+`);
+  const entry = ({ slug, enabled = true, partner = 'official', tags = '["widgets"]', series = '[]', posts = '[]' }) => `- slug: ${slug}
+  title: "${slug}"
+  description: "Fixture link ${slug}."
+  partner: ${partner}
+  url: "https://www.rfc-editor.org/rfc/rfc9110"
+  category: docs
+  tags: ${tags}
+  series: ${series}
+  post_slugs: ${posts}
+  disclosure: ""
+  enabled: ${enabled}
+`;
+  fs.writeFileSync(path.join(data, 'affiliates.yaml'), [
+    entry({ slug: 'fixture-one', series: '["Fixture Series"]', posts: '["slug-only"]' }),
+    entry({ slug: 'fixture-two' }),
+    entry({ slug: 'fixture-three' }),
+    entry({ slug: 'fixture-four' }),
+    entry({ slug: 'fixture-off', enabled: false, partner: 'coupang', series: '["Fixture Series"]', posts: '["slug-only"]' }),
+  ].join('\n'));
+  const overlay = path.join(root, 'overlay.toml');
+  let overlayText = `dataDir = ${JSON.stringify(data)}\n`;
+  if (ads) {
+    overlayText += `[params.ads]
+enabled = true
+adsenseClient = "ca-pub-0000000000000000"
+slotTop = "1111111111"
+slotBottom = "2222222222"
+`;
+  }
+  fs.writeFileSync(overlay, overlayText);
+  execFileSync(hugo, [
+    '--source', repo,
+    '--contentDir', content,
+    '--destination', dest,
+    '--config', `${path.join(repo, 'hugo.toml')},${overlay}`,
+    '--gc', '--minify', '--buildFuture',
+  ], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  return dest;
+}
+
+test('placeholder affiliates stay disabled and unpublished', () => {
+  const text = fs.readFileSync(path.join(repo, 'data/affiliates.yaml'), 'utf8');
+  assert.equal((text.match(/^ {0,2}enabled:\s*false\s*$/gm) || []).length, 3);
+  assert.equal((text.match(/enabled:\s*true/g) || []).length, 0);
+  assert.doesNotMatch(text, /https?:\/\//);
+  assert.doesNotMatch(text, /subid|partner_id|tag=/i);
+});
+
+test('go redirects, markdown, ads, and description quotes', t => {
+  const pub = build(t);
+  const quoteHtml = fs.readFileSync(path.join(pub, 'posts', publishedPost, 'index.html'), 'utf8');
+  for (const key of ['description', 'og:description', 'twitter:description']) {
+    const tags = metaTags(quoteHtml, key);
+    assert.ok(tags.length >= 1, key);
+    for (const tag of tags) {
+      const content = attr(tag, 'content');
+      assert.equal(content.includes('&#34;'), false, tag);
+      assert.equal(content.includes('&amp;#34;'), false, tag);
+      assert.match(content, /Win \+ L/);
+      assert.match(content, /"/);
+    }
+  }
+  const scripts = [...quoteHtml.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map(match => match[1]);
+  assert.ok(scripts.length >= 1);
+  const article = scripts.map(raw => JSON.parse(raw)).find(item => item.description && String(item.description).includes('Win'));
+  assert.ok(article);
+  const articleRaw = scripts.find(raw => raw.includes('BlogPosting'));
+  assert.ok(articleRaw);
+  assert.equal(articleRaw.includes('&#34;'), false);
+  assert.equal(articleRaw.includes('&amp;#34;'), false);
+  assert.deepEqual(article['@type'], ['BlogPosting', 'TechArticle']);
+  assert.match(article.description, /"/);
+  assert.equal(article.speakable['@type'], 'SpeakableSpecification');
+  assert.ok(article.speakable.cssSelector.includes('.article-summary'));
+
+  const alternate = quoteHtml.match(/<link\b[^>]*type=(?:"text\/markdown"|'text\/markdown'|text\/markdown)[^>]*>/i);
+  assert.ok(alternate, quoteHtml.slice(0, 2500));
+  const href = attr(alternate[0], 'href');
+  assert.match(href, /\/index\.md$/);
+  const mdPath = path.join(pub, 'posts', publishedPost, 'index.md');
+  assert.equal(decodeURIComponent(new URL(href).pathname), `/posts/${publishedPost}/index.md`);
+  const mdBytes = fs.readFileSync(mdPath);
+  const md = new TextDecoder('utf-8', { fatal: true }).decode(mdBytes);
+  assert.match(md, new RegExp(`^# 윈도우 win \\+ L 비활성화 하기`));
+  const canonical = md.match(/^- Canonical: (\S+)/m);
+  assert.ok(canonical);
+  assert.equal(decodeURIComponent(canonical[1]), `https://cybecho.github.io/posts/${publishedPost}/`);
+  assert.match(md, /Published: 2023-11-02/);
+  assert.match(md, /Modified: /);
+  assert.match(md, /Series: .*Don't Hate Windows!/);
+  assert.match(md, /Tags: .*WINDOWS/);
+  assert.match(md, /Summary: .*Win \+ L/);
+  assert.match(md, /레지스트리/);
+  assert.doesNotMatch(md, /&#34;|&amp;#34;/);
+  assert.match(quoteHtml, /article-summary/);
+  assert.match(quoteHtml, /Markdown 원문/);
+
+  const archiveHtml = fs.readFileSync(path.join(pub, 'archives/sample-archive/index.html'), 'utf8');
+  const archiveMd = new TextDecoder('utf-8', { fatal: true }).decode(fs.readFileSync(path.join(pub, 'archives/sample-archive/index.md')));
+  assert.match(archiveHtml, /type=(?:"text\/markdown"|'text\/markdown'|text\/markdown)/);
+  assert.match(archiveMd, /Canonical: https:\/\/cybecho\.github\.io\/archives\/sample-archive\//);
+  assert.match(archiveMd, /Summary: .*quoted/);
+  assert.match(archiveMd, /Archive body with "quotes"/);
+  const archiveDesc = metaTags(archiveHtml, 'description').map(tag => attr(tag, 'content')).join('\n');
+  assert.equal(archiveDesc.includes('&#34;'), false);
+  assert.equal(archiveDesc.includes('&amp;#34;'), false);
+  assert.match(archiveDesc, /"/);
+
+  const slugHtml = fs.readFileSync(path.join(pub, 'posts/slug-only/index.html'), 'utf8');
+  assert.match(slugHtml, /affiliate-box/);
+  assert.match(slugHtml, /rel=(?:"sponsored noopener noreferrer"|'sponsored noopener noreferrer')/);
+  assert.match(slugHtml, /target=(?:"_blank"|'_blank'|_blank)\b/);
+  assert.match(slugHtml, /소정의 수수료를 제공받을 수 있습니다/);
+  assert.match(slugHtml, /\/privacy\//);
+  assert.deepEqual(slugHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/']);
+
+  const tagHtml = fs.readFileSync(path.join(pub, 'posts/tag-page/index.html'), 'utf8');
+  assert.deepEqual(tagHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/', '/go/fixture-two/', '/go/fixture-three/']);
+  const seriesHtml = fs.readFileSync(path.join(pub, 'posts/series-page/index.html'), 'utf8');
+  assert.deepEqual(seriesHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/']);
+  const quietHtml = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
+  assert.doesNotMatch(quietHtml, /affiliate-box/);
+  assert.doesNotMatch(quietHtml, /ad-slot|adsbygoogle|pagead2\.googlesyndication\.com/);
+
+  for (const slug of ['fixture-one', 'fixture-two', 'fixture-three', 'fixture-four']) {
+    assert.equal(fs.existsSync(path.join(pub, 'go', slug, 'index.html')), true, slug);
+  }
+  assert.equal(fs.existsSync(path.join(pub, 'go/fixture-off/index.html')), false);
+  const go = fs.readFileSync(path.join(pub, 'go/fixture-one/index.html'), 'utf8');
+  assert.match(go, /noindex,\s*nofollow/);
+  assert.match(go, /http-equiv=(?:"refresh"|'refresh'|refresh)/);
+  assert.match(go, /content=(?:"1;url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110"|'1;url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110')/);
+  assert.match(go, /gtag\("event",\s*"affiliate_click"/);
+  assert.match(go, /link_slug:\s*"fixture-one"/);
+  assert.match(go, /partner:\s*"official"/);
+  assert.match(go, /category:\s*"docs"/);
+  assert.match(go, /source_path:\s*document\.referrer/);
+  assert.match(go, /window\.location\.replace\(/);
+  assert.match(go, /https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110/);
+  assert.match(go, /rel=(?:"sponsored noopener noreferrer"|'sponsored noopener noreferrer')/);
+
+  const sitemap = fs.readFileSync(path.join(pub, 'sitemap.xml'), 'utf8');
+  execFileSync('python3', ['-c', 'import sys, xml.etree.ElementTree as ET; ET.parse(sys.argv[1])', path.join(pub, 'sitemap.xml')]);
+  assert.doesNotMatch(sitemap, /\/go\//);
+  assert.doesNotMatch(sitemap, /\/index\.md/);
+  assert.doesNotMatch(sitemap, /<loc>[^<]*\.md<\/loc>/);
+  assert.match(sitemap, /slug-only/);
+
+  const llms = fs.readFileSync(path.join(pub, 'llms.txt'), 'utf8');
+  assert.match(llms, /index\.md/);
+  assert.match(llms, /posts\/<slug>\/index\.md/);
+  assert.doesNotMatch(llms, /\/go\//);
+});
+
+test('enabled ad slots render a CLS-safe unit and disabled slots render nothing', t => {
+  const pub = build(t, { ads: true });
+  const html = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
+  assert.match(html, /pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-0000000000000000/);
+  assert.equal((html.match(/class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/g) || []).length, 2);
+  assert.match(html, /data-ad-slot=(?:"1111111111"|'1111111111'|1111111111)/);
+  assert.match(html, /data-ad-slot=(?:"2222222222"|'2222222222'|2222222222)/);
+  assert.match(html, /min-height:\s*280px/);
+  assert.match(html, /overflow:\s*hidden/);
+  assert.match(html, />광고</);
+  const quietOff = build(t);
+  const off = fs.readFileSync(path.join(quietOff, 'posts/quiet/index.html'), 'utf8');
+  assert.doesNotMatch(off, /ad-slot|adsbygoogle|pagead2\.googlesyndication\.com/);
+});

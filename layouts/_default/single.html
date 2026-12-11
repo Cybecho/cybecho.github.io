@@ -5,9 +5,14 @@
     <div class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</div>
     {{ end }}
 
+    {{ partial "article-summary.html" . }}
+    {{ partial "ad-slot.html" (dict "name" "top") }}
+
     <div class="www_text">
       {{ .Content }}
     </div>
+
+    {{ partial "ad-slot.html" (dict "name" "bottom") }}
 
     {{ if .Params.tags }}
     <div class="tag-container">
@@ -17,6 +22,7 @@
     </div>
     {{ end }}
 
+    {{ partial "affiliate-box.html" . }}
     {{ partial "post-nav.html" . }}
 
     <!-- Utterances 댓글 시스템 -->

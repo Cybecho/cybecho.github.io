@@ -8,7 +8,7 @@
 {{- if and $p.IsHome (le $pageNum 1) -}}
   {{- $type = "WebSite" -}}
 {{- else if .IsArticle -}}
-  {{- $type = "BlogPosting" -}}
+  {{- $type = slice "BlogPosting" "TechArticle" -}}
 {{- end -}}
 {{- $schema := dict
   "@context" "https://schema.org"
@@ -49,6 +49,10 @@
     {{- $modified = $published -}}
   {{- end -}}
   {{- $schema = merge $schema (dict
+    "speakable" (dict
+      "@type" "SpeakableSpecification"
+      "cssSelector" (slice ".article-summary" ".www_sectiontitle" ".archive-title")
+    )
     "author" (dict "@type" "Person" "name" $p.Site.Params.author.name "url" $p.Site.BaseURL)
     "publisher" (dict
       "@type" "Organization"
@@ -65,6 +69,9 @@
   {{- end -}}
   {{- with .Image -}}
     {{- $schema = merge $schema (dict "image" .) -}}
+  {{- end -}}
+  {{- with .Desc -}}
+    {{- $schema = merge $schema (dict "abstract" .) -}}
   {{- end -}}
   {{- $crumbs := slice (dict "name" "홈" "item" ("/" | absURL)) -}}
   {{- if eq $p.Section "archives" -}}

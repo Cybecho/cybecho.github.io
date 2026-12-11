@@ -5,6 +5,13 @@
 <head>
     {{- $isArticle := and .IsPage (or (eq .Section "posts") (eq .Section "archives")) -}}
     {{- $isPostsRedirect := and (eq .Kind "section") (eq .Section "posts") -}}
+    {{- $isGo := and .IsPage (eq .Section "go") -}}
+    {{- $robots := "index, follow" -}}
+    {{- if $isPostsRedirect -}}
+        {{- $robots = "noindex, follow" -}}
+    {{- else if eq .Section "go" -}}
+        {{- $robots = "noindex, nofollow" -}}
+    {{- end -}}
     {{- $pageNum := 1 -}}
     {{- $pageURL := .Permalink -}}
     {{- if .Store.Get "seoPaged" -}}
@@ -14,18 +21,14 @@
     {{- if $isPostsRedirect -}}
         {{- $pageURL = "/" | absURL -}}
     {{- end -}}
-    {{/* 설명 폴백: 프론트매터 description → 본문 요약(plain text) → 사이트 부제 */}}
-    {{- $desc := "" -}}
-    {{- with .Params.description -}}
-        {{- $desc = . | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{/* 설명 폴백: 프론트매터 description → 본문 요약 → 사이트 부제.
+        plainify 뒤 htmlUnescape만 쓰고, htmlEscape는 덧붙이지 않는다. */}}
+    {{- $desc := partial "plain-description.html" . -}}
+    {{- if and $desc (not .Params.description) -}}
+        {{- $desc = $desc | truncate 160 -}}
     {{- end -}}
     {{- if not $desc -}}
-        {{- $summary := .Summary | plainify | replaceRE `\s+` " " | strings.TrimSpace -}}
-        {{- if $summary -}}
-            {{- $desc = $summary | truncate 160 -}}
-        {{- else -}}
-            {{- $desc = .Site.Params.subtitle | plainify | strings.TrimSpace -}}
-        {{- end -}}
+        {{- $desc = .Site.Params.subtitle | plainify | htmlUnescape | strings.TrimSpace -}}
     {{- end -}}
     {{/* 대표 이미지: featured_image → 본문 첫 이미지 → 작가 아바타 폴백 */}}
     {{- $img := "" -}}
@@ -65,12 +68,15 @@
     <title>{{ $docTitle | htmlEscape }}</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="{{ $desc | htmlEscape }}">
+    <meta name="description" content="{{ $desc }}">
     <meta name="author" content="{{ .Site.Params.author.name }}">
     <meta name="keywords" content="{{ if .Params.tags }}{{ delimit .Params.tags ", " }}{{ else if .Site.Params.keywords }}{{ delimit .Site.Params.keywords ", " }}{{ else }}프로그래밍, 개발, 기술블로그, Hugo, GitHub{{ end }}">
-    <meta name="robots" content="{{ if $isPostsRedirect }}noindex, follow{{ else }}index, follow{{ end }}">
+    <meta name="robots" content="{{ $robots }}">
     {{- if $isPostsRedirect }}
     <meta http-equiv="refresh" content="0; url={{ $pageURL | htmlEscape }}">
+    {{- end }}
+    {{- if and $isGo (hasPrefix (printf "%s" .Params.target) "https://") }}
+    <meta http-equiv="refresh" content="1;url={{ .Params.target }}">
     {{- end }}
     <link rel="canonical" href="{{ $pageURL | htmlEscape }}">
     {{- if .Store.Get "seoPaged" }}
@@ -84,14 +90,14 @@
 
     <!-- Schema.org for Google -->
     <meta itemprop="name" content="{{ $socialTitle | htmlEscape }}">
-    <meta itemprop="description" content="{{ $desc | htmlEscape }}">
+    <meta itemprop="description" content="{{ $desc }}">
     {{ with $img }}
     <meta itemprop="image" content="{{ . }}">{{ end }}
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="{{ $socialTitle | htmlEscape }}">
     <meta property="og:description"
-        content="{{ $desc | htmlEscape }}">
+        content="{{ $desc }}">
     <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
     <meta property="og:url" content="{{ $pageURL | htmlEscape }}">
     <meta property="og:site_name" content="{{ .Site.Title }}">
@@ -109,7 +115,7 @@
     <meta name="twitter:card" content="{{ if $img }}summary_large_image{{ else }}summary{{ end }}">
     <meta name="twitter:title" content="{{ $socialTitle | htmlEscape }}">
     <meta name="twitter:description"
-        content="{{ $desc | htmlEscape }}">
+        content="{{ $desc }}">
     {{ with $img }}
     <meta name="twitter:image" content="{{ . }}">{{ end }}
 
@@ -125,6 +131,12 @@
     {{ with .OutputFormats.Get "JSON" }}
     <link href="{{ .Permalink }}" rel="alternate" type="application/json" title="{{ $.Site.Title }} Search Index">
     {{ end }}
+
+    {{- if $isArticle }}
+    {{- with .OutputFormats.Get "markdown" }}
+    <link rel="alternate" type="text/markdown" title="Markdown" href="{{ .Permalink }}">
+    {{- end }}
+    {{- end }}
 
     <!-- Google Fonts for Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,6 +161,28 @@
         gtag('config', '{{ . }}');
     </script>
     {{ end }}
+
+    {{- $ads := .Site.Params.ads -}}
+    {{- if and $ads $ads.enabled ($ads.adsenseClient | default "" | strings.TrimSpace) }}
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $ads.adsenseClient | strings.TrimSpace }}" crossorigin="anonymous"></script>
+    {{- end }}
+
+    {{- if and $isGo (hasPrefix (printf "%s" .Params.target) "https://") }}
+    <script>
+        (function () {
+            var targetUrl = {{ .Params.target | jsonify | safeJS }};
+            if (typeof gtag === "function") {
+                gtag("event", "affiliate_click", {
+                    link_slug: {{ .Params.link_slug | jsonify | safeJS }},
+                    partner: {{ .Params.partner | jsonify | safeJS }},
+                    category: {{ .Params.category | jsonify | safeJS }},
+                    source_path: document.referrer
+                });
+            }
+            window.location.replace(targetUrl);
+        })();
+    </script>
+    {{- end }}
 
     <!-- Include theme variables -->
     {{ partial "theme-vars.html" . }}

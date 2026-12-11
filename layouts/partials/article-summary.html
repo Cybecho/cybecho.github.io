@@ -1,0 +1,41 @@
+{{- $page := . -}}
+{{- if and $page.IsPage (or (eq $page.Section "posts") (eq $page.Section "archives")) -}}
+{{- $desc := partial "plain-description.html" $page -}}
+{{- if $desc -}}
+<aside class="article-summary">
+  <p class="article-summary-kicker">요약</p>
+  <p class="article-summary-text">{{ $desc }}</p>
+  {{- with $page.OutputFormats.Get "markdown" }}
+  <p class="article-summary-md"><a href="{{ .RelPermalink }}" type="text/markdown">Markdown 원문 (<code>index.md</code>)</a></p>
+  {{- end }}
+</aside>
+<style>
+  .article-summary {
+    font-family: Georgia, Palatino, "Times New Roman", serif;
+    font-size: 11pt;
+    line-height: 1.55;
+    color: #333333;
+    border-left: 3px solid #999999;
+    margin: 0 0 16px;
+    padding: 2px 12px;
+  }
+  .article-summary-kicker {
+    font-size: 9pt;
+    letter-spacing: 0.04em;
+    color: #666666;
+    margin: 0 0 4px;
+  }
+  .article-summary-text {
+    margin: 0 0 6px;
+  }
+  .article-summary-md {
+    margin: 0;
+    font-size: 9pt;
+    color: #666666;
+  }
+  .article-summary-md a {
+    color: #000080;
+  }
+</style>
+{{- end -}}
+{{- end -}}

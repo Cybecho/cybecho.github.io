@@ -1,5 +1,5 @@
 {{/* gotmplfmt-ignore-all */ -}}
-{{- /* Thin URLs stay out of the sitemap: single-post tags, the magic-search tool, and the /posts/ redirect. */ -}}
+{{- /* Thin URLs stay out of the sitemap: single-post tags, the magic-search tool, the /posts/ redirect, /go/ affiliate redirects, and Markdown alternates. */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -10,6 +10,12 @@
     {{- end -}}
     {{- $path := .RelPermalink | default "" -}}
     {{- if or (eq $path "/posts/") (eq $path "/posts") (eq $path "/magic-search/") (eq $path "/magic-search") -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- if or (eq .Section "go") (eq $path "/go") (eq $path "/go/") (hasPrefix $path "/go/") (in $path "/go/") -}}
+      {{- $include = false -}}
+    {{- end -}}
+    {{- if or (strings.HasSuffix $path ".md") (strings.HasSuffix $path ".md/") (in $path "/index.md") -}}
       {{- $include = false -}}
     {{- end -}}
     {{- if and $include (eq .Kind "section") (eq .Section "posts") -}}

@@ -79,6 +79,14 @@ mainSections = ["posts"]
     url = "https://www.reddit.com/user/HelloZOOO/"
     icon = "reddit"
 
+  # AdSense. Leave enabled false until client and slot ids are real.
+  # Empty ids render nothing: no box, no script.
+  [params.ads]
+    enabled = false
+    adsenseClient = ""
+    slotTop = ""
+    slotBottom = ""
+
 [menu]
   [[menu.main]]
     identifier = "posts"
@@ -130,8 +138,21 @@ mainSections = ["posts"]
   isPlainText = true
   notAlternative = true
 
+# Agent-readable Markdown beside each post HTML page (index.md).
+# Weight stays above HTML so the canonical permalink remains the HTML page.
+[mediaTypes."text/markdown"]
+  suffixes = ["md"]
+
+[outputFormats.Markdown]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = false
+  weight = 30
+
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
+  page = ["HTML"]
 
 # Tag overlap for "관련 글". includeNewer is required so newer posts are linked too.
 [related]
@@ -148,3 +169,16 @@ mainSections = ["posts"]
 
 [build]
   writeStats = true
+
+# Posts and archives only. Cascade replaces outputs, so HTML stays in the list.
+[[cascade]]
+  outputs = ["HTML", "Markdown"]
+  [cascade.target]
+    kind = "page"
+    path = "/posts/**"
+
+[[cascade]]
+  outputs = ["HTML", "Markdown"]
+  [cascade.target]
+    kind = "page"
+    path = "/archives/**"

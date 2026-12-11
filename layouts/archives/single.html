@@ -35,10 +35,6 @@
     </div>
     {{ end }}
     
-    {{ if .Description }}
-    <p class="archive-description">{{ .Description }}</p>
-    {{ end }}
-    
     {{ if .Params.tags }}
     <div class="archive-tags">
       {{ range .Params.tags }}
@@ -48,10 +44,16 @@
     {{ end }}
   </header>
 
+  {{ partial "article-summary.html" . }}
+  {{ partial "ad-slot.html" (dict "name" "top") }}
+
   <!-- 콘텐츠 섹션 -->
   <div class="archive-content">
     {{ .Content }}
   </div>
+
+  {{ partial "ad-slot.html" (dict "name" "bottom") }}
+  {{ partial "affiliate-box.html" . }}
 
   <!-- TOC 토글 버튼 (좁은 화면에서만 보임) -->
   {{ if .TableOfContents }}

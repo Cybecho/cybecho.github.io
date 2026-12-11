@@ -1,0 +1,33 @@
+{{/* Redirect pages for enabled data/affiliates.yaml entries. Not a Notion-synced path. */}}
+{{- range hugo.Data.affiliates -}}
+  {{- if eq .enabled true -}}
+    {{- $slug := printf "%s" .slug | strings.TrimSpace -}}
+    {{- $url := printf "%s" .url | strings.TrimSpace -}}
+    {{- $partner := printf "%s" .partner | strings.TrimSpace -}}
+    {{- $category := printf "%s" .category | strings.TrimSpace -}}
+    {{- $title := printf "%s" .title | strings.TrimSpace -}}
+    {{- $slugOK := findRE `^[a-z0-9]+(?:-[a-z0-9]+)*$` $slug -}}
+    {{- $urlBad := findRE `[[:space:]"'<>\\]` $url -}}
+    {{- $urlOK := and (hasPrefix $url "https://") (not $urlBad) -}}
+    {{- if and $slugOK $urlOK $partner $category $title -}}
+      {{- $page := dict
+        "kind" "page"
+        "path" $slug
+        "title" $title
+        "sitemap" (dict "disable" true)
+        "dates" (dict "date" (time.AsTime "2026-12-11T00:00:00Z"))
+        "params" (dict
+          "target" $url
+          "partner" $partner
+          "category" $category
+          "link_slug" $slug
+          "description" (printf "%s" .description | strings.TrimSpace)
+          "disclosure" (printf "%s" .disclosure | strings.TrimSpace)
+        )
+      -}}
+      {{- $.AddPage $page -}}
+    {{- else -}}
+      {{- warnf "Skipping enabled affiliate %q: need a kebab-case slug, title, partner, category, and an https URL." $slug -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

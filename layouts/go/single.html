@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="content-box">
+  <main role="main" class="main-content">
+    <div class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</div>
+    <div class="www_text">
+      <p>잠시 후 이동하지 않으면 아래 링크를 눌러 주세요.</p>
+      {{- if hasPrefix (printf "%s" .Params.target) "https://" }}
+      <p><a href="{{ .Params.target }}" rel="sponsored noopener noreferrer">{{ .Title }}</a></p>
+      {{- end }}
+      {{- with .Params.description }}
+      <p>{{ . }}</p>
+      {{- end }}
+      {{- with .Params.disclosure }}
+      <p>{{ . }}</p>
+      {{- end }}
+      <p>이 영역의 제휴 링크를 통해 구매가 이루어지면 소정의 수수료를 제공받을 수 있습니다. <a href="{{ "/privacy/" | relURL }}">개인정보처리방침</a></p>
+    </div>
+  </main>
+</div>
+{{ end }}
