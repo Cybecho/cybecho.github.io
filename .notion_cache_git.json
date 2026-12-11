@@ -12820,6 +12820,78 @@
     "status": "published",
     "asset_warnings": 1
   },
+  "4301bab9-e3f8-815a-ae94-db3f19fc5e56": {
+    "last_edited_time": "2026-12-11T00:39:00.000Z",
+    "title": "Gemini 4 Neon: 19개 저장소로 AI 개발팀을 꾸리는 방법",
+    "slug": "Gemini-4-Neon_-19개-저장소로-AI-개발팀을-꾸리는-방법-4301bab9e3f8815aae94db3f19fc5e56",
+    "tags": [
+      "AI",
+      "agent",
+      "skill"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "04ef1428955bbf75c24e3dfa809809f3d123f2ec934bea64ccb83679716191cd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4301bab9-e3f8-8174-809b-dd89ad2354fc": {
+    "last_edited_time": "2026-12-11T00:39:00.000Z",
+    "title": "로컬 모델: 이제 구독 없이도 24GB GPU에서 충분히 쓸 만합니다",
+    "slug": "로컬-모델_-이제-구독-없이도-24GB-GPU에서-충분히-쓸-만합니다-4301bab9e3f88174809bdd89ad2354fc",
+    "tags": [
+      "local-llm",
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "ea5227e081146677d43c3b219f7db7c6bb89efa72cc0cea49f0aae1787826441",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4301bab9-e3f8-8180-acef-e2a231a94ece": {
+    "last_edited_time": "2026-12-11T00:39:00.000Z",
+    "title": "Cloudflare 무료 플랜: 한국 트래픽 우회는 유료로도 안 풀립니다",
+    "slug": "Cloudflare-무료-플랜_-한국-트래픽-우회는-유료로도-안-풀립니다-4301bab9e3f88180acefe2a231a94ece",
+    "tags": [
+      "Infra",
+      "Util",
+      "인사이트"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "74ca2e18c4693798bcac1b692464c9f650ca14c071c6cdf9e51654bd9b0e365a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4301bab9-e3f8-81e3-8889-fda1caf71e06": {
+    "last_edited_time": "2026-12-11T00:39:00.000Z",
+    "title": "수학·코딩 AI 올인: RSI 자기 개선 사이클이 이유입니다",
+    "slug": "수학·코딩-AI-올인_-RSI-자기-개선-사이클이-이유입니다-4301bab9e3f881e38889fda1caf71e06",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "b8a60adc599e4c99e792828515080e7762388a1b8880f2726f492bd18887a28e",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4301bab9-e3f8-81e3-a937-d35d8f275672": {
     "last_edited_time": "2026-12-10T00:36:00.000Z",
     "title": "Monid Free Social API: 에이전트가 레딧·틱톡·유튜브를 하루 200회까지 무료로 읽습니다",
@@ -12834,6 +12906,114 @@
     ],
     "has_content": true,
     "content_hash": "44455112395428f5116805f257100682095b0a477bea81cdb71efd5012554df1",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-813a-b4a5-cad3ca4ba21c": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "그랩 멀티에이전트: 48개 에이전트보다 구성이 성능을 결정합니다",
+    "slug": "그랩-멀티에이전트_-48개-에이전트보다-구성이-성능을-결정합니다-4311bab9e3f8813ab4a5cad3ca4ba21c",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "3740ae079a3b2844c11064bedcc4928f2d1eaff801b37180eac6dd5ad20d2182",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-8140-9701-f51269e5a228": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "sleepytoken: 자는 동안 남은 AI 사용량으로 밀린 일을 처리합니다",
+    "slug": "sleepytoken_-자는-동안-남은-AI-사용량으로-밀린-일을-처리합니다-4311bab9e3f881409701f51269e5a228",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "d18fa98ae337ecc8eca421c1659320a33b18fad6b011878e6327073e759307c6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-8148-94e6-ef9977adb243": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "Solar Mini 4.5: AA 24점으로 긴 문맥 추론 효율을 앞세웠습니다",
+    "slug": "Solar-Mini-4.5_-AA-24점으로-긴-문맥-추론-효율을-앞세웠습니다-4311bab9e3f8814894e6ef9977adb243",
+    "tags": [
+      "AI",
+      "local-llm",
+      "인사이트"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "56b1be5cd7a9b440ffb2b50e4446c1fa53affa4a1447664236e71b2fbdc9eab4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-8151-8cbd-d8b32a71013e": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "피클 + Paseo + ngrok: 집 PC를 클라우드 에이전트에 연결했습니다",
+    "slug": "피클-+-Paseo-+-ngrok_-집-PC를-클라우드-에이전트에-연결했습니다-4311bab9e3f881518cbdd8b32a71013e",
+    "tags": [
+      "AI",
+      "agent",
+      "Util"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "a52b0a96c5f23211d773683914b064db830aa56bd66a9284ca1f2c9a0523490b",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-81a0-adcd-f88469968d5c": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "qm: 팀이 함께 쓰는 에이전트를 자기 클라우드에서 직접 운영합니다",
+    "slug": "qm_-팀이-함께-쓰는-에이전트를-자기-클라우드에서-직접-운영합니다-4311bab9e3f881a0adcdf88469968d5c",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "7dba12e8c7006a3545a079c4625f5baf4fd28e51ba92f3a9e6604bd58e691509",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4311bab9-e3f8-81ab-9e5a-f8305b54b496": {
+    "last_edited_time": "2026-12-11T00:40:00.000Z",
+    "title": "ComfyUI-MangaScreen: 일러스트를 선명한 흑백 만화 원고로 바꿉니다",
+    "slug": "ComfyUI-MangaScreen_-일러스트를-선명한-흑백-만화-원고로-바꿉니다-4311bab9e3f881ab9e5af8305b54b496",
+    "tags": [
+      "AI",
+      "image-generation",
+      "생성형 이미지"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "155523413528a07600793bdfb900805ffa3261999a493cfa825f1237a83dc191",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
