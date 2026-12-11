@@ -165,9 +165,9 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
-    # Keep the job alive longer than deploy-pages' 20-minute sync budget.
+    # Both 10-minute deploy-pages attempts fit inside this job budget.
     timeout-minutes: 30
     needs: build
     permissions:
@@ -187,7 +187,15 @@ jobs:
           }
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
         with:
-          # Default 600000 ms (10 minutes) aborted run 897 in syncing_files.
-          timeout: 1200000
+          # actions/deploy-pages clamps any timeout above 600000 ms (10 minutes).
+          timeout: 600000
+      - name: Retry GitHub Pages deployment
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          # Same hard cap. Covers a deploy cancelled while stalled in syncing_files.
+          timeout: 600000
