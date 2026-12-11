@@ -58,6 +58,20 @@ async function validImageFile(file) {
   } catch { return false; }
 }
 
+// pipeline() can reject a size-limit or abort while createWriteStream's open
+// is still queued on the fs threadpool. That open creates the .part file and
+// only afterwards emits 'close'. Unlink after 'close', before this promise settles.
+function closeWriteStream(stream) {
+  if (!stream || stream.closed) return Promise.resolve();
+  return new Promise((resolve) => {
+    stream.once('close', resolve);
+    if (!stream.destroyed) {
+      if (stream.listenerCount('error') === 0) stream.on('error', () => {});
+      stream.destroy();
+    }
+  });
+}
+
 async function downloadImage(imageUrl, imagePath, options = {}) {
   const timeoutMs = options.timeoutMs ?? 30000;
   const maxBytes = options.maxBytes ?? 32 * 1024 * 1024;
@@ -67,6 +81,7 @@ async function downloadImage(imageUrl, imagePath, options = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   let assetHost;
+  let writeStream;
 
   async function request(url, redirects) {
     assetHost = url.hostname;
@@ -94,7 +109,10 @@ async function downloadImage(imageUrl, imagePath, options = {}) {
       bytes += chunk.length;
       callback(bytes > maxBytes ? new Error('Image exceeds size limit') : null, chunk);
     } });
-    await pipeline(response, limiter, fs.createWriteStream(temporary, { flags: 'wx' }), { signal: controller.signal });
+    writeStream = fs.createWriteStream(temporary, { flags: 'wx', ...(options.fs ? { fs: options.fs } : {}) });
+    // Destroy emits 'error' again after a late open. Keep it handled once pipeline has settled.
+    if (writeStream.listenerCount('error') === 0) writeStream.on('error', () => {});
+    await pipeline(response, limiter, writeStream, { signal: controller.signal });
     if (!bytes) throw new Error('Empty image response');
     // MIME is advisory: some CDNs label real images as HTML, while error pages
     // can claim image/png. Decode bounded image bytes before accepting either.
@@ -111,7 +129,11 @@ async function downloadImage(imageUrl, imagePath, options = {}) {
     if (assetHost) error.asset_host = assetHost;
     throw error;
   }
-  finally { clearTimeout(timer); fs.rmSync(temporary, { force: true }); }
+  finally {
+    clearTimeout(timer);
+    await closeWriteStream(writeStream);
+    fs.rmSync(temporary, { force: true });
+  }
 }
 
 function createRenderer(notion, options = {}) {
