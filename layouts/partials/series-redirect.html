@@ -1,0 +1,15 @@
+{{- /*
+  /series/ai/ is a thin taxonomy (the old "AI" label). Send it to the live
+  AI Harness series, which is the active technical-guide hub. Korean series
+  paths that no longer exist are static HTML redirects, not this partial.
+*/ -}}
+{{- $url := "" -}}
+{{- if and (eq .Kind "term") (eq .Section "series") (eq (urlize .Title) "ai") -}}
+  {{- $url = "/series/ai-harness/" | absURL -}}
+  {{- range $key, $tax := site.Taxonomies.series -}}
+    {{- if or (eq $key "ai-harness") (eq (urlize $tax.Page.Title) "ai-harness") -}}
+      {{- $url = $tax.Page.Permalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

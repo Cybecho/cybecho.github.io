@@ -80,12 +80,13 @@ mainSections = ["posts"]
     icon = "reddit"
 
   # AdSense site verification loads whenever adsenseClient is set.
-  # Manual slots stay off until enabled is true and slot ids are real.
+  # Manual units are the verified cybecho-post-top / cybecho-post-bottom slots.
+  # They stay off while AdSense review is still "Getting ready".
   [params.ads]
     enabled = false
     adsenseClient = "ca-pub-7635338746258204"
-    slotTop = ""
-    slotBottom = ""
+    slotTop = "1974794049"
+    slotBottom = "7035549038"
 
 [menu]
   [[menu.main]]

@@ -19,6 +19,14 @@
 {{- $pages = $pages | first $limit -}}
 {{- end -}}
 {{- $rssFeedDescription := .Site.Params.rssFeedDescription | default "summary" -}}
+{{- $lastBuild := now -}}
+{{- $buildPages := where site.RegularPages "Section" "ne" "go" -}}
+{{- with first 1 $buildPages.ByDate.Reverse -}}
+  {{- $candidate := index . 0 -}}
+  {{- if and $candidate.Date (not $candidate.Date.IsZero) -}}
+    {{- $lastBuild = $candidate.Date -}}
+  {{- end -}}
+{{- end -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -29,8 +37,8 @@
     <language>{{ site.Language.LanguageCode }}</language>{{ with .Site.Params.author.email }}
     <managingEditor>{{.}}{{ with $.Site.Params.author.name }} ({{.}}){{end}}</managingEditor>{{end}}{{ with .Site.Params.author.email }}
     <webMaster>{{.}}{{ with $.Site.Params.author.name }} ({{.}}){{end}}</webMaster>{{end}}{{ with .Site.Copyright }}
-    <copyright>{{.}}</copyright>{{end}}{{ if not .Date.IsZero }}
-    <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
+    <copyright>{{.}}</copyright>{{end}}
+    <lastBuildDate>{{ $lastBuild.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
     {{- with .OutputFormats.Get "RSS" -}}
     {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
     {{- end -}}
@@ -40,11 +48,13 @@
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{ with .Site.Params.author.email }}<author>{{.}}{{ with $.Site.Params.author.name }} ({{.}}){{end}}</author>{{end}}
-      <guid>{{ .Permalink }}</guid>
-      {{ if eq $rssFeedDescription "summary"}}
-      <description>{{ .Summary | html }}</description>
-      {{ else if (eq $rssFeedDescription "full")}}
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      {{ if eq $rssFeedDescription "full" }}
       <description>{{ .Content | html }}</description>
+      {{ else if eq $rssFeedDescription "summary" }}
+      {{- $itemDesc := partial "plain-description.html" . -}}
+      {{- if not $itemDesc }}{{ $itemDesc = .Title }}{{ end }}
+      <description>{{ $itemDesc | html }}</description>
       {{ else }} {{ errorf "Error in RSS feed generation %q" .Path }}
       {{ end }}
     </item>

@@ -38,7 +38,7 @@
     {{ if .Params.tags }}
     <div class="archive-tags">
       {{ range .Params.tags }}
-      <span class="archive-tag">#{{ . }}</span>
+      <a href="/tags/{{ . | urlize }}/" class="archive-tag">#{{ . }}</a>
       {{ end }}
     </div>
     {{ end }}
@@ -52,7 +52,6 @@
     {{ .Content }}
   </div>
 
-  {{ partial "ad-slot.html" (dict "name" "bottom") }}
   {{ partial "affiliate-box.html" . }}
 
   <!-- TOC 토글 버튼 (좁은 화면에서만 보임) -->
@@ -103,6 +102,7 @@
     </div>
   </div>
 
+  {{ partial "ad-slot.html" (dict "name" "bottom") }}
   {{ partial "post-nav.html" . }}
 
   <!-- 댓글 섹션 -->
@@ -247,7 +247,9 @@
   margin-bottom: 2rem;
 }
 
+a.archive-tag,
 .archive-tag {
+  text-decoration: none;
   background: var(--tertiary-bg);
   color: var(--primary-color);
   padding: 0.3rem 0.8rem;
@@ -284,7 +286,8 @@
   scroll-margin-top: 120px;
 }
 
-.archive-content h1 { font-size: 2rem; }
+.archive-content h1,
+.archive-content h2.md-h1 { font-size: 2rem; }
 .archive-content h2 { font-size: 1.6rem; }
 .archive-content h3 { font-size: 1.4rem; }
 .archive-content h4 { font-size: 1.2rem; }
@@ -443,7 +446,8 @@
     font-size: 0.95rem;
   }
   
-  .archive-content h1 { font-size: 1.6rem; }
+  .archive-content h1,
+  .archive-content h2.md-h1 { font-size: 1.6rem; }
   .archive-content h2 { font-size: 1.4rem; }
   .archive-content h3 { font-size: 1.2rem; }
 }

@@ -53,7 +53,7 @@
       "@type" "SpeakableSpecification"
       "cssSelector" (slice ".article-summary" ".www_sectiontitle" ".archive-title")
     )
-    "author" (dict "@type" "Person" "name" $p.Site.Params.author.name "url" $p.Site.BaseURL)
+    "author" (dict "@type" "Person" "name" $p.Site.Params.author.name "url" (printf "%sabout/" $p.Site.BaseURL))
     "publisher" (dict
       "@type" "Organization"
       "name" $p.Site.Title
@@ -64,8 +64,10 @@
     "wordCount" $p.WordCount
     "articleSection" $articleSection
   ) -}}
-  {{- with $p.Params.tags -}}
-    {{- $schema = merge $schema (dict "keywords" .) -}}
+  {{- if $p.Params.tags -}}
+    {{- $schema = merge $schema (dict "keywords" $p.Params.tags) -}}
+  {{- else if $p.Site.Params.keywords -}}
+    {{- $schema = merge $schema (dict "keywords" $p.Site.Params.keywords) -}}
   {{- end -}}
   {{- with .Image -}}
     {{- $schema = merge $schema (dict "image" .) -}}
@@ -93,6 +95,33 @@
 <script type="application/ld+json">{{ $schema | jsonify (dict "indent" "  ") | safeJS }}</script>
 <script type="application/ld+json">{{ $breadcrumb | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- else -}}
+{{- if and $p.IsHome (le $pageNum 1) -}}
+{{- $personID := printf "%s#cybecho" $p.Site.BaseURL -}}
+{{- $sameAs := slice -}}
+{{- range $p.Site.Params.social -}}
+  {{- with .url }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- end -}}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "@id" $personID
+  "name" ($p.Site.Params.author.name | default "Cybecho")
+  "alternateName" "소병욱"
+  "url" (printf "%sabout/" $p.Site.BaseURL)
+  "image" ($p.Site.Params.author.avatar | absURL)
+  "description" ($p.Site.Params.subtitle | default $p.Site.Params.author.bio)
+  "jobTitle" "Engineer"
+  "knowsLanguage" (slice "ko-KR" "en")
+  "knowsAbout" (slice "Homelab" "Hardware modding" "Linux" "Windows" "macOS" "AI engineering")
+  "sameAs" $sameAs
+-}}
+{{- $schema = merge $schema (dict
+  "alternateName" "Cybecho"
+  "author" (dict "@id" $personID)
+  "publisher" (dict "@id" $personID)
+) -}}
+<script type="application/ld+json">{{ $person | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end -}}
 <script type="application/ld+json">{{ $schema | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- end -}}
 {{- end -}}

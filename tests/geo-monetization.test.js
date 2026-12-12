@@ -183,6 +183,7 @@ test('go redirects, markdown, ads, and description quotes', t => {
   assert.doesNotMatch(md, /&#34;|&amp;#34;/);
   assert.match(quoteHtml, /article-summary/);
   assert.match(quoteHtml, /Markdown 원문/);
+  assert.equal((quoteHtml.match(/<h1[\s>]/g) || []).length, 1);
 
   const archiveHtml = fs.readFileSync(path.join(pub, 'archives/sample-archive/index.html'), 'utf8');
   const archiveMd = new TextDecoder('utf-8', { fatal: true }).decode(fs.readFileSync(path.join(pub, 'archives/sample-archive/index.md')));
@@ -190,6 +191,7 @@ test('go redirects, markdown, ads, and description quotes', t => {
   assert.match(archiveMd, /Canonical: https:\/\/cybecho\.github\.io\/archives\/sample-archive\//);
   assert.match(archiveMd, /Summary: .*quoted/);
   assert.match(archiveMd, /Archive body with "quotes"/);
+  assert.equal((archiveHtml.match(/<h1[\s>]/g) || []).length, 1);
   const archiveDesc = metaTags(archiveHtml, 'description').map(tag => attr(tag, 'content')).join('\n');
   assert.equal(archiveDesc.includes('&#34;'), false);
   assert.equal(archiveDesc.includes('&amp;#34;'), false);
@@ -244,6 +246,12 @@ test('go redirects, markdown, ads, and description quotes', t => {
 });
 
 test('enabled ad slots render a CLS-safe unit and disabled slots render nothing', t => {
+  const hugo = fs.readFileSync(path.join(repo, 'hugo.toml'), 'utf8');
+  assert.match(hugo, /enabled = false/);
+  assert.match(hugo, /slotTop = "1974794049"/);
+  assert.match(hugo, /slotBottom = "7035549038"/);
+  assert.match(hugo, /adsenseClient = "ca-pub-7635338746258204"/);
+
   const pub = build(t, { ads: true });
   const html = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
   assert.match(html, /pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-0000000000000000/);
@@ -254,11 +262,27 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
   assert.match(html, /data-ad-slot=(?:"2222222222"|'2222222222'|2222222222)/);
   assert.match(html, /min-height:\s*280px/);
   assert.match(html, /overflow:\s*hidden/);
+  assert.match(html, /data-ad-format=(?:"auto"|'auto'|auto)/);
+  assert.match(html, /data-full-width-responsive=(?:"true"|'true'|true)/);
   assert.match(html, />광고</);
+  const archiveOn = fs.readFileSync(path.join(pub, 'archives/sample-archive/index.html'), 'utf8');
+  assert.equal((archiveOn.match(/class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/g) || []).length, 2);
+  assert.match(archiveOn, /data-ad-slot=(?:"1111111111"|'1111111111'|1111111111)/);
+  assert.match(archiveOn, /data-ad-slot=(?:"2222222222"|'2222222222'|2222222222)/);
+  assert.match(archiveOn, /data-ad-format=(?:"auto"|'auto'|auto)/);
+  assert.match(archiveOn, /data-full-width-responsive=(?:"true"|'true'|true)/);
+  const topAt = archiveOn.search(/ad-slot-top/);
+  const bottomAt = archiveOn.search(/ad-slot-bottom/);
+  const relatedAt = archiveOn.search(/post-nav/);
+  assert.ok(topAt >= 0 && bottomAt > topAt && relatedAt > bottomAt);
   const quietOff = build(t);
   const off = fs.readFileSync(path.join(quietOff, 'posts/quiet/index.html'), 'utf8');
   assert.doesNotMatch(off, /ad-slot|class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/);
   assert.equal((off.match(/<ins\b[^>]*adsbygoogle/g) || []).length, 0);
+  const archiveOff = fs.readFileSync(path.join(quietOff, 'archives/sample-archive/index.html'), 'utf8');
+  assert.equal((archiveOff.match(/<ins\b[^>]*adsbygoogle/g) || []).length, 0);
+  assert.equal((archiveOff.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
+  assert.equal((archiveOff.match(/<script\b[^>]*adsbygoogle\.js\?client=ca-pub-7635338746258204/g) || []).length, 1);
   assert.equal((off.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
   assert.equal((off.match(/<script\b[^>]*adsbygoogle\.js\?client=ca-pub-7635338746258204/g) || []).length, 1);
   assert.equal(

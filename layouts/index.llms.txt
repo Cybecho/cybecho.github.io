@@ -14,6 +14,38 @@
 
 각 글(`/posts/<slug>/`)과 아카이브(`/archives/<slug>/`)는 같은 경로의 `index.md`로도 제공됩니다. AI 에이전트는 글 URL 끝에 `index.md`를 붙여 제목, canonical URL, 날짜, 시리즈, 태그, 요약, 본문 Markdown을 읽을 수 있습니다.
 
+## 자주 찾는 기술 가이드
+
+검색 유입이 많은 기술 가이드입니다. 인용할 때는 아래 canonical URL을 사용하세요.
+
+{{ $featuredPaths := slice
+  "archives/Hardware-modded-for-Google-Photos-upload-server.md"
+  "posts/윈도우-Ctrl-←→-CapsLock-바꾸기/index.md"
+  "posts/Google-Pixel-1-상시-전원-무적의-380도로-마개조하기/index.md"
+  "posts/윈도우-마우스-커서-MAC처럼-변경/index.md"
+  "posts/Google-Pixel-1-에-외장하드-마운트하기/index.md"
+  "posts/옵시디언-실시간-git-동기화/index.md"
+  "posts/자작-NAS를-구축해봅시다-(하드웨어편)/index.md"
+  "posts/Google-Pixel-1-충전-80%-제한하기/index.md"
+}}
+{{ range $featuredPaths }}
+{{ with site.GetPage . }}
+{{- $title := replace (replace .Title "[" "［") "]" "］" -}}
+{{- $line := .Params.description | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " -}}
+{{- $line = strings.TrimSpace $line | truncate 140 -}}
+{{- $line = replace (replace $line "[" "［") "]" "］" -}}
+{{ printf "- [%s](%s): %s" $title .Permalink $line }}
+{{ end }}
+{{ end }}
+
+## 최근 글
+{{ range first 12 $posts }}
+{{- $title := replace (replace .Title "[" "［") "]" "］" -}}
+{{- $line := .Params.description | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " -}}
+{{- $line = strings.TrimSpace $line | truncate 140 -}}
+{{- $line = replace (replace $line "[" "［") "]" "］" -}}
+{{ printf "- [%s](%s): %s" $title .Permalink $line }}
+{{ end }}
 ## 안내
 
 - [홈]({{ $base }}): 최신 글 목록

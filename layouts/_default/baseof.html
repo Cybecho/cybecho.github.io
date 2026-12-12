@@ -21,6 +21,11 @@
     {{- if $isPostsRedirect -}}
         {{- $pageURL = "/" | absURL -}}
     {{- end -}}
+    {{- $seriesRedirect := partial "series-redirect.html" . -}}
+    {{- if $seriesRedirect -}}
+        {{- $pageURL = $seriesRedirect -}}
+        {{- $robots = "noindex, follow" -}}
+    {{- end -}}
     {{/* 설명 폴백: 프론트매터 description → 본문 요약 → 사이트 부제.
         plainify 뒤 htmlUnescape만 쓰고, htmlEscape는 덧붙이지 않는다. */}}
     {{- $desc := partial "plain-description.html" . -}}
@@ -79,6 +84,9 @@
     <meta http-equiv="refresh" content="1;url={{ .Params.target }}">
     {{- end }}
     <link rel="canonical" href="{{ $pageURL | htmlEscape }}">
+    {{- with $seriesRedirect }}
+    <meta http-equiv="refresh" content="0; url={{ . | htmlEscape }}">
+    {{- end }}
     {{- if .Store.Get "seoPaged" }}
     {{- with .Paginator.Prev }}
     <link rel="prev" href="{{ .URL | absURL }}">
@@ -108,6 +116,8 @@
     <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
     {{ if and $isArticle .Lastmod }}
     <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
+    {{ if $isArticle }}
+    <meta property="article:author" content="{{ .Site.Params.author.name }}">{{ end }}
     {{ with .Params.tags }}{{ range . }}
     <meta property="article:tag" content="{{ . }}">{{ end }}{{ end }}
 
@@ -120,7 +130,8 @@
     <meta name="twitter:image" content="{{ . }}">{{ end }}
 
     <!-- Favicon -->
-    <link rel="icon" type="image/gif" href="https://minecraft.wiki/images/Enchanted_Stone_Shovel.gif?33e82">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico">
 
     <!-- RSS Feed -->
     {{ with .OutputFormats.Get "RSS" }}

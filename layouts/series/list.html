@@ -1,7 +1,13 @@
 {{ define "main" }}
 <div class="content-box">
   <main role="main" class="main-content">
-    <div class="www_sectiontitle">{{ .Title }}</div>
+    <h1 class="www_sectiontitle">{{ .Title }}</h1>
+
+    {{- with partial "series-redirect.html" . }}
+    <div class="www_text">
+      <p>이 주소는 <a href="{{ . }}">AI Harness</a> 시리즈로 이동합니다.</p>
+    </div>
+    {{- end }}
 
     {{ .Content | safeHTML }}
 

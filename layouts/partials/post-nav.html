@@ -57,12 +57,11 @@
 {{- if $current.Params.tags -}}
   {{- $pool := where site.RegularPages "Section" "in" (slice "posts" "archives") -}}
   {{- range ($pool.Related $current) -}}
-    {{- if and (lt (len $related) 5) (ne .RelPermalink $current.RelPermalink) (or (eq .Section "posts") (eq .Section "archives")) -}}
+    {{- if and (lt (len $related) 8) (ne .RelPermalink $current.RelPermalink) (or (eq .Section "posts") (eq .Section "archives")) -}}
       {{- $related = $related | append . -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- if or $older $newer $seriesBlocks $related -}}
 <nav class="post-nav" aria-label="다른 글">
   <div class="www_sectiontitle">다른 글</div>
   <div class="www_text">
@@ -91,7 +90,7 @@
     <p class="post-nav-related"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
     {{- end }}
     {{- end }}
+    <p class="post-nav-hub"><a href="{{ if eq $current.Section "archives" }}/archives/{{ else }}/{{ end }}">{{ if eq $current.Section "archives" }}아카이브 전체{{ else }}최신 글 목록{{ end }}</a></p>
   </div>
 </nav>
-{{- end }}
 {{- end }}
