@@ -290,3 +290,64 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
     'google.com, pub-7635338746258204, DIRECT, f08c47fec0942fa0\n'
   );
 });
+
+test('homepage center column lists posts only and series stay in JSON-LD', t => {
+  const pub = build(t);
+  const html = fs.readFileSync(path.join(pub, 'index.html'), 'utf8');
+  const centerAt = html.search(/<main\b[^>]*\brole=(?:"main"|'main'|main)\b/);
+  assert.ok(centerAt >= 0);
+  const center = html.slice(centerAt, html.indexOf('</main>', centerAt));
+  const sectionTitle = String.raw`class=(?:"www_sectiontitle"|'www_sectiontitle'|www_sectiontitle)\b[^>]*>`;
+  const headings = [...center.matchAll(new RegExp(`${sectionTitle}([^<]*)<`, 'g'))].map(match => match[1].trim());
+
+  assert.deepEqual(headings, ['삽질 저장소', 'Recent Posts']);
+  const recentAt = center.search(new RegExp(`${sectionTitle}\\s*Recent Posts`));
+  assert.ok(recentAt > center.indexOf('</h1>'));
+  const between = center.slice(center.indexOf('</h1>'), recentAt);
+  assert.match(between, /본질에 몰입하는 엔지니어/);
+  assert.doesNotMatch(between, /<a\b|<nav\b|www_sectiontitle|시리즈|아카이브/);
+  assert.doesNotMatch(center, /시리즈<\/a>\s*·/);
+  assert.doesNotMatch(center, /aria-label=(?:"시리즈"|'시리즈'|시리즈)\b/);
+  assert.doesNotMatch(html, /시리즈<\/a>\s*·\s*<a\b[^>]*>\s*아카이브/);
+  assert.doesNotMatch(center, /display\s*:\s*none|visually-hidden|sr-only/);
+
+  const sideAt = html.search(/\bid=(?:"sidebar"|'sidebar'|sidebar)\b/);
+  assert.ok(sideAt >= 0 && sideAt < centerAt);
+  const sidebar = html.slice(sideAt, html.indexOf('</aside>', sideAt));
+  assert.match(sidebar, /<b>Site Map:<\/b>/);
+  assert.match(sidebar, /<b>Series:<\/b>/);
+  assert.match(sidebar, /<b>Popular Tags:<\/b>/);
+  assert.match(sidebar, /\/series\//);
+  assert.match(sidebar, /\/archives\//);
+  assert.match(sidebar, /\/tags\//);
+  assert.match(sidebar, /\/about\//);
+
+  const blocks = [...html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(match => JSON.parse(match[1]));
+  const website = blocks.find(block => block['@type'] === 'WebSite');
+  const person = blocks.find(block => block['@type'] === 'Person');
+  const collection = blocks.find(block => block['@type'] === 'CollectionPage');
+  assert.ok(website);
+  assert.ok(person);
+  assert.equal(person['@type'], 'Person');
+  assert.ok(collection);
+  assert.equal(collection.mainEntity['@type'], 'ItemList');
+  assert.equal(collection.mainEntity.numberOfItems, collection.mainEntity.itemListElement.length);
+  assert.ok(collection.mainEntity.numberOfItems >= 1);
+  const fixture = collection.mainEntity.itemListElement.find(item => item.name === 'Fixture Series');
+  assert.ok(fixture);
+  assert.match(fixture.url, /\/series\//);
+  assert.equal(typeof fixture.position, 'number');
+  assert.deepEqual(website.hasPart.map(part => part.name), ['시리즈', '아카이브', '태그', '소개']);
+  for (const part of website.hasPart) {
+    assert.match(part.url, /^https:\/\/cybecho\.github\.io\//);
+  }
+
+  const seriesPage = fs.readFileSync(path.join(pub, 'series/index.html'), 'utf8');
+  assert.match(seriesPage, /Fixture Series/);
+  const llms = fs.readFileSync(path.join(pub, 'llms.txt'), 'utf8');
+  assert.match(llms, /## 시리즈/);
+  assert.match(llms, /Fixture Series/);
+  const sitemap = fs.readFileSync(path.join(pub, 'sitemap.xml'), 'utf8');
+  execFileSync('python3', ['-c', 'import sys, xml.etree.ElementTree as ET; ET.parse(sys.argv[1])', path.join(pub, 'sitemap.xml')]);
+  assert.match(sitemap, /\/series\//);
+});

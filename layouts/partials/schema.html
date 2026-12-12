@@ -115,12 +115,49 @@
   "knowsAbout" (slice "Homelab" "Hardware modding" "Linux" "Windows" "macOS" "AI engineering")
   "sameAs" $sameAs
 -}}
+{{- $websiteID := printf "%s#website" $p.Site.BaseURL -}}
+{{- $seriesURL := printf "%sseries/" $p.Site.BaseURL -}}
+{{- $seriesItems := slice -}}
+{{- with $p.Site.Taxonomies.series -}}
+  {{- range $i, $tax := .ByCount -}}
+    {{- $seriesItems = $seriesItems | append (dict
+      "@type" "ListItem"
+      "position" (add $i 1)
+      "name" $tax.Page.Title
+      "url" $tax.Page.Permalink
+    ) -}}
+  {{- end -}}
+{{- end -}}
+{{- $seriesCollection := dict
+  "@context" "https://schema.org"
+  "@type" "CollectionPage"
+  "@id" (printf "%s#collection" $seriesURL)
+  "name" "시리즈"
+  "description" "주제별로 정리된 글 모음"
+  "url" $seriesURL
+  "isPartOf" (dict "@id" $websiteID)
+  "mainEntity" (dict
+    "@type" "ItemList"
+    "name" "시리즈"
+    "numberOfItems" (len $seriesItems)
+    "itemListOrder" "https://schema.org/ItemListOrderDescending"
+    "itemListElement" $seriesItems
+  )
+-}}
 {{- $schema = merge $schema (dict
+  "@id" $websiteID
   "alternateName" "Cybecho"
   "author" (dict "@id" $personID)
   "publisher" (dict "@id" $personID)
+  "hasPart" (slice
+    (dict "@type" "CollectionPage" "@id" (printf "%s#collection" $seriesURL) "name" "시리즈" "url" $seriesURL)
+    (dict "@type" "CollectionPage" "name" "아카이브" "url" (printf "%sarchives/" $p.Site.BaseURL))
+    (dict "@type" "CollectionPage" "name" "태그" "url" (printf "%stags/" $p.Site.BaseURL))
+    (dict "@type" "AboutPage" "name" "소개" "url" (printf "%sabout/" $p.Site.BaseURL))
+  )
 ) -}}
 <script type="application/ld+json">{{ $person | jsonify (dict "indent" "  ") | safeJS }}</script>
+<script type="application/ld+json">{{ $seriesCollection | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- end -}}
 <script type="application/ld+json">{{ $schema | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- end -}}
