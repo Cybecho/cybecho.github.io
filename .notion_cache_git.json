@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "ca1c832982da0e994fc89c9c11ef520e6de15d79982c9a8f05e92a04a6682aef",
+    "content_hash": "bc1d174d80ad1ea352e2a6118130dadf9205137455da794d380e10d86bc14b7a",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "4c1fb58e324f0c38c7ea50c0f7775ccdcae17aab3da8fe9bd4951ca2a3ac8a70",
+    "content_hash": "6418fbe708a6cb6b16bbd07e33fcabf1dcb68deb0330afa080cbf8ca7c007349",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "e7bda9e7c427b8df72408a4acdf22e51300e308a30dd6b03f7f3f2508a40ad73",
+    "content_hash": "e5e943d912bc48807947c9fa0b626cc382c4c3e1af9240057db9bdf199aaf4f6",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14595,7 +14595,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "09c0974070504821e1e759f6ff9ab85b8b66a5b718090ca3d57cb1f91b2978f7",
+    "content_hash": "19f5fa52e199757a21447b225b4a8cfb650341f6874fd01d233861cca18fe80f",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -15383,7 +15383,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "074e7acd9bee37c757257231f6bb01168e4b1c04f76705a37461bb6c5517f9c2",
+    "content_hash": "e5c568972659d2728488e48ac6c024164946d6715e807bce21b3521827e5ec50",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
