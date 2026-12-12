@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "5a895678132f080044629e99eb111f984272bae963732982d58dfce20ceafb38",
+    "content_hash": "f5f7c3503441de700b73fbd4e763b8cf10079f97ea5ae0e5b8e371e944d1de44",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "be23dad70eecaa801ce2b433b6ee01333129d3fc350645d79cb9e3068125874a",
+    "content_hash": "323d949b086ab0a00a21c3f4c5e5a9a6f139ba676add207e7da7a87d7d257ef1",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "70f7ff1c6dd03a75f8adba7c244e1f064f5a8c4eb9464531ec00754aa1cb13a5",
+    "content_hash": "d6f2dd146daa92109694945f7c7acfc05f0017f07804ed41ce0c16b60cd81a12",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13033,6 +13033,185 @@
     "has_content": true,
     "accessed_at": "2026-11-10T09:07:59.549Z"
   },
+  "4321bab9-e3f8-8106-9149-e05617245d88": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "에이전트 조직 실험: 벌금은 안 통하고 담당 지정 한 문장이 통했습니다",
+    "slug": "에이전트-조직-실험_-벌금은-안-통하고-담당-지정-한-문장이-통했습니다-4321bab9e3f881069149e05617245d88",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "47d47af9372230d4dc6b0ce5b11173b94f418142215e0017cfd1ec57d6a7e9d3",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-8123-990d-fdb1f5e0218e": {
+    "last_edited_time": "2026-12-12T00:25:00.000Z",
+    "title": "CC Switch: 코딩 도구 설정을 한 앱에서 원클릭으로 바꿉니다",
+    "slug": "CC-Switch_-코딩-도구-설정을-한-앱에서-원클릭으로-바꿉니다-4321bab9e3f88123990dfdb1f5e0218e",
+    "tags": [
+      "coding",
+      "Util",
+      "AI"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "9f84d95462df1eff3a6d2e16e65d21e882f433199a30513398a5bbad8d99d1e1",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-8139-a5e2-ebbbf2a267b1": {
+    "last_edited_time": "2026-12-12T00:25:00.000Z",
+    "title": "GPT Astra 6.2 무료 사용 주장: Dots와 Codex 연결이 핵심입니다",
+    "slug": "GPT-Astra-6.2-무료-사용-주장_-Dots와-Codex-연결이-핵심입니다-4321bab9e3f88139a5e2ebbbf2a267b1",
+    "tags": [
+      "AI",
+      "agent",
+      "mcp"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "0b1b473e483dcd67cb6b2fedbda4c7ca0c38c8731c1ff3fd97c91625da1b3121",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-813a-9fc6-c5e1bcbbe2c8": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "Zig·C·Rust·Go: 기본값은 Go, 안전성이 핵심이면 Rust입니다",
+    "slug": "Zig·C·Rust·Go_-기본값은-Go,-안전성이-핵심이면-Rust입니다-4321bab9e3f8813a9fc6c5e1bcbbe2c8",
+    "tags": [
+      "coding",
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "3fafa165b70cf61dfd52d57efa12801c45935afdd312e67572103e67b82b8eab",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-813b-98ea-d52ec47eb500": {
+    "last_edited_time": "2026-12-12T00:25:00.000Z",
+    "title": "xtool: Xcode 없이 리눅스에서 iOS 앱을 빌드하고 배포합니다",
+    "slug": "xtool_-Xcode-없이-리눅스에서-iOS-앱을-빌드하고-배포합니다-4321bab9e3f8813b98ead52ec47eb500",
+    "tags": [
+      "coding",
+      "Util",
+      "Other"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "3f5b613fc2332cef588fa7c7bfdc1d35238924d451d29ae117906424d85da809",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-816b-945c-ddfedee103f0": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "Muse 스킬 11개: 채팅 수준을 실전 투입으로 바꾸는 목록입니다",
+    "slug": "Muse-스킬-11개_-채팅-수준을-실전-투입으로-바꾸는-목록입니다-4321bab9e3f8816b945cddfedee103f0",
+    "tags": [
+      "AI",
+      "skill",
+      "Claude"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "92800ca2c4e30931413d25e1ed8e4b861bf96268041621d40953251faf7edcf4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-817e-a8aa-eb9efd4e942c": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "Always-On 에이전트: 24시간 도는 게 아니라 이벤트로 깨고 상태로 버팁니다",
+    "slug": "Always-On-에이전트_-24시간-도는-게-아니라-이벤트로-깨고-상태로-버팁니다-4321bab9e3f8817ea8aaeb9efd4e942c",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "a01adfe5688d859f2dd1727e968afcbad9ad367a36d4b1e96958c4bcbaa2b0d0",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-81da-b617-e76fc8a2ae80": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "Qwen-SVG: 애니메이션 한 장면이 46KB 코드 파일이 됐습니다",
+    "slug": "Qwen-SVG_-애니메이션-한-장면이-46KB-코드-파일이-됐습니다-4321bab9e3f881dab617e76fc8a2ae80",
+    "tags": [
+      "AI",
+      "image-generation",
+      "생성형 이미지"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "52b6ed9c736acb9a44530242a128cb939dc07a9ab41a83b8c5b0fff46a890193",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-81fd-b72b-daaa07a63b32": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "중국계 OTA 불법 숙소: 규제 형평성 논쟁이 커지고 있습니다",
+    "slug": "중국계-OTA-불법-숙소_-규제-형평성-논쟁이-커지고-있습니다-4321bab9e3f881fdb72bdaaa07a63b32",
+    "tags": [
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "dc152dd0e96500c8ddec4c4b6b0b0eec680b515f136076dd622b18c188bffc15",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4321bab9-e3f8-81ff-925f-f993f540641f": {
+    "last_edited_time": "2026-12-12T00:24:00.000Z",
+    "title": "Claude Code 하네스: 지시문 80%를 지우자 성능이 좋아졌습니다",
+    "slug": "Claude-Code-하네스_-지시문-80%를-지우자-성능이-좋아졌습니다-4321bab9e3f881ff925ff993f540641f",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "898d0f09e3f1c1ba64e42e4421310797affaa963f76d1ce9d783e537583134e2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -14416,7 +14595,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "3746d3baffee939c0ae2ac46321cb32ad06c691db574b6fc80fcb0f6b9b102b7",
+    "content_hash": "2704971ea89cd812f2d0e096e9cfaea1ddfeedd4c3f102ace739346b6a523850",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -15204,7 +15383,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "5d10b438837fa4b1301691bbb91dbf7d1e64b43bcc6e78c449c292716a6ae372",
+    "content_hash": "0dae94ffc8efe04c9b430d99cf3ba450d09c7843021e35e6e491fe9d61a3f30b",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
