@@ -162,9 +162,13 @@
     </script>
     {{ end }}
 
-    {{- $ads := .Site.Params.ads -}}
-    {{- if and $ads $ads.enabled ($ads.adsenseClient | default "" | strings.TrimSpace) }}
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $ads.adsenseClient | strings.TrimSpace }}" crossorigin="anonymous"></script>
+    {{- $adsenseClient := "" -}}
+    {{- with .Site.Params.ads -}}
+        {{- $adsenseClient = .adsenseClient | default "" | strings.TrimSpace -}}
+    {{- end -}}
+    {{- with $adsenseClient }}
+    <meta name="google-adsense-account" content="{{ . }}">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
     {{- end }}
 
     {{- if and $isGo (hasPrefix (printf "%s" .Params.target) "https://") }}
