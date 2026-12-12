@@ -10,6 +10,8 @@
     <br>
     <a href="/" class="sidebar-link {{ if .IsHome }}active{{ end }}">Home</a><br>
     <a href="/archives/" class="sidebar-link {{ if eq .Section " archives" }}active{{ end }}">Archives</a><br>
+    <a href="/series/" class="sidebar-link">Series</a><br>
+    <a href="/tags/" class="sidebar-link">Tags</a><br>
     <a href="/about/" class="sidebar-link {{ if eq .Title " About" }}active{{ end }}">About</a>
   </div>
 
@@ -35,6 +37,7 @@
     <a href="{{ .Page.Permalink }}" class="sidebar-link">{{ .Page.Title }} <span style="font-size:smaller">({{ .Count
         }})</span></a><br>
     {{ end }}
+    <a href="/series/" class="sidebar-link">All series</a><br>
   </div>
   {{ end }}
 
@@ -48,6 +51,7 @@
     <a href="{{ .Page.Permalink }}" class="sidebar-link">{{ .Page.Title }} <span style="font-size:smaller">({{ .Count
         }})</span></a><br>
     {{ end }}
+    <a href="/tags/" class="sidebar-link">All tags</a><br>
   </div>
   {{ end }}
 </aside>

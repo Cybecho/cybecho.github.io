@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /search/
-{{- range slice "GPTBot" "OAI-SearchBot" "ChatGPT-User" "ClaudeBot" "anthropic-ai" "PerplexityBot" "Google-Extended" "Applebot-Extended" "CCBot" }}
+{{- range slice "Yeti" "Googlebot" "Bingbot" "GPTBot" "OAI-SearchBot" "ChatGPT-User" "ClaudeBot" "anthropic-ai" "PerplexityBot" "Google-Extended" "Applebot-Extended" "CCBot" }}
 
 User-agent: {{ . }}
 Allow: /

@@ -2,7 +2,11 @@
 <div class="content-box">
   <main role="main" class="main-content">
     {{ if .Title }}
+    {{ if eq .Section "posts" }}
+    <h1 class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</h1>
+    {{ else }}
     <div class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</div>
+    {{ end }}
     {{ end }}
 
     {{ partial "article-summary.html" . }}
@@ -11,8 +15,6 @@
     <div class="www_text">
       {{ .Content }}
     </div>
-
-    {{ partial "ad-slot.html" (dict "name" "bottom") }}
 
     {{ if .Params.tags }}
     <div class="tag-container">
@@ -23,6 +25,7 @@
     {{ end }}
 
     {{ partial "affiliate-box.html" . }}
+    {{ partial "ad-slot.html" (dict "name" "bottom") }}
     {{ partial "post-nav.html" . }}
 
     <!-- Utterances 댓글 시스템 -->
@@ -156,6 +159,7 @@
   }
 
   .www_text h1,
+  .www_text h2.md-h1,
   .www_text h2,
   .www_text h3,
   .www_text h4,
@@ -169,7 +173,8 @@
     font-family: "Georgia", "Palatino", "Times", "Roman", serif;
   }
 
-  .www_text h1 {
+  .www_text h1,
+  .www_text h2.md-h1 {
     font-size: 24pt;
     color: #000080;
     /* 100% intensity Dark Navy */

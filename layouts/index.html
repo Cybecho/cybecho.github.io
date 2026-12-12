@@ -1,13 +1,29 @@
 {{ define "main" }}
 <div class="content-box">
   <main role="main" class="main-content">
-    <div class="www_sectiontitle">Overview</div>
+    <h1 class="www_sectiontitle">{{ .Site.Title }}</h1>
 
     <div class="www_text">
       <p>
         <strong>{{ .Site.Title }}</strong> - {{ .Site.Params.subtitle }}
       </p>
+      <p>
+        <a href="/series/">시리즈</a> ·
+        <a href="/archives/">아카이브</a> ·
+        <a href="/tags/">태그</a> ·
+        <a href="/about/">소개</a>
+      </p>
     </div>
+
+    {{ with .Site.Taxonomies.series }}
+    <div class="www_sectiontitle">Series</div>
+    <nav class="www_text" aria-label="시리즈">
+      {{ range .ByCount }}
+      <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+      <span style="font-size:smaller">({{ .Count }})</span><br>
+      {{ end }}
+    </nav>
+    {{ end }}
 
     <!-- 포스트 리스트. Paginator는 baseof에서 먼저 만들어 둔다. -->
     {{ $paginator := .Paginator }}

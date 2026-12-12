@@ -1,0 +1,15 @@
+{{- /*
+  Markdown headings are not the page title. Naver flags two or more <h1> tags.
+  The post/archive title is the only <h1>; a Markdown "#" is rendered as <h2>
+  and keeps the previous h1 look through the md-h1 class.
+*/ -}}
+{{- $level := .Level -}}
+{{- $class := slice -}}
+{{- if eq .Level 1 -}}
+  {{- $level = 2 -}}
+  {{- $class = $class | append "md-h1" -}}
+{{- end -}}
+{{- with .Attributes.class -}}
+  {{- $class = $class | append . -}}
+{{- end -}}
+<h{{ $level }} id="{{ .Anchor | safeURL }}"{{ if gt (len $class) 0 }} class="{{ delimit $class " " }}"{{ end }}>{{ .Text | safeHTML }}</h{{ $level }}>
