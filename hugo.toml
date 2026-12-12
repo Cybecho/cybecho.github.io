@@ -79,11 +79,11 @@ mainSections = ["posts"]
     url = "https://www.reddit.com/user/HelloZOOO/"
     icon = "reddit"
 
-  # AdSense. Leave enabled false until client and slot ids are real.
-  # Empty ids render nothing: no box, no script.
+  # AdSense site verification loads whenever adsenseClient is set.
+  # Manual slots stay off until enabled is true and slot ids are real.
   [params.ads]
     enabled = false
-    adsenseClient = ""
+    adsenseClient = "ca-pub-7635338746258204"
     slotTop = ""
     slotBottom = ""
 

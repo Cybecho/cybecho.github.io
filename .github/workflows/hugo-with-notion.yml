@@ -104,10 +104,51 @@ jobs:
           ! grep -E '<loc>[^<]*/index\.md' public/sitemap.xml
           ! grep -E '<loc>[^<]*\.md</loc>' public/sitemap.xml
           test ! -d public/go
-          if grep -R --include='*.html' -l -e 'pagead2.googlesyndication.com' -e 'adsbygoogle' -e 'ad-slot' public >/dev/null; then
-            echo '::error::Ad markup rendered while ads.enabled is false.'
+          if grep -R --include='*.html' -l -e 'class="adsbygoogle"' -e "class='adsbygoogle'" -e 'class=adsbygoogle' -e 'ad-slot' public >/dev/null; then
+            echo '::error::Manual ad slots rendered while ads.enabled is false.'
             exit 1
           fi
+          python3 - << 'PY'
+          import pathlib, re, sys
+          client = "ca-pub-7635338746258204"
+          ads = pathlib.Path("public/ads.txt").read_text(encoding="utf-8")
+          expected = "google.com, pub-7635338746258204, DIRECT, f08c47fec0942fa0\n"
+          if ads != expected:
+              sys.exit(f"ads.txt mismatch: {ads!r}")
+
+          def attr(name, value):
+              quoted = re.escape(value)
+              return rf'\b{name}=(?:"{quoted}"|\'{quoted}\'|{quoted}(?=[\s>/]))'
+
+          meta_re = re.compile(
+              r'<meta\b(?=[^>]*' + attr("name", "google-adsense-account") + r')(?=[^>]*' + attr("content", client) + r')[^>]*>',
+              re.I,
+          )
+          script_re = re.compile(
+              r'<script\b(?=[^>]*' + attr("src", "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client) + r')[^>]*>',
+              re.I,
+          )
+          any_script_re = re.compile(r'<script\b[^>]*adsbygoogle\.js', re.I)
+          ins_re = re.compile(r'<ins\b[^>]*\bclass=(?:"adsbygoogle"|\'adsbygoogle\'|adsbygoogle(?=[\s>/]))', re.I)
+          pages = [
+              pathlib.Path("public/index.html"),
+              pathlib.Path("public/posts/윈도우-win-+-l-비활성화-하기/index.html"),
+          ]
+          for page in pages:
+              html = page.read_text(encoding="utf-8")
+              metas = meta_re.findall(html)
+              scripts = script_re.findall(html)
+              if len(metas) != 1:
+                  sys.exit(f"{page}: expected one adsense meta for {client}, found {metas}")
+              if len(scripts) != 1:
+                  sys.exit(f"{page}: expected one adsbygoogle.js for {client}, found {scripts}")
+              if ins_re.search(html):
+                  sys.exit(f"{page}: manual ad unit rendered while ads.enabled is false")
+          for html_path in pathlib.Path("public").rglob("*.html"):
+              html = html_path.read_text(encoding="utf-8", errors="replace")
+              if len(any_script_re.findall(html)) > 1:
+                  sys.exit(f"{html_path}: duplicate adsbygoogle.js")
+          PY
           python3 - << 'PY'
           import json, pathlib, re, sys
           html = pathlib.Path("public/posts/윈도우-win-+-l-비활성화-하기/index.html").read_text(encoding="utf-8")

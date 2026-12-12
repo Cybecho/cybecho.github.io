@@ -209,7 +209,9 @@ test('go redirects, markdown, ads, and description quotes', t => {
   assert.deepEqual(seriesHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/']);
   const quietHtml = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
   assert.doesNotMatch(quietHtml, /affiliate-box/);
-  assert.doesNotMatch(quietHtml, /ad-slot|adsbygoogle|pagead2\.googlesyndication\.com/);
+  assert.doesNotMatch(quietHtml, /ad-slot|class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/);
+  assert.equal((quietHtml.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
+  assert.equal((quietHtml.match(/<script\b[^>]*adsbygoogle\.js\?client=ca-pub-7635338746258204/g) || []).length, 1);
 
   for (const slug of ['fixture-one', 'fixture-two', 'fixture-three', 'fixture-four']) {
     assert.equal(fs.existsSync(path.join(pub, 'go', slug, 'index.html')), true, slug);
@@ -245,6 +247,8 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
   const pub = build(t, { ads: true });
   const html = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
   assert.match(html, /pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-0000000000000000/);
+  assert.equal((html.match(/<script\b[^>]*adsbygoogle\.js/g) || []).length, 1);
+  assert.equal((html.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
   assert.equal((html.match(/class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/g) || []).length, 2);
   assert.match(html, /data-ad-slot=(?:"1111111111"|'1111111111'|1111111111)/);
   assert.match(html, /data-ad-slot=(?:"2222222222"|'2222222222'|2222222222)/);
@@ -253,5 +257,12 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
   assert.match(html, />광고</);
   const quietOff = build(t);
   const off = fs.readFileSync(path.join(quietOff, 'posts/quiet/index.html'), 'utf8');
-  assert.doesNotMatch(off, /ad-slot|adsbygoogle|pagead2\.googlesyndication\.com/);
+  assert.doesNotMatch(off, /ad-slot|class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/);
+  assert.equal((off.match(/<ins\b[^>]*adsbygoogle/g) || []).length, 0);
+  assert.equal((off.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
+  assert.equal((off.match(/<script\b[^>]*adsbygoogle\.js\?client=ca-pub-7635338746258204/g) || []).length, 1);
+  assert.equal(
+    fs.readFileSync(path.join(quietOff, 'ads.txt'), 'utf8'),
+    'google.com, pub-7635338746258204, DIRECT, f08c47fec0942fa0\n'
+  );
 });
