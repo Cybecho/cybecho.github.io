@@ -4,15 +4,15 @@ date: 2026-12-11T00:00:00.000Z
 draft: false
 tags: ["AI","agent","mcp"]
 series: ["AI Harness"]
-description: "Dots에서 서브에이전트로 호출하면 사용량이 차감되지 않는다는 주장과 MCP 브리지 연결 절차를 정리했습니다. 곧 막힐 수 있다는 작성자 답글과 보안 주의점을 함께 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post525-diagram.webp"
+description: "Dots에서 서브에이전트로 Codex를 호출하면 사용량이 차감되지 않는다는 검증되지 않은 우회 주장이 공유됐지만, 공식 기능이 아니며 차단되거나 정책 위반으로 이어질 수 있다. MCP 브리지를 사용할 경우 토큰과 워크스페이스 권한을 최소화하고, 엔드포인트를 신중하게 관리해야 한다."
+featured_image: "image_0b12028a7d38349e03478e8a.webp"
 notion_id: "4321bab9-e3f8-8139-a5e2-ebbbf2a267b1"
 ---
 
 # GPT Astra 6.2 무료 사용 주장: Dots와 Codex 연결이 핵심입니다
 
 > **Summary**
-> Dots에서 서브에이전트로 호출하면 사용량이 차감되지 않는다는 주장과 MCP 브리지 연결 절차를 정리했습니다. 곧 막힐 수 있다는 작성자 답글과 보안 주의점을 함께 확인했습니다.
+> Dots에서 서브에이전트로 Codex를 호출하면 사용량이 차감되지 않는다는 검증되지 않은 우회 주장이 공유됐지만, 공식 기능이 아니며 차단되거나 정책 위반으로 이어질 수 있다. MCP 브리지를 사용할 경우 토큰과 워크스페이스 권한을 최소화하고, 엔드포인트를 신중하게 관리해야 한다.
 
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-8139-a5e2-ebbbf2a267b1"
 - Dots에서 서브에이전트로 호출하면 사용량이 차감되지 않는다는 주장이 공유됐습니다.
 - 연결이 안 되면 Coding Tools MCP 브리지를 쓰는 절차가 소개됐습니다.
 - 곧 막힐 수 있다는 답글이 붙은, 검증되지 않은 우회 주장입니다!
-![Image](<https://cybecho.github.io/covers/post525-diagram.webp>)
+![Image](image_0b12028a7d38349e03478e8a.webp)
 
 사용량이 바닥나서 작업을 멈춘 적 있으시죠? Dots에게 내 컴퓨터의 Codex 환경에 연결해 서브에이전트를 활성화하라고 요청하면 사용량이 차감되지 않는다는 주장이 공유됐습니다. 지시는 Codex 내부가 아니라 Dots에게 해야 한다는 정정도 붙었습니다!
 

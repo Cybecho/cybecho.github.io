@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","Util","Other"]
 series: ["Dev Environment"]
 description: "SwiftPM 패키지를 iOS 앱으로 빌드하고 서명·설치까지 하는 크로스플랫폼 Xcode 대체 도구 xtool을 정리했습니다. 2.0 베타의 핫 리로딩과 Xcode 프로젝트 빌드, macOS 앱 컴파일 지원도 README 기준으로 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post524-diagram.webp"
+featured_image: "image_86a2b5066ebda8efb9fe2fc2.webp"
 notion_id: "4321bab9-e3f8-813b-98ea-d52ec47eb500"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-813b-98ea-d52ec47eb500"
 - xtool은 리눅스와 윈도우, macOS에서 SwiftPM으로 iOS 앱을 빌드하고 배포하는 Xcode 대체 도구입니다.
 - SwiftPM 패키지 빌드, 앱 서명과 설치, Apple Developer Services 연동을 명령줄에서 처리합니다.
 - 2.0 베타에서는 핫 리로딩과 Xcode 프로젝트 빌드, macOS 앱 컴파일이 추가됐습니다!
-![Image](<https://cybecho.github.io/covers/post524-diagram.webp>)
+![Image](image_86a2b5066ebda8efb9fe2fc2.webp)
 
 GitHub 저장소: [https://github.com/xtool-org/xtool](https://github.com/xtool-org/xtool)
 

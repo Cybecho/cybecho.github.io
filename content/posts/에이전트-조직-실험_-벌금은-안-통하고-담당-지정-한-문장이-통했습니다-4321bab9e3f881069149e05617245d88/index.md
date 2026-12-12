@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "에이전트 조직에서는 벌금보다 담당자와 자원 소유권을 명확히 지정하는 것이 자원 남용과 책임 회피를 줄이는 데 효과적입니다. 공유 자원 할당 규칙과 정보 검증 경로를 설계해 관료제와 잘못된 정보의 확산을 막아야 합니다."
-featured_image: "https://cybecho.github.io/covers/post522-diagram.webp"
+featured_image: "image_5d782ec6d8dda1e3040e9982.webp"
 notion_id: "4321bab9-e3f8-8106-9149-e05617245d88"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-8106-9149-e05617245d88"
 - 에이전트 수천 개가 관료제를 만들고 공유 자원을 바닥내고 틀린 소문을 옮겼다는 실험 소개입니다.
 - 벌금과 패널티는 행동을 바꾸지 못했습니다.
 - 누가 맡는지 정한 한 문장이 자원 남용과 책임 회피를 크게 줄였습니다!
-![Image](<https://cybecho.github.io/covers/post522-diagram.webp>)
+![Image](image_5d782ec6d8dda1e3040e9982.webp)
 
 에이전트를 많이 붙이면 일이 빨라질 거라고 기대한 적 있으시죠? 사내 실험 소개에서는 정반대 장면이 나왔습니다. 에이전트들이 불필요한 승인 절차와 보고 양식을 스스로 만들고, 공용 자원을 과다 사용해 전체를 마비시키고, 검증되지 않은 소문을 서로 옮겼다고 합니다!
 

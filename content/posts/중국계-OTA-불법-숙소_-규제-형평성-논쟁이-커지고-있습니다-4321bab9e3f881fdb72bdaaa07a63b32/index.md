@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Other"]
 series: ["Business"]
 description: "중국계 OTA를 통한 오피스텔 불법 숙박과 세금 미납 의혹이 제기됐지만, 게시물의 주장은 독립적으로 검증되지 않았습니다. 실태를 확인하고 국내외 사업자에 대한 규제 적용 범위를 정리해 형평성을 확보해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post520-diagram.webp"
+featured_image: "image_16321b405a1b0f0e75c170dd.webp"
 notion_id: "4321bab9-e3f8-81fd-b72b-daaa07a63b32"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-81fd-b72b-daaa07a63b32"
 - 규제 없는 중국계 OTA로 오피스텔 불법 숙소가 운영된다는 비판 게시물이 공유됐습니다.
 - 결제는 중국 계좌만 가능하고 세금도 내지 않는다는 주장이 핵심입니다.
 - 이 글은 검증된 사실이 아니라 게시물 주장과 논쟁 소개 수준입니다!
-![Image](<https://cybecho.github.io/covers/post520-diagram.webp>)
+![Image](image_16321b405a1b0f0e75c170dd.webp)
 
 숙박업 규제를 지키는 사업자와 그렇지 않은 운영자가 같은 시장에서 경쟁하면 어떻게 될까요? 중국인 여행객이 규제 없는 OTA로 예약해 정식 숙소가 아닌 오피스텔에 묵는다는 비판이 공유됐습니다. 한국 사업자는 OTA 규정과 규제 눈치를 보는데, 중국 측 운영자는 불법 운영으로 돈을 벌면서 세금도 내지 않는다는 주장입니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "Always-On 에이전트를 Event Inbox와 Timers, Memory, Permissions, Outbox 다섯 요소로 나눠 정리했습니다. 435편 서베이의 Return-Arc Gap처럼 삭제와 롤백이 장기 운영의 핵심이라는 점을 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post521-diagram.webp"
+featured_image: "image_59b5a79be119e9455219c2f4.webp"
 notion_id: "4321bab9-e3f8-817e-a8aa-eb9efd4e942c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-817e-a8aa-eb9efd4e942c"
 - Always-On 에이전트는 24시간 쉬지 않고 도는 프로세스가 아니라, 이벤트와 타이머로 짧게 깨어나는 비동기 시스템입니다.
 - 뼈대는 Event Inbox, Timers, Memory, Permissions, Outbox 다섯 요소입니다.
 - 오래 운영할수록 어려운 쪽은 기억 쌓기가 아니라 권한·범위·출처·삭제·롤백을 통제하는 일입니다!
-![Image](<https://cybecho.github.io/covers/post521-diagram.webp>)
+![Image](image_59b5a79be119e9455219c2f4.webp)
 
 에이전트에게 일을 맡겨 놓고 자리를 비운 적 있으시죠? 답장이 오면 이어서 처리하고, 매일 아침 브리핑도 알아서 보내면 좋겠다는 생각이 듭니다. 이 글은 그런 에이전트가 내부에서 어떻게 깨고, 무엇을 기억하고, 어디서 막혀야 하는지를 정리했습니다!
 

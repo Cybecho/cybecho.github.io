@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","인사이트","Other"]
 series: ["Dev Environment"]
 description: "네 언어의 강점과 약점을 작업별로 나눠 정리했습니다. 새 프로젝트 기본값은 Go, 안전성과 성능이 핵심이면 Rust, 하드웨어와 레거시 제약이 있으면 C, C 코드베이스 점진 개선이면 Zig라는 결론을 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post517-diagram.webp"
+featured_image: "image_dd6d08e67fbfb23804c142c6.webp"
 notion_id: "4321bab9-e3f8-813a-9fc6-c5e1bcbbe2c8"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-813a-9fc6-c5e1bcbbe2c8"
 - 네 언어 모두 네이티브 바이너리를 만들지만, 메모리 관리와 안전성, 동시성 모델이 다릅니다.
 - 새 프로젝트 기본값은 Go, 안전성과 성능이 핵심이면 Rust가 맞습니다.
 - 하드웨어와 레거시 제약이 있으면 C, C 코드베이스를 점진 개선하면 Zig입니다!
-![Image](<https://cybecho.github.io/covers/post517-diagram.webp>)
+![Image](image_dd6d08e67fbfb23804c142c6.webp)
 
 새 프로젝트를 시작할 때 언어부터 고민한 적 있으시죠? 네 언어 모두 서버와 명령줄 도구를 만들 수 있고 C 라이브러리도 호출할 수 있습니다. 차이는 메모리 관리와 안전성 보장, 동시성 모델, 학습곡선, 생태계 성숙도에 있습니다!
 

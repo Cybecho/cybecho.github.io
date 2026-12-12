@@ -4,15 +4,15 @@ date: 2026-12-11T00:00:00.000Z
 draft: false
 tags: ["coding","Util","AI"]
 series: ["Dev Environment"]
-description: "Claude Code와 Codex, Gemini CLI 등 코딩 도구의 API 제공자와 MCP, Skills, 프롬프트를 한 앱에서 관리하는 CC Switch를 정리했습니다. 스타 160,355개와 Rust·Tauri 기반이라는 점을 README 기준으로 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post526-diagram.webp"
+description: "CC Switch는 Claude Code, Codex, Gemini CLI 등 여러 코딩 도구의 API 제공자, MCP, Skills, 프롬프트 설정을 한 앱에서 관리하고 원클릭으로 전환하는 데스크톱 앱입니다. 설정 파일을 직접 편집하는 수고를 줄여 주며, 사용 전 공식 배포 경로와 API 키 저장 방식, 백업·복구 방법을 확인하는 것이 좋습니다."
+featured_image: "image_0db450be8a64c0966c6fd352.webp"
 notion_id: "4321bab9-e3f8-8123-990d-fdb1f5e0218e"
 ---
 
 # CC Switch: 코딩 도구 설정을 한 앱에서 원클릭으로 바꿉니다
 
 > **Summary**
-> Claude Code와 Codex, Gemini CLI 등 코딩 도구의 API 제공자와 MCP, Skills, 프롬프트를 한 앱에서 관리하는 CC Switch를 정리했습니다. 스타 160,355개와 Rust·Tauri 기반이라는 점을 README 기준으로 확인했습니다.
+> CC Switch는 Claude Code, Codex, Gemini CLI 등 여러 코딩 도구의 API 제공자, MCP, Skills, 프롬프트 설정을 한 앱에서 관리하고 원클릭으로 전환하는 데스크톱 앱입니다. 설정 파일을 직접 편집하는 수고를 줄여 주며, 사용 전 공식 배포 경로와 API 키 저장 방식, 백업·복구 방법을 확인하는 것이 좋습니다.
 
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-8123-990d-fdb1f5e0218e"
 - CC Switch는 여러 코딩 도구의 설정을 한 앱에서 관리하는 데스크톱 앱입니다.
 - API 제공자는 원클릭으로 바꾸고 MCP와 Skills, 프롬프트도 한곳에서 다룹니다.
 - 설정 파일을 손으로 열어 고칠 일이 줄어드는 것이 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post526-diagram.webp>)
+![Image](image_0db450be8a64c0966c6fd352.webp)
 
 GitHub 저장소: [https://github.com/farion1231/cc-switch](https://github.com/farion1231/cc-switch)
 

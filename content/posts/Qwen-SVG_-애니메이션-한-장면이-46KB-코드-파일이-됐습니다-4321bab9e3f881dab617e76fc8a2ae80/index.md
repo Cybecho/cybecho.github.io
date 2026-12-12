@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","image-generation","생성형 이미지"]
 series: ["AI Media"]
 description: "Qwen-SVG는 텍스트 프롬프트로 그림, 움직임, 자막, 목소리를 담은 작은 애니메이션 SVG를 생성합니다. 코드 파일은 수정과 버전 관리, 자동화에 유리해 교육·UI·광고·게임 등에 활용할 수 있지만, 복잡하거나 긴 영상에는 한계가 있습니다."
-featured_image: "https://cybecho.github.io/covers/post523-diagram.webp"
+featured_image: "image_947bb117863ea4707a3c175b.webp"
 notion_id: "4321bab9-e3f8-81da-b617-e76fc8a2ae80"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-81da-b617-e76fc8a2ae80"
 - 그림과 움직임, 자막, 목소리까지 코드로 담은 애니메이션 한 장면이 46KB 파일 하나였습니다.
 - Qwen-SVG는 텍스트 프롬프트로 애니메이션 SVG를 생성합니다.
 - 영상 파일이 코드 파일로 바뀌면 수정과 버전관리, 자동화가 쉬워집니다!
-![Image](<https://cybecho.github.io/covers/post523-diagram.webp>)
+![Image](image_947bb117863ea4707a3c175b.webp)
 
 애니메이션 파일 하나가 몇 MB는 기본이라고 생각한 적 있으시죠? 캐릭터가 차를 마시며 말하는 장면을 그림과 움직임, 자막, 목소리까지 전부 코드로 만든 46KB 파일 사례가 소개됐습니다. 벡터라 확대해도 깨지지 않고 파일이 작다는 점이 핵심입니다!
 

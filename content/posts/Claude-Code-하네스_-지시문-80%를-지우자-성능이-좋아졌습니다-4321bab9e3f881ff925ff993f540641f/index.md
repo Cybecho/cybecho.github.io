@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "Claude Code 하네스의 지시문 약 80%를 덜어내자 성능이 오히려 좋아졌습니다. 모델이 이미 잘하는 방법을 세세하게 지시하기보다, 안전 경계와 완료 기준만 남기고 불필요한 옛 모델용 패치를 주기적으로 점검하는 것이 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post519-diagram.webp"
+featured_image: "image_2970444a73d354bb21a7729a.webp"
 notion_id: "4321bab9-e3f8-81ff-925f-f993f540641f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-81ff-925f-f993f540641f"
 - Claude Code 하네스에서 지시문 약 80%를 제거했더니 성능이 오히려 좋아졌다는 소개입니다.
 - 모델이 똑똑해질수록 세세한 지시가 방해가 된다는 주장입니다.
 - 하네스는 족쇄가 아니라 최소한의 울타리여야 합니다!
-![Image](<https://cybecho.github.io/covers/post519-diagram.webp>)
+![Image](image_2970444a73d354bb21a7729a.webp)
 
 에이전트 지시문을 길게 쓸수록 결과가 좋아진다고 믿은 적 있으시죠? 새 모델 출시를 앞두고 하네스 지시문을 대폭 삭제했는데 성능이 오히려 좋아졌다는 소개가 공유됐습니다. 세세한 지시가 모델의 판단을 묶는 족쇄가 될 수 있다는 이야기입니다!
 

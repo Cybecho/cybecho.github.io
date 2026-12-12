@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","Claude"]
 series: ["AI Harness"]
 description: "Muse의 디자인, 리서치, 스크래핑, 개발, 마케팅, 영상 작업을 돕는 스킬 11개를 소개합니다. 별 개수는 품질 보증이 아니므로 필요한 스킬을 하나씩 실제 워크플로에 적용하고, 맞는 것만 남기는 것이 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post518-diagram.webp"
+featured_image: "image_2be200406f271d7ce16faef1.webp"
 notion_id: "4321bab9-e3f8-816b-945c-ddfedee103f0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-816b-945c-ddfedee103f0"
 - Muse 스킬 11개를 디자인, 리서치, 스크래핑, 영상, 개발, 마케팅 분야로 나눠 소개했습니다.
 - 별 합계 100만 개 이상이라는 주장이 붙은 목록입니다.
 - 하나씩 설치해 보고 자기 워크플로에 맞는 것만 남기라는 권유가 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post518-diagram.webp>)
+![Image](image_2be200406f271d7ce16faef1.webp)
 
 Muse를 채팅 수준으로만 쓰고 계시지 않으신가요? 맞는 스킬을 설치하면 코드 작성과 영상 편집, 리서치, 카피 작성까지 실전에 투입할 수 있다는 소개입니다. 저장소를 직접 뒤져 골랐다는 11개를 분야별로 정리했습니다!
 
