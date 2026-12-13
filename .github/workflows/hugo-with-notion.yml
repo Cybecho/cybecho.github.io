@@ -103,7 +103,24 @@ jobs:
           ! grep -E '<loc>[^<]*/go/' public/sitemap.xml
           ! grep -E '<loc>[^<]*/index\.md' public/sitemap.xml
           ! grep -E '<loc>[^<]*\.md</loc>' public/sitemap.xml
-          test ! -d public/go
+          ! grep -q 'affiliate-box' public/index.html
+          ! grep -F -q '/go/' public/llms.txt
+          notice='이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
+          check_go() {
+            local slug="$1" url="$2"
+            local page="public/go/${slug}/index.html"
+            test -s "$page"
+            grep -q 'noindex, nofollow' "$page"
+            grep -q 'http-equiv=refresh' "$page" || grep -q 'http-equiv="refresh"' "$page"
+            grep -F -q "url=${url}" "$page"
+            grep -q 'window.location.replace' "$page"
+            grep -F -q 'rel="nofollow sponsored noopener noreferrer"' "$page"
+            grep -F -q "$notice" "$page"
+          }
+          check_go dc-dc-buck 'https://link.coupang.com/a/jq7xsnytBA'
+          check_go anker-65w 'https://link.coupang.com/a/jq7AKfeECq'
+          check_go n100-minipc 'https://link.coupang.com/a/jq7BPXSAx2'
+          check_go keychron-c2-pro 'https://link.coupang.com/a/jq7zYtEMSa'
           if grep -R --include='*.html' -l -e 'class="adsbygoogle"' -e "class='adsbygoogle'" -e 'class=adsbygoogle' -e 'ad-slot' public >/dev/null; then
             echo '::error::Manual ad slots rendered while ads.enabled is false.'
             exit 1
