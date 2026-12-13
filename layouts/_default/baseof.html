@@ -80,9 +80,6 @@
     {{- if $isPostsRedirect }}
     <meta http-equiv="refresh" content="0; url={{ $pageURL | htmlEscape }}">
     {{- end }}
-    {{- if and $isGo (hasPrefix (printf "%s" .Params.target) "https://") }}
-    <meta http-equiv="refresh" content="1;url={{ .Params.target }}">
-    {{- end }}
     <link rel="canonical" href="{{ $pageURL | htmlEscape }}">
     {{- with $seriesRedirect }}
     <meta http-equiv="refresh" content="0; url={{ . | htmlEscape }}">
@@ -186,17 +183,16 @@
     <script>
         (function () {
             var targetUrl = {{ .Params.target | jsonify | safeJS }};
-            if (typeof gtag === "function") {
-                gtag("event", "affiliate_click", {
-                    link_slug: {{ .Params.link_slug | jsonify | safeJS }},
-                    partner: {{ .Params.partner | jsonify | safeJS }},
-                    category: {{ .Params.category | jsonify | safeJS }},
-                    source_path: document.referrer
+            if (window.gtag) {
+                window.gtag("event", "affiliate_click", {
+                    slug: {{ .Params.link_slug | jsonify | safeJS }},
+                    transport_type: "beacon"
                 });
             }
             window.location.replace(targetUrl);
         })();
     </script>
+    <meta http-equiv="refresh" content="0; url={{ .Params.target | htmlEscape }}">
     {{- end }}
 
     <!-- Include theme variables -->

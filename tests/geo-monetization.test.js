@@ -77,6 +77,24 @@ tags: ["zzz"]
 
 Quiet body with "quotes".
 `);
+  fs.mkdirSync(path.join(content, 'posts/true-nas'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/true-nas/index.md'), `---
+title: "True NAS build"
+date: 2024-05-06
+tags: ["zzz"]
+---
+
+NAS hardware notes.
+`);
+  fs.mkdirSync(path.join(content, 'posts/personas'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'posts/personas/index.md'), `---
+title: "Nemotron Personas daily"
+date: 2024-05-07
+tags: ["zzz"]
+---
+
+Personas are not a NAS.
+`);
   fs.mkdirSync(path.join(content, 'archives'), { recursive: true });
   fs.writeFileSync(path.join(content, 'archives/sample-archive.md'), `---
 title: "Archive sample"
@@ -87,7 +105,7 @@ tags: ["zzz"]
 
 Archive body with "quotes".
 `);
-  const entry = ({ slug, enabled = true, partner = 'official', tags = '["widgets"]', series = '[]', posts = '[]' }) => `- slug: ${slug}
+  const entry = ({ slug, enabled = true, partner = 'official', tags = '["widgets"]', series = '[]', posts = '[]', keywords = '[]' }) => `- slug: ${slug}
   title: "${slug}"
   description: "Fixture link ${slug}."
   partner: ${partner}
@@ -96,14 +114,15 @@ Archive body with "quotes".
   tags: ${tags}
   series: ${series}
   post_slugs: ${posts}
+  title_keywords: ${keywords}
   disclosure: ""
   enabled: ${enabled}
 `;
   fs.writeFileSync(path.join(data, 'affiliates.yaml'), [
-    entry({ slug: 'fixture-one', series: '["Fixture Series"]', posts: '["slug-only"]' }),
+    entry({ slug: 'fixture-one', partner: 'coupang', series: '["Fixture Series"]', posts: '["slug-only"]' }),
     entry({ slug: 'fixture-two' }),
     entry({ slug: 'fixture-three' }),
-    entry({ slug: 'fixture-four' }),
+    entry({ slug: 'fixture-four', keywords: '["nas"]' }),
     entry({ slug: 'fixture-off', enabled: false, partner: 'coupang', series: '["Fixture Series"]', posts: '["slug-only"]' }),
   ].join('\n'));
   const overlay = path.join(root, 'overlay.toml');
@@ -127,12 +146,22 @@ slotBottom = "2222222222"
   return dest;
 }
 
-test('placeholder affiliates stay disabled and unpublished', () => {
+test('coupang affiliate catalog publishes four reviewed short links', () => {
   const text = fs.readFileSync(path.join(repo, 'data/affiliates.yaml'), 'utf8');
-  assert.equal((text.match(/^ {0,2}enabled:\s*false\s*$/gm) || []).length, 3);
-  assert.equal((text.match(/enabled:\s*true/g) || []).length, 0);
-  assert.doesNotMatch(text, /https?:\/\//);
-  assert.doesNotMatch(text, /subid|partner_id|tag=/i);
+  for (const slug of ['dc-dc-buck', 'anker-65w', 'n100-minipc', 'keychron-c2-pro']) {
+    assert.match(text, new RegExp(`^- slug: ${slug}$`, 'm'));
+  }
+  assert.equal((text.match(/^ {2}enabled:\s*true\s*$/gm) || []).length, 4);
+  assert.equal((text.match(/enabled:\s*false/g) || []).length, 0);
+  assert.equal((text.match(/^ {2}partner:\s*coupang\s*$/gm) || []).length, 4);
+  assert.match(text, /https:\/\/link\.coupang\.com\/a\/jq7xsnytBA/);
+  assert.match(text, /https:\/\/link\.coupang\.com\/a\/jq7AKfeECq/);
+  assert.match(text, /https:\/\/link\.coupang\.com\/a\/jq7BPXSAx2/);
+  assert.match(text, /https:\/\/link\.coupang\.com\/a\/jq7zYtEMSa/);
+  assert.doesNotMatch(text, /placeholder-coupang|placeholder-aliexpress|placeholder-amazon/);
+  assert.doesNotMatch(text, /[?&](?:subid|partner_id|tag)=/i);
+  const notice = fs.readFileSync(path.join(repo, 'layouts/partials/affiliate-disclosure.html'), 'utf8');
+  assert.match(notice, /이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다\./);
 });
 
 test('go redirects, markdown, ads, and description quotes', t => {
@@ -199,18 +228,23 @@ test('go redirects, markdown, ads, and description quotes', t => {
 
   const slugHtml = fs.readFileSync(path.join(pub, 'posts/slug-only/index.html'), 'utf8');
   assert.match(slugHtml, /affiliate-box/);
-  assert.match(slugHtml, /rel=(?:"sponsored noopener noreferrer"|'sponsored noopener noreferrer')/);
+  assert.match(slugHtml, /rel=(?:"nofollow sponsored noopener noreferrer"|'nofollow sponsored noopener noreferrer')/);
   assert.match(slugHtml, /target=(?:"_blank"|'_blank'|_blank)\b/);
-  assert.match(slugHtml, /소정의 수수료를 제공받을 수 있습니다/);
+  assert.match(slugHtml, /이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다\./);
   assert.match(slugHtml, /\/privacy\//);
   assert.deepEqual(slugHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/']);
 
   const tagHtml = fs.readFileSync(path.join(pub, 'posts/tag-page/index.html'), 'utf8');
-  assert.deepEqual(tagHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/', '/go/fixture-two/', '/go/fixture-three/']);
+  assert.deepEqual(tagHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/', '/go/fixture-two/']);
   const seriesHtml = fs.readFileSync(path.join(pub, 'posts/series-page/index.html'), 'utf8');
   assert.deepEqual(seriesHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-one/']);
   const quietHtml = fs.readFileSync(path.join(pub, 'posts/quiet/index.html'), 'utf8');
-  assert.doesNotMatch(quietHtml, /affiliate-box/);
+  assert.doesNotMatch(quietHtml, /affiliate-box|affiliate-disclosure/);
+  const nasHtml = fs.readFileSync(path.join(pub, 'posts/true-nas/index.html'), 'utf8');
+  assert.deepEqual(nasHtml.match(/\/go\/fixture-[a-z]+\//g), ['/go/fixture-four/']);
+  assert.doesNotMatch(nasHtml, /쿠팡 파트너스 활동의 일환으로/);
+  const personasHtml = fs.readFileSync(path.join(pub, 'posts/personas/index.html'), 'utf8');
+  assert.doesNotMatch(personasHtml, /affiliate-box|\/go\/fixture-/);
   assert.doesNotMatch(quietHtml, /ad-slot|class=(?:"adsbygoogle"|'adsbygoogle'|adsbygoogle)/);
   assert.equal((quietHtml.match(/<meta\b[^>]*google-adsense-account/g) || []).length, 1);
   assert.equal((quietHtml.match(/<script\b[^>]*adsbygoogle\.js\?client=ca-pub-7635338746258204/g) || []).length, 1);
@@ -222,15 +256,17 @@ test('go redirects, markdown, ads, and description quotes', t => {
   const go = fs.readFileSync(path.join(pub, 'go/fixture-one/index.html'), 'utf8');
   assert.match(go, /noindex,\s*nofollow/);
   assert.match(go, /http-equiv=(?:"refresh"|'refresh'|refresh)/);
-  assert.match(go, /content=(?:"1;url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110"|'1;url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110')/);
-  assert.match(go, /gtag\("event",\s*"affiliate_click"/);
-  assert.match(go, /link_slug:\s*"fixture-one"/);
-  assert.match(go, /partner:\s*"official"/);
-  assert.match(go, /category:\s*"docs"/);
-  assert.match(go, /source_path:\s*document\.referrer/);
+  assert.match(go, /content=(?:"0; url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110"|'0; url=https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110')/);
+  assert.match(go, /window\.gtag\("event",\s*"affiliate_click"/);
+  assert.match(go, /slug:\s*"fixture-one"/);
+  assert.match(go, /transport_type:\s*"beacon"/);
+  assert.match(go, /window\.gtag\s*&&\s*window\.gtag\(|if\s*\(\s*window\.gtag\s*\)/);
   assert.match(go, /window\.location\.replace\(/);
   assert.match(go, /https:\/\/www\.rfc-editor\.org\/rfc\/rfc9110/);
-  assert.match(go, /rel=(?:"sponsored noopener noreferrer"|'sponsored noopener noreferrer')/);
+  assert.match(go, /rel=(?:"nofollow sponsored noopener noreferrer"|'nofollow sponsored noopener noreferrer')/);
+  assert.match(go, /이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다\./);
+  const goOfficial = fs.readFileSync(path.join(pub, 'go/fixture-two/index.html'), 'utf8');
+  assert.doesNotMatch(goOfficial, /쿠팡 파트너스 활동의 일환으로/);
 
   const sitemap = fs.readFileSync(path.join(pub, 'sitemap.xml'), 'utf8');
   execFileSync('python3', ['-c', 'import sys, xml.etree.ElementTree as ET; ET.parse(sys.argv[1])', path.join(pub, 'sitemap.xml')]);
@@ -301,6 +337,7 @@ test('homepage center column lists posts only and series stay in JSON-LD', t => 
   const headings = [...center.matchAll(new RegExp(`${sectionTitle}([^<]*)<`, 'g'))].map(match => match[1].trim());
 
   assert.deepEqual(headings, ['삽질 저장소', 'Recent Posts']);
+  assert.doesNotMatch(html, /affiliate-box|affiliate-disclosure|\/go\/fixture-/);
   const recentAt = center.search(new RegExp(`${sectionTitle}\\s*Recent Posts`));
   assert.ok(recentAt > center.indexOf('</h1>'));
   const between = center.slice(center.indexOf('</h1>'), recentAt);
