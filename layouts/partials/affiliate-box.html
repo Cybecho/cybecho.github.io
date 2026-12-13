@@ -25,97 +25,150 @@
     {{- if $label -}}{{- $pageSeries = $pageSeries | append $label -}}{{- end -}}
   {{- end -}}
 {{- end -}}
-{{- $matched := slice -}}
-{{- $seen := slice -}}
+{{- $haystack := lower (printf "%s %s" $page.Title $pageSlug) -}}
+{{- $scored := slice -}}
+{{- $ord := 0 -}}
 {{- range hugo.Data.affiliates -}}
-  {{- if and (eq .enabled true) (lt (len $matched) 3) -}}
+  {{- $ord = add $ord 1 -}}
+  {{- if eq .enabled true -}}
     {{- $item := . -}}
     {{- $slug := printf "%s" $item.slug | strings.TrimSpace -}}
     {{- $url := printf "%s" $item.url | strings.TrimSpace -}}
+    {{- $title := printf "%s" $item.title | strings.TrimSpace -}}
+    {{- $partner := lower (printf "%s" $item.partner | strings.TrimSpace) -}}
     {{- $urlBad := findRE `[[:space:]"'<>\\]` $url -}}
-    {{- if and $slug (hasPrefix $url "https://") (not $urlBad) (not (in $seen $slug)) -}}
+    {{- if and $slug $title (hasPrefix $url "https://") (not $urlBad) -}}
       {{- $wanted := slice -}}
       {{- with $item.post_slugs -}}
-        {{- range . -}}
+        {{- $raw := . -}}
+        {{- if not (reflect.IsSlice .) -}}{{- $raw = slice . -}}{{- end -}}
+        {{- range $raw -}}
           {{- $id := printf "%s" . | strings.TrimSpace -}}
           {{- if $id -}}{{- $wanted = $wanted | append $id -}}{{- end -}}
         {{- end -}}
       {{- end -}}
       {{- $itemSeries := slice -}}
       {{- with $item.series -}}
-        {{- range . -}}
+        {{- $raw := . -}}
+        {{- if not (reflect.IsSlice .) -}}{{- $raw = slice . -}}{{- end -}}
+        {{- range $raw -}}
           {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
           {{- if $label -}}{{- $itemSeries = $itemSeries | append $label -}}{{- end -}}
         {{- end -}}
       {{- end -}}
       {{- $itemTags := slice -}}
       {{- with $item.tags -}}
-        {{- range . -}}
+        {{- $raw := . -}}
+        {{- if not (reflect.IsSlice .) -}}{{- $raw = slice . -}}{{- end -}}
+        {{- range $raw -}}
           {{- $label := lower (printf "%s" . | strings.TrimSpace) -}}
           {{- if $label -}}{{- $itemTags = $itemTags | append $label -}}{{- end -}}
         {{- end -}}
       {{- end -}}
-      {{- $seriesHit := intersect $itemSeries $pageSeries -}}
-      {{- $tagHit := intersect $itemTags $pageTags -}}
-      {{- if or (in $wanted $pageSlug) (gt (len $seriesHit) 0) (gt (len $tagHit) 0) -}}
-        {{- $seen = $seen | append $slug -}}
-        {{- $matched = $matched | append $item -}}
+      {{- $keywordHit := false -}}
+      {{- with $item.title_keywords -}}
+        {{- $rawKw := . -}}
+        {{- if not (reflect.IsSlice .) -}}{{- $rawKw = slice . -}}{{- end -}}
+        {{- range $rawKw -}}
+          {{- $kw := lower (printf "%s" . | strings.TrimSpace) -}}
+          {{- if $kw -}}
+            {{- if findRE `^[a-z0-9]+$` $kw -}}
+              {{- if findRE (printf `(?:^|[^a-z0-9])%s(?:[^a-z0-9]|$)` $kw) $haystack -}}
+                {{- $keywordHit = true -}}
+              {{- end -}}
+            {{- else if in $haystack $kw -}}
+              {{- $keywordHit = true -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $score := 0 -}}
+      {{- if in $wanted $pageSlug -}}{{- $score = 100 -}}{{- end -}}
+      {{- if and $keywordHit (lt $score 50) -}}{{- $score = 50 -}}{{- end -}}
+      {{- if and (gt (len (intersect $itemSeries $pageSeries)) 0) (lt $score 40) -}}{{- $score = 40 -}}{{- end -}}
+      {{- if and (gt (len (intersect $itemTags $pageTags)) 0) (lt $score 30) -}}{{- $score = 30 -}}{{- end -}}
+      {{- if gt $score 0 -}}
+        {{- $rank := add (mul $score 1000) (sub 1000 $ord) -}}
+        {{- $scored = $scored | append (dict "slug" $slug "title" $title "partner" $partner "rank" $rank) -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
+{{- $matched := first 2 (sort $scored "rank" "desc") -}}
 {{- if $matched -}}
+{{- $showCoupang := false -}}
+{{- range $matched -}}
+  {{- if eq .partner "coupang" -}}{{- $showCoupang = true -}}{{- end -}}
+{{- end -}}
 <aside class="affiliate-box" aria-label="제휴 링크">
-  <p class="affiliate-kicker">관련 자료</p>
+  {{- if $showCoupang }}{{ partial "affiliate-disclosure.html" . }}{{ end }}
+  <p class="affiliate-kicker">관련 제품</p>
   <ul class="affiliate-list">
     {{- range $matched }}
-    {{- $slug := printf "%s" .slug | strings.TrimSpace -}}
     <li>
-      <a href="{{ printf "/go/%s/" $slug | relURL }}" rel="sponsored noopener noreferrer" target="_blank">{{ .title }}</a>
-      {{- with (printf "%s" .description | strings.TrimSpace) }}
-      <span class="affiliate-desc">{{ . }}</span>
-      {{- end }}
-      {{- with (printf "%s" .disclosure | strings.TrimSpace) }}
-      <span class="affiliate-item-note">{{ . }}</span>
-      {{- end }}
+      <a href="{{ printf "/go/%s/" .slug | relURL }}" target="_blank" rel="nofollow sponsored noopener noreferrer">{{ .title }}</a>
     </li>
     {{- end }}
   </ul>
-  <p class="affiliate-disclosure">이 영역의 제휴 링크를 통해 구매가 이루어지면 소정의 수수료를 제공받을 수 있습니다. <a href="{{ "/privacy/" | relURL }}">개인정보처리방침</a></p>
 </aside>
 <style>
   .affiliate-box {
+    --affiliate-fg: #222222;
+    --affiliate-bg: #f7f7f7;
+    --affiliate-border: #cccccc;
+    --affiliate-link: #0000ee;
+    --affiliate-kicker: #444444;
+    color: var(--affiliate-fg);
+    background: var(--affiliate-bg);
+    border: 1px solid var(--affiliate-border);
+    border-radius: 4px;
+    max-width: 900px;
+    margin: 28px auto 12px;
+    padding: 14px 16px 12px;
     font-family: Georgia, Palatino, "Times New Roman", serif;
-    font-size: 11pt;
-    line-height: 1.5;
-    color: #333333;
-    border-top: 1px solid #dddddd;
-    margin: 18px 0 8px;
-    padding-top: 10px;
-  }
-  .affiliate-kicker {
-    font-size: 9pt;
-    letter-spacing: 0.04em;
-    color: #666666;
-    margin: 0 0 6px;
-  }
-  .affiliate-list {
-    margin: 0 0 8px;
-    padding-left: 1.2em;
-  }
-  .affiliate-list li {
-    margin: 0 0 6px;
-  }
-  .affiliate-desc,
-  .affiliate-item-note {
-    display: block;
-    color: #555555;
-    font-size: 10pt;
+    font-size: 11.5pt;
+    line-height: 1.55;
   }
   .affiliate-disclosure {
-    font-size: 9pt;
-    color: #666666;
+    margin: 0 0 10px;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: var(--affiliate-fg);
+  }
+  .affiliate-kicker {
+    margin: 0 0 6px;
+    font-size: 10pt;
+    letter-spacing: 0.02em;
+    color: var(--affiliate-kicker);
+  }
+  .affiliate-list {
     margin: 0;
+    padding-left: 1.15em;
+  }
+  .affiliate-list li {
+    margin: 0 0 0.35em;
+  }
+  .affiliate-list li:last-child {
+    margin-bottom: 0;
+  }
+  .affiliate-box a:link,
+  .affiliate-box a:visited {
+    color: var(--affiliate-link);
+    text-decoration: underline;
+    word-break: break-word;
+  }
+  .affiliate-box a:focus-visible {
+    outline: 2px solid var(--affiliate-link);
+    outline-offset: 2px;
+  }
+  @media (prefers-color-scheme: dark) {
+    .affiliate-box {
+      --affiliate-fg: #f3f3f3;
+      --affiliate-bg: #1c1c1c;
+      --affiliate-border: #4a4a4a;
+      --affiliate-link: #8ab4f8;
+      --affiliate-kicker: #d0d0d0;
+    }
   }
 </style>
 {{- end -}}

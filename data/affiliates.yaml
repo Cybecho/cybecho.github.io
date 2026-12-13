@@ -1,59 +1,130 @@
 # Affiliate link registry.
 #
 # This file is the only source for /go/<slug>/ redirects and the post
-# recommendation box. Notion sync writes content/posts/ and
-# .notion_cache_git.json only, so entries here are never overwritten by sync.
+# affiliate box. Notion sync writes content/posts/ and .notion_cache_git.json
+# only, so entries here are never overwritten by sync.
 #
-# enabled: false entries are templates. They do not generate a redirect page
-# and do not appear on posts. Set enabled to true only after url is a real
-# https destination you have reviewed. Do not commit partner tracking ids
-# before that link is ready to publish.
+# Coupang Partners ID: AF2861635
+# `url` must be a reviewed https://link.coupang.com short link. Do not append
+# extra tracking query parameters.
 #
 # Required when enabled:
 #   slug        lowercase kebab-case, [a-z0-9-]
-#   title       link text
-#   partner     coupang, aliexpress, amazon, saas, official, or another label
+#   title       link text shown in the box and on the redirect page
+#   partner     coupang
 #   url         https URL with no spaces
-#   category    short grouping label sent with the affiliate_click event
+#   category    short grouping label for editors
 # Optional:
-#   description, disclosure, tags, series, post_slugs
+#   fit            why the product belongs on a post (editor note, not rendered)
+#   post_slugs     exact content directory name
+#   series         case-insensitive series name
+#   tags           case-insensitive tag
+#   title_keywords case-insensitive match against the post title and slug.
+#                  Keywords made only of a-z0-9 match on word boundaries,
+#                  so "nas" matches "True NAS" and not "Personas".
 #
-# A post shows up to 3 enabled entries, in this file's order, when any of
-# these match: post_slugs (exact directory slug), series (case-insensitive),
-# or tags (case-insensitive).
+# A post matches when any of post_slugs, series, tags, or title_keywords hit.
+# The box shows at most 2 matches. Slug beats a title keyword, then series,
+# then tag. Ties keep this file's order.
+# The Coupang disclosure sentence is fixed in layouts/partials/affiliate-disclosure.html.
+# Do not put a different sentence here.
 
-- slug: placeholder-coupang
-  title: "쿠팡 파트너스 예시 (비활성)"
-  description: "실제 쿠팡 파트너스 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
+- slug: dc-dc-buck
+  title: "LM2596 가변 DC-DC 강압 컨버터 모듈 (전압계 내장, 2개입)"
+  fit: "Pixel 1 상시전원 마개조, 하드웨어 개조/전원 관련 글"
   partner: coupang
-  url: ""
-  category: shopping
+  url: "https://link.coupang.com/a/jq7xsnytBA"
+  category: power
   tags: []
   series: []
-  post_slugs: []
-  disclosure: ""
-  enabled: false
+  post_slugs:
+    - "Google-Pixel-1-상시-전원-무적의-380도로-마개조하기"
+  title_keywords:
+    - "마개조"
+    - "상시 전원"
+    - "상시전원"
+    - "dc-dc"
+    - "강압"
+    - "벅 컨버터"
+  enabled: true
 
-- slug: placeholder-aliexpress
-  title: "AliExpress 예시 (비활성)"
-  description: "실제 AliExpress 제휴 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
-  partner: aliexpress
-  url: ""
-  category: shopping
+- slug: anker-65w
+  title: "앤커 나노2 65W USB-C PD 초고속 충전기"
+  fit: "스마트폰 상시전원, 미니PC/개발 장비 충전 관련 글"
+  partner: coupang
+  url: "https://link.coupang.com/a/jq7AKfeECq"
+  category: charging
   tags: []
   series: []
-  post_slugs: []
-  disclosure: ""
-  enabled: false
+  post_slugs:
+    - "Google-Pixel-1-상시-전원-무적의-380도로-마개조하기"
+    - "Google-Pixel-1-충전-80%-제한하기"
+  title_keywords:
+    - "상시 전원"
+    - "상시전원"
+    - "충전"
+    - "충전기"
+    - "65w"
+    - "미니pc"
+    - "미니 pc"
+    - "minipc"
+  enabled: true
 
-- slug: placeholder-amazon
-  title: "Amazon 예시 (비활성)"
-  description: "실제 Amazon 제휴 주소로 바꾼 뒤에만 켜세요. 이 항목은 템플릿입니다."
-  partner: amazon
-  url: ""
-  category: shopping
+- slug: n100-minipc
+  title: "MSI Cubi N100 ADL 베어본 미니PC"
+  fit: "홈서버, Proxmox, NAS, Linux 서버, Docker, Tailscale 관련 글"
+  partner: coupang
+  url: "https://link.coupang.com/a/jq7BPXSAx2"
+  category: homelab
+  tags:
+    - "proxmox"
+    - "nas"
+    - "docker"
+  series: []
+  post_slugs:
+    - "Proxmox로-홈서버-구축"
+    - "자작-NAS를-구축해봅시다-(하드웨어편)"
+  title_keywords:
+    - "proxmox"
+    - "nas"
+    - "홈서버"
+    - "홈 서버"
+    - "tailscale"
+    - "docker"
+    - "도커"
+    - "미니pc"
+    - "미니 pc"
+    - "minipc"
+    - "리눅스 서버"
+    - "linux server"
+  enabled: true
+
+- slug: keychron-c2-pro
+  title: "키크론 C2 Pro 8K 핫스왑 유선 기계식 키보드"
+  fit: "윈도우 Ctrl/CapsLock 변경, 키보드/개발 생산성 관련 글"
+  partner: coupang
+  url: "https://link.coupang.com/a/jq7zYtEMSa"
+  category: keyboard
   tags: []
   series: []
-  post_slugs: []
-  disclosure: ""
-  enabled: false
+  post_slugs:
+    - "윈도우-Ctrl-←→-CapsLock-바꾸기"
+  title_keywords:
+    - "capslock"
+    - "caps lock"
+    - "캡스락"
+    - "캡스"
+    - "키맵"
+    - "리맵"
+    - "keymap"
+    - "키보드로"
+    - "키보드 맵"
+    - "키보드 리"
+    - "키보드 매니저"
+    - "키보드 펌웨어"
+    - "키보드 설정"
+    - "해피해킹"
+    - "hhkb"
+    - "기계식"
+    - "scancode"
+  enabled: true
