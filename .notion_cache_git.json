@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "62192d9ad2c3b38888e9200719695a512d01a384a27d327ed4f971ffe7e3cebc",
+    "content_hash": "83a9de6b3824cf7190cf10d1d2feadaa39d9d4df33eb81ca7e7d205f4f0c283d",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "760cfc06692f6104039fc02c27132f66cb5d0aecfc650b6cd91f689df3dc5799",
+    "content_hash": "ad5df30caa49b2736ae271c750c320ddfe6432e02d2cc5da3ae70783c0449b25",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "aff3f4e185c91e7064db86370a6676a170b1db3cca4345d05c22362f9541e6fd",
+    "content_hash": "80760a69012ec51d02338a6f34cf5733fa5f319087ca4287728ee21040676392",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13123,6 +13123,23 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4321bab9-e3f8-8151-a873-e01baa154451": {
+    "last_edited_time": "2026-12-13T00:27:00.000Z",
+    "title": "독일 영주권 사업 경로: 4~5억 원으로 사업체를 운영하면 길이 열린다는 주장입니다",
+    "slug": "독일-영주권-사업-경로_-4~5억-원으로-사업체를-운영하면-길이-열린다는-주장입니다-4321bab9e3f88151a873e01baa154451",
+    "tags": [
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "351b4930fc08070d9d54e55a8ad619f8a405360635cf9f7087883209b7b00862",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4321bab9-e3f8-816b-945c-ddfedee103f0": {
     "last_edited_time": "2026-12-12T00:24:00.000Z",
     "title": "Muse 스킬 11개: 채팅 수준을 실전 투입으로 바꾸는 목록입니다",
@@ -13211,6 +13228,164 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4331bab9-e3f8-810c-939c-d9f49e5c3330": {
+    "last_edited_time": "2026-12-13T00:28:00.000Z",
+    "title": "Pi-durable: 오래 걸리는 에이전트 작업은 설계 추상화를 먼저 봐야 합니다",
+    "slug": "Pi-durable_-오래-걸리는-에이전트-작업은-설계-추상화를-먼저-봐야-합니다-4331bab9e3f8810c939cd9f49e5c3330",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "bbd9eb4bb69f346c8e72640db7cec2969664e9bd9788fe2277a7d34ffab6d31d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-8119-a940-dc184f13241e": {
+    "last_edited_time": "2026-12-13T00:28:00.000Z",
+    "title": "공급망 공격의 시대: 설치 시점 코드 실행을 막는 검증이 먼저입니다",
+    "slug": "공급망-공격의-시대_-설치-시점-코드-실행을-막는-검증이-먼저입니다-4331bab9e3f88119a940dc184f13241e",
+    "tags": [
+      "coding",
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "05e5ba62fa3250bf1665df5af956e1326659b490f092f778cfab3a6f13304a44",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-8128-b4a0-dfd0037d2a19": {
+    "last_edited_time": "2026-12-13T00:29:00.000Z",
+    "title": "CyberStrike: 수주 걸리던 침투 테스트를 수 시간으로 줄인다는 주장입니다",
+    "slug": "CyberStrike_-수주-걸리던-침투-테스트를-수-시간으로-줄인다는-주장입니다-4331bab9e3f88128b4a0dfd0037d2a19",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "6c6b5964bc3197c8bd9b44ae3ea5c7248a9006ff284306f947a695792e3e9ca6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-8132-a68a-eee2bb55733d": {
+    "last_edited_time": "2026-12-13T00:29:00.000Z",
+    "title": "Protocol Explorer: 패킷이 움직이는 모습을 보며 네트워크를 배웁니다",
+    "slug": "Protocol-Explorer_-패킷이-움직이는-모습을-보며-네트워크를-배웁니다-4331bab9e3f88132a68aeee2bb55733d",
+    "tags": [
+      "인사이트",
+      "Util"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "5ed52fa034e601aeacee2f0aca749b55daf5051dd38d52f501a464d8320cacb6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-8175-8a26-f1950b00e59c": {
+    "last_edited_time": "2026-12-13T00:28:00.000Z",
+    "title": "AI 체감 조사: 내 형편은 나아졌는데 사회는 나빠졌다는 역설입니다",
+    "slug": "AI-체감-조사_-내-형편은-나아졌는데-사회는-나빠졌다는-역설입니다-4331bab9e3f881758a26f1950b00e59c",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "fcedb257c4dfd490f41d71470445fcc3e4cbe2f273e285a37a4f1af236615a16",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-81aa-ac5f-c57a939f5f6f": {
+    "last_edited_time": "2026-12-13T00:28:00.000Z",
+    "title": "iDroid: 루팅 없이 안드로이드 앱 안에서 실제 iOS를 네이티브로 실행합니다",
+    "slug": "iDroid_-루팅-없이-안드로이드-앱-안에서-실제-iOS를-네이티브로-실행합니다-4331bab9e3f881aaac5fc57a939f5f6f",
+    "tags": [
+      "coding",
+      "Util",
+      "Other"
+    ],
+    "themes": [
+      "HW"
+    ],
+    "has_content": true,
+    "content_hash": "98a0a2a5f2cc7f7bb696500a6a6874d13525f40832fc95c381d9c00ac2ef4ee2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-81b0-ac1c-f63168532729": {
+    "last_edited_time": "2026-12-13T00:28:00.000Z",
+    "title": "코드 시각화: 다이어그램이 코드와 함께 진화할 때만 도움이 됩니다",
+    "slug": "코드-시각화_-다이어그램이-코드와-함께-진화할-때만-도움이-됩니다-4331bab9e3f881b0ac1cf63168532729",
+    "tags": [
+      "coding",
+      "인사이트"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "7185b89ef9eb78f7905194fb2b68e61fbab7c95c4576ee5c84b5df4bc70c035a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-81d2-a18a-d722e407cbe6": {
+    "last_edited_time": "2026-12-13T00:29:00.000Z",
+    "title": "OpenUI: 생성형 UI를 선언형 언어로 기술해 토큰을 67% 줄입니다",
+    "slug": "OpenUI_-생성형-UI를-선언형-언어로-기술해-토큰을-67%-줄입니다-4331bab9e3f881d2a18ad722e407cbe6",
+    "tags": [
+      "AI",
+      "coding",
+      "skill"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "8e6a841c2584f2f2b10e959fa3846057218e9b8f28b48b2a9431cf69152d67b8",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4331bab9-e3f8-81f5-a5c6-d6ad3986e8b4": {
+    "last_edited_time": "2026-12-13T00:29:00.000Z",
+    "title": "hackingtool: 도구 219개를 한 콘솔에 모으고 AI가 명령까지 골라 줍니다",
+    "slug": "hackingtool_-도구-219개를-한-콘솔에-모으고-AI가-명령까지-골라-줍니다-4331bab9e3f881f5a5c6d6ad3986e8b4",
+    "tags": [
+      "coding",
+      "Util",
+      "AI"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "4934a89a49eeee06012b1a1d2ed5746daf2fff9a22f3db60d56d71fa23ceeb75",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -14595,7 +14770,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "66a2f7eaa83ec67eebb43a503895a25334400933e18ab9b0adc0ceec4d772e15",
+    "content_hash": "e42b309437fe70f5981de91b52c37da9bd514943ebb124fc78f8c43a7e8fe8ef",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -15383,7 +15558,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "ce28368c80855b4365bceb82327632062fd2f97e67fc3ca1a9015f4813dac013",
+    "content_hash": "bda6af2fcd9cf675a622337e4505bdf106adb9540a5eaf98b8c4a3976e8b11dd",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
