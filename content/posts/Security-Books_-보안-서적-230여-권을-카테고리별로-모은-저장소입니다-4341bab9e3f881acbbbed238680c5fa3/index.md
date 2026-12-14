@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Util"]
 series: ["Infra & Network"]
 description: "사이버보안 서적과 자료 230여 권을 카테고리별로 모은 GitHub 저장소 Security-Books를 정리했습니다. 구성과 지표, 저작권 주의점까지 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post544-diagram.webp"
+featured_image: "image_6de4eb5be3ba03fa034252fb.webp"
 notion_id: "4341bab9-e3f8-81ac-bbbe-d238680c5fa3"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81ac-bbbe-d238680c5fa3"
 - Security-Books는 사이버보안 서적과 가이드 230여 권을 카테고리별로 모은 공개 저장소입니다.
 - 버그바운티부터 레드팀, 자격증, OSINT까지 클릭해 바로 여는 컬렉션입니다.
 - 상용 서적 파일이 섞여 있어 저작권 측면의 주의가 필요합니다!
-![Image](<https://cybecho.github.io/covers/post544-diagram.webp>)
+![Image](image_6de4eb5be3ba03fa034252fb.webp)
 
 GitHub 저장소: [https://github.com/mizazhaider-ceh/Security-Books](https://github.com/mizazhaider-ceh/Security-Books)
 

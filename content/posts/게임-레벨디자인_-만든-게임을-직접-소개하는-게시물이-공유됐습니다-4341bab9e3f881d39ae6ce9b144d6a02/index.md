@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","인사이트"]
 series: ["Dev Environment"]
 description: "제작자가 직접 만든 게임을 소개하며 레벨디자인을 다룬 게시물이 공유됐지만, X 원문에 접근할 수 없어 게임 제목, 플랫폼, 플레이 방식 등 세부 정보는 확인되지 않았습니다. 레벨디자인을 살펴볼 때는 플레이어가 규칙을 배우는 순서, 난이도와 요소의 변주, 실패 후 재도전 동기를 주목해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post542-diagram.webp"
+featured_image: "image_cf3417fec1e4da808e7c0d41.webp"
 notion_id: "4341bab9-e3f8-81d3-9ae6-ce9b144d6a02"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81d3-9ae6-ce9b144d6a02"
 - 본인이 만든 게임을 소개하는 게시물이 공유됐고 레벨디자인 내용이 읽혔습니다.
 - 게임 제목과 플랫폼, 수치는 X 원문 차단으로 확인하지 못했습니다.
 - 이 글은 검색 미리보기 수준의 정리이며 세부 단정은 하지 않습니다!
-![Image](<https://cybecho.github.io/covers/post542-diagram.webp>)
+![Image](image_cf3417fec1e4da808e7c0d41.webp)
 
 직접 만든 게임을 소개하는 글을 보면 레벨을 어떻게 설계했는지부터 궁금해지지 않으시죠? 이 게시물은 제작자가 본인 게임을 소개하며 레벨디자인 관련 내용을 담은 것으로 미리보기에서 읽혔습니다. 다만 X 원문이 차단돼 본문 전체를 직접 확인하지는 못했습니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","AI"]
 series: ["Dev Environment"]
 description: "AI로 진짜 픽셀 아트 게임을 만드는 방법을 정리했습니다. 하나의 격자와 팔레트, 광원, 정수 배율 확대, 생성 아트 격자 보정, 숫자 명세와 Skill 활용을 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post539-diagram.webp"
+featured_image: "image_b0794603e9ae1b06d13dec5d.webp"
 notion_id: "4341bab9-e3f8-81d2-bd0d-f8eda69a9dd7"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81d2-bd0d-f8eda69a9dd7"
 - AI 픽셀 게임은 픽셀 아트풍이라는 주문보다 격자와 색상, 조명, 움직임의 일관된 규칙이 필요합니다.
 - 이미지 모델은 실제 격자 없이 픽셀 모양만 흉내 내고, 코딩 에이전트는 비정수 확대와 회전으로 일관성을 깨뜨립니다.
 - 하나의 논리 해상도와 제한된 팔레트, 일관된 광원이 선명함과 가독성을 지킵니다!
-![Image](<https://cybecho.github.io/covers/post539-diagram.webp>)
+![Image](image_b0794603e9ae1b06d13dec5d.webp)
 
 AI에게 픽셀 아트풍 게임을 만들어 달라고 했는데 픽셀 크기가 제각각인 적 있으시죠? 이미지 모델은 폭이 천 픽셀을 넘는 이미지에 큼직한 픽셀 모양을 그리지만 실제로는 경계가 부드럽고 색상이 수천 개에 달할 수 있습니다. 코딩 에이전트도 창에 맞춰 캔버스를 2.37배로 늘리거나 입자를 반투명하게 사라지게 하며 규칙을 깨뜨립니다!
 

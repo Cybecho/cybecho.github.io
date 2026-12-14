@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "sleepytoken wykorzystuje niewykorzystane tokeny AI, które wkrótce wygasną, do nocnego wykonywania wybranych zadań. Narzędzie analizuje notatki, sesje agentów, TODO i zgłoszenia, tworzy specyfikację, a następnie zleca agentom równoległą pracę z możliwością przekazywania zadań. Rezultaty trafiają do odizolowanego folderu, a poranny raport pozwala je sprawdzić przed ewentualnym scaleniem; warto zacząć od małych zadań i zweryfikować ranking pomysłów."
-featured_image: "https://cybecho.github.io/covers/post541-diagram.webp"
+featured_image: "image_272aacd052fd13b92db43963.webp"
 notion_id: "4341bab9-e3f8-81b2-b401-ee52308f8cd1"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81b2-b401-ee52308f8cd1"
 - sleepytoken은 초기화되면 사라질 남은 AI 토큰을 밤사이 작업에 쓰는 오픈소스 도구입니다.
 - 메모와 에이전트 세션, TODO에서 아이디어를 골라 코딩 에이전트들이 병렬로 빌드합니다.
 - 아침에는 무엇을 골랐고 무엇이 됐는지 보고서 하나로 확인합니다!
-![Image](<https://cybecho.github.io/covers/post541-diagram.webp>)
+![Image](image_272aacd052fd13b92db43963.webp)
 
 GitHub 저장소: [https://github.com/erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 

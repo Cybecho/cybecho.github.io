@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Util"]
 series: ["Essays"]
 description: "디자인 레퍼런스는 무작정 많이 모으기보다 막힌 문제에 맞는 갤러리를 선택하는 것이 중요합니다. 브랜딩, 웹사이트, 랜딩페이지 등 목적별로 사례를 살펴보고, 좋은 이유를 기록하면 디자인 판단과 팀 논의를 더 빠르게 할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post537-diagram.webp"
+featured_image: "image_915c2a240fb31bc769986399.webp"
 notion_id: "4341bab9-e3f8-8110-b25b-dd908dde7be0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-8110-b25b-dd908dde7be0"
 - 디자인 막힐 때 핀터레스트만 보지 말라는 레퍼런스 사이트 목록이 공유됐습니다.
 - 웹과 브랜딩, 모션까지 모은 아카이브와 웹사이트 갤러리, 랜딩페이지 사례집으로 나뉩니다.
 - 레퍼런스의 가치는 양이 아니라 지금 막힌 문제와 맞는 분류입니다!
-![Image](<https://cybecho.github.io/covers/post537-diagram.webp>)
+![Image](image_915c2a240fb31bc769986399.webp)
 
 디자인 막힐 때 핀터레스트만 뒤져 본 적 있으시죠? 이미지는 넘치는데 정작 지금 만드는 화면과 닮은 사례는 안 보이는 순간이 있습니다. 이 게시물은 요즘 디자이너들 사이에서 인기 있는 디자인 레퍼런스 사이트들을 모아 소개했습니다!
 

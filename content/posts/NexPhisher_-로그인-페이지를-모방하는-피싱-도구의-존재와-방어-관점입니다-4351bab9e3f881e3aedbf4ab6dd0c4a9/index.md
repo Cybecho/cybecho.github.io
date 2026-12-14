@@ -5,7 +5,7 @@ draft: false
 tags: ["보안","인사이트"]
 series: ["Infra & Network"]
 description: "NexPhisher는 로그인 페이지를 모방하는 공개 피싱 도구로 악용 위험이 큽니다. 피싱을 막으려면 로그인 주소의 도메인을 확인하고 공식 앱이나 북마크로 접속하며, 이중 인증과 패스키를 사용하고 의심 링크를 신고해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post546-diagram.webp"
+featured_image: "image_54c63f7937e456970bc30900.webp"
 notion_id: "4351bab9-e3f8-81e3-aedb-f4ab6dd0c4a9"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-81e3-aedb-f4ab6dd0c4a9"
 - NexPhisher는 로그인 페이지를 모방한 피싱 템플릿을 제공하는 공개 도구입니다.
 - 교육과 연구 목적이라는 면책 문구가 있지만 악용 소지가 큰 도구입니다.
 - 이 글은 사용법이 아니라 탐지와 예방 관점에서만 정리했습니다!
-![Image](<https://cybecho.github.io/covers/post546-diagram.webp>)
+![Image](image_54c63f7937e456970bc30900.webp)
 
 GitHub 저장소: [https://github.com/htr-tech/nexphisher](https://github.com/htr-tech/nexphisher)
 

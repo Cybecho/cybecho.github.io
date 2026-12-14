@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Essays"]
 description: "정말 필요한 건 집중뿐이라는 에세이 소개를 정리했습니다. 원문은 현재 404라 GeekNews 요약 기준으로 정리했음을 밝혔습니다."
-featured_image: "https://cybecho.github.io/covers/post543-diagram.webp"
+featured_image: "image_a18591314e66303d12dfcbc2.webp"
 notion_id: "4341bab9-e3f8-816c-a99b-e59a1e8f306c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-816c-a99b-e59a1e8f306c"
 - 생산성 도구와 시스템을 늘리는 것보다 한 가지에 집중하는 것이 본질이라는 에세이입니다.
 - 집중을 방해하는 요소를 줄이는 태도가 성과의 핵심이라는 주장입니다.
 - 원문 페이지는 현재 404라 소개 요약 기준으로 정리했습니다!
-![Image](<https://cybecho.github.io/covers/post543-diagram.webp>)
+![Image](image_a18591314e66303d12dfcbc2.webp)
 
 생산성 도구를 하나 더 설치하면 일이 풀릴 것 같은 적 있으시죠? 할 일 관리 앱과 메모 시스템, 자동화를 늘려도 정작 중요한 일은 그대로인 경우가 많습니다. 이 에세이는 정말 필요한 건 집중뿐이라고 제목부터 단정합니다!
 

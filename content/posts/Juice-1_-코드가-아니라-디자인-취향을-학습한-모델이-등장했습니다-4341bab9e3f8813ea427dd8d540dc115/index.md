@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill"]
 series: ["AI Harness"]
 description: "Juice-1은 디자인 취향과 미감을 학습해 프롬프트만으로 완성도 높은 UI를 생성하는 디자인 특화 AI 모델입니다. 범용 코딩 모델보다 화면의 여백·색상·타이포그래피 같은 디자인 완성도를 높이는 데 초점을 두지만, 결과물이 획일화될 위험도 있어 실제 화면에서 일관성과 브랜드 개성을 함께 검증해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post538-diagram.webp"
+featured_image: "image_c589277792a886a6c3a52d9f.webp"
 notion_id: "4341bab9-e3f8-813e-a427-dd8d540dc115"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-813e-a427-dd8d540dc115"
 - Juice-1은 디자인 취향과 미감을 학습한 디자인 특화 AI 모델로 소개됐습니다.
 - 범용 코딩 모델은 코드는 잘 짜지만 디자인 결과물의 완성도가 아쉬웠다는 문제의식입니다.
 - 프롬프트만으로 바로 쓸 수 있는 수준의 UI 디자인을 지향합니다!
-![Image](<https://cybecho.github.io/covers/post538-diagram.webp>)
+![Image](image_c589277792a886a6c3a52d9f.webp)
 
 AI에게 화면을 만들어 달라고 했는데 코드는 돌아가는데 디자인은 영 아닌 적 있으시죠? 범용 모델이 코드 생성에는 강하지만 디자인 결과물의 취향과 완성도는 아쉽다는 지적이 반복돼 왔습니다. 이 소개는 그 빈틈을 겨냥한 디자인 특화 모델 Juice-1의 등장입니다!
 

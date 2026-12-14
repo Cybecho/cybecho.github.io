@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["Infra & Network"]
 description: "Grafana Labs가 공개한 관측가능성 특화 모델 O11y-1 Flash와 의사결정 모델 Gavel-1을 정리했습니다. 오픈 웨이트 공개와 벤치마크 수치, 한계까지 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post540-diagram.webp"
+featured_image: "image_2fe518d1b1543089997306f8.webp"
 notion_id: "4341bab9-e3f8-81be-9cd7-e558644644e9"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81be-9cd7-e558644644e9"
 - Grafana Labs가 관측가능성 특화 오픈 웨이트 모델 O11y-1 Flash를 공개했습니다.
 - 에이전트 대화를 읽고 요청 수행 여부를 판정하는 의사결정 모델 Gavel-1도 함께 나왔습니다.
 - 범용 대형 모델 대신 작고 특화된 모델로 비용과 지연을 줄이겠다는 방향입니다!
-![Image](<https://cybecho.github.io/covers/post540-diagram.webp>)
+![Image](image_2fe518d1b1543089997306f8.webp)
 
 장애 상황에서 범용 AI에게 로그를 던져 봤는데 그럴듯한 답만 돌아온 적 있으시죠? 관측 데이터는 형식이 제각각이고 판단에는 도메인 맥락이 필요합니다. Grafana Labs는 2026년 12월 10일 관측가능성에 특화한 모델 두 종류를 공개했습니다!
 

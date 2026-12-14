@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["AI Harness"]
 description: "Fable 5.2 recibió fuertes elogios junto con una mención a modelos de imágenes de IA, pero no se pudieron verificar las afirmaciones ni las cifras concretas porque el original no estaba accesible. Conviene tratarlo como una señal de interés, no como evidencia de rendimiento, y evaluar el modelo mediante comparaciones con tareas propias."
-featured_image: "https://cybecho.github.io/covers/post545-diagram.webp"
+featured_image: "image_d0961e30f20ac0869f36d1cf.webp"
 notion_id: "4341bab9-e3f8-81b8-81c0-e1bf15fa904b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4341bab9-e3f8-81b8-81c0-e1bf15fa904b"
 - AI 이미지 모델 언급과 함께 Claude Fable 5.2에 대한 강한 호평이 공유됐습니다.
 - 구체적인 주장과 수치는 X 원문 차단으로 확인하지 못했습니다.
 - 이 글은 검색 미리보기 수준의 정리이며 세부 단정은 하지 않습니다!
-![Image](<https://cybecho.github.io/covers/post545-diagram.webp>)
+![Image](image_d0961e30f20ac0869f36d1cf.webp)
 
 새 모델이 나올 때마다 커뮤니티가 한 문장으로 열광하는 장면, 본 적 있으시죠? 이 게시물은 AI 이미지 모델 관련 언급과 함께 Fable 5.2에 대한 강한 호평이 읽히는 글입니다. 다만 X 원문이 차단돼 본문 전체를 직접 확인하지는 못했습니다!
 
