@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","인사이트","Other"]
 series: ["Infra & Network"]
 description: "의존성 설치 시 실행되는 스크립트는 공급망 공격의 주요 위험이므로 버전과 잠금 파일을 검증하고 패키지 출처를 확인하며 토큰 권한을 최소화해야 합니다. 침해가 발생하면 토큰과 키를 즉시 교체하고 CI 비밀 정보를 격리해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post532-diagram.webp"
+featured_image: "image_ad7d4dfe78c50e6a23818a31.webp"
 notion_id: "4331bab9-e3f8-8119-a940-dc184f13241e"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-8119-a940-dc184f13241e"
 - 의존성 설치 시점의 임의 코드 실행이 공급망 공격의 핵심 위험입니다.
 - 버전 고정과 잠금 파일 검증, 출처 확인, 최소 권한 토큰이 처방입니다.
 - 침해 시 토큰과 키를 즉시 교체해야 합니다!
-![Image](<https://cybecho.github.io/covers/post532-diagram.webp>)
+![Image](image_ad7d4dfe78c50e6a23818a31.webp)
 
 패키지 하나 설치했는데 그게 공격의 입구가 된다면 어떨까요? 최근 잇따른 공급망 공격, 특히 npm 생태계 침해를 암호학적 폭풍에 비유한 글이 공유됐습니다. 핵심 주장은 분명합니다. 의존성 설치 시점의 임의 코드 실행이 가장 큰 위험이라는 점입니다!
 

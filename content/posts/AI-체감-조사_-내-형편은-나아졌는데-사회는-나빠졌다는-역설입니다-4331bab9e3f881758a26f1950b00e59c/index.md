@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "AI는 개인의 삶과 수입을 개선했다고 느끼는 사람이 많지만, 사회 전체의 개선을 체감하는 응답은 상대적으로 적고 혜택도 직업과 국가에 따라 고르지 않습니다. 교육과 업무에 도움이 되는 한편 사고력 저하와 소득 감소에 대한 우려도 있어, AI의 과제는 혜택을 넓히고 신뢰 격차를 줄이는 것입니다."
-featured_image: "https://cybecho.github.io/covers/post530-diagram.webp"
+featured_image: "image_fa35ac96383eb367ecce5bd9.webp"
 notion_id: "4331bab9-e3f8-8175-8a26-f1950b00e59c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-8175-8a26-f1950b00e59c"
 - 180개국 49만 명 조사에서 개인 삶 개선 70%, 사회 개선 40%로 갈렸습니다.
 - 수입 증가 30%와 감소 10%가 함께 보고돼 혜택이 고르지 않았습니다.
 - 한국은 긍정 응답 비율이 가장 낮은 그룹에 속했습니다!
-![Image](<https://cybecho.github.io/covers/post530-diagram.webp>)
+![Image](image_fa35ac96383eb367ecce5bd9.webp)
 
 AI 덕분에 일이 편해졌다고 느끼면서도, 사회 전체는 나빠지고 있다고 생각한 적 있으시죠? 180개국 49만 명에게 AI가 삶을 어떻게 바꿨는지 묻고 18만 7,000명의 대화록을 공개한 자료가 그 역설을 숫자로 보여 줍니다. 핵심은 개인의 체감과 사회에 대한 인식이 정반대로 간다는 점입니다!
 

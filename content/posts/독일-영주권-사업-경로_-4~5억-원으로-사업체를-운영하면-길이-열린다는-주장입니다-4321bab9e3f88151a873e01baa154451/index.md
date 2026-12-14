@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Other"]
 series: ["Business"]
 description: "게시물은 약 4~5억 원으로 독일 사업체를 인수하거나 법인을 설립해 2~3년 운영하면 영주권 자격을 얻고, 이후 법인 실적과 신용을 바탕으로 대출을 받아 자금을 회수할 수 있다고 주장합니다. 다만 법적 요건과 심사 기준, 운영비와 대출 조건은 검증되지 않았으므로 실행 전 현지 전문가의 확인과 총비용 산정이 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post527-diagram.webp"
+featured_image: "image_79d1beba1f9cc408b2dabec2.webp"
 notion_id: "4321bab9-e3f8-8151-a873-e01baa154451"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4321bab9-e3f8-8151-a873-e01baa154451"
 - 약 4~5억 원으로 독일 사업체를 인수하거나 법인을 설립해 2~3년 운영하면 영주권 자격이 열린다는 주장입니다.
 - 영주권 후 법인 실적과 신용으로 은행 대출을 받아 투입 자금을 회수한다는 그림입니다.
 - 게시물 주장이며 법적 요건이 검증된 내용은 아닙니다!
-![Image](<https://cybecho.github.io/covers/post527-diagram.webp>)
+![Image](image_79d1beba1f9cc408b2dabec2.webp)
 
 서울 외곽 전세금 수준의 돈으로 다른 나라 영주권까지 얻을 수 있을까요? 약 4~5억 원이면 독일 영주권을 확보하고, 그 돈을 독일 은행 대출로 회수할 수 있다는 주장이 공유됐습니다. 경로는 두 가지입니다. 매출과 수익이 검증된 현지 사업체를 인수하거나, 직접 법인(GmbH)을 설립하는 방법입니다!
 

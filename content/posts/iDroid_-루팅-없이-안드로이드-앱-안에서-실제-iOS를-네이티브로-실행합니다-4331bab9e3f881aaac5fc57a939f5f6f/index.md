@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","Util","Other"]
 series: ["HW"]
 description: "iDroid는 루팅이나 플래싱 없이 안드로이드 앱 안에서 iOS를 네이티브로 실행하는 초기 단계 프로젝트입니다. arm64 호환성을 활용하고 ikernel이 XNU 커널 역할을 대신하며, Metal을 Vulkan으로 변환해 그래픽을 지원합니다. 다만 앱 호환성 문제가 있고, 암호화되지 않은 IPA만 실행할 수 있으며, 상당한 메모리와 저장 공간이 필요해 일상적으로 사용하기에는 아직 이릅니다."
-featured_image: "https://cybecho.github.io/covers/post528-diagram.webp"
+featured_image: "image_ae2f13861dae46df8189a53d.webp"
 notion_id: "4331bab9-e3f8-81aa-ac5f-c57a939f5f6f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-81aa-ac5f-c57a939f5f6f"
 - iDroid는 수정되지 않은 iOS를 안드로이드 일반 앱 안에서 네이티브로 실행합니다.
 - arm64를 공유해 명령어 번역이 없고, `ikernel`이 XNU 커널 역할을 대신합니다.
 - Metal을 Vulkan으로 번역해 최대 120FPS 하드웨어 가속을 지원합니다!
-![Image](<https://cybecho.github.io/covers/post528-diagram.webp>)
+![Image](image_ae2f13861dae46df8189a53d.webp)
 
 GitHub 저장소: [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid)
 

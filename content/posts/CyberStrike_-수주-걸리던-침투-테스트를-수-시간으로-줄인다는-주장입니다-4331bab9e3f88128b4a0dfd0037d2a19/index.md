@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Infra & Network"]
 description: "AI 에이전트가 정찰부터 보고서까지 자동화하는 침투 테스트 플랫폼 CyberStrike의 주장을 정리했습니다. 2주 테스트를 4~6시간으로 줄인다는 수치를 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post534-diagram.webp"
+featured_image: "image_a54eeebc0bc5ca13b12aecfb.webp"
 notion_id: "4331bab9-e3f8-8128-b4a0-dfd0037d2a19"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-8128-b4a0-dfd0037d2a19"
 - CyberStrike는 AI 에이전트가 침투 테스트 전 과정을 자동화한다고 주장합니다.
 - 2주 테스트를 4~6시간으로 줄인다는 수치를 전면에 내세웁니다.
 - 발견 취약점은 재현 가능한 증거와 함께 제공한다고 합니다!
-![Image](<https://cybecho.github.io/covers/post534-diagram.webp>)
+![Image](image_a54eeebc0bc5ca13b12aecfb.webp)
 
 침투 테스트 한 번 받으려면 몇 주씩 기다려 본 적 있으시죠? 이 플랫폼은 AI 에이전트가 자동으로 침투 테스트를 수행해 그 시간을 수 시간으로 줄인다고 주장합니다. 정찰부터 취약점 탐지, 익스플로잇 검증, 보고서 작성까지 자동화한다는 설명입니다!
 

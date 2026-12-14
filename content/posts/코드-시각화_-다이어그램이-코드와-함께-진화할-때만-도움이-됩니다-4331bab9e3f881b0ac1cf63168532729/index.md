@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","인사이트"]
 series: ["Dev Environment"]
 description: "코드베이스 시각화가 구조 이해에 도움이 된다는 GeekNews 소개와 댓글 반응을 정리했습니다. 원문 페이지는 현재 404라 소개와 댓글 기준으로 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post531-diagram.webp"
+featured_image: "image_269240ef21347f7e8d8eb68c.webp"
 notion_id: "4331bab9-e3f8-81b0-ac1c-f63168532729"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-81b0-ac1c-f63168532729"
 - 코드베이스 시각화는 구조와 데이터 흐름 이해에 큰 도움이 됩니다.
 - Mermaid 같은 텍스트 다이어그램은 코드와 함께 버전관리됩니다.
 - 다이어그램이 코드와 어긋나면 오히려 해가 됩니다!
-![Image](<https://cybecho.github.io/covers/post531-diagram.webp>)
+![Image](image_269240ef21347f7e8d8eb68c.webp)
 
 새 코드베이스를 받았는데 파일만 수백 개라 어디서부터 봐야 할지 막막한 적 있으시죠? 코드베이스를 시각화하면 시스템 구조와 데이터 흐름을 이해하는 데 큰 도움이 된다는 글이 소개됐습니다. 핵심 조건은 하나입니다. 다이어그램이 코드와 함께 진화해야 한다는 점입니다!
 

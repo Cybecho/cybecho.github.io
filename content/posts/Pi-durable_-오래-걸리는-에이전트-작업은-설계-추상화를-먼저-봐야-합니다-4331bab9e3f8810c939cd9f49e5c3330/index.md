@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "오래 걸리는 에이전트 작업을 설계할 때 직접 구현하기보다 기존 설계와 추상화의 이유를 살펴보면 유용한 직관을 얻을 수 있습니다. 특히 상태 저장, 중단 후 재개, 실패 복구의 경계를 이해하는 것이 중요합니다. 소개된 GitHub 저장소는 현재 404라 설계 내용은 확인되지 않았습니다."
-featured_image: "https://cybecho.github.io/covers/post529-diagram.webp"
+featured_image: "image_d0f29fa1a100a4dafa0b8199.webp"
 notion_id: "4331bab9-e3f8-810c-939c-d9f49e5c3330"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-810c-939c-d9f49e5c3330"
 - 오래 걸리는 에이전트 작업용 설계 저장소를 참고하라는 추천입니다.
 - 직접 만들기보다 설계와 추상화의 이유를 읽는 것이 직관을 준다는 주장입니다.
 - 저장소는 현재 404라 소개 게시물 수준으로 정리했습니다!
-![Image](<https://cybecho.github.io/covers/post529-diagram.webp>)
+![Image](image_d0f29fa1a100a4dafa0b8199.webp)
 
 GitHub 저장소: [https://github.com/earendil-works/pi-durable](https://github.com/earendil-works/pi-durable)
 

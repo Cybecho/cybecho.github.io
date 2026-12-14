@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Util"]
 series: ["Infra & Network"]
 description: "물리 계층부터 애플리케이션 계층까지 8개 섹션, 60개 이상 프로토콜을 인터랙티브하게 배우는 Protocol Explorer를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post533-diagram.webp"
+featured_image: "image_d90c8a2407cf35f56b7ba865.webp"
 notion_id: "4331bab9-e3f8-8132-a68a-eee2bb55733d"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-8132-a68a-eee2bb55733d"
 - Protocol Explorer는 프로토콜 단위로 인터넷 동작을 배우는 인터랙티브 사이트입니다.
 - 8개 섹션에 60개 이상 프로토콜의 패킷 구조와 핸드셰이크를 보여 줍니다.
 - DNS부터 HTTP까지 흐름을 단계별로 따라갈 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post533-diagram.webp>)
+![Image](image_d90c8a2407cf35f56b7ba865.webp)
 
 네트워크 공부를 책으로만 하면 계층 이름은 외워도 패킷이 어떻게 움직이는지는 안 그려지시죠? 이 사이트는 인터넷이 어떻게 동작하는지를 프로토콜 단위로 탐험하며 배우는 인터랙티브 학습 공간입니다. 패킷이 네트워크를 여행하는 모습을 애니메이션으로 보여 주는 방식입니다!
 

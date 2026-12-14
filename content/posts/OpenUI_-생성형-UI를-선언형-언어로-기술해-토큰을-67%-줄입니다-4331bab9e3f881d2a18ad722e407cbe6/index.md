@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","coding","skill"]
 series: ["AI Harness"]
 description: "생성형 UI를 위한 오픈 표준 OpenUI를 정리했습니다. 선언형 언어 OpenUI Lang의 토큰 절감 주장과 프레임워크별 렌더링 구조를 README 기준으로 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post536-diagram.webp"
+featured_image: "image_c74c4291d14cfad5f295e43c.webp"
 notion_id: "4331bab9-e3f8-81d2-a18a-d722e407cbe6"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-81d2-a18a-d722e407cbe6"
 - OpenUI는 생성형 UI를 위한 오픈 표준을 표방합니다.
 - 선언형 언어 OpenUI Lang은 JSON보다 토큰을 최대 67% 적게 쓴다고 합니다.
 - React부터 SwiftUI까지 프레임워크별 렌더링을 지원합니다!
-![Image](<https://cybecho.github.io/covers/post536-diagram.webp>)
+![Image](image_c74c4291d14cfad5f295e43c.webp)
 
 GitHub 저장소: [https://github.com/thesysdev/openui](https://github.com/thesysdev/openui)
 

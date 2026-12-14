@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","Util","AI"]
 series: ["Infra & Network"]
 description: "21개 카테고리 도구 219개를 한 콘솔에 모은 hackingtool을 정리했습니다. AI 안내와 안전 설치 원칙, 허가된 대상 전용이라는 전제를 README 기준으로 확인했습니다."
-featured_image: "https://cybecho.github.io/covers/post535-diagram.webp"
+featured_image: "image_942e3b4a85ee66fb12969f87.webp"
 notion_id: "4331bab9-e3f8-81f5-a5c6-d6ad3986e8b4"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4331bab9-e3f8-81f5-a5c6-d6ad3986e8b4"
 - hackingtool은 21개 카테고리 도구 219개를 한 콘솔에 모았습니다.
 - 자연어로 말하면 맞는 도구와 정확한 명령을 AI가 골라 줍니다.
 - 허가받은 시스템에서만 쓰는 것이 전제입니다!
-![Image](<https://cybecho.github.io/covers/post535-diagram.webp>)
+![Image](image_942e3b4a85ee66fb12969f87.webp)
 
 GitHub 저장소: [https://github.com/Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool)
 
