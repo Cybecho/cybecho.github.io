@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "CodeVibe 2.0은 여러 코딩 에이전트가 작업을 나눠 병렬로 개발하고 서로 리뷰하는 구조입니다. 최종 결정은 사람이 내리고, 자기 구독과 자격증명을 그대로 씁니다. 요금은 미국 기준 Pro 월 14.99달러, Max 월 29.99달러입니다."
-featured_image: "https://cybecho.github.io/covers/post554-diagram.webp"
+featured_image: "image_c9bd800dde73c5a4a2d88068.webp"
 notion_id: "4361bab9-e3f8-815e-87ce-dcb7e215b0eb"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-815e-87ce-dcb7e215b0eb"
 - CodeVibe 2.0은 여러 코딩 에이전트가 작업을 나눠 병렬로 개발하고 서로 리뷰하는 구조입니다.
 - 최종 결정은 사람이 내리고, 자기 구독과 자격증명을 그대로 씁니다.
 - 요금은 미국 기준 Pro 월 14.99달러, Max 월 29.99달러입니다.
-![Image](<https://cybecho.github.io/covers/post554-diagram.webp>)
+![Image](image_c9bd800dde73c5a4a2d88068.webp)
 
 코딩 에이전트 하나에게 맡기면 빠르지만, 그 에이전트의 실수를 누가 잡을까요? CodeVibe 2.0은 답을 에이전트 팀에서 찾습니다. 여러 에이전트가 나눠 개발하고, 서로의 코드를 독립적으로 리뷰합니다!
 

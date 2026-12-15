@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","mcp","AI"]
 series: ["Dev Environment"]
 description: "Sculta는 AI 에이전트용 순수 Rust 3D 모델링 엔진으로 네이티브 약 1.7MB 크기입니다. 선언형 파이프 언어와 의미 기반 선택자, MCP 서버를 제공합니다. 저장소 수치로는 평가와 내보내기가 수십 배 빠르다고 주장합니다."
-featured_image: "https://cybecho.github.io/covers/post555-diagram.webp"
+featured_image: "image_0108dd08548569727002c66c.webp"
 notion_id: "4361bab9-e3f8-81c1-89b1-cc790b813fd4"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-81c1-89b1-cc790b813fd4"
 - Sculta는 AI 에이전트용 순수 Rust 3D 모델링 엔진으로 네이티브 약 1.7MB 크기입니다.
 - 선언형 파이프 언어와 의미 기반 선택자, MCP 서버를 제공합니다.
 - 저장소 수치로는 평가와 내보내기가 수십 배 빠르다고 주장합니다.
-![Image](<https://cybecho.github.io/covers/post555-diagram.webp>)
+![Image](image_0108dd08548569727002c66c.webp)
 
 GitHub 저장소: [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 

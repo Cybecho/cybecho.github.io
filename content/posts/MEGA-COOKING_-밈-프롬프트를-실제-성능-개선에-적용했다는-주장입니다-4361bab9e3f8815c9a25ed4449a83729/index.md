@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","harness","인사이트"]
 series: ["AI Harness"]
 description: "강한 프롬프트 방식으로 병목을 찾아 백그라운드 업데이트에 반영한 결과, 여러 도구와 메모리 검색 속도가 30~40% 개선됐다는 주장이 제시됐습니다. 제품명과 측정 기준이 공개되지 않아 검증된 성과가 아닌 작성자 주장으로 보아야 하며, 실제 개선 여부는 동일 조건의 반복 측정과 후속 공개가 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post556-diagram.webp"
+featured_image: "image_184e1572514422d0b7e9589b.webp"
 notion_id: "4361bab9-e3f8-815c-9a25-ed4449a83729"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-815c-9a25-ed4449a83729"
 - 유행하는 강한 프롬프트 방식을 돌린 내용을 백그라운드 업데이트에 적용했다는 글이 공유됐습니다.
 - 스냅샷과 REPL 30%, 컴퓨터 유즈 35% 등 개선 수치가 제시됐습니다.
 - 제품과 측정 기준이 적혀 있지 않아 작성자 주장으로 읽어야 합니다.
-![Image](<https://cybecho.github.io/covers/post556-diagram.webp>)
+![Image](image_184e1572514422d0b7e9589b.webp)
 
 강하게 몰아붙이는 프롬프트 방식이 유행하고 있습니다. 그 방식을 실제로 돌린 내용을 최신 백그라운드 업데이트에 적용했다는 글이 나왔습니다. 밈으로 시작해 성능 수치로 끝나는, 요즘다운 이야기입니다!
 

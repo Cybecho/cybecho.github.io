@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","coding"]
 series: ["AI Media"]
 description: "mov2rig는 영상에서 포즈를 추출해 스켈레톤과 3D 캐릭터 리그에 매핑하고 애니메이션으로 재생하는 모션캡처 파이프라인입니다. 인디 게임과 짧은 영상 제작의 애니메이션 초안을 빠르게 만드는 데 유용하지만, 정확도와 실패 조건은 입력 영상의 촬영 환경과 검증 지표를 함께 살펴봐야 합니다."
-featured_image: "https://cybecho.github.io/covers/post549-diagram.webp"
+featured_image: "image_cf9660ba98fe197816e5f2c4.webp"
 notion_id: "4351bab9-e3f8-8163-aaab-dba8220d7e0d"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-8163-aaab-dba8220d7e0d"
 - mov2rig는 영상에서 모션을 캡처해 3D 캐릭터에 적용하는 파이프라인을 담은 저장소입니다.
 - 영상에서 포즈를 추출해 스켈레톤과 리그에 매핑하는 단계로 구성됩니다.
 - 원글은 짧은 데모 소개라 정확도와 실패 조건은 단정하기 어렵습니다.
-![Image](<https://cybecho.github.io/covers/post549-diagram.webp>)
+![Image](image_cf9660ba98fe197816e5f2c4.webp)
 
 GitHub 저장소: [https://github.com/dextune/mov2rig](https://github.com/dextune/mov2rig)
 

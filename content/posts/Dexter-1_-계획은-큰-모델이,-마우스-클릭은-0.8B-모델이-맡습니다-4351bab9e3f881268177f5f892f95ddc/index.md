@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["On-Device AI"]
 description: "Dexter-1은 화면과 명령을 입력받아 마우스의 다음 행동을 예측하는 0.8B 규모의 모델로, 상위 모델이 계획하고 작은 모델이 클릭을 맡는 분업 구조를 제안합니다. 계획 모델과 함께 HardBench 92.1%를 기록했다는 주장이 있으며, 공개된 가중치로 로컬 실행이 가능해 개인정보 보호에 유리합니다. 다만 단계당 700ms 이상의 지연이 긴 작업에서는 누적될 수 있어 짧고 반복적인 작업부터 시험하는 것이 적절합니다."
-featured_image: "https://cybecho.github.io/covers/post547-diagram.webp"
+featured_image: "image_f2652daa85f23c2fc5945a21.webp"
 notion_id: "4351bab9-e3f8-8126-8177-f5f892f95ddc"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-8126-8177-f5f892f95ddc"
 - Dexter-1은 화면과 명령을 받아 마우스의 다음 행동을 예측하는 0.8B 규모 모델입니다.
 - 계획 모델과 조합해 HardBench 92.1%를 기록했다는 주장이 나왔습니다.
 - 가중치가 공개돼 로컬 실행이 가능하지만, 단계당 지연이 긴 작업의 변수입니다.
-![Image](<https://cybecho.github.io/covers/post547-diagram.webp>)
+![Image](image_f2652daa85f23c2fc5945a21.webp)
 
 에이전트가 화면을 보고 클릭까지 해야 하면 모델이 커져야 한다고 생각하기 쉽습니다. Dexter-1은 그 전제를 나눴습니다. 작업 계획은 상위 모델이 세우고, 마우스 조작만 작은 모델이 맡는 분업입니다!
 

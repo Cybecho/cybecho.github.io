@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["Self-Hosted AI"]
 description: "Gembassy는 로컬 Gemma 4 E4B 모델 하나로 다섯 전문 에이전트를 돌리는 스마트홈 프로토타입입니다. 에이전트마다 자기 데이터만 보고, 할 말이 없으면 침묵합니다. 하드웨어 제어는 모델이 아닌 일반 코드가 맡습니다."
-featured_image: "https://cybecho.github.io/covers/post553-diagram.webp"
+featured_image: "image_1f41b96a493eb67e4e71ed02.webp"
 notion_id: "4361bab9-e3f8-81c4-95e3-cbe4196192a6"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-81c4-95e3-cbe4196192a6"
 - Gembassy는 로컬 Gemma 4 E4B 모델 하나로 다섯 전문 에이전트를 돌리는 스마트홈 프로토타입입니다.
 - 에이전트마다 자기 데이터만 보고, 할 말이 없으면 침묵합니다.
 - 하드웨어 제어는 모델이 아닌 일반 코드가 맡습니다.
-![Image](<https://cybecho.github.io/covers/post553-diagram.webp>)
+![Image](image_1f41b96a493eb67e4e71ed02.webp)
 
 GitHub 저장소: [https://github.com/google-gemma/gembassy](https://github.com/google-gemma/gembassy)
 

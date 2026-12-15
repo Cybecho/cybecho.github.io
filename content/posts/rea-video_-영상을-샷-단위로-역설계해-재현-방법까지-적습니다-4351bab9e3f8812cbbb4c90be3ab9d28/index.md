@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","agent"]
 series: ["AI Media"]
 description: "rea-video는 영상을 샷 단위로 분석해 실사·AI 생성·코드 제작 여부를 근거와 함께 추론하고, 사람용 보고서와 에이전트용 VIDEO.md로 결과를 제공합니다. 재현 계획과 샷별 프롬프트도 제안하지만, 판정은 확정 기록이 아닌 증거 기반 추론이므로 근거를 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post552-diagram.webp"
+featured_image: "image_7abe26cd84fa98e7225b22c6.webp"
 notion_id: "4351bab9-e3f8-812c-bbb4-c90be3ab9d28"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-812c-bbb4-c90be3ab9d28"
 - rea-video는 영상을 샷 단위로 분석해 촬영인지 AI 생성인지 코드인지 판정합니다.
 - 분석 결과는 사람용 보고서와 에이전트용 [VIDEO.md](http://video.md/) 형식으로 나옵니다.
 - 재현 계획까지 함께 제시하는 점이 핵심입니다.
-![Image](<https://cybecho.github.io/covers/post552-diagram.webp>)
+![Image](image_7abe26cd84fa98e7225b22c6.webp)
 
 GitHub 저장소: [https://github.com/JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)
 

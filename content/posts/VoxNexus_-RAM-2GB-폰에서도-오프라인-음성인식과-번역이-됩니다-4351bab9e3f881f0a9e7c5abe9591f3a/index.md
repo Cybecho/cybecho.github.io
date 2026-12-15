@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["On-Device AI"]
 description: "VoxNexus는 RAM 2GB 스마트폰에서도 작동하는 소형 오프라인 음성인식·번역 모델을 공개해 비용과 개인정보 보호 측면의 이점을 제시합니다. 영어·중국어 음성인식과 33개 언어 번역을 지원하지만, 한국어 음성인식은 아직 없고 번역 품질과 상업용 라이선스 조건도 확인이 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post548-diagram.webp"
+featured_image: "image_5cb0990a01d8204eedf6fe5b.webp"
 notion_id: "4351bab9-e3f8-81f0-a9e7-c5abe9591f3a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-81f0-a9e7-c5abe9591f3a"
 - VoxNexus는 영어 24M, 중국어 28M 음성인식 모델과 631M 번역 모델을 공개했습니다.
 - 번역 모델은 346MiB로 33개 언어와 표기 변형을 지원합니다.
 - 한국어 받아쓰기는 아직 없어 국내 활용에는 한계가 분명합니다.
-![Image](<https://cybecho.github.io/covers/post548-diagram.webp>)
+![Image](image_5cb0990a01d8204eedf6fe5b.webp)
 
 음성인식은 서버로 보내야 정확하다는 인식이 강했습니다. VoxNexus의 공개 모델은 그 전제를 흔듭니다. RAM 2GB의 저가형 스마트폰에서도 인터넷 없이 실시간 음성인식과 번역이 가능하다는 주장입니다!
 

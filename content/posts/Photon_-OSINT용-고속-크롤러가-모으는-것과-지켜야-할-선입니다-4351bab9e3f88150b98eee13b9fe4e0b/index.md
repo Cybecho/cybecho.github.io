@@ -5,7 +5,7 @@ draft: false
 tags: ["보안","Python"]
 series: ["Infra & Network"]
 description: "Photon은 OSINT용 고속 Python 크롤러로 URL, 이메일, 파일, 자바스크립트 엔드포인트, 서브도메인 등을 수집하고 JSON 내보내기를 지원합니다. 다만 핵심 파일의 유지보수가 오래 중단된 것으로 보여 현재 환경에서의 동작을 확인해야 하며, 본인 소유이거나 서면 허가를 받은 대상에 한해 약관과 수집 규칙을 준수해 사용해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post550-diagram.webp"
+featured_image: "image_5c4584b21e5d82e01eb5da3a.webp"
 notion_id: "4351bab9-e3f8-8150-b98e-ee13b9fe4e0b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-8150-b98e-ee13b9fe4e0b"
 - Photon은 정보 수집(OSINT)용으로 설계된 고속 Python 웹 크롤러입니다.
 - URL과 이메일, 파일, 자바스크립트 엔드포인트, 서브도메인 등을 추출합니다.
 - 허가된 대상에만 써야 하며, 핵심 파일의 유지보수가 오래 멈춘 점도 확인해야 합니다.
-![Image](<https://cybecho.github.io/covers/post550-diagram.webp>)
+![Image](image_5c4584b21e5d82e01eb5da3a.webp)
 
 GitHub 저장소: [https://github.com/s0md3v/Photon](https://github.com/s0md3v/Photon)
 

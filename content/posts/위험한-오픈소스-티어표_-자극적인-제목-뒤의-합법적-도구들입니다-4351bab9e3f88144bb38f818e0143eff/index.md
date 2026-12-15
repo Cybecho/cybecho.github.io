@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","보안"]
 series: ["Essays"]
 description: "AI와 보안·자동화 오픈소스 15개를 나눈 티어표는 제작자의 주관적 분류일 뿐 공인된 위험도 평가는 아니다. 도구의 성격은 사용 목적에 따라 달라지며, 허가된 연구와 보안 점검에 활용하고 최신 활동과 라이선스를 확인해야 한다."
-featured_image: "https://cybecho.github.io/covers/post551-diagram.webp"
+featured_image: "image_49b5695bdebbb1ab84fae820.webp"
 notion_id: "4351bab9-e3f8-8144-bb38-f818e0143eff"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4351bab9-e3f8-8144-bb38-f818e0143eff"
 - AI와 보안, 자동화 오픈소스 15개를 S부터 D 티어로 나눈 인포그래픽이 공유됐습니다.
 - 실제로는 합법적 연구와 보안 점검에 쓰이는 도구가 대부분입니다.
 - 티어는 제작자의 주관적 콘셉트이지 공인된 위험도 평가가 아닙니다.
-![Image](<https://cybecho.github.io/covers/post551-diagram.webp>)
+![Image](image_49b5695bdebbb1ab84fae820.webp)
 
 위험한 오픈소스라는 제목의 티어표가 돌고 있습니다. AI와 보안, 자동화 분야 프로젝트 15개를 S부터 D까지 나눈 인포그래픽입니다. 제목은 자극적이지만, 목록을 뜯어보면 이야기가 달라집니다!
 
