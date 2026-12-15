@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "dfc4a859501fc8af5b2acf594ebebbd5937fe3a05935589983a91fdd1ecb0eed",
+    "content_hash": "6be73fc0d566bc27bbbca94c9eed83a379f410356372af1a53bcc2605d25d903",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "71bddb497fe5c21e980b8e7a8ebd69b30fc76ade60fcc6df6354dab02245203a",
+    "content_hash": "c65cbcf8d04c03bf93d32484369a6bb924db14af3b1bdae041b30d3ff9f255e4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "6a095e6a5862c1cea54145e964a6ba782e49976b6d676d9437fd3e8df645073d",
+    "content_hash": "295f1c259a7cad965e0d7560dada0d775e39d600e6a266cbfc4f81d32e9fbd61",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13540,6 +13540,93 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4351bab9-e3f8-8126-8177-f5f892f95ddc": {
+    "last_edited_time": "2026-12-15T00:24:00.000Z",
+    "title": "Dexter-1: 계획은 큰 모델이, 마우스 클릭은 0.8B 모델이 맡습니다",
+    "slug": "Dexter-1_-계획은-큰-모델이,-마우스-클릭은-0.8B-모델이-맡습니다-4351bab9e3f881268177f5f892f95ddc",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "13e8b94a0a38f7c74a9051d8ea44e9f8c85addaf092e419a2b6a1525152a12da",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4351bab9-e3f8-812c-bbb4-c90be3ab9d28": {
+    "last_edited_time": "2026-12-15T00:25:00.000Z",
+    "title": "rea-video: 영상을 샷 단위로 역설계해 재현 방법까지 적습니다",
+    "slug": "rea-video_-영상을-샷-단위로-역설계해-재현-방법까지-적습니다-4351bab9e3f8812cbbb4c90be3ab9d28",
+    "tags": [
+      "AI",
+      "video-generation",
+      "agent"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "eed7ac0aeb46749af8ec3177ab3126757ddf64e523bcc0ebc157208eba0c5510",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4351bab9-e3f8-8144-bb38-f818e0143eff": {
+    "last_edited_time": "2026-12-15T00:25:00.000Z",
+    "title": "위험한 오픈소스 티어표: 자극적인 제목 뒤의 합법적 도구들입니다",
+    "slug": "위험한-오픈소스-티어표_-자극적인-제목-뒤의-합법적-도구들입니다-4351bab9e3f88144bb38f818e0143eff",
+    "tags": [
+      "인사이트",
+      "보안"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "ca14b7f263a3f1934d580315b490c980450684d2484b0a32a2a082c1b3ba730b",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4351bab9-e3f8-8150-b98e-ee13b9fe4e0b": {
+    "last_edited_time": "2026-12-15T00:25:00.000Z",
+    "title": "Photon: OSINT용 고속 크롤러가 모으는 것과 지켜야 할 선입니다",
+    "slug": "Photon_-OSINT용-고속-크롤러가-모으는-것과-지켜야-할-선입니다-4351bab9e3f88150b98eee13b9fe4e0b",
+    "tags": [
+      "보안",
+      "Python"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "37e193cbe81efebdc3112305e575fe7c957e6f5bd2962e61c98a80f493723f73",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4351bab9-e3f8-8163-aaab-dba8220d7e0d": {
+    "last_edited_time": "2026-12-15T00:25:00.000Z",
+    "title": "mov2rig: 영상에서 캡처한 모션을 3D 캐릭터에 바로 입힙니다",
+    "slug": "mov2rig_-영상에서-캡처한-모션을-3D-캐릭터에-바로-입힙니다-4351bab9e3f88163aaabdba8220d7e0d",
+    "tags": [
+      "AI",
+      "video-generation",
+      "coding"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "8b39a4eed9897a8392f66d8a487fb0ddd002474eee23978ba452360594b6c5a4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4351bab9-e3f8-81e3-aedb-f4ab6dd0c4a9": {
     "last_edited_time": "2026-12-14T00:30:00.000Z",
     "title": "NexPhisher: 로그인 페이지를 모방하는 피싱 도구의 존재와 방어 관점입니다",
@@ -13556,6 +13643,94 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4351bab9-e3f8-81f0-a9e7-c5abe9591f3a": {
+    "last_edited_time": "2026-12-15T00:25:00.000Z",
+    "title": "VoxNexus: RAM 2GB 폰에서도 오프라인 음성인식과 번역이 됩니다",
+    "slug": "VoxNexus_-RAM-2GB-폰에서도-오프라인-음성인식과-번역이-됩니다-4351bab9e3f881f0a9e7c5abe9591f3a",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "86916f268478ce7d0476612db238b2fe11bf627f4cb9c3e0ab73ec03d550e805",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4361bab9-e3f8-815c-9a25-ed4449a83729": {
+    "last_edited_time": "2026-12-15T00:26:00.000Z",
+    "title": "MEGA COOKING: 밈 프롬프트를 실제 성능 개선에 적용했다는 주장입니다",
+    "slug": "MEGA-COOKING_-밈-프롬프트를-실제-성능-개선에-적용했다는-주장입니다-4361bab9e3f8815c9a25ed4449a83729",
+    "tags": [
+      "AI",
+      "harness",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "770ae59ba3e6d077f770188da1887ab64a45be7933f8bd987bc4b7abf303deb0",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4361bab9-e3f8-815e-87ce-dcb7e215b0eb": {
+    "last_edited_time": "2026-12-15T00:26:00.000Z",
+    "title": "CodeVibe 2.0: 코딩 에이전트들이 서로의 코드를 리뷰합니다",
+    "slug": "CodeVibe-2.0_-코딩-에이전트들이-서로의-코드를-리뷰합니다-4361bab9e3f8815e87cedcb7e215b0eb",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "a66219e4124ed7d1d50d73d2d14e9b08dc66e8f3973daf323bd8da0a304a4d83",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4361bab9-e3f8-81c1-89b1-cc790b813fd4": {
+    "last_edited_time": "2026-12-15T00:26:00.000Z",
+    "title": "Sculta: 1.7MB Rust 엔진이 헤드리스 Blender를 대체하려 합니다",
+    "slug": "Sculta_-1.7MB-Rust-엔진이-헤드리스-Blender를-대체하려-합니다-4361bab9e3f881c189b1cc790b813fd4",
+    "tags": [
+      "coding",
+      "mcp",
+      "AI"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "7fd3676fd9c48070ed6ab6f9c2f524a48daa270b6ffe3ac77ec6eaedd5bb2d73",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4361bab9-e3f8-81c4-95e3-cbe4196192a6": {
+    "last_edited_time": "2026-12-15T00:26:00.000Z",
+    "title": "Gembassy: 모델 하나에 에이전트 다섯이 사는 스마트홈 실험입니다",
+    "slug": "Gembassy_-모델-하나에-에이전트-다섯이-사는-스마트홈-실험입니다-4361bab9e3f881c495e3cbe4196192a6",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "46b1270a99788730f4edf249130db0ae8f6eaf56427a4ab919be3b5408f2a3c7",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -14940,7 +15115,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "cf5687975e4daafe359575f78d83bf4615e9d56cb838bb8bc83c1150ee853b97",
+    "content_hash": "00ed07872cd3fb059963c63270a702c3684776e07040a8e622554348d05d0b56",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -15728,7 +15903,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "1a04ea7dbeadf9f1676aa8dc4317123e93e7c48550dfab3ea89f5fc2fdc333c0",
+    "content_hash": "989bc2b3585b4eadbd4f77d42d50474cac335a83690645cec1edb7c62adc6bf2",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
