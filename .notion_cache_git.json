@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "9cc6ede98d4ac36b1581e6d42520ee7ebdd16a60441ea547773c10c3e824b822",
+    "content_hash": "9ad0a59695b78e1b8eec45492fd83c2cc2ffeba5d7c3c88c4580729c8c70e658",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "3a9c6c319e196de4821e261c1970fbf3cb38eff410ab4805f57eb114289e7077",
+    "content_hash": "5f04f107b1155b2a6ca2fb1c1ec261a8dbbd586718bb321820207384b61a6e18",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "6d4556148b8b9c1c5a905e8fd0941151db9b8d642e113c45b569f73c9060966a",
+    "content_hash": "7116b885686d2aa5b6384948e49f7346fd8bea4ed7f2319b3f344186ceea4199",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13661,6 +13661,40 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4361bab9-e3f8-8102-b2a0-c662a6e7c414": {
+    "last_edited_time": "2026-12-16T00:28:00.000Z",
+    "title": "TailRemote: 0.5MB 호스트와 브라우저만으로 원격 접속합니다",
+    "slug": "TailRemote_-0.5MB-호스트와-브라우저만으로-원격-접속합니다-4361bab9e3f88102b2a0c662a6e7c414",
+    "tags": [
+      "Infra"
+    ],
+    "themes": [
+      "Let's Remote Life"
+    ],
+    "has_content": true,
+    "content_hash": "c6b25464f144579f230395fc6a89e28d6e5b7236acb0b6115a1098da7fcde211",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4361bab9-e3f8-8153-89b4-f89b81e3ddc3": {
+    "last_edited_time": "2026-12-16T00:28:00.000Z",
+    "title": "Gemini 에이전트: 아침 브리핑부터 백그라운드 심부름까지 맡습니다",
+    "slug": "Gemini-에이전트_-아침-브리핑부터-백그라운드-심부름까지-맡습니다-4361bab9e3f8815389b4f89b81e3ddc3",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "ebba77d8b95c1d79d29b5ba76c54c579f4950a0ecdac3e4e124959cc9c8a96af",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4361bab9-e3f8-815c-9a25-ed4449a83729": {
     "last_edited_time": "2026-12-15T00:26:00.000Z",
     "title": "MEGA COOKING: 밈 프롬프트를 실제 성능 개선에 적용했다는 주장입니다",
@@ -13697,6 +13731,23 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4361bab9-e3f8-81be-9559-ebb6c186f269": {
+    "last_edited_time": "2026-12-16T00:28:00.000Z",
+    "title": "DevEco Code: 하루 5억 토큰 무료라는 주장과 그 단서입니다",
+    "slug": "DevEco-Code_-하루-5억-토큰-무료라는-주장과-그-단서입니다-4361bab9e3f881be9559ebb6c186f269",
+    "tags": [
+      "AI",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "b874979211ae402c5839f73190efd698dfa04c2424a63b34c106c1424fa0d3d9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4361bab9-e3f8-81c1-89b1-cc790b813fd4": {
     "last_edited_time": "2026-12-15T00:26:00.000Z",
     "title": "Sculta: 1.7MB Rust 엔진이 헤드리스 Blender를 대체하려 합니다",
@@ -13731,6 +13782,125 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4371bab9-e3f8-815c-af6e-d3a2ad992ec5": {
+    "last_edited_time": "2026-12-16T00:28:00.000Z",
+    "title": "오픈AI는 운영체제가 된다: 에이전트가 클릭과 전화를 맡는 시대입니다",
+    "slug": "오픈AI는-운영체제가-된다_-에이전트가-클릭과-전화를-맡는-시대입니다-4371bab9e3f8815caf6ed3a2ad992ec5",
+    "tags": [
+      "AI",
+      "인사이트",
+      "agent"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "6cc656797ef0c5fa570eae4e4744307e13cac0ca5b09b0e184c150e12c3e6742",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-8178-b33b-d71c244faf87": {
+    "last_edited_time": "2026-12-16T00:28:00.000Z",
+    "title": "X 원본 콘텐츠 보상: 팔로워 2,000명으로 4,509달러를 받았다는 주장입니다",
+    "slug": "X-원본-콘텐츠-보상_-팔로워-2,000명으로-4,509달러를-받았다는-주장입니다-4371bab9e3f88178b33bd71c244faf87",
+    "tags": [
+      "인사이트"
+    ],
+    "themes": [
+      "블로그 수익 글쓰기"
+    ],
+    "has_content": true,
+    "content_hash": "032a3c6069823fc1d3c6e2d57df3b6c72168e0bd4e830acf822be2093ca04eda",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-8180-982b-d4133d5172ad": {
+    "last_edited_time": "2026-12-16T00:30:00.000Z",
+    "title": "귀로 듣는 호스텔 창업: 계약 전에 확인할 여덟 단계입니다",
+    "slug": "귀로-듣는-호스텔-창업_-계약-전에-확인할-여덟-단계입니다-4371bab9e3f88180982bd4133d5172ad",
+    "tags": [
+      "인사이트"
+    ],
+    "themes": [
+      "Real Estate"
+    ],
+    "has_content": true,
+    "content_hash": "fe6e8dd59e5f8dc9ad8bb5c7d9bf559725c099e8a6d7537ea0b2ec325f930a1c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-81ad-a66a-c0266bb4ce62": {
+    "last_edited_time": "2026-12-16T00:29:00.000Z",
+    "title": "Freefall: 말하면 클릭하는 macOS 음성·화면 에이전트입니다",
+    "slug": "Freefall_-말하면-클릭하는-macOS-음성·화면-에이전트입니다-4371bab9e3f881ada66ac0266bb4ce62",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "6febab60d579b16c0cc6f2155f150ac6d1d6efa66b335f6200abe76e32c9313f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-81d9-96a9-ed0bbccf2400": {
+    "last_edited_time": "2026-12-16T00:29:00.000Z",
+    "title": "Monoscope: 로그와 트레이스를 내 S3 버킷에 쌓는 관측 플랫폼입니다",
+    "slug": "Monoscope_-로그와-트레이스를-내-S3-버킷에-쌓는-관측-플랫폼입니다-4371bab9e3f881d996a9ed0bbccf2400",
+    "tags": [
+      "Infra",
+      "Docker",
+      "mcp"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "4c99996fbee7af45fb4f3c71bd26d87ef26eb6bf17d7cb65a5f905793b74acfa",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-81dc-ab63-e5c18b4a5ec9": {
+    "last_edited_time": "2026-12-16T00:29:00.000Z",
+    "title": "MacOS-on-Raspberry-Pi: 라즈베리파이 5에서 macOS가 네이티브로 돕니다",
+    "slug": "MacOS-on-Raspberry-Pi_-라즈베리파이-5에서-macOS가-네이티브로-돕니다-4371bab9e3f881dcab63e5c18b4a5ec9",
+    "tags": [
+      "RaspberryPI",
+      "MAC"
+    ],
+    "themes": [
+      "Let's Homelab!"
+    ],
+    "has_content": true,
+    "content_hash": "0d4d59a79549d9289fc20b51095a093d306a6efb6d714e4c240d39646a883cbb",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4371bab9-e3f8-81e8-9210-f2ac84ff9463": {
+    "last_edited_time": "2026-12-16T00:29:00.000Z",
+    "title": "PREEMDESK: 홈랩 대시보드가 장애 원인까지 추적합니다",
+    "slug": "PREEMDESK_-홈랩-대시보드가-장애-원인까지-추적합니다-4371bab9e3f881e89210f2ac84ff9463",
+    "tags": [
+      "Infra",
+      "Docker"
+    ],
+    "themes": [
+      "Let's Homelab!"
+    ],
+    "has_content": true,
+    "content_hash": "0e0690d7912b0bcf653ec72613429fb2f4d30f36df5ab24af375f457c1084df9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -15115,7 +15285,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "00aef1106b728968996f474ee349e83c3f775f2eabb695b0ff2aff08e32a05ad",
+    "content_hash": "076962f36372df600eb84031206706f1c0823d189f77b729bfc9d1be9c7c7d5d",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -15903,7 +16073,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "b3f9599c4c7e42c83aa319bd6d3b827681d6ca0574fa60632aa1cc2876eebcdb",
+    "content_hash": "84a513c253ecbc412c6894fdd87ecd50d9a7f927a487b72fda385af9e68e8463",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
