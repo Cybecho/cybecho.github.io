@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","coding"]
 series: ["AI Harness"]
 description: "화웨이 DevEco Code에는 DeepSeek V4.1 Flash와 GLM 5.3이 기본 탑재돼 무료로 제공된다는 주장이 있으며, DeepSeek 모델은 하루 최대 5억 토큰까지 사용할 수 있다고 합니다. 다만 분당 50회 제한, DevEco 내부에서만 사용 가능, 중국 계정 필요 등의 조건이 있어 실제 혜택은 사용 조건과 모델 품질, 무료 제공의 지속 여부를 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post557-diagram.webp"
+featured_image: "image_641b7faf15c2af71c6398a69.webp"
 notion_id: "4361bab9-e3f8-81be-9559-ebb6c186f269"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-81be-9559-ebb6c186f269"
 - 화웨이 AI 코딩 도구 DevEco Code에 두 모델이 기본 탑재돼 무료로 제공된다는 주장이 나왔습니다.
 - DeepSeek V4.1 Flash는 하루 최대 5억 토큰까지 쓸 수 있다고 합니다.
 - 다만 DevEco 내부 전용이고 중국 계정이 필요하다는 단서가 붙어 있습니다.
-![Image](<https://cybecho.github.io/covers/post557-diagram.webp>)
+![Image](image_641b7faf15c2af71c6398a69.webp)
 
 코딩 에이전트를 쓰다 보면 모델 요금이 먼저 걱정됩니다. 토큰을 아끼려고 프롬프트를 줄이고, 긴 작업은 미루게 되죠. 그런데 하루 5억 토큰을 무료로 준다는 주장이 나왔습니다!
 

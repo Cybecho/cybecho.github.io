@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","Docker"]
 series: ["Let's Homelab!"]
 description: "PREEMDESK는 사이버펑크 감성의 홈랩 대시보드로, 실제 인프라 상태와 연결됩니다. 장애 원인 상관 분석과 블랙박스 기록으로 알림을 하나로 묶습니다. 설정은 YAML 파일 하나가 기준이며 컨테이너 하나로 돕니다."
-featured_image: "https://cybecho.github.io/covers/post563-diagram.webp"
+featured_image: "image_a560f85db179066738298111.webp"
 notion_id: "4371bab9-e3f8-81e8-9210-f2ac84ff9463"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-81e8-9210-f2ac84ff9463"
 - PREEMDESK는 사이버펑크 감성의 홈랩 대시보드로, 실제 인프라 상태와 연결됩니다.
 - 장애 원인 상관 분석과 블랙박스 기록으로 알림을 하나로 묶습니다.
 - 설정은 YAML 파일 하나가 기준이며 컨테이너 하나로 돕니다.
-![Image](<https://cybecho.github.io/covers/post563-diagram.webp>)
+![Image](image_a560f85db179066738298111.webp)
 
 GitHub 저장소: [https://github.com/Carkhass/PREEMDESK](https://github.com/Carkhass/PREEMDESK)
 

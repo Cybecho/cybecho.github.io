@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","agent"]
 series: ["Essays"]
 description: "에이전트가 클릭·전화·패치 같은 작업을 맡으면서 사용자와 앱 사이의 운영체제 역할을 할 수 있고, 커머스와 디바이스 시장의 진입점도 바뀔 수 있습니다. 다만 권한, 책임, 결제 승인과 오류 복구 문제를 해결해야 하며, 반복적인 업무의 병목을 파악하는 것이 자동화에 대비하는 첫걸음입니다."
-featured_image: "https://cybecho.github.io/covers/post561-diagram.webp"
+featured_image: "image_c748f1ba617999eed4445283.webp"
 notion_id: "4371bab9-e3f8-815c-af6e-d3a2ad992ec5"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-815c-af6e-d3a2ad992ec5"
 - ChatGPT와 Codex에 이어 컴퓨터를 다루는 Skydive까지 등장하며 오픈AI가 운영체제 위치로 간다는 주장이 나왔습니다.
 - 클릭과 전화, 보안 패치 같은 일이 에이전트에게 넘어가고 있습니다.
 - 사람이 병목이 된 상황에서 커머스·유통·디바이스 시장 변화가 쟁점입니다.
-![Image](<https://cybecho.github.io/covers/post561-diagram.webp>)
+![Image](image_c748f1ba617999eed4445283.webp)
 
 앱을 열고, 메뉴를 찾고, 버튼을 누르는 일은 그동안 사람의 몫이었습니다. 그런데 그 클릭 자체를 에이전트가 맡기 시작하면 무엇이 달라질까요? 오픈AI가 결국 운영체제가 된다는 24편 연재의 주장이 이 질문에서 출발합니다!
 

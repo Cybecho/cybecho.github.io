@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","Docker","mcp"]
 series: ["Infra & Network"]
 description: "Monoscope는 로그·트레이스·메트릭을 S3 호환 버킷에 저장하는 오픈소스 관측 플랫폼입니다. 자연어 질의와 이상 탐지 에이전트, 정기 리포트를 제공합니다. 셀프호스팅은 AGPL-3.0으로 무료이며 데이터는 내 버킷에 남습니다."
-featured_image: "https://cybecho.github.io/covers/post564-diagram.webp"
+featured_image: "image_146f45ae04fe6470e75077d1.webp"
 notion_id: "4371bab9-e3f8-81d9-96a9-ed0bbccf2400"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-81d9-96a9-ed0bbccf2400"
 - Monoscope는 로그·트레이스·메트릭을 S3 호환 버킷에 저장하는 오픈소스 관측 플랫폼입니다.
 - 자연어 질의와 이상 탐지 에이전트, 정기 리포트를 제공합니다.
 - 셀프호스팅은 AGPL-3.0으로 무료이며 데이터는 내 버킷에 남습니다.
-![Image](<https://cybecho.github.io/covers/post564-diagram.webp>)
+![Image](image_146f45ae04fe6470e75077d1.webp)
 
 GitHub 저장소: [https://github.com/monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope)
 

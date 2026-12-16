@@ -5,7 +5,7 @@ draft: false
 tags: ["RaspberryPI","MAC"]
 series: ["Let's Homelab!"]
 description: "수정하지 않은 macOS 27.2.1을 라즈베리파이 5에서 네이티브로 부팅하는 프로젝트입니다. 에뮬레이션 없이 macOS 바이너리가 Linux 프로세스로 직접 돕니다. 다만 일상용이 아닌 개념 증명이며 GPU 제약이 분명합니다."
-featured_image: "https://cybecho.github.io/covers/post562-diagram.webp"
+featured_image: "image_bb9b45cdc1ce2256f0db77d8.webp"
 notion_id: "4371bab9-e3f8-81dc-ab63-e5c18b4a5ec9"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-81dc-ab63-e5c18b4a5ec9"
 - 수정하지 않은 macOS 27.2.1을 라즈베리파이 5에서 네이티브로 부팅하는 프로젝트입니다.
 - 에뮬레이션 없이 macOS 바이너리가 Linux 프로세스로 직접 돕니다.
 - 다만 일상용이 아닌 개념 증명이며 GPU 제약이 분명합니다.
-![Image](<https://cybecho.github.io/covers/post562-diagram.webp>)
+![Image](image_bb9b45cdc1ce2256f0db77d8.webp)
 
 GitHub 저장소: [https://github.com/yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)
 

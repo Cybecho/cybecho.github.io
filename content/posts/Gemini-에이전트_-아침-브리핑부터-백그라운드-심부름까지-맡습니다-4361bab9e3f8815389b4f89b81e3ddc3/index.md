@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "구글의 새 Gemini 에이전트는 아침 브리핑, 진행 중인 계획 관리, 백그라운드 작업을 제공하는 선제적 개인 비서입니다. 한국이 첫 출시국에 포함되고 무료로 제공되지만 일부 기능은 지역 제한이 있을 수 있습니다. 편리함과 신뢰를 위해서는 데이터 접근 권한을 신중히 설정하고, 읽기 중심 기능부터 단계적으로 활용하는 것이 좋습니다."
-featured_image: "https://cybecho.github.io/covers/post559-diagram.webp"
+featured_image: "image_c6381e5d206aa33b038be744.webp"
 notion_id: "4361bab9-e3f8-8153-89b4-f89b81e3ddc3"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-8153-89b4-f89b81e3ddc3"
 - 구글이 선제적으로 일정을 챙기는 새 Gemini 에이전트를 공개했습니다.
 - 아침 브리핑과 진행 중인 계획 관리, 백그라운드 작업 처리가 핵심입니다.
 - 한국이 첫 출시국에 포함됐고 무료로 쓸 수 있다고 안내합니다.
-![Image](<https://cybecho.github.io/covers/post559-diagram.webp>)
+![Image](image_c6381e5d206aa33b038be744.webp)
 
 AI 비서에게 매번 먼저 말을 걸어야 한다면 비서라고 부르기 어렵죠. 구글이 공개한 새 Gemini 에이전트는 그 순서를 뒤집으려 합니다. 아침마다 그날 챙길 일을 먼저 정리해 주는 선제적 비서라는 설명입니다!
 

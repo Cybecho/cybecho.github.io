@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra"]
 series: ["Let's Remote Life"]
 description: "TailRemote는 약 0.5MB의 호스트와 브라우저만으로 Tailscale 또는 LAN을 통해 중계 서버 없이 원격 접속하는 오픈소스 도구입니다. 최대 120fps HEVC 스트리밍과 AI 에이전트용 CLI를 제공하지만, HDR·4:4:4 색상·게임패드는 지원하지 않으며 안전한 접근 제어와 AGPL 라이선스 조건을 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post558-diagram.webp"
+featured_image: "image_207ecc629f3a67310dad3839.webp"
 notion_id: "4361bab9-e3f8-8102-b2a0-c662a6e7c414"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4361bab9-e3f8-8102-b2a0-c662a6e7c414"
 - TailRemote는 약 0.5MB 네이티브 호스트와 브라우저만으로 원격 데스크톱에 접속하는 오픈소스 도구입니다.
 - Tailscale이나 LAN으로 직접 연결해 중계 서버가 필요 없습니다.
 - 최대 120fps HEVC 스트리밍을 내세우지만 HDR 등 미지원 항목도 있습니다.
-![Image](<https://cybecho.github.io/covers/post558-diagram.webp>)
+![Image](image_207ecc629f3a67310dad3839.webp)
 
 GitHub 저장소: [https://github.com/LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
 

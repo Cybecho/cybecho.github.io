@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Real Estate"]
 description: "호스텔 창업은 계약 전에 입지·용도지역과 건축물·소방 요건을 확인하고, 사업계획승인부터 용도변경, 숙박업 등록, 사업자등록까지 순서대로 진행해야 합니다. 지자체별 요건을 관할 부서에 확인하면 불필요한 비용과 일정 지연을 줄일 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post566-diagram.webp"
+featured_image: "image_13cc3abef7dad6f486472336.webp"
 notion_id: "4371bab9-e3f8-8180-982b-d4133d5172ad"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-8180-982b-d4133d5172ad"
 - 출근길에 들으며 공부하는 호스텔 창업 오디오 가이드 연재가 시작됐습니다.
 - 첫 시간은 창업 전체 과정을 여덟 단계로 정리합니다.
 - 계약 전 가능 여부와 현장 확인이 앞단에 놓인 점이 핵심입니다.
-![Image](<https://cybecho.github.io/covers/post566-diagram.webp>)
+![Image](image_13cc3abef7dad6f486472336.webp)
 
 숙박업 창업을 꿈꾸면서도 인허가 절차 앞에서 멈추는 경우가 많습니다. 출근길 10분씩 들으며 공부하자는 오디오 연재가 그 벽을 낮추려 합니다. 첫 시간은 호스텔 창업 전체 과정을 7분 10초로 정리한 내용입니다!
 

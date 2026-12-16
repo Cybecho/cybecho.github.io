@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["AI Harness"]
 description: "Freefall은 말로 지시하면 화면에서 클릭까지 수행하는 macOS 음성·화면 에이전트입니다. 모델을 가리지 않고 로컬 모델도 쓸 수 있습니다. 안전 게이트와 중단 장치를 갖춘 MIT 라이선스 오픈소스입니다."
-featured_image: "https://cybecho.github.io/covers/post565-diagram.webp"
+featured_image: "image_719462b0d0506e56ecf2fe74.webp"
 notion_id: "4371bab9-e3f8-81ad-a66a-c0266bb4ce62"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4371bab9-e3f8-81ad-a66a-c0266bb4ce62"
 - Freefall은 말로 지시하면 화면에서 클릭까지 수행하는 macOS 음성·화면 에이전트입니다.
 - 모델을 가리지 않고 로컬 모델도 쓸 수 있습니다.
 - 안전 게이트와 중단 장치를 갖춘 MIT 라이선스 오픈소스입니다.
-![Image](<https://cybecho.github.io/covers/post565-diagram.webp>)
+![Image](image_719462b0d0506e56ecf2fe74.webp)
 
 GitHub 저장소: [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 
