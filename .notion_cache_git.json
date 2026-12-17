@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "2261e7f2b3ca9e40b802425a815df5786405140cfa6060aa02dc9573f90d0f09",
+    "content_hash": "b345caccfc1873641280d0c20b8c387d8f71d508d13672c0c1defe430ac2fedb",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "c9b87dbd3e197f2be336d42c9337c84a116f9384d168aa7573b7e23912063409",
+    "content_hash": "97558ab07274bfcb12ce65ef29e352ff7875b5a5205e75556f4e0758677f71d2",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "3e74a61b002d46db67018f19975a83929d0f7b8cf6a87c5591d7f95ece23cfee",
+    "content_hash": "e89c4ffeff5773b1de80e5b0ddeb05a3e1fd03e33815e81af04c9897c5b35e41",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13902,6 +13902,180 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4381bab9-e3f8-811b-ba24-d31cc3e145f0": {
+    "last_edited_time": "2026-12-17T00:24:00.000Z",
+    "title": "AI 코딩으로 멍청해지지 않기: 먼저 풀고, 예측하고, 책임져야 합니다",
+    "slug": "AI-코딩으로-멍청해지지-않기_-먼저-풀고,-예측하고,-책임져야-합니다-4381bab9e3f8811bba24d31cc3e145f0",
+    "tags": [
+      "AI",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "a58e754bd674eae30882a3443304b8696fa52525868b4a1c6e31d72c24d0a3b0",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-811e-8002-ffc25060fb50": {
+    "last_edited_time": "2026-12-17T00:22:00.000Z",
+    "title": "AI 시대에 번영할 사람: 지능보다 의지가 귀해집니다",
+    "slug": "AI-시대에-번영할-사람_-지능보다-의지가-귀해집니다-4381bab9e3f8811e8002ffc25060fb50",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "dd5843e5e53e9aaebf9840cca2b431f3d47286b00c01003699f46062cd849ce2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-8175-8189-f0e4d0345604": {
+    "last_edited_time": "2026-12-17T00:22:00.000Z",
+    "title": "AI 네이티브와 도메인 전문가: 스타트업 채용에서 중간층이 사라집니다",
+    "slug": "AI-네이티브와-도메인-전문가_-스타트업-채용에서-중간층이-사라집니다-4381bab9e3f881758189f0e4d0345604",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "2ee77b8c528f9f9d367d2ede3368c896658a090b57687f7a7df1f1b54b51c366",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-8191-9b64-c379817c4c43": {
+    "last_edited_time": "2026-12-17T00:22:00.000Z",
+    "title": "새 리눅스 서버 초기 설정: 계정부터 HTTPS까지 순서가 보안입니다",
+    "slug": "새-리눅스-서버-초기-설정_-계정부터-HTTPS까지-순서가-보안입니다-4381bab9e3f881919b64c379817c4c43",
+    "tags": [
+      "ubuntu",
+      "Infra",
+      "보안"
+    ],
+    "themes": [
+      "Let's Linux!"
+    ],
+    "has_content": true,
+    "content_hash": "68bc7d887c09ec21c38dbec2f9c808efab1cc4e2721bcdc59f1a3936fb99e566",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-819e-9937-c0361c917bbb": {
+    "last_edited_time": "2026-12-17T00:24:00.000Z",
+    "title": "WebAssembly: AI 에이전트 코드를 가두는 가벼운 샌드박스입니다",
+    "slug": "WebAssembly_-AI-에이전트-코드를-가두는-가벼운-샌드박스입니다-4381bab9e3f8819e9937c0361c917bbb",
+    "tags": [
+      "Infra",
+      "Distributed Computing"
+    ],
+    "themes": [
+      "Infra & Network"
+    ],
+    "has_content": true,
+    "content_hash": "9b0d535813730b8e1224a51e53b3f334c750baf2b340d306fccb584bc762589f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-81bd-b0c4-c14fa891f487": {
+    "last_edited_time": "2026-12-17T00:22:00.000Z",
+    "title": "AI 엔지니어 되는 법: 프로젝트 수보다 실제 사용자 문제 하나입니다",
+    "slug": "AI-엔지니어-되는-법_-프로젝트-수보다-실제-사용자-문제-하나입니다-4381bab9e3f881bdb0c4c14fa891f487",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "43104a8618c8541ab74fb53da8dd943c6258df019b2c5be34f12a71c9da538cd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-81cc-9be6-e17086d1cdc0": {
+    "last_edited_time": "2026-12-17T00:23:00.000Z",
+    "title": "작게 잡은 목표가 병목입니다: 검증된 생산량 10배를 노려야 합니다",
+    "slug": "작게-잡은-목표가-병목입니다_-검증된-생산량-10배를-노려야-합니다-4381bab9e3f881cc9be6e17086d1cdc0",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "d0a175b438a3c7a7d156b4d6eb2cd863b9bf25ac48472e72798ba34b81fbf465",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-81d6-940c-f0defdd93c33": {
+    "last_edited_time": "2026-12-17T00:23:00.000Z",
+    "title": "이제 우리는 모두 주니어입니다: 경력보다 다시 배우는 속도가 기준입니다",
+    "slug": "이제-우리는-모두-주니어입니다_-경력보다-다시-배우는-속도가-기준입니다-4381bab9e3f881d6940cf0defdd93c33",
+    "tags": [
+      "AI",
+      "인사이트",
+      "agent"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "6aac99cf4b5788ad851241aaebff2e89888dfea4cc3fa3c65fd14250a0851989",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-81e1-bd75-d35655e35b17": {
+    "last_edited_time": "2026-12-17T00:23:00.000Z",
+    "title": "마케팅 엔지니어: 캠페인이 아니라 실험 시스템을 만듭니다",
+    "slug": "마케팅-엔지니어_-캠페인이-아니라-실험-시스템을-만듭니다-4381bab9e3f881e1bd75d35655e35b17",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "0f491e632817524d90153c9b6f6a312447d8e60d14355ac8923236fefe8aea16",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-81e6-aec3-cddb88a09310": {
+    "last_edited_time": "2026-12-17T00:23:00.000Z",
+    "title": "안목과 판단: 에이전트가 골라도 책임은 사람이 집니다",
+    "slug": "안목과-판단_-에이전트가-골라도-책임은-사람이-집니다-4381bab9e3f881e6aec3cddb88a09310",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "883cbef5d1b740ef8f55cd85228a45d6f84a8db22d838d583d967f21bac8b7d4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -15285,7 +15459,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "067b6446fcaf7b89894a4de639664ba226def2d15006b46dbcc44ad326c123c8",
+    "content_hash": "aca215d570d1afba0bdd250e817eb269101075d13ec6b9cc0b9bb6a0b32a194c",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16073,7 +16247,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "add4d871a437c9a045e39a7e40b83199764a1936b5282170828e57237c6a2864",
+    "content_hash": "35c7db459c7c1f6897e41750deaa6ccabc7f60c1218523d3bc151c646d9dd9ff",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
