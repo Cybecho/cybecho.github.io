@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","agent"]
 series: ["Essays"]
 description: "AI는 단순히 기존 업무를 빠르게 처리하는 효율화 수단을 넘어 기업이 할 수 있는 일 자체를 재구상하게 합니다. 업무 방식이 빠르게 바뀌면서 경력자도 계속 새로 배워야 하며, 누구나 모델과 에이전트를 활용하는 환경에서는 사람을 대하는 태도와 배우는 속도가 핵심 경쟁력이 됩니다."
-featured_image: "https://cybecho.github.io/covers/post571-diagram.webp"
+featured_image: "image_55b1933758ed5a3bad17680d.webp"
 notion_id: "4381bab9-e3f8-81d6-940c-f0defdd93c33"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81d6-940c-f0defdd93c33"
 - AI의 가치는 같은 일을 빨리 처리하는 효율화보다 기업이 할 수 있는 일 자체를 재구상하는 데 있습니다.
 - 업무 방식이 빠르게 바뀌어 경력자도 새로 배워야 하며, 주니어와 시니어의 구분이 약해집니다.
 - 모델이 두뇌라면 하네스는 외골격이고, 각 직무에는 에이전트 관리자 역할이 더해집니다.
-![Image](<https://cybecho.github.io/covers/post571-diagram.webp>)
+![Image](image_55b1933758ed5a3bad17680d.webp)
 
 경력이 쌓이면 편해질 줄 알았는데, 요즘은 반대입니다. 어제 익힌 방식이 오늘 낡은 방식이 되죠. 그래서 이제 우리는 모두 주니어 인재라는 말이 나왔습니다!
 

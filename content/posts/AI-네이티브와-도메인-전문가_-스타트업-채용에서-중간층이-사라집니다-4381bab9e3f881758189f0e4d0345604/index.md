@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "초기 스타트업은 주도성과 빠른 학습력을 갖춘 AI 네이티브 인재와 깊은 도메인 전문성·시스템 사고를 갖춘 인재를 찾으며, AI에 관심만 있고 깊이 활용하지 못하는 중간층은 익숙한 방식에 머물러 뒤처질 수 있습니다. 경쟁력을 갖추려면 AI와 주도성을 결합하거나, 자신의 강점을 AI로 크게 증폭해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post568-diagram.webp"
+featured_image: "image_9becc3f87199da3ede925465.webp"
 notion_id: "4381bab9-e3f8-8175-8189-f0e4d0345604"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-8175-8189-f0e4d0345604"
 - 초기 스타트업은 주도성이 강한 AI 네이티브 인재와 깊은 도메인 전문성을 갖춘 인재를 집중적으로 채용합니다.
 - AI에 관심은 있지만 깊이 파고들지 않은 중간층은 익숙한 업무 방식으로 돌아가기 쉽다고 봅니다.
 - AI와 주도성의 결합, 또는 한 분야를 압도적으로 파고들어 AI로 10배 키우는 길이 대안입니다.
-![Image](<https://cybecho.github.io/covers/post568-diagram.webp>)
+![Image](image_9becc3f87199da3ede925465.webp)
 
 채용 공고를 보다 보면 경력 연수보다 다른 단어가 먼저 보입니다. 주도성, AI 네이티브, 도메인 전문성 같은 말이죠. 초기 스타트업 창업자들이 실제로 찾는 사람은 두 유형으로 갈린다는 이야기가 나왔습니다!
 

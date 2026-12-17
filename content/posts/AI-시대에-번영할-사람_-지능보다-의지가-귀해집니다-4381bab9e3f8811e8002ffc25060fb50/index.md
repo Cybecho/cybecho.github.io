@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "AI 시대에는 지능보다 정신적 노력을 지속하려는 의지가 중요하다. AI에 사고를 맡기면 생산성은 높아져도 사고력이 약해질 수 있으므로, 먼저 자신의 생각을 정리하고 답 대신 힌트를 요청하는 등 AI를 사고를 대신하는 도구가 아니라 역량을 키우는 튜터로 활용해야 한다."
-featured_image: "https://cybecho.github.io/covers/post569-diagram.webp"
+featured_image: "image_0a530fa8be531f735c9ba126.webp"
 notion_id: "4381bab9-e3f8-811e-8002-ffc25060fb50"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-811e-8002-ffc25060fb50"
 - AI 시대에 사람을 가르는 기준은 지능보다 정신적 노력과 맺는 관계, 즉 의지입니다.
 - 인지욕구가 낮은 사람은 생산성을 얻는 대신 사고 능력을 잃기 쉽고, 높은 사람은 AI를 역량 확장 도구로 씁니다.
 - 답 대신 힌트 요청하기, 먼저 자기 생각을 쓰기처럼 사고를 지키는 사용법이 필요합니다.
-![Image](<https://cybecho.github.io/covers/post569-diagram.webp>)
+![Image](image_0a530fa8be531f735c9ba126.webp)
 
 AI를 쓰면 일이 빨라집니다. 그런데 빨라진 만큼 생각도 깊어졌을까요? 오히려 이메일과 메신저 사용은 두 배 이상 늘고 집중 업무는 9% 줄었다는 분석이 나왔습니다. 절약한 시간이 휴식이 아니라 더 많은 업무로 채워진 것입니다!
 

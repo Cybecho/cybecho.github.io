@@ -5,7 +5,7 @@ draft: false
 tags: ["ubuntu","Infra","보안"]
 series: ["Let's Linux!"]
 description: "새 리눅스 서버는 Debian과 DNS를 확인한 뒤 일반 계정과 SSH 키를 설정하고, 접속을 검증한 후 root 비밀번호 로그인을 비활성화해야 합니다. UFW, 자동 보안 업데이트, fail2ban을 적용하고 Certbot 인증서와 자동 갱신까지 확인하는 순서가 안전한 초기 설정의 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post567-diagram.webp"
+featured_image: "image_a424e87a0c491c208ab2fb26.webp"
 notion_id: "4381bab9-e3f8-8191-9b64-c379817c4c43"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-8191-9b64-c379817c4c43"
 - 새 서버는 Debian 설치와 DNS 연결부터 시작해 계정, SSH 키, 방화벽, HTTPS까지 순서대로 잠그는 것이 핵심입니다.
 - root로 계속 일하지 않고 sudo 권한이 있는 일반 계정으로 전환한 뒤 비밀번호 인증을 끕니다.
 - UFW와 자동 보안 업데이트, fail2ban, Certbot 자동 갱신까지 갖춰야 기본 설정이 끝납니다.
-![Image](<https://cybecho.github.io/covers/post567-diagram.webp>)
+![Image](image_a424e87a0c491c208ab2fb26.webp)
 
 새 서버를 받았을 때 가장 먼저 무엇을 하시나요? 서비스를 올리고 싶은 마음이 앞서지만, 순서를 건너뛰면 잠그지 않은 문으로 먼저 손님이 들어옵니다. 초기 설정은 화려한 튜닝이 아니라 문을 잠그는 순서입니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "에이전트에게 작은 작업만 맡기면 잠재력을 파악하기 어려우므로, 명확한 완료 조건과 안전장치를 두고 검증 가능한 큰 목표를 설정해야 합니다. 생산성의 기준은 단순한 구현량이 아니라 책임지고 출시할 수 있는 검증된 결과물이며, 목표 확대는 검증 역량이 따라가는 속도로 진행해야 합니다. 실패와 검증 기록을 활용해 실험을 개선하고, 구현 비용이 낮아진 만큼 제품 계획과 사업 기회도 재검토할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post573-diagram.webp"
+featured_image: "image_fac4a60ca92c3c6bb8ba2e1d.webp"
 notion_id: "4381bab9-e3f8-81cc-9be6-e17086d1cdc0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81cc-9be6-e17086d1cdc0"
 - 에이전트에 작은 일만 맡기면 어디까지 해낼 수 있는지 알기 어렵습니다.
 - 목표는 단순한 생산량 10배가 아니라 검증된 생산량 10배여야 합니다.
 - 구현 비용이 낮아지면 계획 자체를 바꿀 수 있지만, 검증 역량이 따라가는 속도로 확대해야 합니다.
-![Image](<https://cybecho.github.io/covers/post573-diagram.webp>)
+![Image](image_fac4a60ca92c3c6bb8ba2e1d.webp)
 
 에이전트에게 작은 작업만 맡기고 실망한 적 있으시죠? 맡긴 일의 범위가 발견 가능한 능력의 상한이 되어 버립니다. 작게 잡은 목표 자체가 병목이라는 지적이 나왔습니다!
 

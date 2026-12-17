@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","Distributed Computing"]
 series: ["Infra & Network"]
 description: "AI가 툴체인 설정과 언어 간 연동 부담을 줄이면서 WebAssembly 진입장벽이 낮아졌습니다. 동시에 에이전트가 생성한 코드를 실행할 가볍고 안전한 샌드박스 수요가 커지고 있습니다. Wasm 3.0과 WASI 0.3으로 가비지 컬렉션, 64비트 메모리, 비동기 처리 같은 제약도 해소됐습니다."
-featured_image: "https://cybecho.github.io/covers/post575-diagram.webp"
+featured_image: "image_56d1da3361ce2d73f9606116.webp"
 notion_id: "4381bab9-e3f8-819e-9937-c0361c917bbb"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-819e-9937-c0361c917bbb"
 - AI가 툴체인 설정과 언어 간 연동 부담을 줄이면서 WebAssembly 진입장벽이 낮아졌습니다.
 - 동시에 에이전트가 생성한 코드를 실행할 가볍고 안전한 샌드박스 수요가 커지고 있습니다.
 - Wasm 3.0과 WASI 0.3으로 가비지 컬렉션, 64비트 메모리, 비동기 처리 같은 제약도 해소됐습니다.
-![Image](<https://cybecho.github.io/covers/post575-diagram.webp>)
+![Image](image_56d1da3361ce2d73f9606116.webp)
 
 브라우저에서 무거운 앱을 빠르게 돌리는 기술로만 알고 계셨나요? WebAssembly를 다시 주목해야 하는 이유는 성능만이 아닙니다. AI 에이전트가 만든 코드를 어디서 안전하게 실행할 것인가라는 질문 때문입니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["AI Harness"]
 description: "응용 AI 엔지니어는 프로젝트 수보다 실제 사용자의 문제를 깊이 해결한 경험이 중요합니다. 사용자가 있는 문제를 하나 선택해 지표로 성과를 평가하고, 설계 선택과 개인 기여를 구체적으로 설명하면 포트폴리오와 면접에서 문제 해결 역량을 효과적으로 보여줄 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post570-diagram.webp"
+featured_image: "image_5a7f7686b44112adf130a073.webp"
 notion_id: "4381bab9-e3f8-81bd-b0c4-c14fa891f487"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81bd-b0c4-c14fa891f487"
 - 응용 AI 엔지니어 채용은 실제 사용자 문제를 풀고 서비스 규모에 맞게 설계하는 능력을 봅니다.
 - 포트폴리오는 프로젝트를 많이 나열하기보다 실제 사용자가 있는 문제 하나를 깊게 파는 편이 낫습니다.
 - 이력서와 면접에서는 맡은 일과 결과, 평가 지표, 설계 선택의 이유를 구체적으로 보여줘야 합니다.
-![Image](<https://cybecho.github.io/covers/post570-diagram.webp>)
+![Image](image_5a7f7686b44112adf130a073.webp)
 
 AI 엔지니어가 되려면 무엇을 준비해야 할까요? 논문을 읽고 자격증을 모으는 그림을 떠올리기 쉽지만, 현장의 조언은 반대쪽을 가리킵니다. 실제 사용자 문제를 풀어 본 경험이 먼저라는 것입니다!
 

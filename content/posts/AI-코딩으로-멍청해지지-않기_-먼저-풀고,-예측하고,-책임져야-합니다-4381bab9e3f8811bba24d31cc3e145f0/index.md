@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","coding"]
 series: ["AI Harness"]
 description: "AI로 생산성은 높아졌지만 작업 로그를 대충 훑으면 새로 배운 것이 머리에 남지 않습니다. 먼저 직접 풀어 보고, 실행 결과를 예측하고, AI가 쓴 코드도 직접 책임지는 습관이 필요합니다. 소크라테스식 튜터로 활용하고 AI 없이 코딩하는 시간을 확보하면 인지 부채를 줄일 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post576-diagram.webp"
+featured_image: "image_2214b33608a945879310dbe1.webp"
 notion_id: "4381bab9-e3f8-811b-ba24-d31cc3e145f0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-811b-ba24-d31cc3e145f0"
 - AI로 생산성은 높아졌지만 작업 로그를 대충 훑으면 새로 배운 것이 머리에 남지 않습니다.
 - 먼저 직접 풀어 보고, 실행 결과를 예측하고, AI가 쓴 코드도 직접 책임지는 습관이 필요합니다.
 - 소크라테스식 튜터로 활용하고 AI 없이 코딩하는 시간을 확보하면 인지 부채를 줄일 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post576-diagram.webp>)
+![Image](image_2214b33608a945879310dbe1.webp)
 
 AI 덕분에 작업 속도는 빨라졌는데, 정작 머리에 남는 것은 줄어든 느낌이 들 때가 있습니다. 에이전트의 단순한 중계자에 머무르지 않으려면 어떻게 해야 할까요? 주니어 개발자의 고민에서 출발한 조언 모음이 나왔습니다!
 

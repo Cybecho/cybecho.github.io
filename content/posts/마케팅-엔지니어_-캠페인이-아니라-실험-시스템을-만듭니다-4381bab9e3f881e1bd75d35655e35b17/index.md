@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "마케팅 엔지니어는 고객 조사부터 캠페인 제작과 성과 측정까지 직접 연결해 실험 속도를 높입니다. 성과의 핵심은 사업 맥락과 고객의 실제 언어를 활용하고, 캠페인별 매출을 추적하는 것이며, 게시·연락·예산 집행에는 최소 권한과 사람의 승인을 적용해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post574-diagram.webp"
+featured_image: "image_0bd5bd9e37fd4bd78e9041a7.webp"
 notion_id: "4381bab9-e3f8-81e1-bd75-d35655e35b17"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81e1-bd75-d35655e35b17"
 - 마케팅 엔지니어는 고객 조사부터 페이지 제작, 광고 생성, 데이터 연결, 실험 실행까지 직접 수행합니다.
 - 병목은 아이디어보다 실행 인력과 조율에 있었고, 만드는 사람이 하나가 되면 실험 속도가 달라집니다.
 - 품질은 에이전트 숫자가 아니라 사업 맥락과 고객의 실제 표현, 그리고 승인 안전장치에 달려 있습니다.
-![Image](<https://cybecho.github.io/covers/post574-diagram.webp>)
+![Image](image_0bd5bd9e37fd4bd78e9041a7.webp)
 
 마케팅 아이디어는 많은데 실행이 늘 늦어지는 장면, 익숙하시죠? 아이디어를 내는 사람과 구현하는 사람이 갈라져 있으면 회의와 대기가 병목이 됩니다. 마케팅 엔지니어는 그 경계를 없애는 역할입니다!
 

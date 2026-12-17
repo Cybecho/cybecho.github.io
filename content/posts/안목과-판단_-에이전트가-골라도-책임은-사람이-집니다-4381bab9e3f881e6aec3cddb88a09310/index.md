@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "안목은 충분한 증거가 없어도 뛰어난 품질을 알아보는 능력이고, 판단은 선택의 결과를 감수하며 책임지는 일입니다. 에이전트가 선택지를 만들고 순위를 매겨도 책임은 사람에게 남으며, 안목은 다양한 경험으로, 판단은 어려운 결정을 내리고 예상과 실제 결과를 비교하며 기를 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post572-diagram.webp"
+featured_image: "image_44a3988ecd41e796739aac30.webp"
 notion_id: "4381bab9-e3f8-81e6-aec3-cddb88a09310"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81e6-aec3-cddb88a09310"
 - 안목은 증거가 충분하지 않아도 무엇이 뛰어난지 알아보는 능력입니다.
 - 판단은 위험과 결과를 감수하고 선택을 실제 작업으로 내보내는 능력입니다.
 - 에이전트가 선택지를 만들고 순위를 매겨도, 결과에 이름을 걸 책임은 사람에게 남습니다.
-![Image](<https://cybecho.github.io/covers/post572-diagram.webp>)
+![Image](image_44a3988ecd41e796739aac30.webp)
 
 생성 비용이 낮아지면서 선택지는 넘쳐납니다. 그런데 무엇을 남기고 무엇을 버릴까요? 이 질문 앞에서 안목과 판단이라는 두 단어가 갈립니다!
 
