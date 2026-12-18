@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "44ff59c123371b2c7d4d5a67c61a793c0c662d6793fb1127b91feac03969fb7c",
+    "content_hash": "87a71a603be34b854287b3dbfc7714489bf741f237ae6d2002b5e302e04c6eef",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "4025b54f036c22caea7653fc81c354062066660381d3f68d6f5d3acd1484ee96",
+    "content_hash": "b23f83229f5f4c66fb3c438cc8c5f5a2935726a1d7a539af06774f21b9eddea3",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "78b94c5335cf192673278e27ca7f58cda45fd3a9294074c774ed585ecf912918",
+    "content_hash": "6bf5b996895c1b0d7865ecb65569390b782973d1dd94cbc5b586fdfcec575b95",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -13936,6 +13936,42 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4381bab9-e3f8-8141-8bd9-ef6717456987": {
+    "last_edited_time": "2026-12-18T00:35:00.000Z",
+    "title": "Sakana Code: 하네스와 모델이 함께 진화하는 오픈소스 코딩 에이전트입니다",
+    "slug": "Sakana-Code_-하네스와-모델이-함께-진화하는-오픈소스-코딩-에이전트입니다-4381bab9e3f881418bd9ef6717456987",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "7d5a0b034c38a3fe06474f157247aa4422a234f31ef8f9a3d1a6e2f145c39a1d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4381bab9-e3f8-8156-8e05-dc382e811327": {
+    "last_edited_time": "2026-12-18T00:36:00.000Z",
+    "title": "컴퓨터 조작 26배 속도: 지능이 아니라 기다림을 줄인 엔지니어링입니다",
+    "slug": "컴퓨터-조작-26배-속도_-지능이-아니라-기다림을-줄인-엔지니어링입니다-4381bab9e3f881568e05dc382e811327",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "f48168a3a828d70182881db3effedc48bbe123e9d44b91a8c076bbfc07ede13e",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4381bab9-e3f8-8175-8189-f0e4d0345604": {
     "last_edited_time": "2026-12-17T00:22:00.000Z",
     "title": "AI 네이티브와 도메인 전문가: 스타트업 채용에서 중간층이 사라집니다",
@@ -13987,6 +14023,24 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4381bab9-e3f8-81a2-9b2a-dc8a6a92e959": {
+    "last_edited_time": "2026-12-18T00:35:00.000Z",
+    "title": "mobile-agent-testers: AI 테스터 20명이 폰 20대에서 병렬로 버그를 찾습니다",
+    "slug": "mobile-agent-testers_-AI-테스터-20명이-폰-20대에서-병렬로-버그를-찾습니다-4381bab9e3f881a29b2adc8a6a92e959",
+    "tags": [
+      "AI",
+      "agent",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "c0ea77d390a3b047ae7ddcd3e9e5317d91a88018347abbab25aa05cc79b22ced",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4381bab9-e3f8-81bd-b0c4-c14fa891f487": {
     "last_edited_time": "2026-12-17T00:22:00.000Z",
@@ -14075,6 +14129,109 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "4391bab9-e3f8-810a-99a5-d6397eed4737": {
+    "last_edited_time": "2026-12-18T00:36:00.000Z",
+    "title": "Opensky: 음성으로 컴퓨터를 조작하는 오픈소스 에이전트입니다",
+    "slug": "Opensky_-음성으로-컴퓨터를-조작하는-오픈소스-에이전트입니다-4391bab9e3f8810a99a5d6397eed4737",
+    "tags": [
+      "AI",
+      "agent",
+      "Util"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "70dd63efa8237fd09f1d2acbf7db8685a0dec2802e1e50a15d3ca446dd6f6bcf",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4391bab9-e3f8-811b-aa63-f0956587466a": {
+    "last_edited_time": "2026-12-18T00:36:00.000Z",
+    "title": "CI 속도 3배: 검사 범위를 줄이지 않고 6분을 1분 50초로 만들었습니다",
+    "slug": "CI-속도-3배_-검사-범위를-줄이지-않고-6분을-1분-50초로-만들었습니다-4391bab9e3f8811baa63f0956587466a",
+    "tags": [
+      "coding",
+      "Infra"
+    ],
+    "themes": [
+      "Dev Environment"
+    ],
+    "has_content": true,
+    "content_hash": "8abe3ddd4f1b015ca346241336925649694949f9c34ad4c867217f7821dea289",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4391bab9-e3f8-814b-ab67-f4bf808ab726": {
+    "last_edited_time": "2026-12-18T00:37:00.000Z",
+    "title": "AI 제품이 파는 네 가지: 수면, 친밀감, 오락, 돈 중 하나입니다",
+    "slug": "AI-제품이-파는-네-가지_-수면,-친밀감,-오락,-돈-중-하나입니다-4391bab9e3f8814bab67f4bf808ab726",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "f4cdf5ca50f952dadb24c223487ec08e60888f041b813873db8d6632508ad258",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4391bab9-e3f8-8173-b81b-e88bfa77f56f": {
+    "last_edited_time": "2026-12-18T00:37:00.000Z",
+    "title": "수산물 플랫폼의 교훈: 고객은 플랫폼이 아니라 판매자를 찾아옵니다",
+    "slug": "수산물-플랫폼의-교훈_-고객은-플랫폼이-아니라-판매자를-찾아옵니다-4391bab9e3f88173b81be88bfa77f56f",
+    "tags": [
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "74fe2ce59aca6684fe720ddbdee333554e696e72ce54f63e0dea72ff3bad62b5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4391bab9-e3f8-81b8-860d-cbaf20316b60": {
+    "last_edited_time": "2026-12-18T00:36:00.000Z",
+    "title": "Gemini Live Duplex 1: 들으면서 동시에 말하는 전이중 음성 모델입니다",
+    "slug": "Gemini-Live-Duplex-1_-들으면서-동시에-말하는-전이중-음성-모델입니다-4391bab9e3f881b8860dcbaf20316b60",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "7ef184325feb906f998a12408ae21431978e264ccc3ab4313947d6a19e45d3e1",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4391bab9-e3f8-81ba-867e-d1a16e931769": {
+    "last_edited_time": "2026-12-18T00:36:00.000Z",
+    "title": "Unlimited SVG: 이미지를 편집 가능한 SVG 구조로 다시 그립니다",
+    "slug": "Unlimited-SVG_-이미지를-편집-가능한-SVG-구조로-다시-그립니다-4391bab9e3f881ba867ed1a16e931769",
+    "tags": [
+      "AI",
+      "coding"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "473bb376d43d0fd9d1804b7808f0f786e76013dac2670614b3686958628a55e5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -15459,7 +15616,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "b9537e2cd3b46ab4ac00e0c2a90dbfc5061d7d0f27014ff3f98fee3c6dad55f5",
+    "content_hash": "4f5516c5ff41f833b5eb0c61bc73311bde007f6dcad7a401fc4b1654c1b955e8",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16247,7 +16404,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "ecc1eb78d5ed5d36804aa5eafb2c71fa98c8fab85b05d58278fc6bc3b4610b11",
+    "content_hash": "3eb7eafe7d114e191b1801d7ea5ee78756c77426c0c25148e9ef8ffb1d95a560",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
