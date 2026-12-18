@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "Sakana Code는 코어 엔진과 CLI를 Apache 2.0으로 공개한 오픈소스 코딩 에이전트로, 쉬운 작업은 경량 모델에 맡기는 오케스트레이션을 통해 비용을 낮춥니다. 플러그인과 편집 가능한 프롬프트를 지원하며, 실행 신호를 바탕으로 하네스와 모델이 함께 개선되는 구조가 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post577-diagram.webp"
+featured_image: "image_388777197224707ce0b0e2fe.webp"
 notion_id: "4381bab9-e3f8-8141-8bd9-ef6717456987"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-8141-8bd9-ef6717456987"
 - Sakana Code는 코어 엔진과 CLI를 아파치 2.0으로 공개한 오픈소스 코딩 에이전트입니다.
 - 기본 모델 Fugu Max v2는 입력 100만 토큰당 1달러로, 쉬운 일은 가벼운 모델에 맡기는 오케스트레이션 구조입니다.
 - 핵심은 모델 하나가 아니라 하네스와 모델이 함께 진화하는 구조를 여는 데 있습니다!
-![Image](<https://cybecho.github.io/covers/post577-diagram.webp>)
+![Image](image_388777197224707ce0b0e2fe.webp)
 
 코딩 에이전트를 고를 때 모델 성능만 보는 경우가 많습니다. 같은 모델도 어떤 하네스 위에 얹히느냐에 따라 결과가 달라집니다. 컨텍스트를 어떻게 관리하고 도구를 어떻게 부르는지가 곧 실력입니다!
 

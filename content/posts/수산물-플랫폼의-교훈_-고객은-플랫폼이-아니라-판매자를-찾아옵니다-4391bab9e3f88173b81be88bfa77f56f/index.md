@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Other"]
 series: ["Business"]
 description: "수산물 플랫폼에서 13일 동안 2,500만 원어치 거래와 주문 250건이 입점 업체 한 곳으로 일어났습니다. 고객은 플랫폼보다 믿는 판매자를 찾아오므로 플랫폼 역할은 신뢰가 주문으로 이어지게 돕는 데 있습니다. 좋은 도구는 기능 수가 아니라 판매자 매출로 증명됩니다."
-featured_image: "https://cybecho.github.io/covers/post585-diagram.webp"
+featured_image: "image_e2a4a034e8d4f560ecde1698.webp"
 notion_id: "4391bab9-e3f8-8173-b81b-e88bfa77f56f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-8173-b81b-e88bfa77f56f"
 - 수산물 플랫폼에서 13일 동안 2,500만 원어치 거래가 일어났고 방어가 약 80%를 차지했습니다.
 - 고객은 플랫폼보다 입점 업체를 찾아오므로 신뢰를 대신할 수 없다는 것이 첫 번째 교훈입니다.
 - 좋은 도구는 판매자 매출로 증명된다는 결론입니다!
-![Image](<https://cybecho.github.io/covers/post585-diagram.webp>)
+![Image](image_e2a4a034e8d4f560ecde1698.webp)
 
 플랫폼을 만들면 업체를 많이 모으는 게 정답일까요? 수산물 시장에서는 순서가 반대였습니다. 별도 마케팅 없이 가입자 720명, 구매 고객 220명, 주문 250건이 13일 만에 모였습니다!
 

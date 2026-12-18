@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","coding"]
 series: ["AI Media"]
 description: "Unlimited SVG는 어떤 이미지든 구조화된 편집 가능 SVG로 다시 그리는 멀티모달 모델입니다. 2048 이미지를 비전 토큰 1024개로 압축하고 토큰당 약 0.5B 파라미터만 활성화해 1만 토큰 넘는 생성을 버팁니다. 자체 벤치마크 68.6점으로 여덟 모델 중 세 번째를 기록했습니다."
-featured_image: "https://cybecho.github.io/covers/post581-diagram.webp"
+featured_image: "image_d1cc54f800f27f59237b5281.webp"
 notion_id: "4391bab9-e3f8-81ba-867e-d1a16e931769"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-81ba-867e-d1a16e931769"
 - Unlimited SVG는 어떤 이미지든 구조화된 편집 가능 SVG로 다시 그리는 멀티모달 모델입니다.
 - 2048×2048 이미지를 비전 토큰 1024개로 압축하고, 토큰당 약 0.5B 파라미터만 활성화합니다.
 - 자체 벤치마크에서 68.6점으로 여덟 모델 중 세 번째를 기록했습니다!
-![Image](<https://cybecho.github.io/covers/post581-diagram.webp>)
+![Image](image_d1cc54f800f27f59237b5281.webp)
 
 GitHub 저장소: [https://github.com/baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "같은 모델의 컴퓨터 조작을 26배 빠르게 만든 핵심은 지능이 아니라 대기 시간을 줄이는 엔지니어링입니다. 스크린샷 압축, 좌표와 클릭 결합, 스트리밍 실행, 커서 즉시 이동, 도구 병렬화와 프롬프트 캐싱으로 전송량과 왕복 횟수, 지연과 비용을 줄일 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post579-diagram.webp"
+featured_image: "image_af073711a1a47230d233cb6c.webp"
 notion_id: "4381bab9-e3f8-8156-8e05-dc382e811327"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-8156-8e05-dc382e811327"
 - 같은 모델로 컴퓨터 조작이 26배 빨라진 비결은 지능이 아니라 기다림을 줄인 엔지니어링입니다.
 - 스크린샷 압축, 좌표와 클릭의 결합, 스트리밍 실행, 커서 즉시 이동, 도구 병렬화가 핵심입니다.
 - 프롬프트 캐싱까지 더하면 비용과 지연이 함께 내려갑니다!
-![Image](<https://cybecho.github.io/covers/post579-diagram.webp>)
+![Image](image_af073711a1a47230d233cb6c.webp)
 
 AI가 화면을 보고 클릭하는 장면을 보신 적 있으시죠? 답답함의 정체는 대부분 모델이 멍청해서가 아닙니다. 스크린샷을 보내고, 응답을 기다리고, 다시 캡처하는 왕복이 쌓인 결과입니다!
 

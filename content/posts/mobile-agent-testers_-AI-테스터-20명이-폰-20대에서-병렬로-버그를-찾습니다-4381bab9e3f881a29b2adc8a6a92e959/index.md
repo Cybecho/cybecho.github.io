@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","coding"]
 series: ["AI Harness"]
 description: "mobile-agent-testers는 언어와 글자 크기, 기기 조건이 다른 페르소나 AI 테스터 20명이 폰 20대에서 병렬로 앱을 써 보는 오픈소스 도구입니다. 공개 저장소에서는 러너가 무료라 모델 비용만 들고, 실제 앱에서 수십 개의 버그를 찾은 사례가 공개됐습니다. 찾은 버그는 모델 없이 재생되는 테스트로 남아 회귀를 막습니다."
-featured_image: "https://cybecho.github.io/covers/post578-diagram.webp"
+featured_image: "image_402dd469b4cfa14da3518b2e.webp"
 notion_id: "4381bab9-e3f8-81a2-9b2a-dc8a6a92e959"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4381bab9-e3f8-81a2-9b2a-dc8a6a92e959"
 - mobile-agent-testers는 AI 테스터 20명이 서로 다른 폰 20대에서 병렬로 앱을 써 보는 오픈소스 도구입니다.
 - 각 테스터는 언어·글자 크기·기기 조건이 다른 페르소나를 연기하며 스크린샷이 붙은 버그 리포트를 씁니다.
 - 찾은 버그는 모델 없이 다시 실행되는 테스트로 남아 회귀를 막습니다!
-![Image](<https://cybecho.github.io/covers/post578-diagram.webp>)
+![Image](image_402dd469b4cfa14da3518b2e.webp)
 
 GitHub 저장소: [https://github.com/pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)
 

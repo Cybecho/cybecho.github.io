@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Business"]
 description: "AI 제품은 수면과 안도감, 친밀감과 매력, 오락과 현실 도피, 돈이라는 네 가지 욕망 중 하나를 중심으로 설계해야 합니다. 기술이나 기능보다 어떤 욕망을 충족하는지 먼저 정하고, 그에 맞는 신뢰·관계의 연속성·콘텐츠의 신선함·정확도와 속도에 집중해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post584-diagram.webp"
+featured_image: "image_f2c4f598f37b3dab12a2ac10.webp"
 notion_id: "4391bab9-e3f8-814b-ab67-f4bf808ab726"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-814b-ab67-f4bf808ab726"
 - 토큰을 태워 돈을 벌려면 수면, 친밀감, 오락, 돈 중 무엇을 파는지 알아야 한다는 주장입니다.
 - AI는 생산성 명목으로 사람을 더 쥐어짜는 쪽으로 먼저 팔렸지만, 사람들이 원하는 건 안도감입니다.
 - 네 시장 중 하나에 집중하는 팀이 다음 행선지라는 결론입니다!
-![Image](<https://cybecho.github.io/covers/post584-diagram.webp>)
+![Image](image_f2c4f598f37b3dab12a2ac10.webp)
 
 AI 제품을 만들 때 기술부터 떠올리시나요? 오래된 비즈니스 격언은 반대 방향을 가리킵니다. 사람이 돈을 내는 이유는 결국 네 가지로 압축된다는 것입니다!
 

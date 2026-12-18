@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["AI Media"]
 description: "Gemini Live Duplex 1은 음성과 화면을 실시간으로 처리해 맞장구와 끼어들기가 가능한 전이중 음성 모델이며, 평가에서 높은 성능을 보였습니다. Live 1은 다국어 기업용 음성 상담을 지원하고, 두 모델은 비용·동시 세션 제한과 녹음 고지 및 동의 같은 제약을 고려해야 합니다. 자연스러운 대화 경험과 함께 안전하고 신뢰할 수 있는 제품 설계가 중요합니다."
-featured_image: "https://cybecho.github.io/covers/post580-diagram.webp"
+featured_image: "image_bffc228ece354505d17e59dd.webp"
 notion_id: "4391bab9-e3f8-81b8-860d-cbaf20316b60"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-81b8-860d-cbaf20316b60"
 - Gemini Live Duplex 1은 들으면서 동시에 말하고 카메라와 화면을 계속 보는 전이중 음성 모델입니다.
 - Gemini Live 1은 70개 넘는 언어와 2,000개 넘는 목소리로 기업 음성 상담원을 돌리는 실서비스용입니다.
 - 음성 AI의 경쟁축이 답변 품질에서 대화의 자연스러움으로 옮겨 가고 있습니다!
-![Image](<https://cybecho.github.io/covers/post580-diagram.webp>)
+![Image](image_bffc228ece354505d17e59dd.webp)
 
 음성 AI와 대화하다가 맞장구 한 번에 말이 끊긴 적 있으시죠? 기존 방식은 무전기식 턴제였습니다. 한쪽이 말하면 다른 쪽은 듣기만 해야 했습니다!
 

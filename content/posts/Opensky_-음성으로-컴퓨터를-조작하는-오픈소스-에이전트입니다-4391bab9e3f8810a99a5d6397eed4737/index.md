@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Util"]
 series: ["AI Harness"]
 description: "Opensky는 macOS와 Windows, Linux에서 음성이나 텍스트로 컴퓨터를 조작하는 MIT 라이선스 오픈소스 에이전트입니다. 버튼 찾기는 먼저 로컬에서 검색해 새 스크린샷 전송을 줄이고, Ollama와 Whisper로 오프라인 구성도 가능합니다. 한국어 UI를 지원하며 기본 명령은 계정 없이 쓸 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post582-diagram.webp"
+featured_image: "image_62266463ad867f56af19fa5a.webp"
 notion_id: "4391bab9-e3f8-810a-99a5-d6397eed4737"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-810a-99a5-d6397eed4737"
 - Opensky는 음성이나 텍스트로 여러 앱을 오가며 컴퓨터를 조작하는 오픈소스 AI 에이전트입니다.
 - 버튼 찾기는 먼저 로컬에서 검색해, 찾으면 모델에 새 스크린샷을 보내지 않습니다.
 - Ollama와 Whisper를 쓰면 인터넷 없이도 동작하고 한국어 UI를 지원합니다!
-![Image](<https://cybecho.github.io/covers/post582-diagram.webp>)
+![Image](image_62266463ad867f56af19fa5a.webp)
 
 GitHub 저장소: [https://github.com/saadkamal/opensky](https://github.com/saadkamal/opensky)
 

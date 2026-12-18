@@ -5,7 +5,7 @@ draft: false
 tags: ["coding","Infra"]
 series: ["Dev Environment"]
 description: "검사 범위를 줄이지 않고 테스트 분산·병렬화, 도구 통합, 병목 최적화를 통해 CI 시간을 6분에서 1분 50초로 단축했습니다. PR 결과는 중앙값 1분 미만, 95백분위 2분 미만을 목표로 합니다."
-featured_image: "https://cybecho.github.io/covers/post583-diagram.webp"
+featured_image: "image_7fbe5b9fd1f68c33fc6b73d4.webp"
 notion_id: "4391bab9-e3f8-811b-aa63-f0956587466a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4391bab9-e3f8-811b-aa63-f0956587466a"
 - 전체 CI 빌드가 두 달 만에 6분에서 1분 50초로 줄었고 프론트엔드 변경은 약 50초면 결과가 나옵니다.
 - 테스트 분산과 병렬화만으로 절반을 줄이고, 검사 도구 4개를 Bun 하나로 통합했습니다.
 - 검사 범위를 줄이지 않는 원칙을 지킨 채 빨라진 것이 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post583-diagram.webp>)
+![Image](image_7fbe5b9fd1f68c33fc6b73d4.webp)
 
 CI가 느려서 머지를 미뤄 본 적 있으시죠? 변경이 늘수록 빌드 1분은 매번 반복되는 비용이 됩니다. 그런데 속도를 올리겠다고 검사를 줄이면 파이프라인이 거짓말을 하기 시작합니다.
 
