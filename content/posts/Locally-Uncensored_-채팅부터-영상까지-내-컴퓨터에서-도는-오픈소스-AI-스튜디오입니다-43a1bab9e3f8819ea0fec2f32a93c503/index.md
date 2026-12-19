@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","Util"]
 series: ["Self-Hosted AI"]
 description: "Locally Uncensored는 명령줄과 Docker 없이 설치하는 무료 오픈소스 로컬 AI 스튜디오입니다. 채팅과 코딩 에이전트, 이미지와 영상 생성, 음성, 컴퓨터 조작까지 한 앱에 들어 있고 다운로드 51만 회와 GitHub 스타 9,200개를 기록했습니다. 로컬 모드에서는 계정도 클라우드도 없이 대화가 내 PC를 떠나지 않습니다."
-featured_image: "https://cybecho.github.io/covers/post591-diagram.webp"
+featured_image: "image_523de450d4b16a9fa058df24.webp"
 notion_id: "43a1bab9-e3f8-819e-a0fe-c2f32a93c503"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-819e-a0fe-c2f32a93c503"
 - 명령줄도 Docker도 없이 설치하는 무료 오픈소스 로컬 AI 스튜디오입니다.
 - 채팅과 코딩, 이미지와 영상 생성, 음성, 컴퓨터 조작까지 한 앱에 들어 있습니다.
 - 로컬 모드에서는 계정도 클라우드도 없이 대화가 내 컴퓨터를 떠나지 않습니다!
-![Image](<https://cybecho.github.io/covers/post591-diagram.webp>)
+![Image](image_523de450d4b16a9fa058df24.webp)
 
 로컬 AI를 써 보려다 설치 단계에서 포기하신 적 있으시죠? 모델 파일 고르고, 런타임 깔고, 포트 맞추는 일이 본작업보다 길어집니다. 이 앱은 그 과정을 설치 프로그램 하나로 접었습니다. 다운로드 51만 회와 스타 9,200개가 그 수요를 보여 줍니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Infra","인사이트"]
 series: ["Infra & Network"]
 description: "Hugging Face에 대한 제한 우려 속에서 MiniMax와 Mistral이 모델 가중치를 토렌트로 배포하며, 중앙 저장소에 의존하지 않는 P2P 배포 경로를 만들고 있습니다. 토렌트는 대용량 파일 공유와 규제·대역폭 부담 분산에 유리하지만, 시더 유지와 파일 검증, 버전·라이선스 정보 관리가 필요해 공식 저장소를 완전히 대체하기보다 보완하는 역할을 할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post588-diagram.webp"
+featured_image: "image_b950ef032dc23dd7e4824408.webp"
 notion_id: "43a1bab9-e3f8-814e-899a-cb95651167b4"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-814e-899a-cb95651167b4"
 - 미국 정부가 Hugging Face에 제한을 걸면 어쩌냐는 우려가 AI 업계 화두로 떠올랐습니다.
 - MiniMax에 이어 Mistral까지 모델 가중치를 토렌트 파일공유로 올리기 시작했습니다.
 - 중앙 저장소 하나에 기대던 배포가 P2P라는 오래된 기술로 우회로를 만들고 있습니다!
-![Image](<https://cybecho.github.io/covers/post588-diagram.webp>)
+![Image](image_b950ef032dc23dd7e4824408.webp)
 
 모델을 내려받으실 때 어디서 받으시나요? 대부분은 Hugging Face 한 곳입니다. 그런데 그 한 곳이 정책으로 막히면 어떻게 될까요? 이 질문이 요즘 AI 업계에서 실제로 오가고 있습니다!
 

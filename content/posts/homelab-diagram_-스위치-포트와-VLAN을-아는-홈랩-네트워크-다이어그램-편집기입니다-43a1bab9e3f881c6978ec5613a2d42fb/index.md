@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","ProxMox","Util"]
 series: ["Let's Homelab!"]
 description: "homelab-diagram은 스위치 포트와 VLAN, 서버와 VM을 이해하는 홈랩 네트워크 다이어그램 편집기입니다. 손으로 그리거나 AI에게 맡기거나 기존 인벤토리 파일을 불러오는 세 가지 방식이 있습니다. 브라우저에서 실행되고 데이터는 내 기기에 남으며, 공유용 내보내기에서는 실제 도메인과 Wi-Fi 이름을 가려 줍니다."
-featured_image: "https://cybecho.github.io/covers/post590-diagram.webp"
+featured_image: "image_48d28a2b38d5bbca9765eeb1.webp"
 notion_id: "43a1bab9-e3f8-81c6-978e-c5613a2d42fb"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-81c6-978e-c5613a2d42fb"
 - 스위치 포트와 VLAN, Proxmox 컨테이너까지 이해하는 홈랩 다이어그램 편집기입니다.
 - 손으로 그리기, AI에게 맡기기, 기존 인벤토리 불러오기까지 세 가지 시작 방식이 있습니다.
 - 브라우저에서 실행되고 데이터는 내 기기에 남으며, 공유용 그림에서는 실제 이름을 가려 줍니다!
-![Image](<https://cybecho.github.io/covers/post590-diagram.webp>)
+![Image](image_48d28a2b38d5bbca9765eeb1.webp)
 
 GitHub 저장소: [https://github.com/Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)
 

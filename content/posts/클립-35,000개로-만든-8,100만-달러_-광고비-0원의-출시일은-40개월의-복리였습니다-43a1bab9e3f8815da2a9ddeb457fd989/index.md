@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","blog-monetization"]
 series: ["Business"]
 description: "책 출시일에 광고비 0원으로 290만 부, 8,100만 달러를 판 사례의 뒤에는 40개월 동안 만든 콘텐츠 35,000개와 400만 달러 투자가 있었습니다. 긴 영상을 250개 넘는 짧은 클립으로 잘라 모든 플랫폼에 뿌리는 구조입니다. 클립은 콘텐츠가 아니라 유통 인프라라는 결론입니다."
-featured_image: "https://cybecho.github.io/covers/post589-diagram.webp"
+featured_image: "image_42dee0ff206dff7f5092acb8.webp"
 notion_id: "43a1bab9-e3f8-815d-a2a9-ddeb457fd989"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-815d-a2a9-ddeb457fd989"
 - 책 출시일 하루에 290만 부가 팔려 8,100만 달러 매출이 났고, 그날 광고비는 0원이었습니다.
 - 뒤에는 40개월 동안 만든 콘텐츠 35,000개와 400만 달러의 제작 투자가 있었습니다.
 - 클립은 콘텐츠 자체가 아니라, 긴 콘텐츠를 실어 나르는 유통 인프라였습니다!
-![Image](<https://cybecho.github.io/covers/post589-diagram.webp>)
+![Image](image_42dee0ff206dff7f5092acb8.webp)
 
 광고 없이 책이 팔리는 장면을 보시면 비결이 궁금해지시죠? 답은 출시일이 아니라 그 전 40개월에 있습니다. 월평균 875개, 하루 29개꼴로 콘텐츠가 쌓였고 월 조회수는 3,270만 회에 달했습니다!
 

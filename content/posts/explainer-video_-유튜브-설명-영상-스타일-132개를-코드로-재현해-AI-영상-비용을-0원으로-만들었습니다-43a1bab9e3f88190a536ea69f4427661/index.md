@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","skill"]
 series: ["AI Media"]
 description: "explainer-video는 인기 유튜브 설명 채널의 시각 스타일 100개 넘게를 Three.js와 Canvas 코드로 재현한 스킬입니다. 템플릿 132개로 음성과 자막, 사운드까지 붙은 1080p MP4를 로컬에서 렌더링합니다. 텍스트와 숫자가 깨지지 않는 결정적 렌더링이 AI 영상 모델과의 차이입니다."
-featured_image: "https://cybecho.github.io/covers/post587-diagram.webp"
+featured_image: "image_62d5e9172467a55b813cb4e9.webp"
 notion_id: "43a1bab9-e3f8-8190-a536-ea69f4427661"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-8190-a536-ea69f4427661"
 - 인기 유튜브 설명 채널의 시각 스타일 100개 넘게를 코드로 재현한 템플릿 132개가 들어 있습니다.
 - 프롬프트 하나로 스타일을 고르면 음성과 자막, 사운드까지 붙은 1080p MP4가 로컬에서 나옵니다.
 - AI 영상 모델과 달리 텍스트와 숫자가 깨지지 않고, 영상 한 편 비용이 0원입니다!
-![Image](<https://cybecho.github.io/covers/post587-diagram.webp>)
+![Image](image_62d5e9172467a55b813cb4e9.webp)
 
 GitHub 저장소: [https://github.com/doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
 

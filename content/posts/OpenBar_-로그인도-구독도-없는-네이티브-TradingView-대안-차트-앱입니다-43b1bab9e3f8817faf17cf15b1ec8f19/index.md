@@ -5,7 +5,7 @@ draft: false
 tags: ["Util","coding"]
 series: ["Tips"]
 description: "OpenBar은 Windows와 macOS에서 도는 무료 오픈소스 네이티브 차트 앱입니다. Electron 없이 Go로 컴파일되어 설치 파일이 5.5MB에서 7.2MB 수준이고, 로그인이나 거래소 API 키 없이 공개 차트를 볼 수 있습니다. 차트 종류 8가지와 지표 38개, Pine Script v5와 v6, 멀티차트 레이아웃 41종을 지원합니다."
-featured_image: "https://cybecho.github.io/covers/post593-diagram.webp"
+featured_image: "image_cfeef6cf93d75cad7e5d85f5.webp"
 notion_id: "43b1bab9-e3f8-817f-af17-cf15b1ec8f19"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-817f-af17-cf15b1ec8f19"
 - Windows와 macOS에서 도는 무료 오픈소스 네이티브 차트 앱입니다.
 - Electron 없이 컴파일되어 설치 파일이 5.5MB에서 7.2MB 수준으로 가볍습니다.
 - 로그인도 구독도, 거래소 API 키도 없이 공개 차트와 지표를 쓸 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post593-diagram.webp>)
+![Image](image_cfeef6cf93d75cad7e5d85f5.webp)
 
 GitHub 저장소: [https://github.com/margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 

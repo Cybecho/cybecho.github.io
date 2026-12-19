@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","image-generation","skill"]
 series: ["AI Media"]
 description: "Nano Banana 3 활용 사례 1,650개 중 294개는 원본 프롬프트까지 공개된 라이브러리입니다. 패럴랙스 웹사이트, Live2D 캐릭터, 2.5D 포스터, 이커머스 이미지 세트, 인터랙티브 리라이팅까지 에이전트 스킬 5개가 함께 들어 있습니다. 이미지 모델의 경쟁이 결과물 한 장에서 완성품 워크플로로 옮겨 가고 있습니다."
-featured_image: "https://cybecho.github.io/covers/post586-diagram.webp"
+featured_image: "image_77b78a5ec9ee8ee3f50c5b09.webp"
 notion_id: "43a1bab9-e3f8-81b7-b199-dc2ce01dc977"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-81b7-b199-dc2ce01dc977"
 - Nano Banana 3 활용 사례 1,650개가 모인 라이브러리이고, 그중 294개는 원본 프롬프트까지 공개됐습니다.
 - 사례 수집에서 끝나지 않고, 결과물을 완성품으로 만드는 에이전트 스킬 5개가 함께 들어 있습니다.
 - 이미지 모델의 경쟁이 그림 한 장에서 웹사이트와 캐릭터 같은 완성품으로 옮겨 가고 있습니다!
-![Image](<https://cybecho.github.io/covers/post586-diagram.webp>)
+![Image](image_77b78a5ec9ee8ee3f50c5b09.webp)
 
 GitHub 저장소: [https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library)
 

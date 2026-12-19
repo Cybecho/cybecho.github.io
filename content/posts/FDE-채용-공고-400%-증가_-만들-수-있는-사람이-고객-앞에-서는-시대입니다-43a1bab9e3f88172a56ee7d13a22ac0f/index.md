@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","Sales"]
 series: ["Business"]
 description: "현장 배치 엔지니어(FDE) 채용 공고가 1년 사이 400% 늘어 전 세계 약 1,500개에 달했습니다. 고객과 직접 일하며 문제 발견부터 프로토타입, 개발, 배포까지 책임지는 직무입니다. AI 코딩 도구로 대화 중에 프로토타입을 만들 수 있게 되면서, 무엇을 만들지 않을지 판단하는 능력이 핵심이 됐습니다."
-featured_image: "https://cybecho.github.io/covers/post592-diagram.webp"
+featured_image: "image_f8f4b8e9fde013ee28704bb4.webp"
 notion_id: "43a1bab9-e3f8-8172-a56e-e7d13a22ac0f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43a1bab9-e3f8-8172-a56e-e7d13a22ac0f"
 - 현장 배치 엔지니어(FDE) 채용 공고가 1년 사이 400% 늘어 전 세계 약 1,500개에 달했습니다.
 - 고객과 직접 일하며 문제 발견부터 프로토타입, 개발, 배포까지 한 사람이 책임집니다.
 - 구현이 쉬워질수록 무엇을 만들지 않을지 판단하는 능력이 핵심 역량이 됩니다!
-![Image](<https://cybecho.github.io/covers/post592-diagram.webp>)
+![Image](image_f8f4b8e9fde013ee28704bb4.webp)
 
 고객 요청이 영업과 솔루션 엔지니어, PM을 거쳐 개발팀에 닿는 구조, 익숙하시죠? 중간에서 걸러지고 변질되어 명세대로 만들고도 실제 문제를 못 푸는 일이 생깁니다. FDE는 그 전달 사슬을 끊는 직무입니다!
 
