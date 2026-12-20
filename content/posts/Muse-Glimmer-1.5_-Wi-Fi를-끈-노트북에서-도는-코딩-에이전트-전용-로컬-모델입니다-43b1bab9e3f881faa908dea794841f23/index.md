@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","agent"]
 series: ["On-Device AI"]
 description: "Muse Glimmer 1.5는 오프라인 노트북에서도 실행할 수 있도록 설계된 30B 규모의 코딩 에이전트용 로컬 모델로, 24GB 메모리 환경에서 동작하며 긴 문맥과 도구 활용에 강점이 있습니다. 과제당 출력 토큰이 적어 빠르고 효율적이고 Apache 2.0 라이선스로 자유롭게 사용할 수 있지만, 복잡한 추론과 설계 판단에서는 한계가 있습니다."
-featured_image: "https://cybecho.github.io/covers/post595-diagram.webp"
+featured_image: "image_0271a2121e360e2895324e60.webp"
 notion_id: "43b1bab9-e3f8-81fa-a908-dea794841f23"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-81fa-a908-dea794841f23"
 - Wi-Fi를 끈 노트북에서도 도는 코딩 에이전트 전용 로컬 모델이 공개됐습니다.
 - 30B 규모에 문맥 256K, 양자화본 약 18GB로 24GB 메모리 노트북에서 돌아갑니다.
 - 과제당 출력 토큰이 경쟁 모델의 3분의 1 수준이라 빠르고 저렴합니다!
-![Image](<https://cybecho.github.io/covers/post595-diagram.webp>)
+![Image](image_0271a2121e360e2895324e60.webp)
 
 비행기 안에서, 보안이 엄격한 현장에서 코딩 에이전트를 쓰고 싶었던 적 있으시죠? 클라우드 모델은 연결이 끊기면 멈춥니다. 이 모델은 처음부터 로컬 실행을 목표로 설계됐습니다!
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","Util"]
 series: ["Self-Hosted AI"]
 description: "컴퓨터의 GPU·RAM·디스크 사양을 분석해 적합한 로컬 AI 모델을 선택하고 Ollama 설치와 문맥 길이를 자동으로 튜닝하는 도구입니다. 다양한 모델을 비교하고 오프라인으로 대화하거나 코딩에 활용할 수 있어, 클라우드 전송이나 계정 없이 로컬 AI를 쉽게 사용할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post596-diagram.webp"
+featured_image: "image_181e2cf82b2a144f132f5fed.webp"
 notion_id: "43b1bab9-e3f8-8195-b4c2-cd4d32b40532"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-8195-b4c2-cd4d32b40532"
 - 내 컴퓨터 사양을 읽고 돌릴 수 있는 가장 강한 로컬 모델을 골라 설치까지 해 주는 도구입니다.
 - 수백 개 모델을 순위표로 비교하고, 문맥 길이를 여유 메모리에 맞춰 8K에서 64K로 잡습니다.
 - 설치 뒤에는 오프라인으로 돌고, 계정도 클라우드 전송도 없습니다!
-![Image](<https://cybecho.github.io/covers/post596-diagram.webp>)
+![Image](image_181e2cf82b2a144f132f5fed.webp)
 
 GitHub 저장소: [https://github.com/51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Business"]
 description: "모델 기업이 산업별 제품을 직접 만들어도 스타트업이 이길 수 있는 이유를 정리한 글입니다. 현장의 예외와 제품 감각, 모델 라우팅의 자유, 신뢰와 판매망이 모델 성능 밖의 경쟁력입니다. 직접 만든 도구는 운영과 보안의 청구서를 뒤늦게 보냅니다."
-featured_image: "https://cybecho.github.io/covers/post601-diagram.webp"
+featured_image: "image_34640e3c5c7f37f5dc3640e0.webp"
 notion_id: "43b1bab9-e3f8-812d-ab11-d7ac3dfeb1e3"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-812d-ab11-d7ac3dfeb1e3"
 - 모델 기업이 산업별 제품을 직접 만들어도 스타트업이 이길 수 있는 이유를 정리한 글입니다.
 - 현장의 예외와 제품 감각, 모델 라우팅, 신뢰와 판매망이 모델 성능 밖의 경쟁력입니다.
 - 직접 만든 도구는 운영과 보안, 유지보수라는 청구서를 뒤늦게 보냅니다!
-![Image](<https://cybecho.github.io/covers/post601-diagram.webp>)
+![Image](image_34640e3c5c7f37f5dc3640e0.webp)
 
 모델 기업이 우리 시장으로 들어오면 끝일까요? 자본도 인재도 속도도 갖춘 상대가 최종 사용자 제품을 직접 만들겠다고 나서는 시대입니다. 금융팀용 AI 도구를 만드는 창업자가 자기 이해관계를 밝히고 쓴 반론이라 더 읽을 만합니다!
 

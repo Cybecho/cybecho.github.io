@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","agent"]
 series: ["AI Media"]
 description: "OpenTV는 코딩 에이전트 22종과 MCP 도구 49개를 연결해 대본 분해부터 영상 생성, 립싱크, 1080p 마스터링까지 로컬에서 수행하는 오픈소스 숏드라마 제작 스튜디오입니다. 에피소드당 비용을 낮추는 제작 파이프라인을 제안하지만, 템플릿 수와 로컬 GPU 실행 등 일부 기능은 현재 제공 범위와 로드맵을 구분해 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post602-diagram.webp"
+featured_image: "image_8a65f5e96c1381bea94f04c6.webp"
 notion_id: "43b1bab9-e3f8-8199-b5c8-d20cee20b043"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-8199-b5c8-d20cee20b043"
 - 숏드라마를 로컬에서 만드는 오픈소스 제작 스튜디오가 공개됐습니다.
 - 코딩 에이전트 22종을 MCP 도구 49개로 연결해 대본 분해부터 마스터링까지 구동합니다.
 - 템플릿 수치처럼 헤드라인과 실제 탑재 범위가 다른 부분은 확인이 필요합니다!
-![Image](<https://cybecho.github.io/covers/post602-diagram.webp>)
+![Image](image_8a65f5e96c1381bea94f04c6.webp)
 
 GitHub 저장소: [https://github.com/nexu-io/opentv](https://github.com/nexu-io/opentv)
 

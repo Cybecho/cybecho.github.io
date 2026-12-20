@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","coding"]
 series: ["AI Harness"]
 description: "AI로 만든 티가 나는 앱 UI를 찾아 고치는 코딩 에이전트 스킬입니다. 앱 리뷰 500만 건을 분석해 작동하지 않음 같은 실제 불평부터 고치는 순서로 설계됐고, 진단만 받거나 승인 뒤 치료까지 맡길 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post600-diagram.webp"
+featured_image: "image_7f87ee6dafb96a49ca16b479.webp"
 notion_id: "43b1bab9-e3f8-8104-9c01-eb7c7d6b7b52"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-8104-9c01-eb7c7d6b7b52"
 - AI로 만든 티가 나는 앱 UI를 찾아 고치는 코딩 에이전트 스킬입니다.
 - 앱 리뷰 500만 건을 읽어 사용자가 실제로 불평하는 것부터 고치는 순서로 설계됐습니다.
 - 진단만 받거나, 승인 뒤 치료까지 맡기거나, 스타일을 지정해 바꿀 수 있습니다!
-![Image](<https://cybecho.github.io/covers/post600-diagram.webp>)
+![Image](image_7f87ee6dafb96a49ca16b479.webp)
 
 GitHub 저장소: [https://github.com/erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
 

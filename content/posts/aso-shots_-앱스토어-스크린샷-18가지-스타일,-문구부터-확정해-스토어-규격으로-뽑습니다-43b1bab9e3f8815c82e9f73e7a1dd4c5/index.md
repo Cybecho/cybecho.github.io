@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","coding"]
 series: ["AI Harness"]
 description: "앱스토어 스크린샷을 검증된 스타일 18가지로 다시 만드는 에이전트 스킬입니다. 헤드라인을 먼저 확정하고 첫 장만 세 방향으로 뽑아 고른 뒤 전체 세트를 HTML로 만들어 스토어 규격 PNG로 내보냅니다. 실제 앱 화면은 AI로 다시 그리지 않는 원칙이 핵심입니다."
-featured_image: "https://cybecho.github.io/covers/post594-diagram.webp"
+featured_image: "image_afaecb1976febfa4c333d42b.webp"
 notion_id: "43b1bab9-e3f8-815c-82e9-f73e7a1dd4c5"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-815c-82e9-f73e7a1dd4c5"
 - 앱스토어 스크린샷을 검증된 스타일 18가지로 다시 만드는 에이전트 스킬입니다.
 - 문구를 먼저 확정하고 첫 장만 세 가지 방향으로 뽑아 고른 뒤 전체 세트를 HTML로 만듭니다.
 - 실제 앱 화면은 AI로 다시 그리지 않고, 스토어 규격 PNG로 정확히 내보냅니다!
-![Image](<https://cybecho.github.io/covers/post594-diagram.webp>)
+![Image](image_afaecb1976febfa4c333d42b.webp)
 
 GitHub 저장소: [https://github.com/ceorkm/aso-shots](https://github.com/ceorkm/aso-shots)
 

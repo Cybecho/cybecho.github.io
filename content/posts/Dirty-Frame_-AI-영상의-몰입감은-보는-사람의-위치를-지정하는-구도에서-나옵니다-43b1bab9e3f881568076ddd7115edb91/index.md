@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","인사이트"]
 series: ["AI Media"]
 description: "AI 영상의 몰입감은 화질보다 시청자의 위치를 정하는 구도에서 비롯됩니다. 앞을 가리는 요소를 활용하는 Dirty Frame과 3층·기둥 너머·삼각 구도 등을 프롬프트에 명시하면 시선을 유도하고 장면을 우연히 목격하는 듯한 생생함을 만들 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post598-diagram.webp"
+featured_image: "image_918639e4397a9afce5cca33d.webp"
 notion_id: "43b1bab9-e3f8-8156-8076-ddd7115edb91"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-8156-8076-ddd7115edb91"
 - AI 영상의 몰입감은 화질이 아니라 보는 사람의 위치를 지정하는 구도에서 나옵니다.
 - 앞에 가리는 요소를 두는 Dirty Frame이 우연히 목격한 듯한 특별함을 만듭니다.
 - 3층 구도부터 삼각 구도까지, 여섯 가지 구도가 정리됐습니다!
-![Image](<https://cybecho.github.io/covers/post598-diagram.webp>)
+![Image](image_918639e4397a9afce5cca33d.webp)
 
 어떤 AI 영상은 끝까지 보게 되고, 어떤 영상은 몇 초 만에 넘기게 되죠? 차이는 모델 성능이 아니라 구도일 수 있습니다. 얼굴 클로즈업만 이어 붙인 영상은 스토리는 전해도 그 안에 있는 듯한 생생함이 없습니다!
 

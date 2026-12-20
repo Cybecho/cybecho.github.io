@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","인사이트"]
 series: ["AI Media"]
 description: "AI 쇼츠 40개로 3개월 만에 1,100만 뷰를 달성한 제작자의 실전 평가에 따르면, 이미지는 세련된 미감의 GPT, 자연스러운 연기는 Seedance, 가성비는 HappyWan이 강점입니다. 한 모델로 모든 작업을 하기보다 이미지·연기·음성·립싱크·편집 단계별로 적합한 모델을 골라 쓰고, 비싼 모델은 핵심 장면에 집중하는 것이 효과적입니다."
-featured_image: "https://cybecho.github.io/covers/post597-diagram.webp"
+featured_image: "image_d143ff6a9949958f6fced202.webp"
 notion_id: "43b1bab9-e3f8-811b-b6a6-dafdc150850a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43b1bab9-e3f8-811b-b6a6-dafdc150850a"
 - AI 쇼츠 40개로 3개월 만에 1,100만 뷰를 낸 제작자의 모델별 실전 평가입니다.
 - 이미지는 GPT, 연기는 Seedance, 가성비 대안은 HappyWan으로 갈립니다.
 - 모델 하나의 성능보다 단계마다 다른 모델을 붙이는 조합이 결론입니다!
-![Image](<https://cybecho.github.io/covers/post597-diagram.webp>)
+![Image](image_d143ff6a9949958f6fced202.webp)
 
 AI 영상을 만들다 보면 모델마다 잘하는 게 달라서 헷갈리시죠? 실화 기반 패션스쿨 일상극 쇼츠를 직접 만들어 1,100만 뷰를 낸 제작자가, 돈 내고 써 본 기준으로 정리한 평가입니다!
 
