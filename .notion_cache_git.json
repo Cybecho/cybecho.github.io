@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "199f5109572b15501268cc7c0f149ab9f8a0314c35342863214f0af115c0c2a7",
+    "content_hash": "7fb5960099e44224ea96c03de7d99b1ce241f6914294e27abe4b967aa97cea0e",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "fe87b067c8a3c6168f429e7d0a12efad6bdeea9c213a97b04fed45cbc3460135",
+    "content_hash": "fdc6fd5b65f9a0b256816c27976ac347aa99380f91f450a3f0fbba4e8ccbd4d7",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "899ca6c39f354d647b69af5cee4fe7ec8f8aeba8e32fac8eba6bc9dca8cb02c6",
+    "content_hash": "a6caad801502c5a30542e5bdf728ed926f34a06caf320e5373a9d15c956dcb8d",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14358,6 +14358,95 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "43b1bab9-e3f8-8104-9c01-eb7c7d6b7b52": {
+    "last_edited_time": "2026-12-20T00:30:00.000Z",
+    "title": "unslop-anything: 리뷰 500만 건을 읽고 AI 티 나는 앱 UI를 불평 순서로 고칩니다",
+    "slug": "unslop-anything_-리뷰-500만-건을-읽고-AI-티-나는-앱-UI를-불평-순서로-고칩니다-43b1bab9e3f881049c01eb7c7d6b7b52",
+    "tags": [
+      "AI",
+      "skill",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "d99eee6b7d0fac9e6b7635c985dad505ebbe9bbab189f16ce989ff319fc8624c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-811b-b6a6-dafdc150850a": {
+    "last_edited_time": "2026-12-20T00:30:00.000Z",
+    "title": "AI 쇼츠 1,100만 뷰의 모델 조합: 이미지는 GPT, 연기는 Seedance, 가성비는 HappyWan입니다",
+    "slug": "AI-쇼츠-1,100만-뷰의-모델-조합_-이미지는-GPT,-연기는-Seedance,-가성비는-HappyWan입니다-43b1bab9e3f8811bb6a6dafdc150850a",
+    "tags": [
+      "AI",
+      "video-generation",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "225a844a916b0c1f4421377f386c0fe74287f0dced8d90b9553e4cc8f40cf5dd",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-812d-ab11-d7ac3dfeb1e3": {
+    "last_edited_time": "2026-12-20T00:30:00.000Z",
+    "title": "모델 기업이 직접 만들어도 스타트업이 이기는 이유: 현장과 신뢰, 모델 라우팅입니다",
+    "slug": "모델-기업이-직접-만들어도-스타트업이-이기는-이유_-현장과-신뢰,-모델-라우팅입니다-43b1bab9e3f8812dab11d7ac3dfeb1e3",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "1a8a5422733eb59d4643151b4c76cc87e511ecc80a961f434d205ed1bcc2936c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-8156-8076-ddd7115edb91": {
+    "last_edited_time": "2026-12-20T00:30:00.000Z",
+    "title": "Dirty Frame: AI 영상의 몰입감은 보는 사람의 위치를 지정하는 구도에서 나옵니다",
+    "slug": "Dirty-Frame_-AI-영상의-몰입감은-보는-사람의-위치를-지정하는-구도에서-나옵니다-43b1bab9e3f881568076ddd7115edb91",
+    "tags": [
+      "AI",
+      "video-generation",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "6a5345dd4ef521d77dc88af982e2f006bc9c81b1bae9db0613c94826316c895a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-815c-82e9-f73e7a1dd4c5": {
+    "last_edited_time": "2026-12-20T00:29:00.000Z",
+    "title": "aso-shots: 앱스토어 스크린샷 18가지 스타일, 문구부터 확정해 스토어 규격으로 뽑습니다",
+    "slug": "aso-shots_-앱스토어-스크린샷-18가지-스타일,-문구부터-확정해-스토어-규격으로-뽑습니다-43b1bab9e3f8815c82e9f73e7a1dd4c5",
+    "tags": [
+      "AI",
+      "skill",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "d184f11c6144efe0a76bf7c532a549febbed696603558c5fe56d67a6b17765ae",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "43b1bab9-e3f8-817f-af17-cf15b1ec8f19": {
     "last_edited_time": "2026-12-19T00:25:00.000Z",
     "title": "OpenBar: 로그인도 구독도 없는 네이티브 TradingView 대안 차트 앱입니다",
@@ -14374,6 +14463,60 @@
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 0
+  },
+  "43b1bab9-e3f8-8195-b4c2-cd4d32b40532": {
+    "last_edited_time": "2026-12-20T00:29:00.000Z",
+    "title": "all-uncensored-ai: 내 사양을 읽고 가장 강한 로컬 모델을 골라 설치까지 해 줍니다",
+    "slug": "all-uncensored-ai_-내-사양을-읽고-가장-강한-로컬-모델을-골라-설치까지-해-줍니다-43b1bab9e3f88195b4c2cd4d32b40532",
+    "tags": [
+      "AI",
+      "local-llm",
+      "Util"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "600d46dbd22affcfd1c71e2a2ccedcad95ee9501ac2362e9cc7fd390c2e6a24b",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-8199-b5c8-d20cee20b043": {
+    "last_edited_time": "2026-12-20T00:30:00.000Z",
+    "title": "OpenTV: 코딩 에이전트 22종과 MCP 도구 49개로 숏드라마를 로컬에서 만듭니다",
+    "slug": "OpenTV_-코딩-에이전트-22종과-MCP-도구-49개로-숏드라마를-로컬에서-만듭니다-43b1bab9e3f88199b5c8d20cee20b043",
+    "tags": [
+      "AI",
+      "video-generation",
+      "agent"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "d8b7c933fb6d907fe2a8ac7fba6d3afc6cfd00311ef7924680d0f6c69f2e54f2",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43b1bab9-e3f8-81fa-a908-dea794841f23": {
+    "last_edited_time": "2026-12-20T00:29:00.000Z",
+    "title": "Muse Glimmer 1.5: Wi-Fi를 끈 노트북에서 도는 코딩 에이전트 전용 로컬 모델입니다",
+    "slug": "Muse-Glimmer-1.5_-Wi-Fi를-끈-노트북에서-도는-코딩-에이전트-전용-로컬-모델입니다-43b1bab9e3f881faa908dea794841f23",
+    "tags": [
+      "AI",
+      "local-llm",
+      "agent"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "daca17a03feefb94f311a8ba63e89f76f2fa82ed774c344531591d708e36bdda",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -15758,7 +15901,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "27e8e8323ca700139270ea20e23961d97eff46f039b451f1659c5962f433fc90",
+    "content_hash": "9514e06f0469e1b9c917241b08432ecd6bb3951537362ee1b778aded7003f9ca",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16546,7 +16689,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "7a5f98690e1bfcc1d5cb020cb414d5c7645c9562bd1135121194f2a4223c6835",
+    "content_hash": "b63f685a997354704d4bdd66e890daff133864b1763dcdffe4fc9e27a2b677ea",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
