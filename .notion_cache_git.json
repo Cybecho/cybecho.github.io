@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "567da5483cc7d2d25095fa764521a7ec639de0bc5782466aee9c4fcfbbc58e07",
+    "content_hash": "78513fe0ddcb88680a05f9d8a17d50710c36cc4177ca7b29a277a61d286906a1",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "4525dc69cb4fa6e2d1baf3068f7a54a01bc0a64089ebf726f6792b6cb9fe7f1a",
+    "content_hash": "39fc9ceaa8c2d16b547750f676b7045b51fd4d03c3136bc8ba67b83b5530b388",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "20badd5e0bd27d925de097858db21ac2c9d61884c3c6cc5025e027a17f1e1e1c",
+    "content_hash": "9aa90f1cb3e96b0f27c8df3f8b53b945b2f8ab288af24b18efeae54ee8e49e61",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14518,6 +14518,95 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "43c1bab9-e3f8-8104-91f4-fad66f42a12b": {
+    "last_edited_time": "2026-12-21T00:25:00.000Z",
+    "title": "Filee: 키를 누른 채 드래그하면 커서 자리에서 270가지 형식으로 변환합니다",
+    "slug": "Filee_-키를-누른-채-드래그하면-커서-자리에서-270가지-형식으로-변환합니다-43c1bab9e3f8810491f4fad66f42a12b",
+    "tags": [
+      "Util",
+      "WINDOWS",
+      "MAC"
+    ],
+    "themes": [
+      "Let's Open Source"
+    ],
+    "has_content": true,
+    "content_hash": "3e303c7802ec972a99b80c0697d1678a4ceab1645789d760ee6ce54b956bfd03",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43c1bab9-e3f8-810d-bdf6-e5c9a00813c1": {
+    "last_edited_time": "2026-12-21T00:25:00.000Z",
+    "title": "Freedive: 떠 있는 캐릭터에게 말하면 안드로이드 화면을 대신 눌러 줍니다",
+    "slug": "Freedive_-떠-있는-캐릭터에게-말하면-안드로이드-화면을-대신-눌러-줍니다-43c1bab9e3f8810dbdf6e5c9a00813c1",
+    "tags": [
+      "AI",
+      "agent",
+      "phone-automation"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "3ee126a3454dccd55f63dca869fc7f85db40adc847dffa03e414327811d2f83e",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43c1bab9-e3f8-812d-a1cc-fbbb4c2a3264": {
+    "last_edited_time": "2026-12-21T00:24:00.000Z",
+    "title": "뮤즈 가제츠: 오픈소스 펌웨어와 리눅스 SDK로 누구나 AI 하드웨어를 만듭니다",
+    "slug": "뮤즈-가제츠_-오픈소스-펌웨어와-리눅스-SDK로-누구나-AI-하드웨어를-만듭니다-43c1bab9e3f8812da1ccfbbb4c2a3264",
+    "tags": [
+      "AI",
+      "agent",
+      "Util"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "9d70d2b6af272668c1b7c6c28fbfd9742566df2d2a58a45ce95701fec1acb179",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43c1bab9-e3f8-81be-b069-e9b478f6a192": {
+    "last_edited_time": "2026-12-21T00:25:00.000Z",
+    "title": "앤트로픽의 AI 연구 제한: 안전 명분과 사다리 걷어차기 비판이 정면으로 부딪힙니다",
+    "slug": "앤트로픽의-AI-연구-제한_-안전-명분과-사다리-걷어차기-비판이-정면으로-부딪힙니다-43c1bab9e3f881beb069e9b478f6a192",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "f3d61e8a5cb64e748e15180ec1e7f8c2f1da30286ae662193f40eae79d0c1f86",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43c1bab9-e3f8-81c7-a2b0-eb0d2a7a096c": {
+    "last_edited_time": "2026-12-21T00:24:00.000Z",
+    "title": "SpannerCG: 코드 그래프를 팀이 공유하면 코딩 에이전트 토큰이 최대 50% 줄어듭니다",
+    "slug": "SpannerCG_-코드-그래프를-팀이-공유하면-코딩-에이전트-토큰이-최대-50%-줄어듭니다-43c1bab9e3f881c7a2b0eb0d2a7a096c",
+    "tags": [
+      "AI",
+      "harness",
+      "mcp"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "ee8b9f783d9feb75677b676b5034bd857b803814cdc378a1299d2ea60db917c4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -15901,7 +15990,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "2ada89c8f7939fab2e889d4aeafd8ac5606386c47464237526bf3df230004e65",
+    "content_hash": "74e916e7f397b30931d2ecbb2908f4b52b235df3830e39627a0c4eb4b0417a64",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16689,7 +16778,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "68f7ba3f556a08898598e0f94dc60a95efb3d4ebece59db2b9043594c7a468a0",
+    "content_hash": "37e31c6583abd87d5de36c1321c2033043d94c7b9a4b94c6546701ca24f9f3a1",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
