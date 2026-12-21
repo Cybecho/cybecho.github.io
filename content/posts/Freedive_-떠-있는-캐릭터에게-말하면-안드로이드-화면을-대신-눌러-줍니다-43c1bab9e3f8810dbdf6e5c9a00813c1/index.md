@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","phone-automation"]
 series: ["On-Device AI"]
 description: "Freedive는 안드로이드 화면 위 캐릭터에게 음성이나 텍스트로 목표를 말하면 AI가 화면을 읽고 조작하는 오픈소스 앱입니다. 클라우드, 온디바이스, 로컬 모델을 선택할 수 있으며, 동작 미리보기와 승인, 즉시 중지 기능으로 사용자 통제와 안전성을 지원합니다."
-featured_image: "https://cybecho.github.io/covers/post605-diagram.webp"
+featured_image: "image_19a30120f7e33215af52f75f.webp"
 notion_id: "43c1bab9-e3f8-810d-bdf6-e5c9a00813c1"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43c1bab9-e3f8-810d-bdf6-e5c9a00813c1"
 - Freedive는 안드로이드 화면을 AI가 대신 조작하는 오픈소스 앱입니다.
 - 화면 위 떠 있는 작은 캐릭터에게 음성이나 텍스트로 목표를 말하면 됩니다.
 - 모델은 클라우드 API와 온디바이스, 로컬 서버 중에서 골라 연결합니다!
-![Image](<https://cybecho.github.io/covers/post605-diagram.webp>)
+![Image](image_19a30120f7e33215af52f75f.webp)
 
 GitHub 저장소: [https://github.com/LarryWg/freedive](https://github.com/LarryWg/freedive)
 

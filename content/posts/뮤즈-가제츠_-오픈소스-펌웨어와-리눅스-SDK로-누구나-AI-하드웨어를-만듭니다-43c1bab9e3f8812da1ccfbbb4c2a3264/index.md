@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Util"]
 series: ["On-Device AI"]
 description: "메타가 오픈소스 펌웨어와 리눅스 SDK를 공개해 누구나 다양한 기기에 뮤즈를 탑재할 수 있게 했습니다. 닌텐도 3DS와 스마트 글래스, 기존 AI 기기를 되살린 사례가 등장하며 에이전트의 무대가 앱에서 하드웨어 생태계로 넓어지고 있습니다."
-featured_image: "https://cybecho.github.io/covers/post603-diagram.webp"
+featured_image: "image_0eb5ecd2b1fc998d37972579.webp"
 notion_id: "43c1bab9-e3f8-812d-a1cc-fbbb4c2a3264"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43c1bab9-e3f8-812d-a1cc-fbbb4c2a3264"
 - 메타가 뮤즈와 작동하는 하드웨어를 누구나 만들 수 있게 오픈소스 펌웨어와 리눅스 SDK를 공개했습니다.
 - 닌텐도 3DS와 스마트 글래스, 한때 몰락한 AI 기기에 뮤즈를 넣어 되살리는 사례가 이미 나왔습니다.
 - 에이전트의 무대가 앱 화면에서 손에 잡히는 기기로 넓어지고 있습니다!
-![Image](<https://cybecho.github.io/covers/post603-diagram.webp>)
+![Image](image_0eb5ecd2b1fc998d37972579.webp)
 
 🎥 [동영상 보기](https://youtube.com/shorts/JVi7pFYyYvw)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","harness","mcp"]
 series: ["AI Harness"]
 description: "코딩 에이전트는 탐색과 분석에만 전체 토큰의 40~60%를 씁니다. SpannerCG는 코드 연결 관계를 그래프로 미리 만들어 팀이 공유하게 하고, 내부 테스트에서 토큰 최대 50%, 도구 호출 최대 65% 절감을 보였습니다. 소스 원본은 기업 내부에 둡니다."
-featured_image: "https://cybecho.github.io/covers/post604-diagram.webp"
+featured_image: "image_447f991a84bbce5414d9c81e.webp"
 notion_id: "43c1bab9-e3f8-81c7-a2b0-eb0d2a7a096c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43c1bab9-e3f8-81c7-a2b0-eb0d2a7a096c"
 - 코딩 에이전트는 코드 탐색과 분석에만 전체 토큰의 40~60%를 씁니다.
 - SpannerCG는 코드 연결 관계를 그래프로 미리 만들어 팀 전체가 공유하게 합니다.
 - 내부 테스트에서 토큰 최대 50%, 도구 호출 최대 65% 절감이 나왔습니다!
-![Image](<https://cybecho.github.io/covers/post604-diagram.webp>)
+![Image](image_447f991a84bbce5414d9c81e.webp)
 
 GitHub 저장소: [https://github.com/cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
 

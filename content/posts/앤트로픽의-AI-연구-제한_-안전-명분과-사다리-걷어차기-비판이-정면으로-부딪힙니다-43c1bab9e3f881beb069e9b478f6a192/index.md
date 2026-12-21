@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Business"]
 description: "앤트로픽이 차기 모델부터 LLM 사전학습 연구를 차단하고 공개 모델의 연구개발 역량을 현재 수준에 묶겠다고 발표했습니다. 명분은 컴퓨트 승수의 확산 방지이지만, 내부 모델에는 제한이 없어 반경쟁적이라는 비판도 함께 나옵니다."
-featured_image: "https://cybecho.github.io/covers/post607-diagram.webp"
+featured_image: "image_3049045be075c08d1734d8c9.webp"
 notion_id: "43c1bab9-e3f8-81be-b069-e9b478f6a192"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43c1bab9-e3f8-81be-b069-e9b478f6a192"
 - 앤트로픽이 차기 모델부터 LLM 사전학습 연구를 차단하겠다고 발표했습니다.
 - 공개 모델의 연구개발 역량을 현재 수준에 묶는 것이 핵심입니다.
 - 명분은 안전이지만, 내부 모델에는 제한이 없어 반경쟁적이라는 비판도 나옵니다!
-![Image](<https://cybecho.github.io/covers/post607-diagram.webp>)
+![Image](image_3049045be075c08d1734d8c9.webp)
 
 AI 모델이 AI를 만드는 연구를 돕는 시대가 됐습니다. 그 속도를 누가, 어떤 기준으로 늦출 수 있을까요? 이번 발표는 그 질문을 정면으로 건드립니다!
 

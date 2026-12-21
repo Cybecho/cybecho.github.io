@@ -5,7 +5,7 @@ draft: false
 tags: ["Util","WINDOWS","MAC"]
 series: ["Let's Open Source"]
 description: "무료 오픈소스 파일 변환기입니다. 키를 누른 채 파일을 드래그하면 커서 자리에 도넛 메뉴가 열리고, 원하는 형식에 떨어뜨리면 변환됩니다. 업로드 없이 오프라인으로 동작하고 결과는 원본 옆에 저장됩니다."
-featured_image: "https://cybecho.github.io/covers/post606-diagram.webp"
+featured_image: "image_d353d7d87f8f35d2c0cde732.webp"
 notion_id: "43c1bab9-e3f8-8104-91f4-fad66f42a12b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43c1bab9-e3f8-8104-91f4-fad66f42a12b"
 - Filee는 키를 누른 채 드래그하면 커서 자리에 변환 메뉴가 열리는 오픈소스 변환기입니다.
 - 이미지와 문서, HWP, 전자책, 압축 파일까지 270가지 형식을 오프라인으로 변환합니다.
 - 업로드가 없고 결과는 원본 파일 옆에 저장됩니다!
-![Image](<https://cybecho.github.io/covers/post606-diagram.webp>)
+![Image](image_d353d7d87f8f35d2c0cde732.webp)
 
 GitHub 저장소: [https://github.com/KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
 
