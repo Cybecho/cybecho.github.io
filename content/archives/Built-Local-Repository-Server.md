@@ -7,6 +7,11 @@ tags: ["Infra", "System", "Linux", "RHEL", "Docker", "Nginx", "Repository", "Sec
 categories: ["Infra"]
 draft: false
 ---
+
+- 폐쇄망은 외부와 끊겨 있는데 업무에는 외부 패키지가 필요해서, 통제할 수 없는 써드파티 저장소에 기대다 보니 장애와 공급망 위험에 그대로 노출됐다.
+- Nginx와 Docker로 내부 패키지 저장소를 만들고, ISO 저장소와 선별 동기화한 유저 저장소를 함께 쓰며 방화벽과 검증 문서까지 맞춰 두었다.
+- 검수를 마친 패키지만 내부에서 공급받게 되면서 운영이 통제 가능한 상태가 되었고, 꼼꼼한 검증이 신뢰를 만들고 제약이 기회가 된다는 점을 몸으로 익혔다.
+
 ![[0626_cj_diagram_nginx.gif]]
 
 [PPT로 보기](https://gamma.app/docs/-kzok8gnu2vh0aov)

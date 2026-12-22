@@ -7,6 +7,10 @@ tags: ["Homelab", "DIY", "Android", "Google Pixel", "Hardware", "Automation", "B
 categories: ["Homelab"]
 ---
 
+- 구글 픽셀 1이 원본 화질 사진을 무제한으로 올릴 수 있다는 점에 착안해, 내가 찍는 사진을 자동으로 백업하는 개인용 서버를 만들고 싶었다.
+- 부풀어 오른 배터리를 들어내고 DC 전원과 패시브 쿨링으로 개조한 뒤, FTP와 Tailscale, PhotoSync로 픽셀 1을 24시간 돌아가는 백업 서버로 바꿨다.
+- 사람 손을 거의 타지 않는 자율 백업이 돌아갔고, 이 작업을 공유한 뒤 제약 속에서 직접 만들어 내는 홈랩의 가치를 다시 확인했다.
+
 # 구글의 실수 Pixel 1 : 구글  포토 무제한 업로드 머신
 
 [Android Service for Unlimited Google Photos Uploads](https://www.reddit.com/r/homelab/comments/1m04ix4/android_service_for_unlimited_google_photos/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)

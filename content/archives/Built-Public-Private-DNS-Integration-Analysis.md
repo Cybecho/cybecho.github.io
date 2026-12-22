@@ -19,6 +19,10 @@ categories:
   - Networking
 ---
 
+- 브라우저에 주소를 넣으면 그 질문에 누가 답하는지, Public DNS와 Private DNS가 같이 있을 때 어떤 서버를 먼저 찾는지가 궁금했다.
+- VirtualBox에 Windows 클라이언트와 BIND를 올린 우분투 서버 두 대를 두고, 외부 도메인과 내부 도메인, 캐시 질의를 Wireshark와 tcpdump로 패킷 단위로 확인했다.
+- 클라이언트에게 직접 답하는 서버와 실제 정보를 가진 서버가 다를 수 있다는 흐름을 이해했고, 캐시가 반복 질의를 얼마나 빨리 처리하는지도 눈으로 확인했다.
+
 # **DNS 탐구: 우리가 입력한 주소는 과연 어디서 ‘응답’ 오는 걸까? (feat. DNS 캐시와 Public & Private DNS의 협업)**
 
 [Public DNS와 Private DNS의 우선순위 게임 - 호스트는 DNS 서버를 어떻게 선택할까](https://cybecho.notion.site/Public-DNS-Private-DNS-DNS-1bf1bab9e3f8805cae61ea18890f5d6f?source=copy_link)
