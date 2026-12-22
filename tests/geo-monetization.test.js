@@ -345,19 +345,16 @@ test('homepage center column lists direct writing only and series stay in JSON-L
   const sectionTitle = String.raw`class=(?:"www_sectiontitle"|'www_sectiontitle'|www_sectiontitle)\b[^>]*>`;
   const headings = [...center.matchAll(new RegExp(`${sectionTitle}([^<]*)<`, 'g'))].map(match => match[1].trim());
 
-  assert.deepEqual(headings, ['삽질 저장소', '직접 쓴 글']);
+  assert.deepEqual(headings, ['Posts']);
   assert.doesNotMatch(html, /affiliate-box|affiliate-disclosure|\/go\/fixture-/);
-  const recentAt = center.search(new RegExp(`${sectionTitle}\\s*직접 쓴 글`));
-  assert.ok(recentAt > center.indexOf('</h1>'));
-  const between = center.slice(center.indexOf('</h1>'), recentAt);
-  assert.match(between, /본질에 몰입하는 엔지니어/);
-  assert.doesNotMatch(between, /<a\b|<nav\b|www_sectiontitle|시리즈|아카이브/);
+  const recentAt = center.search(new RegExp(`${sectionTitle}\\s*Posts`));
+  assert.ok(recentAt >= 0);
+  assert.doesNotMatch(center, /본질에 몰입하는 엔지니어 입니다/);
   assert.doesNotMatch(center, /시리즈<\/a>\s*·/);
   assert.doesNotMatch(center, /aria-label=(?:"시리즈"|'시리즈'|시리즈)\b/);
   assert.doesNotMatch(html, /시리즈<\/a>\s*·\s*<a\b[^>]*>\s*아카이브/);
   assert.doesNotMatch(center, /display\s*:\s*none|visually-hidden|sr-only/);
   assert.match(center, /Fixture essay/);
-  assert.match(center, /AI 슬롭/);
   assert.doesNotMatch(center, /Quiet page/);
 
   const sideAt = html.search(/\bid=(?:"sidebar"|'sidebar'|sidebar)\b/);
@@ -370,6 +367,9 @@ test('homepage center column lists direct writing only and series stay in JSON-L
   assert.match(sidebar, /\/archives\//);
   assert.match(sidebar, /\/tags\//);
   assert.match(sidebar, /\/about\//);
+  assert.doesNotMatch(sidebar, /magic-search|Magic Search/);
+  const menuOrder = [...sidebar.matchAll(/sidebar-link[^>]*>([^<]+)<\/a>/g)].map(m => m[1].trim()).slice(0, 6);
+  assert.deepEqual(menuOrder, ['Posts', 'Archives', 'AI Slop', 'Series', 'Tags', 'About']);
 
   const blocks = [...html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(match => JSON.parse(match[1]));
   const website = blocks.find(block => block['@type'] === 'WebSite');

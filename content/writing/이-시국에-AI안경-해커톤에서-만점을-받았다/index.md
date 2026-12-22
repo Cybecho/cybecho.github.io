@@ -2,6 +2,7 @@
 title: "이 시국에 AI안경 해커톤에서 만점을 받았다 ㅋㅋ"
 date: 2026-11-28T00:20:00+09:00
 draft: false
+featured_image: "cover.webp"
 description: "얼마 전 Patrick Han 님이 Bloom 이후 새로운 브랜드로 돌아온"
 source_url: "https://blog.naver.com/hammeranvil/224495250538"
 ---

@@ -2,6 +2,7 @@
 title: "의지만이 해자다"
 date: 2026-12-16T12:48:00+09:00
 draft: false
+featured_image: "image-1.png"
 description: "요즘 긱뉴스를 보다보면 그간 가졌던 통찰이 각각의 도메인에서 수렴한다는것을 느껴 매우 흥미로워, 점심시간을 이용해 나도 내 생각을 한번 정리해볼까 한다."
 source_url: "https://blog.naver.com/hammeranvil/224518733184"
 ---

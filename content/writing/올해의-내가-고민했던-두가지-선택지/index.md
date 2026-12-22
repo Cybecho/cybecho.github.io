@@ -2,6 +2,7 @@
 title: "올해의 내가 고민했던 두가지 선택지"
 date: 2026-12-01T23:35:00+09:00
 draft: false
+featured_image: "cover.webp"
 description: "벌써 12월이다."
 source_url: "https://blog.naver.com/hammeranvil/224500433587"
 ---

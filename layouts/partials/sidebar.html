@@ -8,12 +8,12 @@
   <div class="www_sidebar" style="margin-top: 0;">
     <b>Site Map:</b>
     <br>
-    <a href="/" class="sidebar-link {{ if .IsHome }}active{{ end }}">직접 쓴 글</a><br>
-    <a href="/posts/" class="sidebar-link {{ if eq .Section "posts" }}active{{ end }}">AI 슬롭</a><br>
-    <a href="/archives/" class="sidebar-link {{ if eq .Section " archives" }}active{{ end }}">Archives</a><br>
-    <a href="/series/" class="sidebar-link">Series</a><br>
-    <a href="/tags/" class="sidebar-link">Tags</a><br>
-    <a href="/about/" class="sidebar-link {{ if eq .Title " About" }}active{{ end }}">About</a>
+    <a href="/" class="sidebar-link {{ if or .IsHome (eq .Section "writing") }}active{{ end }}">Posts</a><br>
+    <a href="/archives/" class="sidebar-link {{ if eq .Section "archives" }}active{{ end }}">Archives</a><br>
+    <a href="/posts/" class="sidebar-link {{ if eq .Section "posts" }}active{{ end }}">AI Slop</a><br>
+    <a href="/series/" class="sidebar-link {{ if eq .Section "series" }}active{{ end }}">Series</a><br>
+    <a href="/tags/" class="sidebar-link {{ if eq .Section "tags" }}active{{ end }}">Tags</a><br>
+    <a href="/about/" class="sidebar-link {{ if eq .RelPermalink "/about/" }}active{{ end }}">About</a>
   </div>
 
   <!-- Search 섹션 -->
@@ -23,9 +23,6 @@
     <input type="text" id="sidebar-search-input" class="sidebar-search-input" placeholder="Search posts..."
       autocomplete="off" />
     <div id="sidebar-search-results" class="sidebar-search-results" style="display: none;"></div>
-    <div class="magic-search-wrapper">
-      <a href="/magic-search/" class="magic-search-button">Magic Search</a>
-    </div>
   </div>
 
   <!-- Series 섹션 (최대 8개) -->
@@ -258,40 +255,9 @@
     font-style: italic;
   }
 
-  .magic-search-wrapper {
-    margin-top: 10px;
-    text-align: center;
-  }
 
-  .magic-search-button {
-    display: inline-block;
-    padding: 6px 10px;
-    border: 2px solid #000000;
-    font-size: 11pt;
-    font-weight: bold;
-    text-decoration: none;
-    color: #000000;
-    background: linear-gradient(90deg, #ff5f6d, #ffc371, #7afcff, #b5fffc, #c3ff99, #ffb4e6);
-    background-size: 200% 200%;
-    animation: magicRainbow 2.5s linear infinite;
-  }
 
-  .magic-search-button:hover {
-    color: #000000;
-    background-position: 100% 0;
-  }
 
-  @keyframes magicRainbow {
-    0% {
-      background-position: 0 50%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
-    100% {
-      background-position: 0 50%;
-    }
-  }
 
   /* ===== 태블릿 (768px - 1024px) ===== */
   @media (min-width: 768px) and (max-width: 1024px) {
