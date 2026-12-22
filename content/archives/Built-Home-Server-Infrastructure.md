@@ -1,6 +1,6 @@
 ---
 title: "Proxmox: 왜 홈서버 문화는 에이전틱 시대에서 강점이 될 수 있는가"
-date: 2026-12-23
+date: 2026-11-23
 lastmod: 2026-12-23
 description: "무거운 노트북 때문에 시작한 원격 접속 욕구가 Proxmox 3노드 설계와 Git 문서화로 이어졌고, 그 토대 덕분에 이제는 어떤 AI 에이전트가 와도 내 인프라를 위임할 수 있는 일상이 되었다."
 featured_image: "/images/archives/cloudclub-proxmox-presentation.webp"
