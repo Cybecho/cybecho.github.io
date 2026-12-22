@@ -1,5 +1,5 @@
 {{- $page := . -}}
-{{- if and $page.IsPage (or (eq $page.Section "posts") (eq $page.Section "archives")) -}}
+{{- if and $page.IsPage (eq $page.Section "posts") -}}
 {{- $desc := partial "plain-description.html" $page -}}
 {{- if $desc -}}
 <aside class="article-summary">
