@@ -95,6 +95,15 @@ tags: ["zzz"]
 
 Personas are not a NAS.
 `);
+  fs.mkdirSync(path.join(content, 'writing/fixture-essay'), { recursive: true });
+  fs.writeFileSync(path.join(content, 'writing/fixture-essay/index.md'), `---
+title: "Fixture essay"
+date: 2024-06-07
+description: "Written by hand."
+---
+
+Fixture essay body.
+`);
   fs.mkdirSync(path.join(content, 'archives'), { recursive: true });
   fs.writeFileSync(path.join(content, 'archives/sample-archive.md'), `---
 title: "Archive sample"
@@ -327,7 +336,7 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
   );
 });
 
-test('homepage center column lists posts only and series stay in JSON-LD', t => {
+test('homepage center column lists direct writing only and series stay in JSON-LD', t => {
   const pub = build(t);
   const html = fs.readFileSync(path.join(pub, 'index.html'), 'utf8');
   const centerAt = html.search(/<main\b[^>]*\brole=(?:"main"|'main'|main)\b/);
@@ -336,9 +345,9 @@ test('homepage center column lists posts only and series stay in JSON-LD', t => 
   const sectionTitle = String.raw`class=(?:"www_sectiontitle"|'www_sectiontitle'|www_sectiontitle)\b[^>]*>`;
   const headings = [...center.matchAll(new RegExp(`${sectionTitle}([^<]*)<`, 'g'))].map(match => match[1].trim());
 
-  assert.deepEqual(headings, ['삽질 저장소', 'Recent Posts']);
+  assert.deepEqual(headings, ['삽질 저장소', '직접 쓴 글']);
   assert.doesNotMatch(html, /affiliate-box|affiliate-disclosure|\/go\/fixture-/);
-  const recentAt = center.search(new RegExp(`${sectionTitle}\\s*Recent Posts`));
+  const recentAt = center.search(new RegExp(`${sectionTitle}\\s*직접 쓴 글`));
   assert.ok(recentAt > center.indexOf('</h1>'));
   const between = center.slice(center.indexOf('</h1>'), recentAt);
   assert.match(between, /본질에 몰입하는 엔지니어/);
@@ -347,6 +356,9 @@ test('homepage center column lists posts only and series stay in JSON-LD', t => 
   assert.doesNotMatch(center, /aria-label=(?:"시리즈"|'시리즈'|시리즈)\b/);
   assert.doesNotMatch(html, /시리즈<\/a>\s*·\s*<a\b[^>]*>\s*아카이브/);
   assert.doesNotMatch(center, /display\s*:\s*none|visually-hidden|sr-only/);
+  assert.match(center, /Fixture essay/);
+  assert.match(center, /AI 슬롭/);
+  assert.doesNotMatch(center, /Quiet page/);
 
   const sideAt = html.search(/\bid=(?:"sidebar"|'sidebar'|sidebar)\b/);
   assert.ok(sideAt >= 0 && sideAt < centerAt);
