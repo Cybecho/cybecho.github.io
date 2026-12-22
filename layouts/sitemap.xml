@@ -9,16 +9,13 @@
       {{- $include = false -}}
     {{- end -}}
     {{- $path := .RelPermalink | default "" -}}
-    {{- if or (eq $path "/posts/") (eq $path "/posts") (eq $path "/magic-search/") (eq $path "/magic-search") -}}
+    {{- if or (eq $path "/magic-search/") (eq $path "/magic-search") -}}
       {{- $include = false -}}
     {{- end -}}
     {{- if or (eq .Section "go") (eq $path "/go") (eq $path "/go/") (hasPrefix $path "/go/") (in $path "/go/") -}}
       {{- $include = false -}}
     {{- end -}}
     {{- if or (strings.HasSuffix $path ".md") (strings.HasSuffix $path ".md/") (in $path "/index.md") -}}
-      {{- $include = false -}}
-    {{- end -}}
-    {{- if and $include (eq .Kind "section") (eq .Section "posts") -}}
       {{- $include = false -}}
     {{- end -}}
     {{- if and $include (or (eq .Section "magic-search") (eq .Type "magic-search")) -}}

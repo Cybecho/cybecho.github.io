@@ -3,8 +3,8 @@
 <html lang="ko">
 
 <head>
-    {{- $isArticle := and .IsPage (or (eq .Section "posts") (eq .Section "archives")) -}}
-    {{- $isPostsRedirect := and (eq .Kind "section") (eq .Section "posts") -}}
+    {{- $isArticle := and .IsPage (or (eq .Section "posts") (eq .Section "writing") (eq .Section "archives")) -}}
+    {{- $isPostsRedirect := false -}}
     {{- $isGo := and .IsPage (eq .Section "go") -}}
     {{- $robots := "index, follow" -}}
     {{- if $isPostsRedirect -}}

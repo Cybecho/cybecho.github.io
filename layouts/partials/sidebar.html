@@ -8,7 +8,8 @@
   <div class="www_sidebar" style="margin-top: 0;">
     <b>Site Map:</b>
     <br>
-    <a href="/" class="sidebar-link {{ if .IsHome }}active{{ end }}">Home</a><br>
+    <a href="/" class="sidebar-link {{ if .IsHome }}active{{ end }}">직접 쓴 글</a><br>
+    <a href="/posts/" class="sidebar-link {{ if eq .Section "posts" }}active{{ end }}">AI 슬롭</a><br>
     <a href="/archives/" class="sidebar-link {{ if eq .Section " archives" }}active{{ end }}">Archives</a><br>
     <a href="/series/" class="sidebar-link">Series</a><br>
     <a href="/tags/" class="sidebar-link">Tags</a><br>

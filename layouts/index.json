@@ -1,5 +1,5 @@
 {{- $.Scratch.Add "searchIndex" slice -}}
-{{- range where .Site.RegularPages "Type" "posts" -}}
+{{- range where .Site.RegularPages "Type" "in" (slice "posts" "writing") -}}
   {{- $content := .Plain | htmlUnescape | plainify -}}
   {{- $summary := .Description | default .Summary | plainify | htmlUnescape -}}
   {{- $tags := "" -}}
