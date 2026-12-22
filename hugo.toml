@@ -65,6 +65,11 @@ mainSections = ["writing"]
     icon = "linkedin"
 
   [[params.social]]
+    name = "Naver Blog"
+    url = "https://blog.naver.com/hammeranvil"
+    icon = "naver"
+
+  [[params.social]]
     name = "Brunch"
     url = "https://brunch.co.kr/@cybecho"
     icon = "brunch"
