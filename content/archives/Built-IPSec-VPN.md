@@ -1,15 +1,17 @@
 ---
-title: "IPSec VPN 암호화 터널 구축의 여정: 라우팅에서 ESP까지"
+title: "IPSec VPN 암호화 터널 직접 구축하기"
 date: 2025-02-18
-description: "네트워크 라우팅의 기초부터 시작해 GNS3와 Linux 환경에서 IPSec VPN을 직접 구축하고, Wireshark를 이용한 ESP 패킷 분석을 통해 암호화 터널의 동작 원리를 깊이 있게 탐구한 과정을 기록합니다."
+description: "GNS3와 Linux 환경에서 IPSec VPN 암호화 터널을 직접 구축하고, Wireshark로 ESP 패킷을 분석해 터널이 어떻게 동작하는지 확인한 기록입니다."
 featured_image: "https://cybecho.notion.site/image/attachment%3Af600c1df-aae9-4cca-ba7e-df6c002dab83%3Aimage.png?table=block&id=1a31bab9-e3f8-80c5-97eb-fbf2db08393f&spaceId=09ccd4d5-876c-4bba-bbdf-cc77a0a11257&width=1360&userId=&cache=v2"
 tags: ["IPSec", "VPN", "Networking", "Routing", "GNS3", "Linux", "strongSwan", "Cisco", "Wireshark", "Packet Analysis", "Security", "Tunneling"]
 categories: ["Networking"]
 ---
 
-# IPSec VPN 암호화 터널 구축의 여정: 라우팅에서 ESP까지
+IPSec VPN은 두 네트워크 사이에 암호화된 터널을 만들어, 인터넷을 거쳐 가는 패킷을 보호하는 기술이다. 이 글은 GNS3와 Linux 환경에서 그 터널을 직접 구축하고, Wireshark로 ESP 패킷을 확인하면서 동작 방식을 따라간 기록이다.
 
-어쩌면 이 모든 프로젝트가 가능했던 이유는 '라우팅'일지도 모르겠다. 네트워크의 기본 개념부터 시작해서 복잡한 IPSec VPN 구축까지, 모든 것이 결국 패킷이 어떤 경로로 흘러가는지에 대한 이해에서 출발했기 때문이다.
+시작은 라우팅이었다. VPN 터널도 결국 패킷이 어느 경로로 가는지의 문제라서, 포워딩과 라우팅의 차이부터 정리하고 VPN을 구축하는 순서로 진행했다.
+
+아래에서는 라우팅과 VPN 개념, 가상화 실습 환경과 GNS3 토폴로지 구성, IPSec의 Phase 1·2 설정, ESP 패킷 분석, SLA·EEM을 이용한 터널 모니터링, Linux strongSwan 구현 순서로 다룬다.
 
 ## 네트워크 기초에서 시작된 의문들
 
