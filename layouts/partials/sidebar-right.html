@@ -46,7 +46,7 @@
   </div>
 
   <!-- TOC (포스트 페이지만) -->
-  {{ if and (eq .Kind "page") (eq .Type "posts") }}
+  {{ if and (eq .Kind "page") (or (eq .Type "posts") (eq .Section "archives")) }}
   {{ if .TableOfContents }}
   <div class="www_sidebar">
     <b>On This Page:</b>

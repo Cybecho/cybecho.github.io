@@ -2,7 +2,7 @@
 <div class="content-box">
   <main role="main" class="main-content">
     {{ if .Title }}
-    {{ if or (eq .Section "posts") (eq .Section "writing") }}
+    {{ if or (eq .Section "posts") (eq .Section "writing") (eq .Section "archives") }}
     <h1 class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</h1>
     {{ else }}
     <div class="www_sectiontitle" style="margin-top: 0;">{{ .Title }}</div>
