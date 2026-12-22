@@ -2,7 +2,6 @@
 title: "제로투원"
 date: 2026-12-11T19:36:00+09:00
 draft: false
-featured_image: "cover.webp"
 description: "저번달에 면접 봤던 외국계 회사는 결론적으로 최종 탈락을 했다. 풀 영어 면접이었고 나름대로 나쁘지 않았다고 생각했는데, 역시 사람 일은 끝까지 가봐야 안다는 것을 다시 한번 체감하며 겸손해져야겠다고 생각했다."
 source_url: "https://blog.naver.com/hammeranvil/224512796326"
 ---

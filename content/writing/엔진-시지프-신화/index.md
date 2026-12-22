@@ -2,7 +2,6 @@
 title: "(엔진) 시지프 신화"
 date: 2026-11-17T22:10:00+09:00
 draft: false
-featured_image: "image-1.jpg"
 description: "시지프,"
 source_url: "https://blog.naver.com/hammeranvil/224481121027"
 ---

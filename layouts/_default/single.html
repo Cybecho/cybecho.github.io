@@ -9,9 +9,6 @@
     {{ end }}
     {{ end }}
 
-    {{ if and (eq .Section "writing") .Params.featured_image }}
-    <p><img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="lazy" style="max-width:100%;height:auto;"></p>
-    {{ end }}
     {{ partial "article-summary.html" . }}
     {{ partial "ad-slot.html" (dict "name" "top") }}
 

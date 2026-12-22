@@ -2,7 +2,6 @@
 title: "찰나의 인연에게"
 date: 2026-11-16T19:22:00+09:00
 draft: false
-featured_image: "cover.webp"
 description: "시작이 반이라고"
 source_url: "https://blog.naver.com/hammeranvil/224479500250"
 ---
