@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "28c4de7fd1b29e26f295dc8323d35b4a9f9a7f7f259da9ed290e0044603a3768",
+    "content_hash": "41a271b6088926f30b1af08d726ed5a0f19f05c76bfc4e1fa28f8b10981c1e15",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "805c73fb0b23ae6be8deca7b203e6fcff95bcb847453f0751f2f3eac1664e027",
+    "content_hash": "22ab5083abc561037d055231009811ae847b7bb55624f1bac0040bbd2a7fe72e",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "684f9a837a6035ddcf34cf9e685fe8d3acffc30b2ae24c4ad1796ae4982c766a",
+    "content_hash": "cfb13758df0ec57e9c46e9e4867ebf9ad880e0d50d5201c626a7cc2ce9a0d134",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14620,10 +14620,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "f373da1311db4212d4d594f2f03b7b50bc40b9a35cc64755dc942832068a301f",
+    "content_hash": "53629c6b791eef43246b5f310cf4b76ec5eb92de91e9e1b867d27f47d2967e43",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-812e-bfdc-ce287491e900": {
     "last_edited_time": "2026-12-22T00:24:00.000Z",
@@ -14638,10 +14638,10 @@
       "Essays"
     ],
     "has_content": true,
-    "content_hash": "a06e151615aa06220fe1c740dfb99f24bc8638db9ba040d8ff8a5cc2f0238360",
+    "content_hash": "c4347ce3e5b056b64a6c5ed385edcd7d33e2d341a425a1563545c67fbbdb2f02",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-8173-bca5-dce25e68914b": {
     "last_edited_time": "2026-12-22T00:25:00.000Z",
@@ -14656,10 +14656,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "14ab561cf86791ecf4d0ea48d82255bc5c179f1c66dc0bebd411b142821bbda1",
+    "content_hash": "bc4e80ad5225ed8dba27d9cfc915e0b7ab0c0a4473d572e00ed04aa642827a33",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-81aa-9fc0-e4aaf66e763b": {
     "last_edited_time": "2026-12-22T00:24:00.000Z",
@@ -14674,10 +14674,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "a62d3d2da0c75f77a0c36874110bcfbaf93f9087e636c7ca3cfb92b012190a2a",
+    "content_hash": "fa6e1e0e00d1716e336217506a44004ede544f2349fdc15653750bd1c42b129b",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-81b3-be8e-fc2d859ed032": {
     "last_edited_time": "2026-12-22T00:24:00.000Z",
@@ -14692,10 +14692,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "86f2a38c80a2ffb893af8dbf1a23079aaf8cc34dfafe12f68d13859ec90bd882",
+    "content_hash": "24abd53d275dc63c288e73f8af71d6fd20a7352d40d0c87e41919807b98e759e",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-81e4-a0e5-d1ef8d50d66c": {
     "last_edited_time": "2026-12-22T00:24:00.000Z",
@@ -14710,10 +14710,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "6ec02de02e2171ac80e5a1e175f269b64824059c6031d49ececc685ed07d7f6f",
+    "content_hash": "fe30bc09473fe1413aa4eeb6da9dd2c8a058b8740d5a64c05f00539ae22ad309",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-81f4-a2fc-ea906894d2a0": {
     "last_edited_time": "2026-12-22T00:25:00.000Z",
@@ -14728,10 +14728,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "1166512566137719a4cd5a8ca1284ae94f32d1a7f05158aceb22d3950cabb1f8",
+    "content_hash": "a65ba11dbe9efd19fd3ba20f4fdae979d8494de97b369dae69bee7e1cf3f9851",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43d1bab9-e3f8-81ff-9837-c1fa3b46bf0a": {
     "last_edited_time": "2026-12-22T00:25:00.000Z",
@@ -14746,10 +14746,10 @@
       "Essays"
     ],
     "has_content": true,
-    "content_hash": "e7d79d92aa69f3611d9b224f9cdb9325ed92cb9aa15e641d18eef502efb07649",
+    "content_hash": "3460d493722b7c0c37dcc5fa2ef3cf3fc005d899cc373ab1ba717a5423c479aa",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -16134,7 +16134,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "eb3fd8fb74ccc5aa5f1d1801caff499fd3acff19c1fc92452514006474bfe23d",
+    "content_hash": "dea3b5029630abcd4421df92954b7297f83b5c85ad66eb3b7dcba646f6dffd34",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16922,7 +16922,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "03cf426fd28c3372160856e0685e0358bf25f12faae862213e37a9758d9e2e45",
+    "content_hash": "f2fc6648177e95230203ea8f7ef11efd73a5fde28fb6981c0720ae8cab7359e4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1

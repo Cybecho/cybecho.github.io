@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","coding"]
 series: ["AI Harness"]
 description: "Rattle은 에이전트가 코드와 증명을 작성하고 기계가 검증하는 연구 프리뷰 언어로, 사람은 계약과 명세를 검토하는 데 집중하도록 설계됐다. 유지보수되지 않고 보안 감사도 받지 않아 현재 프로덕션에 사용하기에는 적합하지 않지만, 사람·에이전트·기계의 역할을 분리하는 개발 방식의 가능성을 보여 준다."
-featured_image: "https://cybecho.github.io/covers/post611-diagram.webp"
+featured_image: "image_f353fb4768ecb874dd3a0d71.webp"
 notion_id: "43d1bab9-e3f8-81e4-a0e5-d1ef8d50d66c"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-81e4-a0e5-d1ef8d50d66c"
 - Rattle은 앤트로픽이 공개한 검증형 시스템 프로그래밍 언어 연구 프리뷰입니다.
 - 코드와 증명이 함께 도착하고, 사람은 계약과 명세만 읽는 설계입니다.
 - 유지보수하지 않는 프리뷰라 프로덕션에 쓸 단계는 아닙니다!
-![Image](<https://cybecho.github.io/covers/post611-diagram.webp>)
+![Image](image_f353fb4768ecb874dd3a0d71.webp)
 
 GitHub 저장소: [https://github.com/anthropics/rattle](https://github.com/anthropics/rattle)
 

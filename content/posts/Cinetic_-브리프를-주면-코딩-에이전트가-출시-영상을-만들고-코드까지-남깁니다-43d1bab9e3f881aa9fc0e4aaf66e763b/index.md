@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","video-generation"]
 series: ["AI Media"]
 description: "코딩 에이전트에게 출시 영상과 모션 디자인을 맡기는 오픈소스 스킬입니다. 브리프에서 대본과 애니메이션, 음악에 맞춘 편집과 검수까지 이어지고, 완성 영상과 함께 고쳐 쓸 수 있는 코드가 남습니다."
-featured_image: "https://cybecho.github.io/covers/post608-diagram.webp"
+featured_image: "image_800369eb20304d8e17a3d64e.webp"
 notion_id: "43d1bab9-e3f8-81aa-9fc0-e4aaf66e763b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-81aa-9fc0-e4aaf66e763b"
 - Cinetic은 코딩 에이전트에게 출시 영상과 모션 디자인을 맡기는 오픈소스 스킬입니다.
 - 브리프를 주면 대본, 애니메이션, 음악에 맞춘 편집, 내보내기 검수까지 이어집니다.
 - 완성 영상만이 아니라 고쳐 쓸 수 있는 코드까지 함께 받습니다!
-![Image](<https://cybecho.github.io/covers/post608-diagram.webp>)
+![Image](image_800369eb20304d8e17a3d64e.webp)
 
 GitHub 저장소: [https://github.com/Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Util","image-generation"]
 series: ["AI Media"]
 description: "TRELLIS.2로 부품 이미지를 개별 3D 모델로 만든 뒤 Blender에서 조립하면 수정과 재생성이 쉬워집니다. 공식 권장 환경은 Linux와 NVIDIA VRAM 24GB 이상이며, 설치 전에 데모로 입력 이미지의 품질을 확인하는 것이 좋습니다."
-featured_image: "https://cybecho.github.io/covers/post614-diagram.webp"
+featured_image: "image_0daeb228bf52a4b658dbde29.webp"
 notion_id: "43d1bab9-e3f8-810b-a21a-e7dfd75a2f97"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-810b-a21a-e7dfd75a2f97"
 - TRELLIS.2로 부품 이미지를 3D 모델로 만들고 Blender에서 조립하는 영상입니다.
 - 부품 단위로 생성하면 전체를 한 번에 만드는 것보다 조립과 수정이 쉬워집니다.
 - 공식 기준은 리눅스와 VRAM 24GB 이상이라 설치 전 데모 확인이 먼저입니다!
-![Image](<https://cybecho.github.io/covers/post614-diagram.webp>)
+![Image](image_0daeb228bf52a4b658dbde29.webp)
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=jonNOmVYnAc)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "에이전트 공부는 프레임워크보다 앤트로픽 블로그 20편부터 읽으라는 추천입니다. 무게중심이 만드는 법에서 운영하고 통제하는 법으로 옮겨 갔고, 성패는 모델보다 하네스와 컨텍스트, 도구 설계가 가릅니다."
-featured_image: "https://cybecho.github.io/covers/post610-diagram.webp"
+featured_image: "image_3892295a1cf0e1f5adb1c3d0.webp"
 notion_id: "43d1bab9-e3f8-81b3-be8e-fc2d859ed032"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-81b3-be8e-fc2d859ed032"
 - 에이전트 공부는 프레임워크보다 앤트로픽 블로그 20편부터 읽으라는 추천입니다.
 - 글의 무게중심이 만드는 법에서 운영하고 통제하는 법으로 옮겨 갔습니다.
 - 성패는 모델보다 하네스와 컨텍스트, 도구 설계가 가릅니다!
-![Image](<https://cybecho.github.io/covers/post610-diagram.webp>)
+![Image](image_3892295a1cf0e1f5adb1c3d0.webp)
 
 에이전트 공부하려고 논문과 프레임워크부터 뒤진 적 있으시죠? 정작 에이전트를 운영하는 회사가 직접 쓴 기록이 쌓여 있습니다. 최근 1년 반의 글 20편을 다섯 묶음으로 나눈 추천입니다!
 

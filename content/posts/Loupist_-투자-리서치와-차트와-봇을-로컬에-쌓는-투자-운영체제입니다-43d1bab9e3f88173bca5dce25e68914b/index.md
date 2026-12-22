@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Util"]
 series: ["AI Harness"]
 description: "Loupist는 출처가 연결된 투자 리서치와 차트, 관심 종목을 로컬에 저장하고 기존 AI와 템플릿 봇을 연동하는 투자 도구입니다. 키움·한국투자증권을 지원하며, 기록은 로컬 폴더를 다시 열어 복원할 수 있습니다. 자동 매매는 위험과 책임을 고려해 봇 권한을 단계적으로 설정하고, 로컬 데이터는 백업하는 것이 좋습니다."
-featured_image: "https://cybecho.github.io/covers/post615-diagram.webp"
+featured_image: "image_a312cef7a14df4dce9f44498.webp"
 notion_id: "43d1bab9-e3f8-8173-bca5-dce25e68914b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-8173-bca5-dce25e68914b"
 - Loupist는 출처가 붙은 투자 리서치와 차트, 관심 종목을 한곳에 모으는 로컬 우선 앱입니다.
 - 쓰던 AI를 그대로 붙이고, 템플릿 봇으로 투자 팀을 만들 수 있습니다.
 - 국내 증권사는 키움과 한국투자증권이 지원됩니다!
-![Image](<https://cybecho.github.io/covers/post615-diagram.webp>)
+![Image](image_a312cef7a14df4dce9f44498.webp)
 
 GitHub 저장소: [https://github.com/loupistai/loupist](https://github.com/loupistai/loupist)
 

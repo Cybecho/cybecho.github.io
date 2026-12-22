@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","coding","인사이트"]
 series: ["Essays"]
 description: "AI 도구가 바뀌어도 20년간 익힌 문제 해결 방식은 유효하다는 글입니다. 리더 역할을 유지한 채 한 주에 PR 100건을 넘기는 변화와, 특정 지식은 사라져도 배포하고 검증하는 방법은 남는다는 결론을 담았습니다."
-featured_image: "https://cybecho.github.io/covers/post612-diagram.webp"
+featured_image: "image_a430b2539baaceafde6e357e.webp"
 notion_id: "43d1bab9-e3f8-812e-bfdc-ce287491e900"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-812e-bfdc-ce287491e900"
 - AI 도구가 바뀌어도 20년간 익힌 문제 해결 방식은 여전히 유효하다는 글입니다.
 - 리더 역할을 유지한 채 한 주에 PR 100건 넘게 반영하는 변화가 그 증거로 나옵니다.
 - 특정 기술 지식은 사라져도 배포하고 검증하는 방법은 남습니다!
-![Image](<https://cybecho.github.io/covers/post612-diagram.webp>)
+![Image](image_a430b2539baaceafde6e357e.webp)
 
 요즘 개발 도구가 매달 바뀌는 느낌, 받으시죠? 새 모델이 나올 때마다 일하는 법을 처음부터 다시 짜야 할 것 같습니다. 그런데 오래 일한 엔지니어의 답은 조금 다릅니다!
 

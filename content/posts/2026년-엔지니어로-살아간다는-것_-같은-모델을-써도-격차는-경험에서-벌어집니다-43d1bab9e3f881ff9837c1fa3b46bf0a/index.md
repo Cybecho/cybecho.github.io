@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["Essays"]
 description: "같은 모델과 하네스를 써도 엔지니어 간 결과 격차는 줄지 않았다는 글입니다. 사람의 강점은 문제 정의와 복잡성 판단, 장기 책임과 직관이며, 그 바탕은 말로 다 설명할 수 없는 경험의 축적입니다."
-featured_image: "https://cybecho.github.io/covers/post613-diagram.webp"
+featured_image: "image_3283d77cc5f96f7a3471c92a.webp"
 notion_id: "43d1bab9-e3f8-81ff-9837-c1fa3b46bf0a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-81ff-9837-c1fa3b46bf0a"
 - 같은 모델과 하네스를 써도 엔지니어 간 결과 격차는 줄지 않았다는 글입니다.
 - 사람의 강점은 문제 정의, 복잡성 판단, 장기 책임, 직관 네 가지로 정리됩니다.
 - 그 바탕은 말로 다 설명할 수 없는 경험의 축적, 암묵지입니다!
-![Image](<https://cybecho.github.io/covers/post613-diagram.webp>)
+![Image](image_3283d77cc5f96f7a3471c92a.webp)
 
 같은 에이전트를 쓰는데 왜 결과물이 사람마다 다를까요? 코드 작성과 디버깅, 설계까지 위임이 넓어졌는데도 격차는 오히려 벌어졌다는 관찰에서 글이 출발합니다!
 

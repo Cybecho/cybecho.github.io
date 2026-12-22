@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "코딩 에이전트 여러 개를 함께 쓰는 다섯 가지 패턴을 연구 결과와 함께 정리했습니다. 어떤 패턴이 맞는지는 작업을 나눌 수 있는지와 결과를 자동 검증할 수 있는지에 달렸고, 겹치는 코드는 성공률을 약 30% 낮춥니다."
-featured_image: "https://cybecho.github.io/covers/post616-diagram.webp"
+featured_image: "image_28827de5335213255b2f1e3a.webp"
 notion_id: "43d1bab9-e3f8-81f4-a2fc-ea906894d2a0"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43d1bab9-e3f8-81f4-a2fc-ea906894d2a0"
 - 코딩 에이전트 여러 개를 함께 쓰는 다섯 가지 패턴을 연구 결과와 함께 정리한 글입니다.
 - 어떤 패턴이 맞는지는 작업을 나눌 수 있는지, 결과를 자동 검증할 수 있는지에 달렸습니다.
 - 겹치는 코드를 동시에 만지면 성공률이 약 30% 낮아진다는 수치도 나옵니다!
-![Image](<https://cybecho.github.io/covers/post616-diagram.webp>)
+![Image](image_28827de5335213255b2f1e3a.webp)
 
 에이전트를 여러 개 띄우면 무조건 빨라질까요? 연구 결과는 조건에 따라 정반대입니다. 독립적인 과제에서는 점수가 최대 80.8% 높았지만, 앞 단계 결과에 의존하는 계획 과제에서는 39~70% 낮았습니다!
 
