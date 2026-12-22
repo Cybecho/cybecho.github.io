@@ -17,7 +17,6 @@
     {{ $posts = $posts.ByDate.Reverse }}
 
     {{ if $posts }}
-    <div class="www_sectiontitle">Posts ({{ len $posts }})</div>
 
     <div class="www_text">
       {{ range $index, $post := $posts }}
