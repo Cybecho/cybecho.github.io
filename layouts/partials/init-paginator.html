@@ -5,7 +5,7 @@
   .Paginate again (the first call is cached and a second call errors).
 */ -}}
 {{- if .IsHome -}}
-  {{- $pager := .Paginate (where site.RegularPages "Type" "posts") -}}
+  {{- $pager := .Paginate (where site.RegularPages "Type" "writing") -}}
   {{- .Store.Set "seoPaged" $pager.PageNumber -}}
 {{- else if eq .Kind "term" -}}
   {{- $plural := "" -}}
@@ -14,7 +14,7 @@
     {{- $pager := .Paginate .Pages -}}
     {{- .Store.Set "seoPaged" $pager.PageNumber -}}
   {{- end -}}
-{{- else if and (eq .Kind "section") (ne .Section "posts") (ne .Section "archives") -}}
+{{- else if and (eq .Kind "section") (ne .Section "archives") -}}
   {{- if .Pages -}}
     {{- $pager := .Paginate .Pages -}}
     {{- .Store.Set "seoPaged" $pager.PageNumber -}}

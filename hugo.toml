@@ -15,7 +15,7 @@ canonifyURLs = true
   priority = 0.5
 
 # 🎯 Hugo v0.148+ 호환 페이지네이션 설정
-mainSections = ["posts"]
+mainSections = ["writing"]
 [pagination]
   pagerSize = 50
   path = "page"
@@ -37,7 +37,7 @@ mainSections = ["posts"]
   # Google Search Console
   googleSiteVerification = "Qo0OxfN5ruMcndy9ZDJD0ldtj-8gqSZkhc_0C2bx6Po"
 
-  postSectionName = "블로그"
+  postSectionName = "직접 쓴 글"
 
   showToc = true
   TocOpen = false
@@ -90,30 +90,35 @@ mainSections = ["posts"]
 
 [menu]
   [[menu.main]]
-    identifier = "posts"
-    name = "블로그"
+    identifier = "writing"
+    name = "직접 쓴 글"
     url = "/"
     weight = 10
+  [[menu.main]]
+    identifier = "posts"
+    name = "AI 슬롭"
+    url = "/posts/"
+    weight = 20
   [[menu.main]]
     identifier = "series"
     name = "시리즈"
     url = "/series/"
-    weight = 20
+    weight = 30
   [[menu.main]]
     identifier = "tags"
     name = "태그"
     url = "/tags/"
-    weight = 30
+    weight = 40
   [[menu.main]]
     identifier = "about"
     name = "소개"
     url = "/about/"
-    weight = 40
+    weight = 50
   [[menu.main]]
     identifier = "archives"
     name = "아카이브"
     url = "/archives/"
-    weight = 50
+    weight = 60
 
 [markup]
   [markup.goldmark.renderer]

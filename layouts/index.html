@@ -13,7 +13,8 @@
     {{ $paginator := .Paginator }}
 
     {{ if $paginator.Pages }}
-    <div class="www_sectiontitle">Recent Posts</div>
+    <div class="www_sectiontitle">직접 쓴 글</div>
+    <div class="www_text"><p>제가 직접 쓴 글만 모았습니다. 제가 고른 자료를 AI가 정리한 글은 <a href="/posts/">AI 슬롭</a>에 있습니다.</p></div>
 
     <div class="www_text">
       {{ range $paginator.Pages }}
