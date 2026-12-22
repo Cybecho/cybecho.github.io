@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "cba3da524529e6d54ed27e2907a9f998f6c0fafe2af2eb55283db2d952a8729a",
+    "content_hash": "28c4de7fd1b29e26f295dc8323d35b4a9f9a7f7f259da9ed290e0044603a3768",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "f1f85250f1fa7920cf00d9293cdff663ae62cebf01e6c5cf2ec5b7e8ca641104",
+    "content_hash": "805c73fb0b23ae6be8deca7b203e6fcff95bcb847453f0751f2f3eac1664e027",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "f0963ea107ffb423c394c6b911796150d6f65031e364879f3af8ac124c725d9d",
+    "content_hash": "684f9a837a6035ddcf34cf9e685fe8d3acffc30b2ae24c4ad1796ae4982c766a",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14607,6 +14607,150 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "43d1bab9-e3f8-810b-a21a-e7dfd75a2f97": {
+    "last_edited_time": "2026-12-22T00:25:00.000Z",
+    "title": "TRELLIS.2와 Blender: 부품을 따로 만들어 조립하면 수정이 쉬워집니다",
+    "slug": "TRELLIS.2와-Blender_-부품을-따로-만들어-조립하면-수정이-쉬워집니다-43d1bab9e3f8810ba21ae7dfd75a2f97",
+    "tags": [
+      "AI",
+      "Util",
+      "image-generation"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "f373da1311db4212d4d594f2f03b7b50bc40b9a35cc64755dc942832068a301f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-812e-bfdc-ce287491e900": {
+    "last_edited_time": "2026-12-22T00:24:00.000Z",
+    "title": "AI로 개발이 달라져도 변하지 않은 것들: 지식은 사라져도 검증 방법은 남습니다",
+    "slug": "AI로-개발이-달라져도-변하지-않은-것들_-지식은-사라져도-검증-방법은-남습니다-43d1bab9e3f8812ebfdcce287491e900",
+    "tags": [
+      "AI",
+      "coding",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "a06e151615aa06220fe1c740dfb99f24bc8638db9ba040d8ff8a5cc2f0238360",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-8173-bca5-dce25e68914b": {
+    "last_edited_time": "2026-12-22T00:25:00.000Z",
+    "title": "Loupist: 투자 리서치와 차트와 봇을 로컬에 쌓는 투자 운영체제입니다",
+    "slug": "Loupist_-투자-리서치와-차트와-봇을-로컬에-쌓는-투자-운영체제입니다-43d1bab9e3f88173bca5dce25e68914b",
+    "tags": [
+      "AI",
+      "agent",
+      "Util"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "14ab561cf86791ecf4d0ea48d82255bc5c179f1c66dc0bebd411b142821bbda1",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-81aa-9fc0-e4aaf66e763b": {
+    "last_edited_time": "2026-12-22T00:24:00.000Z",
+    "title": "Cinetic: 브리프를 주면 코딩 에이전트가 출시 영상을 만들고 코드까지 남깁니다",
+    "slug": "Cinetic_-브리프를-주면-코딩-에이전트가-출시-영상을-만들고-코드까지-남깁니다-43d1bab9e3f881aa9fc0e4aaf66e763b",
+    "tags": [
+      "AI",
+      "agent",
+      "video-generation"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "a62d3d2da0c75f77a0c36874110bcfbaf93f9087e636c7ca3cfb92b012190a2a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-81b3-be8e-fc2d859ed032": {
+    "last_edited_time": "2026-12-22T00:24:00.000Z",
+    "title": "앤트로픽 블로그 20편: 에이전트 공부는 만드는 법에서 통제하는 법으로 옮겨 갔습니다",
+    "slug": "앤트로픽-블로그-20편_-에이전트-공부는-만드는-법에서-통제하는-법으로-옮겨-갔습니다-43d1bab9e3f881b3be8efc2d859ed032",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "86f2a38c80a2ffb893af8dbf1a23079aaf8cc34dfafe12f68d13859ec90bd882",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-81e4-a0e5-d1ef8d50d66c": {
+    "last_edited_time": "2026-12-22T00:24:00.000Z",
+    "title": "Rattle: 코드와 증명이 함께 도착하고 사람은 계약만 읽습니다",
+    "slug": "Rattle_-코드와-증명이-함께-도착하고-사람은-계약만-읽습니다-43d1bab9e3f881e4a0e5d1ef8d50d66c",
+    "tags": [
+      "AI",
+      "agent",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "6ec02de02e2171ac80e5a1e175f269b64824059c6031d49ececc685ed07d7f6f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-81f4-a2fc-ea906894d2a0": {
+    "last_edited_time": "2026-12-22T00:25:00.000Z",
+    "title": "코딩 에이전트 오케스트레이션 패턴 5가지: 경계와 검증이 먼저입니다",
+    "slug": "코딩-에이전트-오케스트레이션-패턴-5가지_-경계와-검증이-먼저입니다-43d1bab9e3f881f4a2fcea906894d2a0",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "1166512566137719a4cd5a8ca1284ae94f32d1a7f05158aceb22d3950cabb1f8",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43d1bab9-e3f8-81ff-9837-c1fa3b46bf0a": {
+    "last_edited_time": "2026-12-22T00:25:00.000Z",
+    "title": "2026년 엔지니어로 살아간다는 것: 같은 모델을 써도 격차는 경험에서 벌어집니다",
+    "slug": "2026년-엔지니어로-살아간다는-것_-같은-모델을-써도-격차는-경험에서-벌어집니다-43d1bab9e3f881ff9837c1fa3b46bf0a",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "e7d79d92aa69f3611d9b224f9cdb9325ed92cb9aa15e641d18eef502efb07649",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -15990,7 +16134,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "12c871ef08d0c08f892941775a9e24095085738e19b74c3e64cf70d928d81bea",
+    "content_hash": "eb3fd8fb74ccc5aa5f1d1801caff499fd3acff19c1fc92452514006474bfe23d",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16778,7 +16922,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "2ab4236edd1ff45a61b0f8ec128877efdc255dcf62b274ee90adcc467d7c715a",
+    "content_hash": "03cf426fd28c3372160856e0685e0358bf25f12faae862213e37a9758d9e2e45",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
