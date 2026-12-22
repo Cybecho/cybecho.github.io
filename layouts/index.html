@@ -14,7 +14,7 @@
         {{- with .Params.featured_image -}}{{- $thumb = . -}}{{- end -}}
         {{- if not $thumb -}}{{- with .Resources.ByType "image" -}}{{- $thumb = (index . 0).Name -}}{{- end -}}{{- end -}}
         {{- with $thumb }}
-        <p><a href="{{ $.Permalink }}"><img src="{{ . }}" alt="{{ $.Title }}" loading="lazy" style="max-width:100%;height:auto;"></a></p>
+        <p><a href="{{ $.Permalink }}"><img src="{{ $.Permalink }}{{ . }}" alt="{{ $.Title }}" loading="lazy" style="max-width:100%;height:auto;"></a></p>
         {{- end }}
         <p>
           <strong>{{ .Date.Format "2006-01-02" }}:</strong>
