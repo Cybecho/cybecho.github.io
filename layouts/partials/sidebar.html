@@ -51,6 +51,11 @@
     <a href="/tags/" class="sidebar-link">All tags</a><br>
   </div>
   {{ end }}
+
+  <!-- Privacy Policy 섹션 -->
+  <div class="www_sidebar">
+    <a href="/privacy/" class="sidebar-link{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/privacy/index.html") }} active{{ end }}"{{ if or (eq .RelPermalink "/privacy/") (eq .RelPermalink "/privacy/index.html") }} aria-current="page"{{ end }}>개인정보처리방침</a>
+  </div>
 </aside>
 
 <!-- 모바일 오버레이 -->
