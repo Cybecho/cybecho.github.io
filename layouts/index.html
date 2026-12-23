@@ -11,6 +11,11 @@
         </div>
         {{ end }}
       </div>
+      {{ with first 1 (after 4 (where site.RegularPages "Type" "writing").ByDate.Reverse) }}
+      <div class="home-peek www_text" aria-hidden="true" inert>
+        {{ range . }}<p><strong>{{ .Date.Format "2006-01-02" }}:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
+      </div>
+      {{ end }}
       <p class="home-more"><a href="/writing/">...더보기</a></p>
     </section>
 
@@ -23,6 +28,11 @@
         {{ partial "archive-card.html" . }}
         {{ end }}
       </div>
+      {{ with first 2 (after 2 (where site.RegularPages "Section" "archives").ByDate.Reverse) }}
+      <div class="home-peek home-peek-cards archive-grid" aria-hidden="true" inert>
+        {{ range . }}{{ partial "archive-card.html" . }}{{ end }}
+      </div>
+      {{ end }}
       <p class="home-more"><a href="/archives/">...더보기</a></p>
     </section>
     {{ end }}
@@ -37,6 +47,12 @@
         {{ with .Params.tags }}<p class="home-desc home-tags">{{ range first 5 . }}<a href="/tags/{{ . | urlize }}/">#{{ . }}</a> {{ end }}</p>{{ end }}
         {{ end }}
       </div>
+      {{ with first 1 (after 3 (where site.RegularPages "Section" "posts").ByDate.Reverse) }}
+      <div class="home-peek www_text" aria-hidden="true" inert>
+        {{ range . }}<p><strong>{{ .Date.Format "2006-01-02" }}:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        {{ with .Description }}<p class="home-desc">{{ . | truncate 120 "..." }}</p>{{ end }}{{ end }}
+      </div>
+      {{ end }}
       <p class="home-more"><a href="/posts/">...더보기</a></p>
     </section>
     {{ end }}
@@ -60,8 +76,13 @@
   .home-desc { margin-left: 2em; }
   .home-board .www_text .home-tags { font-size: smaller; }
   .home-board .www_text .home-tags a { color: #333333; text-decoration: none; }
-  .home-more { text-align: center; margin: 12px 0 0; }
-  .home-more a, .home-more a:visited { color: #000000; text-decoration: none; }
-  .home-more a:hover { text-decoration: underline; }
+  /* 다음 글이 흐리게 비치고, 그 위에 더보기를 얹는다. */
+  .home-peek { max-height: 46px; overflow: hidden; pointer-events: none; user-select: none;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.6), transparent); mask-image: linear-gradient(to bottom, rgba(0,0,0,.6), transparent); }
+  .home-peek p:first-child { margin-top: 10px; }
+  .home-peek-cards { max-height: 72px; }
+  .home-more { position: relative; text-align: center; margin: -14px 0 0; font-size: 11pt; }
+  .home-more a, .home-more a:visited { color: #0000EE; text-decoration: underline; padding: 2px 10px; background: #FFFFFF; }
+  .home-more a:hover { background: #E0E0E0; }
 </style>
 {{ end }}
