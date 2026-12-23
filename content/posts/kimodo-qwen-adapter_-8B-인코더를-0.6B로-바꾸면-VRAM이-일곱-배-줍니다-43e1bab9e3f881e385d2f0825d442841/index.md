@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation"]
 series: ["AI Media"]
 description: "3D 동작 생성 모델의 8B 텍스트 인코더를 0.6B 임베딩 모델과 67MB 어댑터로 교체합니다. 전체 VRAM이 약 17.2GB에서 2.43GB로 줄고 동작 모델은 얼린 채 재사용하며 검색 지표는 동률입니다."
-featured_image: "https://cybecho.github.io/covers/post618-diagram.webp"
+featured_image: "image_7b9de79ed89759f5ca03837c.webp"
 notion_id: "43e1bab9-e3f8-81e3-85d2-f0825d442841"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43e1bab9-e3f8-81e3-85d2-f0825d442841"
 - kimodo-qwen-adapter는 3D 동작 생성 모델의 무거운 8B 텍스트 인코더를 0.6B 모델로 교체하는 어댑터입니다.
 - 전체 VRAM이 약 17.2GB에서 2.43GB로 줄고, 다운로드도 16.1GB에서 약 1.27GB로 작아집니다.
 - 동작 모델은 다시 학습하지 않고 얼린 채 그대로 쓰며, 검색 지표는 기존 인코더와 동률입니다!
-![Image](<https://cybecho.github.io/covers/post618-diagram.webp>)
+![Image](image_7b9de79ed89759f5ca03837c.webp)
 
 GitHub 저장소: [https://github.com/ubaada/kimodo-qwen-adapter](https://github.com/ubaada/kimodo-qwen-adapter)
 

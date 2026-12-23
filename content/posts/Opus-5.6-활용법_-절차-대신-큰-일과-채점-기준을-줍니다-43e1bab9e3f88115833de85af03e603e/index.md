@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","harness"]
 series: ["AI Harness"]
 description: "Opus 5.6을 효과적으로 활용하려면 절차를 세세히 지시하기보다 큰 과업과 명확한 채점 기준을 주고, 이미지와 구체적인 피드백으로 결과를 개선해야 합니다. 자기 검사가 과도해지지 않도록 검사 수준과 횟수는 사람이 정하고, 간단한 작업에는 검사를 줄이는 것이 좋습니다."
-featured_image: "https://cybecho.github.io/covers/post621-diagram.webp"
+featured_image: "image_90512c04f17267c8682d6b03.webp"
 notion_id: "43e1bab9-e3f8-8115-833d-e85af03e603e"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43e1bab9-e3f8-8115-833d-e85af03e603e"
 - Opus 5.6 활용법의 핵심은 작은 단계를 지시하는 대신 큰 일을 통째로 맡기고 채점 기준을 주는 것입니다.
 - 이미지 이해와 마우스 조작, 작업 중 조건 변경 반영이 좋아졌지만 자기 검사가 늘어 작업이 길어질 수 있습니다.
 - 그래서 검사 수준은 모델이 아니라 사람이 정해야 합니다!
-![Image](<https://cybecho.github.io/covers/post621-diagram.webp>)
+![Image](image_90512c04f17267c8682d6b03.webp)
 
 에이전트에게 절차를 한 줄씩 적어 주던 방식, 아직 쓰고 계신가요? 새 모델은 이미지와 화면을 더 안정적으로 읽고, 조건이 바뀌어도 적응하며, 새로운 접근을 스스로 탐색합니다. 대신 자기 검사를 많이 해 일부 작업은 이전 모델보다 오래 걸립니다. 강해진 만큼 맡기는 방식도 바꿔야 합니다.
 

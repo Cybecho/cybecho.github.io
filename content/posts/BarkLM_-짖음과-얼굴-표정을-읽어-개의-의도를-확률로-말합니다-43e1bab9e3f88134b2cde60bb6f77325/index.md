@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Gadget","RaspberryPI"]
 series: ["On-Device AI"]
 description: "짖는 소리와 얼굴 표정을 함께 읽어 개의 의도를 사람 문장으로 바꾸는 오픈소스 프로젝트입니다. 하네스의 라즈베리파이가 18ms 안에 짖음을 감지하고 클라우드 모델이 의도를 추론하며, 확신이 낮으면 모른다고 말합니다."
-featured_image: "https://cybecho.github.io/covers/post617-diagram.webp"
+featured_image: "image_77b410eac5e22418a95aa1a4.webp"
 notion_id: "43e1bab9-e3f8-8134-b2cd-e60bb6f77325"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43e1bab9-e3f8-8134-b2cd-e60bb6f77325"
 - BarkLM은 짖는 소리와 얼굴 표정을 함께 읽어 개의 의도를 사람 문장으로 바꾸는 오픈소스 프로젝트입니다.
 - 하네스에 단 라즈베리파이 5가 짖음을 18ms 안에 감지하고, 클라우드 모델이 의도와 감정 상태를 추론합니다.
 - 확신이 낮으면 모른다고 말하는 구조라, 번역 흉내가 아니라 확률 예측으로 설계됐습니다!
-![Image](<https://cybecho.github.io/covers/post617-diagram.webp>)
+![Image](image_77b410eac5e22418a95aa1a4.webp)
 
 GitHub 저장소: [https://github.com/GudevPatrik/BarkLM-](https://github.com/GudevPatrik/BarkLM-)
 

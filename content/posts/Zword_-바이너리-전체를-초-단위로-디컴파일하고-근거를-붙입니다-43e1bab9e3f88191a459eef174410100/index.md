@@ -5,7 +5,7 @@ draft: false
 tags: ["리버스엔지니어링","agent","mcp"]
 series: ["Security"]
 description: "Zword는 에이전트용 리버스 엔지니어링 엔진으로, 바이너리를 빠르게 디컴파일하고 원본 바이트 근거와 완전성 상태를 함께 제공합니다. MCP 연동과 다양한 파일 형식을 지원하며, 벤치마크에서 기존 도구보다 높은 속도와 낮은 메모리 사용량을 보였습니다."
-featured_image: "https://cybecho.github.io/covers/post620-diagram.webp"
+featured_image: "image_bf6a54a70d6d687fd69bcc70.webp"
 notion_id: "43e1bab9-e3f8-8191-a459-eef174410100"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43e1bab9-e3f8-8191-a459-eef174410100"
 - Zword는 AI 에이전트를 위해 만든 리버스 엔지니어링 엔진으로, 바이너리 전체를 초 단위로 디컴파일합니다.
 - 함수 13,000개짜리 바이너리를 8초 안에, 다섯 개 바이너리 34,063개 함수를 23초에 처리했다고 합니다.
 - 모든 답에 원본 바이트 근거가 붙고, 완전한지 부분적인지도 명시합니다!
-![Image](<https://cybecho.github.io/covers/post620-diagram.webp>)
+![Image](image_bf6a54a70d6d687fd69bcc70.webp)
 
 GitHub 저장소: [https://github.com/sai2fast/zword](https://github.com/sai2fast/zword)
 

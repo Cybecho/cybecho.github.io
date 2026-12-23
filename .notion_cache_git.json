@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "e9c7ac770cdade948f91bd858d7d1871a9b8ee0e7289f1627608ba43c64f36d4",
+    "content_hash": "a40ef9106f895c7cadbfbbc3deda464d9e75fda1e7a130f73685fc783a6bccdc",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "cefc37a6663b57587c4973c898568f7fb555419b74b6cae8f5622b203548fabd",
+    "content_hash": "52e571d44255fa681c69cd864e049f84d1aa9a29a0f33689cdb36e673385f545",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "8f99b8eb5e6d802742f7a79c116db589e5dfedd03629bfbc3da9a2f93c65491c",
+    "content_hash": "a9b27203e7ddd45e8e2d397cefe2944fe2eace734b8e6e9bc2541c2aae183162",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14764,10 +14764,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "faf42f4b0d886cd65dd4532a089a86c0c1944ec4f742d46edc1a8aa061f70e04",
+    "content_hash": "05e648af5ff776846ee00e7a45750a5a277351b072dac69ee275128871edc0eb",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43e1bab9-e3f8-8134-b2cd-e60bb6f77325": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
@@ -14782,10 +14782,10 @@
       "On-Device AI"
     ],
     "has_content": true,
-    "content_hash": "af06ace00fa14b8d22b73bcf14e5a0e3b10f80f1b52b0bea4460801e8661fb42",
+    "content_hash": "3aedca0dcdd6ca311ac5252d0ce716c2fa7c04e6a1a1a92d3802ecdb987da1b6",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43e1bab9-e3f8-8191-a459-eef174410100": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
@@ -14800,10 +14800,10 @@
       "Security"
     ],
     "has_content": true,
-    "content_hash": "77d1098150c602eb9a09a132edbf9250072924d7450eae01187f6ea662b0a8e0",
+    "content_hash": "7280e91572a6d862fef2ce3b3a1415143114c4d02012498ab9a3a177e62dcb7c",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43e1bab9-e3f8-81e3-85d2-f0825d442841": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
@@ -14817,10 +14817,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "35b92982e91dbac132efafa0f3c6a1bacee9f6b7df967156861b55b6edd45f7f",
+    "content_hash": "fcd169da186e02ea6bb383e35e2c1a3c21b216fd8c21c48eb4513ea6418e39cc",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "43e1bab9-e3f8-81f5-baeb-ef04b7bfe864": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
@@ -14834,10 +14834,10 @@
       "Self-Hosted AI"
     ],
     "has_content": true,
-    "content_hash": "2c4c814143b81e4670b937b1e0bbc85c2657f5a4b8014d1502fa55edbfbbd732",
+    "content_hash": "e945268f83d0b1a75909dbb2f87fa81021e02fe4318596b867c0c923061a8920",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
@@ -16222,7 +16222,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "fcff9834b395fa662edbd18d32a4925dd2c0af54afb07629fe272c2d3282d3b4",
+    "content_hash": "5a4073d4efcbb2402e8ef3123c1542916742ef1c228cb8a291c981c03cb79461",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17010,7 +17010,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "df5642598322c066e9d7e505b3500be818ac484e784fb0839b5e1096eee3a262",
+    "content_hash": "0555eb8650919274cd9da829a5e4185f5f4c4199bb7d039ccd4460ede2bf7b17",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1

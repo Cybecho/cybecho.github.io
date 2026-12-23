@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm"]
 series: ["Self-Hosted AI"]
 description: "VibeVoice là bộ mô hình AI giọng nói mã nguồn mở của Microsoft, có thể phiên âm liên tục tới 60 phút với thông tin người nói, thời gian và nội dung, đồng thời tổng hợp hội thoại dài tới 90 phút với tối đa bốn người nói. Mô hình hỗ trợ nhiều ngôn ngữ và có biến thể chạy thời gian thực, nhưng phần tổng hợp cần được kiểm chứng thêm trước khi dùng thương mại hoặc thực tế."
-featured_image: "https://cybecho.github.io/covers/post619-diagram.webp"
+featured_image: "image_59f92ac458fa4e7a897a77b3.webp"
 notion_id: "43e1bab9-e3f8-81f5-baeb-ef04b7bfe864"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43e1bab9-e3f8-81f5-baeb-ef04b7bfe864"
 - VibeVoice는 마이크로소프트가 공개한 오픈소스 음성 AI 모델 모음으로, 음성 인식과 합성을 함께 다룹니다.
 - 인식 모델은 60분 오디오를 한 번에 처리해 누가 언제 무엇을 말했는지 구조화해 내놓습니다.
 - 합성 쪽은 최대 90분, 화자 4명까지의 긴 대화를 한 번에 만들 수 있게 설계됐습니다!
-![Image](<https://cybecho.github.io/covers/post619-diagram.webp>)
+![Image](image_59f92ac458fa4e7a897a77b3.webp)
 
 GitHub 저장소: [https://github.com/microsoft/VibeVoice](https://github.com/microsoft/VibeVoice)
 
