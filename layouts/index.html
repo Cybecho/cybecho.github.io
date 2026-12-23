@@ -1,151 +1,67 @@
 {{ define "main" }}
 <div class="content-box">
   <main role="main" class="main-content">
-    <!-- 포스트 리스트. Paginator는 baseof에서 먼저 만들어 둔다. -->
-    {{ $paginator := .Paginator }}
-
-    {{ if $paginator.Pages }}
-    <h1 class="www_sectiontitle">Posts</h1>
-
-    <div class="www_text">
-      {{ range $paginator.Pages }}
-      <div class="post-item" data-url="{{ .Permalink }}">
-        <p>
-          <strong>{{ .Date.Format "2006-01-02" }}:</strong>
-          <a href="{{ .Permalink }}" class="post-title-link">{{ .Title }}</a>
-        </p>
-
-        <!-- 요약 (hover 시 표시) -->
-        {{ if .Description }}
-        <div class="post-summary">
-          {{ .Description | truncate 200 "..." }}
-        </div>
-        {{ end }}
-
-        <!-- 태그 (hover 시 표시) -->
-        {{ with .Params.tags }}
-        <div class="post-tags">
-          <span style="font-size:smaller">
-            {{ range first 5 . }}#{{ . }} {{ end }}
-          </span>
+    <section class="home-board">
+      <h1 class="www_sectiontitle">Posts</h1>
+      <div class="www_text">
+        {{ range first 4 (where site.RegularPages "Type" "writing").ByDate.Reverse }}
+        <div class="home-item">
+          <p><strong>{{ .Date.Format "2006-01-02" }}:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+          {{ with .Description }}<div class="home-item-summary">{{ . | truncate 200 "..." }}</div>{{ end }}
         </div>
         {{ end }}
       </div>
-      {{ end }}
-    </div>
-    {{ else }}
-    <div class="www_text">
-      <p>No posts available.</p>
-    </div>
+      <p class="home-more"><a href="/writing/">...더보기</a></p>
+    </section>
+
+    {{ with first 2 (where site.RegularPages "Section" "archives").ByDate.Reverse }}
+    <section class="home-board">
+      <h2 class="www_sectiontitle">Archives</h2>
+      {{ with site.GetPage "/archives" }}{{ with .Content }}<div class="www_text home-intro">{{ . | safeHTML }}</div>{{ end }}{{ end }}
+      <div class="archive-grid">
+        {{ range . }}
+        {{ partial "archive-card.html" . }}
+        {{ end }}
+      </div>
+      <p class="home-more"><a href="/archives/">...더보기</a></p>
+    </section>
     {{ end }}
 
-    <!-- 페이지네이션 -->
-    {{ partial "pagination.html" . }}
+    {{ with first 3 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+    <section class="home-board">
+      <h2 class="www_sectiontitle">AI Slop</h2>
+      <div class="www_text">
+        {{ range . }}
+        <p><strong>{{ .Date.Format "2006-01-02" }}:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        {{ with .Description }}<p class="home-desc">{{ . | truncate 120 "..." }}</p>{{ end }}
+        {{ with .Params.tags }}<p class="home-desc home-tags">{{ range first 5 . }}<a href="/tags/{{ . | urlize }}/">#{{ . }}</a> {{ end }}</p>{{ end }}
+        {{ end }}
+      </div>
+      <p class="home-more"><a href="/posts/">...더보기</a></p>
+    </section>
+    {{ end }}
   </main>
 </div>
 
+{{ partial "archive-card-assets.html" . }}
+
 <style>
-  /* LLVM 스타일 홈페이지 */
-  .main-content {
-    padding: 0;
-    max-width: 100%;
-    width: 100%;
-    font-family: "Georgia", "Palatino", "Times", "Roman", serif;
-  }
-
-  .www_text a {
-    color: #0000EE;
-    text-decoration: underline;
-  }
-
-  .www_text a:visited {
-    color: #551A8B;
-  }
-
-  .www_text a:hover {
-    color: #0000EE;
-    text-decoration: underline;
-  }
-
-  /* 포스트 아이템 */
-  .post-item {
-    border-bottom: 1px solid #CCCCCC;
-    padding: 8px 0;
-    cursor: pointer;
-    transition: background 0.1s;
-  }
-
-  .post-item:last-child {
-    border-bottom: none;
-  }
-
-  .post-item:hover {
-    background: #F5F5F5;
-  }
-
-  /* 포스트 제목 링크 */
-  .post-title-link {
-    color: #0000EE;
-    text-decoration: underline;
-  }
-
-  .post-title-link:visited {
-    color: #551A8B;
-  }
-
-  .post-title-link:hover {
-    color: #0000EE;
-    text-decoration: underline;
-  }
-
-  /* 요약 (기본적으로 숨김, hover 시 표시) */
-  .post-summary {
-    display: none;
-    margin-left: 2em;
-    margin-bottom: 4px;
-    color: #000000;
-    font-size: 11pt;
-  }
-
-  /* 태그 (기본적으로 숨김, hover 시 표시) */
-  .post-tags {
-    display: none;
-    margin-left: 2em;
-    font-size: 10pt;
-  }
-
-  /* 포스트 아이템 hover 시 요약과 태그 표시 */
-  .post-item:hover .post-summary,
-  .post-item:hover .post-tags {
-    display: block;
-  }
-
-  /* 모바일: 전체 너비 */
-  @media (max-width: 768px) {
-    .main-content {
-      padding: 0;
-    }
-  }
+  .main-content { padding: 0; max-width: 100%; width: 100%; font-family: "Georgia", "Palatino", "Times", "Roman", serif; }
+  .home-board { margin-bottom: 32px; }
+  .home-board .www_text a { color: #0000EE; text-decoration: underline; }
+  .home-board .www_text a:visited { color: #551A8B; }
+  .home-item { border-bottom: 1px solid #CCCCCC; padding: 8px 0; }
+  .home-item:last-child { border-bottom: none; }
+  .home-item:hover { background: #F5F5F5; }
+  .home-item p { margin: 6px 0; }
+  .home-item-summary { display: none; margin: 0 0 4px 2em; font-size: 11pt; }
+  .home-item:hover .home-item-summary { display: block; }
+  .home-intro { margin: 8px 0 0; padding-bottom: 8px; border-bottom: 1px dotted #999999; font-size: 11.5pt; }
+  .home-desc { margin-left: 2em; }
+  .home-board .www_text .home-tags { font-size: smaller; }
+  .home-board .www_text .home-tags a { color: #333333; text-decoration: none; }
+  .home-more { text-align: center; margin: 12px 0 0; }
+  .home-more a, .home-more a:visited { color: #000000; text-decoration: none; }
+  .home-more a:hover { text-decoration: underline; }
 </style>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    // Make entire post-item clickable
-    const postItems = document.querySelectorAll('.post-item[data-url]');
-
-    postItems.forEach(function (item) {
-      item.addEventListener('click', function (e) {
-        // Don't trigger if clicking directly on a link (let the link handle it)
-        if (e.target.tagName === 'A' || e.target.closest('a')) {
-          return;
-        }
-
-        const url = this.getAttribute('data-url');
-        if (url) {
-          window.location.href = url;
-        }
-      });
-    });
-  });
-</script>
 {{ end }}

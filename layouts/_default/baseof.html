@@ -354,9 +354,6 @@
             flex-shrink: 0;
             position: sticky;
             top: 20px;
-            /* Header removed */
-            height: calc(100vh - 20px);
-            overflow-y: auto;
         }
 
         .sidebar-right {
@@ -364,9 +361,6 @@
             flex-shrink: 0;
             position: sticky;
             top: 20px;
-            /* Header removed */
-            height: calc(100vh - 20px);
-            overflow-y: auto;
         }
 
         /* Main Content */
@@ -439,6 +433,24 @@
             }
         }
     </style>
+    <!-- 사이드바는 자체 스크롤 없이 고정. 화면보다 길면 아래 끝이 보이는 지점에서 멈춘다. -->
+    <script>
+        (function () {
+            var asides = document.querySelectorAll('.site-container > aside');
+            function pin() {
+                if (document.activeElement && document.activeElement.id === 'sidebar-search-input') return;
+                asides.forEach(function (el) {
+                    el.style.top = Math.min(20, window.innerHeight - el.offsetHeight - 10) + 'px';
+                });
+            }
+            window.addEventListener('resize', pin);
+            if (window.ResizeObserver) {
+                var observer = new ResizeObserver(pin);
+                asides.forEach(function (el) { observer.observe(el); });
+            }
+            pin();
+        })();
+    </script>
     <!-- Math Support -->
     {{ partial "math.html" . }}
 </body>

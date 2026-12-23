@@ -4,10 +4,7 @@
   already exists. List templates must reuse .Paginator instead of calling
   .Paginate again (the first call is cached and a second call errors).
 */ -}}
-{{- if .IsHome -}}
-  {{- $pager := .Paginate (where site.RegularPages "Type" "writing") -}}
-  {{- .Store.Set "seoPaged" $pager.PageNumber -}}
-{{- else if eq .Kind "term" -}}
+{{- if eq .Kind "term" -}}
   {{- $plural := "" -}}
   {{- with .Data.Plural }}{{ $plural = . }}{{ end -}}
   {{- if or (eq .Type "tags") (eq $plural "tags") (eq .Section "tags") -}}

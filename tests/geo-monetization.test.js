@@ -336,7 +336,7 @@ test('enabled ad slots render a CLS-safe unit and disabled slots render nothing'
   );
 });
 
-test('homepage center column lists direct writing only and series stay in JSON-LD', t => {
+test('homepage shows recent items per board and series stay in JSON-LD', t => {
   const pub = build(t);
   const html = fs.readFileSync(path.join(pub, 'index.html'), 'utf8');
   const centerAt = html.search(/<main\b[^>]*\brole=(?:"main"|'main'|main)\b/);
@@ -345,7 +345,7 @@ test('homepage center column lists direct writing only and series stay in JSON-L
   const sectionTitle = String.raw`class=(?:"www_sectiontitle"|'www_sectiontitle'|www_sectiontitle)\b[^>]*>`;
   const headings = [...center.matchAll(new RegExp(`${sectionTitle}([^<]*)<`, 'g'))].map(match => match[1].trim());
 
-  assert.deepEqual(headings, ['Posts']);
+  assert.deepEqual(headings, ['Posts', 'Archives', 'AI Slop']);
   assert.doesNotMatch(html, /affiliate-box|affiliate-disclosure|\/go\/fixture-/);
   const recentAt = center.search(new RegExp(`${sectionTitle}\\s*Posts`));
   assert.ok(recentAt >= 0);
@@ -353,23 +353,26 @@ test('homepage center column lists direct writing only and series stay in JSON-L
   assert.doesNotMatch(center, /시리즈<\/a>\s*·/);
   assert.doesNotMatch(center, /aria-label=(?:"시리즈"|'시리즈'|시리즈)\b/);
   assert.doesNotMatch(html, /시리즈<\/a>\s*·\s*<a\b[^>]*>\s*아카이브/);
-  assert.doesNotMatch(center, /display\s*:\s*none|visually-hidden|sr-only/);
+  assert.doesNotMatch(center, /visually-hidden|sr-only/);
+  for (const board of ['/writing/', '/archives/', '/posts/']) {
+    assert.match(center, new RegExp(`href=["']?[^"' >]*${board}["']?>\\.\\.\\.더보기<`));
+  }
+  assert.match(fs.readFileSync(path.join(pub, 'writing/index.html'), 'utf8'), /Fixture essay/);
   assert.match(center, /Fixture essay/);
-  assert.doesNotMatch(center, /Quiet page/);
 
   const sideAt = html.search(/\bid=(?:"sidebar"|'sidebar'|sidebar)\b/);
   assert.ok(sideAt >= 0 && sideAt < centerAt);
   const sidebar = html.slice(sideAt, html.indexOf('</aside>', sideAt));
   assert.match(sidebar, /<b>Site Map:<\/b>/);
-  assert.match(sidebar, /<b>Series:<\/b>/);
+  assert.match(sidebar, /sidebar-heading[^>]*><b>Series:<\/b><\/a>/);
   assert.match(sidebar, /<b>Popular Tags:<\/b>/);
   assert.match(sidebar, /\/series\//);
   assert.match(sidebar, /\/archives\//);
   assert.match(sidebar, /\/tags\//);
   assert.match(sidebar, /\/about\//);
   assert.doesNotMatch(sidebar, /magic-search|Magic Search/);
-  const menuOrder = [...sidebar.matchAll(/sidebar-link[^>]*>([^<]+)<\/a>/g)].map(m => m[1].trim()).slice(0, 6);
-  assert.deepEqual(menuOrder, ['Posts', 'Archives', 'AI Slop', 'Series', 'Tags', 'About']);
+  const menuOrder = [...sidebar.matchAll(/sidebar-link[^>]*>([^<]+)<\/a>/g)].map(m => m[1].trim()).slice(0, 5);
+  assert.deepEqual(menuOrder, ['Home', 'Posts', 'Archives', 'AI Slop', 'About']);
 
   const blocks = [...html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(match => JSON.parse(match[1]));
   const website = blocks.find(block => block['@type'] === 'WebSite');

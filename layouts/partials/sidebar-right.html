@@ -65,29 +65,13 @@
 <style>
   /* ===== 우측 사이드바 ===== */
   .sidebar-right {
-    position: sticky;
-    top: 60px;
-    max-height: calc(100vh - 60px);
     width: 250px;
     background: #FFFFFF;
     border-left: none;
-    overflow-y: auto;
     padding: 12px 0;
     flex-shrink: 0;
     font-family: "Georgia", "Palatino", "Times", "Roman", serif;
     align-self: flex-start;
-    /* Hide Scrollbar */
-    scrollbar-width: none;
-    /* Firefox */
-    -ms-overflow-style: none;
-    /* IE/Edge */
-    overflow-x: hidden;
-    /* Prevent horizontal scroll */
-  }
-
-  /* Hide Scrollbar for Chrome/Safari */
-  .sidebar-right::-webkit-scrollbar {
-    display: none;
   }
 
 
@@ -110,20 +94,6 @@
         #FFFFFF 3px,
         #BFBFBF 3px,
         #BFBFBF 4px);
-  }
-
-  /* 스크롤바 스타일 */
-  .sidebar-right::-webkit-scrollbar {
-    width: 8px;
-  }
-
-  .sidebar-right::-webkit-scrollbar-thumb {
-    background: #808080;
-    border-radius: 0;
-  }
-
-  .sidebar-right::-webkit-scrollbar-track {
-    background: #E0E0E0;
   }
 
   /* 프로필 이미지 */
@@ -198,6 +168,7 @@
       top: 0;
       width: 280px;
       height: 100vh;
+      overflow-y: auto;
       z-index: 999;
       border: 1px solid #000000;
       padding-top: 12px;

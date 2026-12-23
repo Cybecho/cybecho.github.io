@@ -97,7 +97,7 @@ mainSections = ["writing"]
   [[menu.main]]
     identifier = "writing"
     name = "Posts"
-    url = "/"
+    url = "/writing/"
     weight = 10
   [[menu.main]]
     identifier = "posts"

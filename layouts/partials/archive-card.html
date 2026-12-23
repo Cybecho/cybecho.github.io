@@ -1,0 +1,54 @@
+      {{- $thumbSrc := .Params.featured_image | default "" -}}
+      {{- if not $thumbSrc -}}
+        {{- $matches := findRESubmatch `<img[^>]*src="([^"]+)"` .Content -}}
+        {{- if $matches -}}
+          {{- $thumbSrc = index (index $matches 0) 1 -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $thumb := "" -}}
+      {{- if $thumbSrc -}}
+        {{- $thumb = partial "image-url.html" (dict "Page" . "Src" $thumbSrc) -}}
+      {{- end -}}
+      {{- $desc := partial "plain-description.html" . -}}
+      <article class="archive-card" data-url="{{ .RelPermalink }}">
+        <div class="archive-card-bar">
+          <time class="archive-card-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+          {{- if .Params.categories -}}
+          <span class="archive-card-cat">[{{ index .Params.categories 0 }}]</span>
+          {{- else -}}
+          <span class="archive-card-cat">[{{ .ReadingTime }}m]</span>
+          {{- end -}}
+        </div>
+
+        <a href="{{ .RelPermalink }}" class="archive-card-thumb-link" tabindex="-1" aria-hidden="true">
+          <div class="archive-card-thumb{{ if not $thumb }} is-empty{{ end }}">
+            {{- if $thumb -}}
+            <img src="{{ $thumb }}" alt="{{ .Title }}" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty');this.remove();">
+            {{- end -}}
+            <span class="archive-card-placeholder">[ NO PREVIEW ]</span>
+          </div>
+        </a>
+
+        <div class="archive-card-body">
+          <h2 class="archive-card-title">
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </h2>
+
+          {{- if $desc -}}
+          <p class="archive-card-desc">{{ $desc }}</p>
+          {{- end -}}
+
+          <div class="archive-card-footer">
+            {{- with .Params.tags -}}
+            <div class="archive-card-tags">
+              {{- range first 3 . -}}
+              <a href="/tags/{{ . | urlize }}/" class="archive-card-tag">#{{ . }}</a>
+              {{- end -}}
+            </div>
+            {{- else -}}
+            <div class="archive-card-tags"></div>
+            {{- end -}}
+            <a href="{{ .RelPermalink }}" class="archive-card-more">[Read &raquo;]</a>
+          </div>
+        </div>
+      </article>
