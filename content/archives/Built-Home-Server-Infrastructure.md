@@ -18,6 +18,10 @@ categories: ["Homelab"]
 
 그렇게 Proxmox VE를 만났고, 단순한 실험에서 멈추지 않고 처음부터 확장성과 단순함을 원칙으로 두고 차례차례 쌓았다. 지금 내 홈랩은 Proxmox를 중심에 두고 크게 세 개의 노드로 역할이 나뉘어 있다. 하나는 컴퓨팅 파워 전용, 하나는 스토리지 전용, 하나는 네트워킹 전용이다. 노드뿐만 아니라 그 위의 VM과 컨테이너도 **최대한 단순한 작업 하나만 맡긴다**는 원칙대로 쪼개 두었다.
 
+![왼쪽 위부터 NAS, ROUTER, COMPUTE 역할을 맡은 홈서버 물리 노드 3대](/images/archives/homelab-physical-nodes.webp)
+
+<p style="text-align: center; color: #666;"><small>3개의 내 물리 노드</small></p>
+
 하드웨어를 조립하고 OS를 깔 때부터 나중을 생각해 ZFS 기반으로 구성했다. 당장은 RAID 0으로 쓰더라도 나중에 RAID 1로 확장하기 어렵지 않게 설계해 둔 것이다. 그리고 초반에는 꽤 노가다였지만, Figma로 아키텍처를 직접 그리고 GitOps 수준까지는 아니더라도 Git으로 형상 관리와 문서화를 꾸준히 남겨 두었다. 당시엔 그냥 나중에 내가 안 까먹으려고 쌓아둔 기록이었는데, 이 습관이 에이전틱 시대가 열리면서 가장 큰 자산이 됐다.
 
 ![Proxmox 3대와 그 위의 VM, 컨테이너, 네트워크 연결을 그린 홈서버 전체 아키텍처](/images/archives/homelab-architecture-overview.webp)
