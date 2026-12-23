@@ -4,7 +4,7 @@ date: 2026-12-23
 description: "학생 시절 해외 유통 사업을 하며 매크로로 배송비를 80% 줄였다고 믿었다. 3년 뒤 장부를 다시 열어 그 숫자가 어디서 나왔고 실제 비즈니스 임팩트는 어느 정도였는지 데이터로 검증하고 정정한 기록이다."
 tags: ["Retrospective", "Data Analysis", "Automation", "Python", "Selenium", "GCP", "Business"]
 featured_image: "/images/archives/junkwarrior-littly.webp"
-categories: ["Retrospective"]
+categories: ["Business"]
 draft: false
 ---
 
