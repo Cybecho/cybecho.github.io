@@ -6,8 +6,10 @@
   var LIB = 'https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js';
   var FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", sans-serif';
 
+  var PAD_X = 8;
+
   function setHeight(el) {
-    var mobile = el.clientWidth < 520;
+    var mobile = el.clientWidth - PAD_X * 2 < 520;
     el.style.height = (mobile ? el.dataset.heightMobile : el.dataset.height) + 'px';
   }
 
@@ -19,8 +21,11 @@
       base.textStyle = Object.assign({ fontFamily: FONT }, base.textStyle);
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) base.animation = false;
       el.textContent = '';
-      el.style.width = '100%';
+      // 본문과 구분되도록 얇은 테두리를 두른다. 높이는 테두리 안쪽(그래프) 기준이다.
+      el.style.boxSizing = 'content-box';
       el.style.margin = '20px 0';
+      el.style.padding = '14px ' + PAD_X + 'px 10px';
+      el.style.border = '1px solid #cccccc';
       setHeight(el);
       var chart = echarts.init(el, null, { renderer: 'svg' });
       chart.setOption(option);

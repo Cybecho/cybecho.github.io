@@ -368,19 +368,19 @@ Python과 Selenium으로 만든 이 매크로 군단은 처음에 연구실 컴�
       "data": [
        {
         "value": [18, 50],
-        "symbolSize": 118,
+        "symbolSize": 108,
         "itemStyle": {"color": "#d1d5db"},
         "label": {"formatter": "25,000원", "color": "#1f2937", "fontSize": 16}
        },
        {
         "value": [56, 50],
-        "symbolSize": 105.5,
+        "symbolSize": 96.6,
         "itemStyle": {"color": "#1d4ed8"},
         "label": {"formatter": "20,000원", "color": "#ffffff", "fontSize": 16}
        },
        {
         "value": [88, 50],
-        "symbolSize": 52.8,
+        "symbolSize": 48.3,
         "itemStyle": {"color": "#9ca3af"},
         "label": {"formatter": "5,000원", "color": "#1f2937", "fontSize": 11}
        }
@@ -741,9 +741,170 @@ Python과 Selenium으로 만든 이 매크로 군단은 처음에 연구실 컴�
 }
 ```
 
-차이가 이렇게 큰 이유는 시기 때문이다. 판매는 5월이 정점이었고, 7월에는 이미 크게 줄어 있었다.
+차이가 이렇게 큰 이유는 시기 때문이다. 먼저 장부에서 월별로 확인할 수 있는 2021년 12월부터 2023년 12월까지의 매출과 비용을 겹쳐 봤다. 둘 사이의 파란 띠가 순이익이다.
 
-```echarts {label="2023년 월별 매출을 5월 100으로 놓으면 2월 49, 3월 55, 4월 66, 6월 38, 7월 7이다. 5월에 시작했다면 첫 캐시는 7월에 가득 찬다." height=340 mobile=300}
+```echarts {label="2021년 12월부터 2023년 12월까지의 월별 매출과 비용. 2023년 5월 매출을 100으로 놓으면 그달 비용은 69이고, 2022년에는 2월 매출이 63으로 가장 높았다." height=380 mobile=340}
+{
+ "baseOption": {
+  "title": {
+   "text": "파란 띠가 남은 돈이다",
+   "left": "center",
+   "top": 0,
+   "textStyle": {"fontSize": 18, "color": "#1f2937"},
+   "subtext": "2021년 12월~2023년 12월, 2023년 5월 매출 = 100",
+   "subtextStyle": {"fontSize": 13, "color": "#6b7280"}
+  },
+  "legend": {
+   "top": 54,
+   "left": "center",
+   "selectedMode": false,
+   "itemWidth": 18,
+   "itemHeight": 10,
+   "itemGap": 18,
+   "textStyle": {"fontSize": 13, "color": "#1f2937"},
+   "data": ["매출", "비용"]
+  },
+  "grid": {"left": 34, "right": 16, "top": 108, "bottom": 46},
+  "xAxis": {
+   "type": "category",
+   "boundaryGap": false,
+   "data": [
+    " ",
+    "1월\n2022년",
+    "   ",
+    "    ",
+    "     ",
+    "5월",
+    "       ",
+    "        ",
+    "         ",
+    "9월",
+    "           ",
+    "            ",
+    "             ",
+    "1월\n2023년",
+    "               ",
+    "                ",
+    "                 ",
+    "5월",
+    "                   ",
+    "                    ",
+    "                     ",
+    "9월",
+    "                       ",
+    "                        ",
+    "                         "
+   ],
+   "axisTick": {"show": false},
+   "axisLine": {"lineStyle": {"color": "#d1d5db"}},
+   "axisLabel": {"color": "#1f2937", "fontSize": 13, "interval": 0, "lineHeight": 17}
+  },
+  "yAxis": {
+   "type": "value",
+   "min": 0,
+   "max": 100,
+   "interval": 50,
+   "axisLabel": {"color": "#6b7280", "fontSize": 12},
+   "splitLine": {"lineStyle": {"color": "#e5e7eb"}}
+  },
+  "series": [
+   {
+    "name": "매출",
+    "type": "line",
+    "silent": true,
+    "z": 3,
+    "symbol": "circle",
+    "symbolSize": 5,
+    "lineStyle": {"color": "#1d4ed8", "width": 2.5},
+    "itemStyle": {"color": "#1d4ed8"},
+    "areaStyle": {"color": "#93c5fd", "opacity": 1},
+    "data": [
+     {"value": 13},
+     {"value": 40},
+     {"value": 63},
+     {"value": 59},
+     {"value": 43},
+     {"value": 36},
+     {"value": 16},
+     {"value": 27},
+     {"value": 22},
+     {"value": 37},
+     {"value": 30},
+     {"value": 5},
+     {"value": 1},
+     {"value": 5},
+     {"value": 49},
+     {"value": 55},
+     {"value": 66},
+     {
+      "value": 100,
+      "symbolSize": 12,
+      "label": {"show": true, "position": "top", "formatter": "정점", "color": "#1d4ed8", "fontWeight": "bold", "fontSize": 14}
+     },
+     {"value": 38},
+     {"value": 7},
+     {"value": 0},
+     {"value": 18},
+     {"value": 10},
+     {"value": 0},
+     {"value": 17}
+    ]
+   },
+   {
+    "name": "비용",
+    "type": "line",
+    "silent": true,
+    "z": 4,
+    "symbol": "circle",
+    "symbolSize": 5,
+    "lineStyle": {"color": "#9ca3af", "width": 2.5},
+    "itemStyle": {"color": "#9ca3af"},
+    "areaStyle": {"color": "#e5e7eb", "opacity": 1},
+    "data": [
+     {"value": 10},
+     {"value": 29},
+     {"value": 46},
+     {"value": 45},
+     {"value": 31},
+     {"value": 27},
+     {"value": 13},
+     {"value": 17},
+     {"value": 15},
+     {"value": 23},
+     {"value": 20},
+     {"value": 3},
+     {"value": 1},
+     {"value": 5},
+     {"value": 30},
+     {"value": 38},
+     {"value": 43},
+     {"value": 69},
+     {"value": 25},
+     {"value": 4},
+     {"value": 0},
+     {"value": 12},
+     {"value": 7},
+     {"value": 0},
+     {"value": 12}
+    ]
+   }
+  ]
+ },
+ "media": [
+  {
+   "query": {"maxWidth": 519},
+   "option": {"title": {"textStyle": {"fontSize": 16}, "subtextStyle": {"fontSize": 12}}, "xAxis": {"axisLabel": {"fontSize": 11}}}
+  },
+  {
+   "option": {"title": {"textStyle": {"fontSize": 18}, "subtextStyle": {"fontSize": 13}}, "xAxis": {"axisLabel": {"fontSize": 13}}}
+  }
+ ]
+}
+```
+
+여기서 매크로를 5월에 시작했다고 가정한 2023년만 떼어 보면 이렇다. 판매는 5월이 정점이었고, 7월에는 이미 크게 줄어 있었다.
+
+```echarts {label="2023년 월별 매출과 비용. 5월 매출을 100으로 놓으면 비용은 69다. 매출은 6월 38, 7월 7로 줄었고, 5월에 시작했다면 첫 캐시는 7월에 가득 찬다." height=370 mobile=330}
 {
  "baseOption": {
   "title": {
@@ -751,18 +912,26 @@ Python과 Selenium으로 만든 이 매크로 군단은 처음에 연구실 컴�
    "left": "center",
    "top": 0,
    "textStyle": {"fontSize": 18, "color": "#1f2937"},
-   "subtext": "2023년 월 매출, 5월 = 100",
+   "subtext": "2023년 월별 매출과 비용, 5월 매출 = 100",
    "subtextStyle": {"fontSize": 13, "color": "#6b7280"}
   },
-  "grid": {"left": 34, "right": 14, "top": 84, "bottom": 28},
+  "legend": {
+   "top": 54,
+   "left": "center",
+   "selectedMode": false,
+   "itemWidth": 18,
+   "itemHeight": 10,
+   "itemGap": 18,
+   "textStyle": {"fontSize": 13, "color": "#1f2937"},
+   "data": ["매출", "비용"]
+  },
+  "grid": {"left": 34, "right": 16, "top": 108, "bottom": 28},
   "xAxis": {
    "type": "category",
    "boundaryGap": false,
    "data": ["2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
    "axisTick": {"show": false},
-   "axisLine": {
-    "lineStyle": {"color": "#d1d5db"}
-   },
+   "axisLine": {"lineStyle": {"color": "#d1d5db"}},
    "axisLabel": {"color": "#1f2937", "fontSize": 13, "interval": 0}
   },
   "yAxis": {
@@ -771,27 +940,26 @@ Python과 Selenium으로 만든 이 매크로 군단은 처음에 연구실 컴�
    "max": 100,
    "interval": 50,
    "axisLabel": {"color": "#6b7280", "fontSize": 12},
-   "splitLine": {
-    "lineStyle": {"color": "#e5e7eb"}
-   }
+   "splitLine": {"lineStyle": {"color": "#e5e7eb"}}
   },
   "series": [
    {
+    "name": "매출",
     "type": "line",
     "silent": true,
+    "z": 3,
     "symbol": "circle",
     "symbolSize": 7,
-    "lineStyle": {"color": "#9ca3af", "width": 3},
-    "itemStyle": {"color": "#9ca3af"},
-    "areaStyle": {"color": "#d1d5db", "opacity": 0.45},
+    "lineStyle": {"color": "#1d4ed8", "width": 2.5},
+    "itemStyle": {"color": "#1d4ed8"},
+    "areaStyle": {"color": "#93c5fd", "opacity": 1},
     "data": [
      {"value": 49},
      {"value": 55},
      {"value": 66},
      {
       "value": 100,
-      "symbolSize": 13,
-      "itemStyle": {"color": "#1d4ed8"},
+      "symbolSize": 12,
       "label": {"show": true, "position": "top", "formatter": "정점", "color": "#1d4ed8", "fontWeight": "bold", "fontSize": 14}
      },
      {"value": 38},
@@ -807,61 +975,48 @@ Python과 Selenium으로 만든 이 매크로 군단은 처음에 연구실 컴�
      "symbol": "none",
      "lineStyle": {"color": "#1d4ed8", "type": "dashed", "width": 2},
      "label": {"show": false},
-     "data": [
-      {"xAxis": "7월"}
-     ]
+     "data": [{"xAxis": "7월"}]
     },
     "markArea": {
      "silent": true,
-     "itemStyle": {"color": "#bfdbfe", "opacity": 0.45},
+     "itemStyle": {"color": "#dbeafe", "opacity": 0.45},
      "label": {"position": "inside", "color": "#1d4ed8", "fontSize": 14, "fontWeight": "bold"},
-     "data": [
-      [
-       {"name": "캐시를 쓸 수 있는 기간", "xAxis": "7월"},
-       {"xAxis": "12월"}
-      ]
-     ]
+     "data": [[{"name": "캐시를 쓸 수 있는 기간", "xAxis": "7월"}, {"xAxis": "12월"}]]
     }
+   },
+   {
+    "name": "비용",
+    "type": "line",
+    "silent": true,
+    "z": 4,
+    "symbol": "circle",
+    "symbolSize": 7,
+    "lineStyle": {"color": "#9ca3af", "width": 2.5},
+    "itemStyle": {"color": "#9ca3af"},
+    "areaStyle": {"color": "#e5e7eb", "opacity": 1},
+    "data": [
+     {"value": 30},
+     {"value": 38},
+     {"value": 43},
+     {"value": 69},
+     {"value": 25},
+     {"value": 4},
+     {"value": 0},
+     {"value": 12},
+     {"value": 7},
+     {"value": 0},
+     {"value": 12}
+    ]
    }
   ]
  },
  "media": [
   {
    "query": {"maxWidth": 519},
-   "option": {
-    "title": {
-     "textStyle": {"fontSize": 16},
-     "subtextStyle": {"fontSize": 12}
-    },
-    "xAxis": {
-     "axisLabel": {"fontSize": 11}
-    },
-    "series": [
-     {
-      "markArea": {
-       "label": {"fontSize": 12}
-      }
-     }
-    ]
-   }
+   "option": {"title": {"textStyle": {"fontSize": 16}, "subtextStyle": {"fontSize": 12}}, "xAxis": {"axisLabel": {"fontSize": 11}}}
   },
   {
-   "option": {
-    "title": {
-     "textStyle": {"fontSize": 18},
-     "subtextStyle": {"fontSize": 13}
-    },
-    "xAxis": {
-     "axisLabel": {"fontSize": 13}
-    },
-    "series": [
-     {
-      "markArea": {
-       "label": {"fontSize": 14}
-      }
-     }
-    ]
-   }
+   "option": {"title": {"textStyle": {"fontSize": 18}, "subtextStyle": {"fontSize": 13}}, "xAxis": {"axisLabel": {"fontSize": 13}}}
   }
  ]
 }
