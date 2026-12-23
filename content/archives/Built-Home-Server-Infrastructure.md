@@ -20,9 +20,9 @@ categories: ["Homelab"]
 
 하드웨어를 조립하고 OS를 깔 때부터 나중을 생각해 ZFS 기반으로 구성했다. 당장은 RAID 0으로 쓰더라도 나중에 RAID 1로 확장하기 어렵지 않게 설계해 둔 것이다. 그리고 초반에는 꽤 노가다였지만, Figma로 아키텍처를 직접 그리고 GitOps 수준까지는 아니더라도 Git으로 형상 관리와 문서화를 꾸준히 남겨 두었다. 당시엔 그냥 나중에 내가 안 까먹으려고 쌓아둔 기록이었는데, 이 습관이 에이전틱 시대가 열리면서 가장 큰 자산이 됐다.
 
-![Proxmox 3대와 그 위의 VM, 컨테이너, 네트워크 연결을 그린 홈서버 전체 아키텍처](/images/archives/homelab-architecture-2026.webp)
+![Proxmox 3대와 그 위의 VM, 컨테이너, 네트워크 연결을 그린 홈서버 전체 아키텍처](/images/archives/homelab-architecture-overview.webp)
 
-[아키텍처 원본 크기로 보기](/images/archives/homelab-architecture-2026.webp)
+[아키텍처 원본 크기로 보기](/images/archives/homelab-architecture-overview.webp)
 
 Proxmox를 고른 이유도 단순했다. VirtualBox 같은 Type2 하이퍼바이저는 기존 OS 위에 올라가서 쓰기 편한 대신 중간 계층만큼 성능이 깎인다. Proxmox는 하드웨어에 바로 설치하는 Type1(베어메탈) 하이퍼바이저라 오버헤드가 적다. 게다가 완전한 OS가 필요하면 KVM으로 VM을, 가벼운 리눅스 서비스가 필요하면 커널을 같이 쓰는 LXC 컨테이너를 골라 쓸 수 있었다.
 
