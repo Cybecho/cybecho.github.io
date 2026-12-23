@@ -403,6 +403,8 @@
             .sidebar-left {
                 /* display: none; -> Removing this so the fixed child works */
                 display: block;
+                position: static;
+                top: auto;
                 width: 0;
                 height: 0;
                 overflow: visible;
@@ -436,6 +438,12 @@
         (function () {
             var asides = document.querySelectorAll('.site-container > aside');
             function pin() {
+                if (window.innerWidth <= 768) {
+                    asides.forEach(function (el) {
+                        el.style.top = '';
+                    });
+                    return;
+                }
                 if (document.activeElement && document.activeElement.id === 'sidebar-search-input') return;
                 asides.forEach(function (el) {
                     el.style.top = Math.min(20, window.innerHeight - el.offsetHeight - 10) + 'px';
