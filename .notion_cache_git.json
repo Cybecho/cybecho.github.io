@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "56e0e7d9a3cd5740e2b0c24ad644c3bc78b242b7473c0126de199f85c54f7e94",
+    "content_hash": "e9c7ac770cdade948f91bd858d7d1871a9b8ee0e7289f1627608ba43c64f36d4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "ced9bbb1f0a82a494212482cf74b23f19fd773f4fac97c4024e66334d6630161",
+    "content_hash": "cefc37a6663b57587c4973c898568f7fb555419b74b6cae8f5622b203548fabd",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "ce5b949916f136920cfe6ae4e20817a0b258fadb67b38dee536848ccc71f65a2",
+    "content_hash": "8f99b8eb5e6d802742f7a79c116db589e5dfedd03629bfbc3da9a2f93c65491c",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14751,6 +14751,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "43e1bab9-e3f8-8115-833d-e85af03e603e": {
+    "last_edited_time": "2026-12-23T00:21:00.000Z",
+    "title": "Opus 5.6 활용법: 절차 대신 큰 일과 채점 기준을 줍니다",
+    "slug": "Opus-5.6-활용법_-절차-대신-큰-일과-채점-기준을-줍니다-43e1bab9e3f88115833de85af03e603e",
+    "tags": [
+      "AI",
+      "agent",
+      "harness"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "faf42f4b0d886cd65dd4532a089a86c0c1944ec4f742d46edc1a8aa061f70e04",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "43e1bab9-e3f8-8134-b2cd-e60bb6f77325": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
     "title": "BarkLM: 짖음과 얼굴 표정을 읽어 개의 의도를 확률로 말합니다",
@@ -14769,6 +14787,24 @@
     "status": "published",
     "asset_warnings": 1
   },
+  "43e1bab9-e3f8-8191-a459-eef174410100": {
+    "last_edited_time": "2026-12-23T00:20:00.000Z",
+    "title": "Zword: 바이너리 전체를 초 단위로 디컴파일하고 근거를 붙입니다",
+    "slug": "Zword_-바이너리-전체를-초-단위로-디컴파일하고-근거를-붙입니다-43e1bab9e3f88191a459eef174410100",
+    "tags": [
+      "리버스엔지니어링",
+      "agent",
+      "mcp"
+    ],
+    "themes": [
+      "Security"
+    ],
+    "has_content": true,
+    "content_hash": "77d1098150c602eb9a09a132edbf9250072924d7450eae01187f6ea662b0a8e0",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "43e1bab9-e3f8-81e3-85d2-f0825d442841": {
     "last_edited_time": "2026-12-23T00:20:00.000Z",
     "title": "kimodo-qwen-adapter: 8B 인코더를 0.6B로 바꾸면 VRAM이 일곱 배 줍니다",
@@ -14782,6 +14818,23 @@
     ],
     "has_content": true,
     "content_hash": "35b92982e91dbac132efafa0f3c6a1bacee9f6b7df967156861b55b6edd45f7f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43e1bab9-e3f8-81f5-baeb-ef04b7bfe864": {
+    "last_edited_time": "2026-12-23T00:20:00.000Z",
+    "title": "VibeVoice: 60분 오디오를 한 번에 읽고 90분 대화를 만듭니다",
+    "slug": "VibeVoice_-60분-오디오를-한-번에-읽고-90분-대화를-만듭니다-43e1bab9e3f881f5baebef04b7bfe864",
+    "tags": [
+      "AI",
+      "local-llm"
+    ],
+    "themes": [
+      "Self-Hosted AI"
+    ],
+    "has_content": true,
+    "content_hash": "2c4c814143b81e4670b937b1e0bbc85c2657f5a4b8014d1502fa55edbfbbd732",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -16169,7 +16222,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "a7afa3461ab0f1de0273e156be1c19fb226b5275bdbb59d95d05f73fa71dc9ba",
+    "content_hash": "fcff9834b395fa662edbd18d32a4925dd2c0af54afb07629fe272c2d3282d3b4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -16957,7 +17010,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "8ca4e34adda7a6405edd1733ee1a1f17405ec3eb63791cfca331c62e04baced8",
+    "content_hash": "df5642598322c066e9d7e505b3500be818ac484e784fb0839b5e1096eee3a262",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
