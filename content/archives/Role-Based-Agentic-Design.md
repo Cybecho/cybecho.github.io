@@ -2,7 +2,7 @@
 title: "어쩌면 본질일 수 있는 에이전트 설계 : ‘나’라는 존재를 어떻게 추상화할 수 있을까?"
 date: 2026-12-23
 description: "에이전트를 통해 나를 복제하는 시대, 특정 모델이나 도구에 휘둘리지 않기 위해 ‘나’라는 존재와 업무 속성을 OOP 하이어라키처럼 분해하고 역할 기반 에이전틱 구조를 설계한 사고의 흐름을 기록한다."
-featured_image: "/images/archives/role-based-agentic-architecture.webp"
+featured_image: "/images/archives/role-based-agentic-thumb.webp"
 tags: ["AI Agents", "Agentic", "Architecture", "OOP", "Workflow", "Self-hosting"]
 categories: ["AI"]
 draft: false
