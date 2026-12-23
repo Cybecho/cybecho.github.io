@@ -125,6 +125,9 @@
       // 이미 로드된 이미지는 건너뛰기
       if (img.complete) return;
 
+      // 글 옆에 붙는 이미지는 불러오는 동안 글줄이 흔들리지 않게 바로 불러온다
+      if (/#(left|right)$/.test(img.src)) return;
+
       // data-src로 이동
       img.dataset.src = img.src;
       img.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"%3E%3C/svg%3E';
@@ -274,6 +277,47 @@
     cursor: pointer;
     border: 1px solid #808080;
     z-index: 1;
+  }
+
+  /* 이미지 주소 끝에 #left 또는 #right 를 붙이면 글이 이미지 옆을 감싸고 아래로 이어진다.
+     예: ![설명](/images/a.webp#right) */
+  .www_text img[src$="#left"],
+  .www_text img[src$="#right"] {
+    box-sizing: border-box;
+    width: 38%;
+    max-width: 300px;
+    border-color: #CCCCCC;
+  }
+
+  .www_text img[src$="#left"] {
+    float: left;
+    clear: left;
+    margin: 6px 20px 12px 0;
+  }
+
+  .www_text img[src$="#right"] {
+    float: right;
+    clear: right;
+    margin: 6px 0 12px 20px;
+  }
+
+  /* 제목, 그래프, 코드, 표는 옆 이미지가 끝난 뒤에 시작한다 */
+  .www_text h1,
+  .www_text h2,
+  .www_text h3,
+  .www_text table,
+  .www_text .echart-block,
+  .www_text .mermaid,
+  .www_text .highlight,
+  .www_text .code-container,
+  .www_text .youtube-embed-container,
+  .www_text::after {
+    clear: both;
+  }
+
+  .www_text::after {
+    content: "";
+    display: block;
   }
 
   .www_text img:hover {
