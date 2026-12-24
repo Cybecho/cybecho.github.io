@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "3f937abd7aa9feca07d6af46459b822807046f050cd38d116f7ffe25475bfc19",
+    "content_hash": "5a34e89174662c68e3bf87c3707017a54611c7d0930db54f7189c144dabe5032",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "b2e2233d04e81b4fa07fe7421bbb50045449ab1c2b7e54900c8a7c1abfe96c61",
+    "content_hash": "b4c1d82f2b37dee4c1d72fc12956c8f5412afc24ebfab946b0a372ecdbde1afd",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "a2a1ec7cb2f51b5839594656e7aaa82696ea93172fa3887b03c51fe8169e4270",
+    "content_hash": "1cb96fb00f538aff444ee6029476a79eca22a562c6b1c97ac4428749bf4d17ac",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14839,6 +14839,92 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "43f1bab9-e3f8-8124-8502-dcc6a0bbb770": {
+    "last_edited_time": "2026-12-24T00:25:00.000Z",
+    "title": "연차를 이기는 건 의욕입니다: 주말 프로토타입이 설득을 대신합니다",
+    "slug": "연차를-이기는-건-의욕입니다_-주말-프로토타입이-설득을-대신합니다-43f1bab9e3f881248502dcc6a0bbb770",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "진로"
+    ],
+    "has_content": true,
+    "content_hash": "8bdf861b00f5b09a0e79d0d7bc0733fcbc56e30b9ad7318020d8eab11387f655",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43f1bab9-e3f8-8128-bc2f-c3f403345e71": {
+    "last_edited_time": "2026-12-24T00:24:00.000Z",
+    "title": "Opus 5.6 프롬프팅: 기존 프롬프트를 두고 증상별로 처방합니다",
+    "slug": "Opus-5.6-프롬프팅_-기존-프롬프트를-두고-증상별로-처방합니다-43f1bab9e3f88128bc2fc3f403345e71",
+    "tags": [
+      "AI",
+      "prompt-engineering",
+      "agent"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "1a5cd143c6cba7b03419fbae883b9b99e2c9cc2860fe7039b06168c2259c8d24",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43f1bab9-e3f8-81ce-a231-d84a50676d7a": {
+    "last_edited_time": "2026-12-24T00:24:00.000Z",
+    "title": "대부분의 조언은 그 말을 한 사람에게는 맞습니다",
+    "slug": "대부분의-조언은-그-말을-한-사람에게는-맞습니다-43f1bab9e3f881cea231d84a50676d7a",
+    "tags": [
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "e831e9b29a9fbbefd84e7032d6ab980d55e07701051171aff099ef8ef7fafb2f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "43f1bab9-e3f8-81d7-adc1-ec9102d9d38f": {
+    "last_edited_time": "2026-12-24T00:25:00.000Z",
+    "title": "Luxir: 키워드와 벡터 검색을 한 코어에서 한 번에 처리합니다",
+    "slug": "Luxir_-키워드와-벡터-검색을-한-코어에서-한-번에-처리합니다-43f1bab9e3f881d7adc1ec9102d9d38f",
+    "tags": [
+      "DB",
+      "Infra"
+    ],
+    "themes": [
+      "Let's Open Source"
+    ],
+    "has_content": true,
+    "content_hash": "6d8dfffda17a7b32a13c1e8601b187a12a7397245c6a249d685d5f3282097323",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-811c-9cff-f301eb88f594": {
+    "last_edited_time": "2026-12-24T00:25:00.000Z",
+    "title": "Skypro: 커널 가상 HID로 AI 클릭의 소프트웨어 흔적을 지웁니다",
+    "slug": "Skypro_-커널-가상-HID로-AI-클릭의-소프트웨어-흔적을-지웁니다-4401bab9e3f8811c9cfff301eb88f594",
+    "tags": [
+      "MAC",
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "Let's MAC!"
+    ],
+    "has_content": true,
+    "content_hash": "3dde8275f97991c17c9473734fb01d2381683c597bb50cbfa10c28563e44eb87",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -16222,7 +16308,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "c377e6ac9c99408d50994cad8d8467a5ecb0f1beadc0c7438a43dee142999d8d",
+    "content_hash": "0aa98aba1aa17e5d3755378186d9428024267a387368d1abdc37339d831def07",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17010,7 +17096,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "2e86a1c2f8aeeddf2c3dcba54c9914c59a94f3ad06894734e24c11adb0e9dda3",
+    "content_hash": "4c9d5c61f0b6416fe6b60a79aa5172121709bfa2a4e6f4be91065c3131947d39",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
