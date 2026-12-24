@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Essays"]
 description: "조언은 조언자의 상황과 해결하려던 문제를 압축한 문장이라 듣는 사람 조건과 다르면 어긋납니다. 규칙을 복사하지 말고 왜 통했는지 확인한 뒤 가장 단순한 해법과 작은 실험으로 검증하는 순서입니다."
-featured_image: "https://cybecho.github.io/covers/post624-diagram.webp"
+featured_image: "image_f4c5b7bfa96cb73afe21a121.webp"
 notion_id: "43f1bab9-e3f8-81ce-a231-d84a50676d7a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43f1bab9-e3f8-81ce-a231-d84a50676d7a"
 - 대부분의 조언은 그 말을 한 사람에게는 맞습니다. 문제는 듣는 사람의 조건이 다를 때 생깁니다.
 - 규칙을 복사하지 말고, 그 사람에게 왜 통했는지와 내 조건에도 맞는지를 먼저 봐야 합니다.
 - 확신이 안 서면 가장 단순한 해법을 확인하고, 작은 실험으로 직접 알아보는 순서입니다!
-![Image](<https://cybecho.github.io/covers/post624-diagram.webp>)
+![Image](image_f4c5b7bfa96cb73afe21a121.webp)
 
 좋아하는 일을 찾으라는 말과, 열정이 아니라 노력을 따르라는 말. 둘 다 유명하고 정반대입니다. 답은 둘 다 자기 자신에 대해서는 맞다는 것입니다. 집착하는 일에서만 잘했던 사람에게는 첫째가, 이기기 시작하면 빠져드는 사람에게는 둘째가 규칙이 됩니다!
 

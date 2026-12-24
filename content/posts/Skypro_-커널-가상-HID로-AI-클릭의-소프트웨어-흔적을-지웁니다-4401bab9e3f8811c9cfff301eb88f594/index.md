@@ -5,7 +5,7 @@ draft: false
 tags: ["MAC","AI","agent"]
 series: ["Let's MAC!"]
 description: "macOS에서 AI 컴퓨터 사용의 클릭이 소프트웨어 입력으로 탐지되는 것을 막는 오픈소스 도구입니다. 창 미러링과 커널 가상 HID를 쓰며 후킹과 프로세스 주입이 없고 Apple Silicon과 macOS 13 이상이 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post626-diagram.webp"
+featured_image: "image_ba8ae1193e66ccebc128592d.webp"
 notion_id: "4401bab9-e3f8-811c-9cff-f301eb88f594"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-811c-9cff-f301eb88f594"
 - Skypro는 macOS에서 AI 컴퓨터 사용의 클릭이 소프트웨어 입력으로 탐지되는 것을 막는 오픈소스 도구입니다.
 - 후킹과 프로세스 주입 없이, 창 미러링과 커널 가상 HID로 입력 흔적을 하드웨어 수준에서 다시 만듭니다.
 - Apple Silicon과 macOS 13 이상이 필요하고, SIP는 끄지 않아도 됩니다!
-![Image](<https://cybecho.github.io/covers/post626-diagram.webp>)
+![Image](image_ba8ae1193e66ccebc128592d.webp)
 
 GitHub 저장소: [https://github.com/tu95/Skypro](https://github.com/tu95/Skypro)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","prompt-engineering","agent"]
 series: ["AI Harness"]
 description: "기존 프롬프트를 유지하고 실제 문제가 나타날 때만 패턴을 더하는 공식 가이드입니다. effort와 토큰 한도가 핵심 조절 수단이며 리서치 과잉과 느린 명령, 압축 요약 잘림마다 대응 문구와 측정 수치가 있습니다."
-featured_image: "https://cybecho.github.io/covers/post623-diagram.webp"
+featured_image: "image_2822065f3319101f8cc11414.webp"
 notion_id: "43f1bab9-e3f8-8128-bc2f-c3f403345e71"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43f1bab9-e3f8-8128-bc2f-c3f403345e71"
 - Opus 5.6 프롬프팅은 기존 프롬프트를 그대로 두고, 실제 문제가 나타날 때만 패턴을 더하는 방식입니다.
 - 핵심 조절 수단은 effort와 토큰 한도이며, 리서치 과잉·느린 명령·압축 요약 잘림마다 정해진 대응 문구가 있습니다.
 - 모든 패턴은 품질·비용·시간을 작업별로 재고 넣어야 합니다!
-![Image](<https://cybecho.github.io/covers/post623-diagram.webp>)
+![Image](image_2822065f3319101f8cc11414.webp)
 
 모델이 바뀌면 프롬프트부터 갈아엎고 싶어지시죠? 공식 가이드는 반대입니다. 이전 모델에서 돌던 프롬프트는 유지하고, 설명된 동작이 실제로 나타날 때만 손대라고 합니다. 이 페이지는 API를 직접 호출하는 애플리케이션용이라, 자체적으로 프롬프트를 구성하는 코딩 도구에 그대로 붙일 필요는 없습니다.
 

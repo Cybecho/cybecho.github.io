@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["진로"]
 description: "AI로 실행 비용이 무너지면 연차보다 의욕이 성과를 가른다는 주장입니다. 조직 목표를 파악하고 큰 아이디어 하나를 골라 주말 동안 작동하는 프로토타입으로 보여 주면 설득과 긴 절차를 건너뛸 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post622-diagram.webp"
+featured_image: "image_5fab5e90d431b029aad661c5.webp"
 notion_id: "43f1bab9-e3f8-8124-8502-dcc6a0bbb770"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43f1bab9-e3f8-8124-8502-dcc6a0bbb770"
 - AI 시대에는 연차보다 의욕이 성과를 가른다는 주장입니다. 실행 비용이 무너졌기 때문입니다.
 - 조직 목표를 파악하고 큰 아이디어 하나를 골라 주말 동안 작동하는 프로토타입으로 보여 주는 순서입니다.
 - 채용에서도 코딩 시험보다 무엇을 만들지 고르는 감각과 사용자 공감, 원칙에 따른 판단을 봅니다!
-![Image](<https://cybecho.github.io/covers/post622-diagram.webp>)
+![Image](image_5fab5e90d431b029aad661c5.webp)
 
 주니어는 아이디어가 있어도 목소리가 작다는 말, 익숙하시죠? 신선한 눈은 남들이 멈춘 마찰을 보지만, 실행이 비싼 조직에서는 사회적 지위를 쌓기 전 아이디어에 베팅받기 어렵습니다. 그런데 AI 코딩으로 실행 비용이 무너지면 이 구조가 바뀝니다!
 

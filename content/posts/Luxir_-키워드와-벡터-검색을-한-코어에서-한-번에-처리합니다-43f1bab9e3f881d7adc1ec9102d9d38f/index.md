@@ -5,7 +5,7 @@ draft: false
 tags: ["DB","Infra"]
 series: ["Let's Open Source"]
 description: "키워드 검색과 벡터 검색, 패싯과 분석을 하나의 네이티브 코어에 담은 하이브리드 검색 엔진입니다. 단일 바이너리로 시작할 수 있지만 1.0 이전이라 API와 인덱스 형식이 바뀔 수 있고 내장 인증이 없습니다."
-featured_image: "https://cybecho.github.io/covers/post625-diagram.webp"
+featured_image: "image_3d36204aba8ee5049638cd6e.webp"
 notion_id: "43f1bab9-e3f8-81d7-adc1-ec9102d9d38f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "43f1bab9-e3f8-81d7-adc1-ec9102d9d38f"
 - Luxir는 키워드 검색과 벡터 검색, 패싯과 분석을 하나의 네이티브 코어에 담은 하이브리드 검색 엔진입니다.
 - 필터와 패싯 집계, 순위 융합을 한 번의 요청으로 처리하고 단일 바이너리로 시작할 수 있습니다.
 - 아직 1.0 이전이라 API와 인덱스 형식이 바뀔 수 있고, 인증도 내장돼 있지 않습니다!
-![Image](<https://cybecho.github.io/covers/post625-diagram.webp>)
+![Image](image_3d36204aba8ee5049638cd6e.webp)
 
 GitHub 저장소: [https://github.com/luxir-search/luxir](https://github.com/luxir-search/luxir)
 
