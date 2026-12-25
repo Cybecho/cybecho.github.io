@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","coding"]
 series: ["AI Harness"]
 description: "Claude Code 활용의 핵심은 작업을 클라우드 Projects와 Slack에서 수행하고, auto mode와 테스트·브라우저 등 검증 수단을 활용하는 것입니다. 반복 업무는 자동화하고, 세부 단계보다 목표를 제시하며, 도구와 제품·디자인·보안 문서로 충분한 맥락을 제공하고 어려운 작업에도 적극 도전합니다."
-featured_image: "https://cybecho.github.io/covers/post630-diagram.webp"
+featured_image: "image_7df07802c7d12e3f20f72bfc.webp"
 notion_id: "4401bab9-e3f8-81a6-8fec-e58511858578"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-81a6-8fec-e58511858578"
 - Claude Code를 만든 개발자는 일의 95%를 Projects에서, 5%를 Slack의 Tag에서 합니다.
 - 전부 클라우드에서 돌리고 auto mode를 쓰며, 검증 수단을 주는 것이 핵심 팁입니다.
 - 과도하게 지시하지 말고 도구와 원칙 문서를 주고, 어려워 보이는 것까지 요청하라고 합니다!
-![Image](<https://cybecho.github.io/covers/post630-diagram.webp>)
+![Image](image_7df07802c7d12e3f20f72bfc.webp)
 
 터미널 탭을 여러 개 열어 두고 에이전트 사이를 오가며 시간을 쓰고 계신가요? 1년 전과 사용 방식이 달라졌다는 고백으로 시작하는 12가지 정리는, 작업 공간 자체를 옮기는 이야기입니다.
 

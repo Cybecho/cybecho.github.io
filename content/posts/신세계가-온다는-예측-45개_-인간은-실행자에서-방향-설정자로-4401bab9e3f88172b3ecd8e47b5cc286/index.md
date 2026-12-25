@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트"]
 series: ["Essays"]
 description: "월드모델의 예측 능력을 출발점으로 2027년까지 AI 동료와 로봇, 개인 AI, 1인 기업의 확산을 전망합니다. 실행을 AI가 맡을수록 인간의 핵심 역할은 상상력과 취향, 판단력으로 방향을 설정하는 것이며, 예측을 날짜와 함께 기록해 실제 변화를 검증하는 데 의미가 있습니다."
-featured_image: "https://cybecho.github.io/covers/post629-diagram.webp"
+featured_image: "image_a803c8ed314fbfd83f680347.webp"
 notion_id: "4401bab9-e3f8-8172-b3ec-d8e47b5cc286"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-8172-b3ec-d8e47b5cc286"
 - 월드모델이 게임 속 행동을 예측하는 장면에서 출발한 45개 항목의 미래 예측 스레드입니다.
 - 2027년 12월까지 AI 동료와 로봇, 개인 AI와 1인 기업의 확산을 전망합니다.
 - 예측의 정확도보다 방향 설정자와 판단력이라는 인간 역할의 이동이 핵심입니다!
-![Image](<https://cybecho.github.io/covers/post629-diagram.webp>)
+![Image](image_a803c8ed314fbfd83f680347.webp)
 
 게임이 정해진 규칙이 아니라 학습된 예측으로 굴러간다면, 현실도 같은 방식으로 시뮬레이션할 수 있다는 상상이 뒤따릅니다. 이 스레드는 60초 월드모델 데모에서 출발해 2027년 12월까지의 변화를 45개 항목으로 펼칩니다.
 

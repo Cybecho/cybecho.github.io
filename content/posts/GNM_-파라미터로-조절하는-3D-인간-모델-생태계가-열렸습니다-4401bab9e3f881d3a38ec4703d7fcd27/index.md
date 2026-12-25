@@ -5,7 +5,7 @@ draft: false
 tags: ["AI"]
 series: ["Let's Open Source"]
 description: "GNM Head와 Body 미리보기, 사진에서 3D 머리를 추정하는 도구와 실행 전제를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post632-diagram.webp"
+featured_image: "image_893e950c2103c2a1d9d9c681.webp"
 notion_id: "4401bab9-e3f8-81d3-a38e-c4703d7fcd27"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-81d3-a38e-c4703d7fcd27"
 - GNM은 파라미터로 조절하는 3D 인간 모델과 인식 스택을 모은 오픈소스 생태계입니다.
 - 머리 모델과 전신 미리보기, 사진에서 3D 머리를 추정하는 도구가 공개됐습니다.
 - Apache 2.0 라이선스이며 Python 3.12 이상과 LLVM 같은 실행 전제가 있습니다!
-![Image](<https://cybecho.github.io/covers/post632-diagram.webp>)
+![Image](image_893e950c2103c2a1d9d9c681.webp)
 
 GitHub 저장소: [https://github.com/google/GNM](https://github.com/google/GNM)
 

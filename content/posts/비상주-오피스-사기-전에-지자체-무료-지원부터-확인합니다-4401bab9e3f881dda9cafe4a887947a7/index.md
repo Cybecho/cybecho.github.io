@@ -5,7 +5,7 @@ draft: false
 tags: ["real-estate","인사이트"]
 series: ["Real Estate"]
 description: "스토어에 집 주소를 공개하고 싶지 않은 1인 개발자는 유료 비상주 오피스를 계약하기 전에 지자체의 무료 가상오피스 지원을 확인하는 것이 좋습니다. 안양 사례처럼 주소지와 우편함, 라운지 등을 무상 제공하기도 하지만 지역·업종·창업 단계별 자격과 주소 이전 기한이 다르므로 공고 원문을 확인하고 여러 지역의 지원을 비교해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post628-diagram.webp"
+featured_image: "image_b877f59627ad6e71c127648c.webp"
 notion_id: "4401bab9-e3f8-81dd-a9ca-fe4a887947a7"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-81dd-a9ca-fe4a887947a7"
 - 1인 개발자가 스토어 주소 노출 때문에 비상주 오피스를 사기 전에 지자체 지원부터 확인해야 합니다.
 - 안양 사례는 주소지와 우편함, 라운지 작업 공간까지 무상으로 지원합니다.
 - 조건은 지역과 업종, 창업 단계마다 다르므로 공고 원문 확인이 먼저입니다!
-![Image](<https://cybecho.github.io/covers/post628-diagram.webp>)
+![Image](image_b877f59627ad6e71c127648c.webp)
 
 앱을 스토어에 올리면 주소가 노출되는데, 집 주소를 그대로 공개하고 싶으신가요? 그래서 많은 1인 개발자가 비상주 오피스를 돈 주고 구합니다. 그런데 지자체가 같은 기능을 무료로 주는 경우가 있습니다!
 

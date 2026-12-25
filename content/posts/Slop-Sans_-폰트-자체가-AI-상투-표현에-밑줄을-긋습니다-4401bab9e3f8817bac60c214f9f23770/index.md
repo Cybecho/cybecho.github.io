@@ -5,7 +5,7 @@ draft: false
 tags: ["AI"]
 series: ["AI Media"]
 description: "Slop Sans는 OpenType 규칙으로 AI 특유의 상투 표현에 밑줄을 긋고, 편집기에서 문단의 문체 신호를 점수로 보여 주는 폰트입니다. 로컬에서 동작해 개인정보 부담이 적지만 영어에만 대응하고 전문 분야에서는 성능이 낮을 수 있습니다. 밑줄과 점수는 글을 다듬기 위한 참고 신호일 뿐, AI 작성 여부를 판별하는 증거는 아닙니다."
-featured_image: "https://cybecho.github.io/covers/post631-diagram.webp"
+featured_image: "image_61e4c843cdc18759117f58ff.webp"
 notion_id: "4401bab9-e3f8-817b-ac60-c214f9f23770"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-817b-ac60-c214f9f23770"
 - Slop Sans는 AI 특유의 상투 표현에 빨간 물결 밑줄을 긋는 697KB 폰트입니다.
 - 밑줄은 OpenType 규칙으로 동작해 JavaScript가 필요 없습니다.
 - 밑줄과 점수는 문체 신호일 뿐 작성자 판별의 증거는 아닙니다!
-![Image](<https://cybecho.github.io/covers/post631-diagram.webp>)
+![Image](image_61e4c843cdc18759117f58ff.webp)
 
 맞춤법 검사가 오타에 밑줄을 긋듯, AI가 쓴 듯한 상투 표현에도 밑줄을 그을 수 있을까요? Slop Sans는 그 일을 플러그인이 아니라 폰트 자체가 하게 만든 실험입니다.
 

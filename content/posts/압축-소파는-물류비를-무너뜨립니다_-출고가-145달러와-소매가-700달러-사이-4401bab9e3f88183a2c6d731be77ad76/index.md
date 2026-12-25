@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트"]
 series: ["Business"]
 description: "압축 소파는 부피를 크게 줄여 물류·창고 비용을 낮추며, 공장 출고가 145달러인 제품이 미국 창고에 약 200달러로 도착해 600~700달러에 판매될 수 있습니다. 다만 광고비, 수수료, 반품비와 제품 책임 비용을 고려해야 하므로 큰 가격 차이가 곧 높은 수익을 뜻하지는 않습니다."
-featured_image: "https://cybecho.github.io/covers/post627-diagram.webp"
+featured_image: "image_9ff214f661ac4159a1c18779.webp"
 notion_id: "4401bab9-e3f8-8183-a2c6-d731be77ad76"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4401bab9-e3f8-8183-a2c6-d731be77ad76"
 - 중국 포산의 압축 소파는 부피를 2CBM에서 0.16CBM 수준으로 줄여 물류비를 무너뜨립니다.
 - L자 소파 공장 출고가는 145달러, 미국 창고 도착가는 200달러 수준으로 소개됐습니다.
 - 차익이 커 보여도 광고비와 수수료, 반품비와 제품책임을 빼고 계산해야 합니다!
-![Image](<https://cybecho.github.io/covers/post627-diagram.webp>)
+![Image](image_9ff214f661ac4159a1c18779.webp)
 
 미국에서 600~700달러에 팔리는 소파가 공장에서는 145달러라면, 중간에서 누가 돈을 가져가는 걸까요? 핵심은 제품보다 부피였습니다. 소파는 크고 가벼워서 운송비와 창고비가 가격을 지배하니까요.
 
