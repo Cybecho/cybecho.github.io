@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "590ab7a8fbf2c30d4caf825637a7cf022f0b419b99c4de0c0ae838be0be26241",
+    "content_hash": "dc832c399c48ffcef73a4304007a0ced83b14cfc7c6979c2c1fe23180ec84702",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "f4eafabfa571efe753fc2fbff717d37790f0c0d513ac27aa07676ff26d928e33",
+    "content_hash": "ec812f8bb52d2b64db8b12aa9b382e6d465dc3160f388b36ee0febe0315ae261",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "9699f4141dada909d14e69b1cbd9c6a1014be27900ac9b5fde10d616294d0ee9",
+    "content_hash": "1297993d4b96ed547426e1f382f23a3c612a3d9528b3d44e2aa0d48231fb3394",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -14925,6 +14925,106 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4401bab9-e3f8-8172-b3ec-d8e47b5cc286": {
+    "last_edited_time": "2026-12-25T00:24:00.000Z",
+    "title": "신세계가 온다는 예측 45개: 인간은 실행자에서 방향 설정자로",
+    "slug": "신세계가-온다는-예측-45개_-인간은-실행자에서-방향-설정자로-4401bab9e3f88172b3ecd8e47b5cc286",
+    "tags": [
+      "AI",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "dbfe4d44375da82a54b43b4ab4f05d91e1d4db3062c944ac960b691abcc1bbeb",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-817b-ac60-c214f9f23770": {
+    "last_edited_time": "2026-12-25T00:25:00.000Z",
+    "title": "Slop Sans: 폰트 자체가 AI 상투 표현에 밑줄을 긋습니다",
+    "slug": "Slop-Sans_-폰트-자체가-AI-상투-표현에-밑줄을-긋습니다-4401bab9e3f8817bac60c214f9f23770",
+    "tags": [
+      "AI"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "b9d0b02cf21274f63164642c8c7a5df74e6d670ab1f0ffa41cefa8b7416d35a5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-8183-a2c6-d731be77ad76": {
+    "last_edited_time": "2026-12-25T00:24:00.000Z",
+    "title": "압축 소파는 물류비를 무너뜨립니다: 출고가 145달러와 소매가 700달러 사이",
+    "slug": "압축-소파는-물류비를-무너뜨립니다_-출고가-145달러와-소매가-700달러-사이-4401bab9e3f88183a2c6d731be77ad76",
+    "tags": [
+      "인사이트"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "1a74d0be2344b514ef1064551e5e5c3924b5a8f66ba8d666d11d5f05369d61f1",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-81a6-8fec-e58511858578": {
+    "last_edited_time": "2026-12-25T00:25:00.000Z",
+    "title": "Claude Code 사용법 12가지: 터미널을 떠나 클라우드에서 일합니다",
+    "slug": "Claude-Code-사용법-12가지_-터미널을-떠나-클라우드에서-일합니다-4401bab9e3f881a68fece58511858578",
+    "tags": [
+      "AI",
+      "agent",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "bc721361bbbf5339c6653c3c56ad263bd72f0e92dc0242f73ab8dfaf0fca00e3",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-81d3-a38e-c4703d7fcd27": {
+    "last_edited_time": "2026-12-25T00:25:00.000Z",
+    "title": "GNM: 파라미터로 조절하는 3D 인간 모델 생태계가 열렸습니다",
+    "slug": "GNM_-파라미터로-조절하는-3D-인간-모델-생태계가-열렸습니다-4401bab9e3f881d3a38ec4703d7fcd27",
+    "tags": [
+      "AI"
+    ],
+    "themes": [
+      "Let's Open Source"
+    ],
+    "has_content": true,
+    "content_hash": "3b7ae6d9fccff77c7e76daf37d00fffa25716fa3f4828f0b7a6f66c26547308f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4401bab9-e3f8-81dd-a9ca-fe4a887947a7": {
+    "last_edited_time": "2026-12-25T00:24:00.000Z",
+    "title": "비상주 오피스 사기 전에 지자체 무료 지원부터 확인합니다",
+    "slug": "비상주-오피스-사기-전에-지자체-무료-지원부터-확인합니다-4401bab9e3f881dda9cafe4a887947a7",
+    "tags": [
+      "real-estate",
+      "인사이트"
+    ],
+    "themes": [
+      "Real Estate"
+    ],
+    "has_content": true,
+    "content_hash": "a4581440440584422e7cf63c3a0bfefa70b20940d14de19a22a80b450037578c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -16308,7 +16408,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "d25c190e7cbce89257bbb040da0ce6de6adba8dda7bb636134fe27d1c0cb5aa9",
+    "content_hash": "4aa6d3d7d7de6ce9230372af3388bf19dd6f0e9d3a9b31a5c1e18a890a723b56",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17096,7 +17196,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "9157df404ce0b32ee0f7ee15ccf1d46cc9411d07bacf14d02e7f11838ae87a2f",
+    "content_hash": "138550df33111a9be77f79e8aaec85dd108616f728357f629186edca361a2ea6",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
