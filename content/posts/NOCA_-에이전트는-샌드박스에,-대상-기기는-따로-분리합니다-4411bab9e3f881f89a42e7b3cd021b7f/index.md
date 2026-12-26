@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent"]
 series: ["AI Harness"]
 description: "NOCA의 샌드박스와 대상 가상 머신 분리 구조, 계획자와 실행자와 평가자 역할, OSWorld 88.1% 벤치마크를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post633-diagram.webp"
+featured_image: "image_2f0572f83e9d4826d30aa0d2.webp"
 notion_id: "4411bab9-e3f8-81f8-9a42-e7b3cd021b7f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4411bab9-e3f8-81f8-9a42-e7b3cd021b7f"
 - NOCA는 여러 데스크톱에서 컴퓨터 사용 에이전트를 한 터미널로 돌리는 실험 도구입니다.
 - 에이전트는 샌드박스 안에 두고, 대상 기기는 따로 분리해 화면과 브라우저와 터미널을 제어합니다.
 - OSWorld 1.0에서 88.1%를 기록했고, 핵심은 성능보다 보안 통제와 기록입니다!
-![Image](<https://cybecho.github.io/covers/post633-diagram.webp>)
+![Image](image_2f0572f83e9d4826d30aa0d2.webp)
 
 GitHub 저장소: [https://github.com/NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["Infra","인사이트"]
 series: ["Let's Homelab!"]
 description: "오라클 클라우드 종량제 계정은 월 무료 사용량 범위에서 4코어와 24GB 메모리 가상 머신을 24시간 운영할 수 있어 맥미니의 대안이 될 수 있습니다. 다만 무료 범위를 초과하면 과금될 수 있으므로 사용량 한도와 비용 알림을 설정하고, 리전별 용량도 확인해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post634-diagram.webp"
+featured_image: "image_b5a134711a5555d18e31edcb.webp"
 notion_id: "4411bab9-e3f8-8174-93ef-c69a376db5d7"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4411bab9-e3f8-8174-93ef-c69a376db5d7"
 - 오라클 무료 가상 머신은 종량제 계정에서 4코어와 24GB 메모리까지 비용 0원이 확인됐습니다.
 - 무료 계정 기준은 2코어와 12GB로 줄었지만, 종량제 무료 사용량 기준은 두 배입니다.
 - 맥미니를 사기 전에 24시간 도는 에이전트 환경을 이 가상 머신으로 먼저 확보하는 순서입니다!
-![Image](<https://cybecho.github.io/covers/post634-diagram.webp>)
+![Image](image_b5a134711a5555d18e31edcb.webp)
 
 에이전트를 24시간 돌리려면 늘 켜져 있는 컴퓨터가 필요합니다. 그래서 맥미니를 책상에 두는 구성이 인기를 얻었습니다. 그런데 사기 전에 확인할 무료 선택지가 있습니다. 오라클 클라우드 가상 머신입니다.
 

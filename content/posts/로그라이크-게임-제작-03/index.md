@@ -5,7 +5,7 @@ draft: false
 tags: ["C#","UNITY"]
 series: ["Unity Game Clones"]
 description: "유니티 로그라이크 게임에서 포스트 프로세싱을 설정하는 방법에 대한 튜토리얼로, Cinemachine을 사용하여 초점 대상을 애니메이션화하고 DepthOfField 프로파일을 설정하는 단계가 포함되어 있습니다. MainCamera에 포스트 프로세싱 컴포넌트를 추가하고 새로운 포스트 프로세싱 프로필을 생성하는 방법도 설명됩니다."
-featured_image: "image_a3c55fc15532fe17407d33d5.webp"
+featured_image: "image_8b6208d2ec710e9ef0d911cf.webp"
 notion_id: "cf13efee-63d4-4806-a536-ffd3acfaea65"
 ---
 
@@ -16,7 +16,7 @@ notion_id: "cf13efee-63d4-4806-a536-ffd3acfaea65"
 
 ---
 
-![Image](image_a3c55fc15532fe17407d33d5.webp)
+![Image](image_8b6208d2ec710e9ef0d911cf.webp)
 
 
 ## URP로 생성했기 때문에 방법이 좀 다를 수 있다
@@ -36,7 +36,7 @@ notion_id: "cf13efee-63d4-4806-a536-ffd3acfaea65"
 1. 초점 대상 필드에서 초점 대상 개체 사용
 이제 CM vcam은 초점 거리를 카메라와 초점 대상 사이의 거리로 동적으로 설정합니다.
 
-![Image](image_8f3fe02076c788446dd53031.webp)
+![Image](image_6819c944684485715dc2d7b6.webp)
 
 ![Image](<https://forum.unity.com/attachments/upload_2020-8-27_13-38-32-png.688971/>)
 
@@ -46,9 +46,9 @@ notion_id: "cf13efee-63d4-4806-a536-ffd3acfaea65"
 
 🎥 [동영상 보기](https://www.youtube.com/watch?v=fAJWpCmF918)
 
-![Image](image_5f23fb184ab4124c3a2171c0.webp)
+![Image](image_68016b95073edb8eeeb10bae.webp)
 
-![Image](image_5f78480c6be24091905c7c74.webp)
+![Image](image_46c2270b1bcbd5d867848dde.webp)
 
-![Image](image_b27d138fcc9c054d5e8ea52b.webp)
+![Image](image_28a28f5d9ca2b9229531d720.webp)
 
