@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "be7cd84242588c408e897597b7da4d52847300a20ee5b7d05d5d710c1e4e40ff",
+    "content_hash": "c8d2296fa3f4230bb8bcc05a913f9ec231aa276cadffcf8540da6e085da76886",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "03517d3ab16012c31a0ea7a32aa4c2ff86ae5a415b95585cdded8400c71d890d",
+    "content_hash": "6ab1b6c866621da95fc9acd7d0c653df31836eabeae08c503fa591ad46f5e69b",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "7b84753547ab70c8ccd78a94124b29bdba5b408bb02eb9e032d7dbd9da6d5fa7",
+    "content_hash": "5b58d6cad75937abe216e20c589d41c9c0abdedcfae1fdcdbf9f353d5a2839e9",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15025,6 +15025,40 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4411bab9-e3f8-8174-93ef-c69a376db5d7": {
+    "last_edited_time": "2026-12-26T00:18:00.000Z",
+    "title": "맥미니 없이 24시간 에이전트 환경: 오라클 무료 가상 머신부터 확보합니다",
+    "slug": "맥미니-없이-24시간-에이전트-환경_-오라클-무료-가상-머신부터-확보합니다-4411bab9e3f8817493efc69a376db5d7",
+    "tags": [
+      "Infra",
+      "인사이트"
+    ],
+    "themes": [
+      "Let's Homelab!"
+    ],
+    "has_content": true,
+    "content_hash": "bce1d0fe9139ed878405718611acfc5a77294996e17f59f8e4f7cc7630dc9a2d",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4411bab9-e3f8-81f8-9a42-e7b3cd021b7f": {
+    "last_edited_time": "2026-12-26T00:18:00.000Z",
+    "title": "NOCA: 에이전트는 샌드박스에, 대상 기기는 따로 분리합니다",
+    "slug": "NOCA_-에이전트는-샌드박스에,-대상-기기는-따로-분리합니다-4411bab9e3f881f89a42e7b3cd021b7f",
+    "tags": [
+      "AI",
+      "agent"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "6b953371a47c4eb125e2389a8295584bc7c4c7f9d82b3974bdc3399f04223dc8",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4416add3-c14d-48c0-8078-31d1d1eebf85": {
     "last_edited_time": "2025-07-24T10:07:00.000Z",
     "title": "Korean Setting on ArchLinux",
@@ -16408,7 +16442,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "e8fe6124d8f111dde04296899f505b8ead58b6ab3aa605754741417e97025996",
+    "content_hash": "62bd30314cde5a82f0080e3b3025a3615120ce243e5bf6a4a05acc38111f7e4e",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17196,7 +17230,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "c24aa1d9341bbb3ccb93ee40b6ded7bebec6405b9b5861d925707374befd5a0f",
+    "content_hash": "05f0d19d60f313de994f4b3740d010145a7a4d30a4bb4969ca39da89c8d3110b",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
