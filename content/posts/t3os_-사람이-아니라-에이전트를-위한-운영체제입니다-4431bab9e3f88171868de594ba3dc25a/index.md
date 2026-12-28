@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","Infra"]
 series: ["AI Harness"]
 description: "남는 PC를 에이전트 전용으로 바꾸는 t3os의 구조와 준비물, 초기 알파 단계의 한계를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post637-diagram.webp"
+featured_image: "image_a1f6263cfef65f6eb34433d8.webp"
 notion_id: "4431bab9-e3f8-8171-868d-e594ba3dc25a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-8171-868d-e594ba3dc25a"
 - t3os는 사람이 아니라 에이전트를 위해 만든 운영체제입니다. 남는 PC 한 대를 통째로 에이전트 전용으로 바꿉니다.
 - 우분투 26.04 위에 코딩 에이전트와 필요한 설정을 얹은 구조이며, 새 배포판은 아닙니다.
 - 디스크를 지우고 비밀번호 없는 관리자 권한을 주는 초기 알파라, 전용 장비에서만 써야 합니다.
-![Image](<https://cybecho.github.io/covers/post637-diagram.webp>)
+![Image](image_a1f6263cfef65f6eb34433d8.webp)
 
 GitHub 저장소: [https://github.com/pingdotgg/t3os](https://github.com/pingdotgg/t3os)
 

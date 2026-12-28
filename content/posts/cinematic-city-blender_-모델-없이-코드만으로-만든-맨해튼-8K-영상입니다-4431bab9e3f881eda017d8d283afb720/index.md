@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","coding"]
 series: ["AI Media"]
 description: "카메라와 태양을 먼저 맞추고 디테일을 얹는 순서로 코드만으로 맨해튼 8K 영상을 만든 과정과 스킬을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post636-diagram.webp"
+featured_image: "image_a337619c76531b93d49431ec.webp"
 notion_id: "4431bab9-e3f8-81ed-a017-d8d283afb720"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-81ed-a017-d8d283afb720"
 - cinematic-city-blender는 맨해튼 10초 8K 영상을 다운로드한 모델 없이 전부 코드로 만든 프로젝트입니다.
 - 비결은 디테일이 아니라 순서였습니다. 카메라와 렌즈와 태양을 먼저 맞추고, 그 위에 상세를 얹었습니다.
 - 영화와 장면과 소스와 15장 가이드, 그리고 다른 장면에도 쓰는 스킬까지 함께 공개됐습니다.
-![Image](<https://cybecho.github.io/covers/post636-diagram.webp>)
+![Image](image_a337619c76531b93d49431ec.webp)
 
 GitHub 저장소: [https://github.com/Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender)
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","Infra"]
 series: ["AI Harness"]
 description: "공개 모델의 파라미터 수와 벤치마크 점수로 비공개 모델 규모를 추정하고, 이를 바탕으로 GPU 메모리와 토큰당 원가를 계산할 수 있습니다. 다만 벤치마크와 운영 효율 등 여러 가정에 따라 결과가 크게 달라지므로 확정 원가가 아닌 시나리오로 보고, 사용량과 가정을 바꿔가며 판단해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post639-diagram.webp"
+featured_image: "image_7443477efc8169300968f730.webp"
 notion_id: "4431bab9-e3f8-810e-a5a9-ccfb3cb88da8"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-810e-a5a9-ccfb3cb88da8"
 - 공개된 모델 파라미터 수를 기준점으로 삼으면, 비공개 모델의 규모를 벤치마크 점수에서 역산해볼 수 있습니다.
 - 추정 규모에 그래픽 메모리와 시간당 비용을 대입하면 토큰당 인프라 원가까지 계산이 이어집니다.
 - 다만 이 숫자는 게시물 자체의 추정치이며, 가정 하나가 바뀌면 결과도 크게 달라집니다.
-![Image](<https://cybecho.github.io/covers/post639-diagram.webp>)
+![Image](image_7443477efc8169300968f730.webp)
 
 ## 비공개 모델의 크기를 어떻게 추정합니까?
 

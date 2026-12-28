@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","local-llm"]
 series: ["AI Media"]
 description: "Wan 2.2는 아파치 2.0 라이선스의 무료 오픈소스 영상 생성 모델로, 로컬 실행에는 그래픽 메모리 24GB 이상과 약 40GB의 저장 공간이 권장됩니다. ComfyUI로 생성 워크플로를 구성하고 MCP로 클로드를 연결해 프롬프트부터 결과 확인까지 자동화할 수 있지만, 생성 속도는 로컬 GPU 성능에 좌우됩니다."
-featured_image: "https://cybecho.github.io/covers/post635-diagram.webp"
+featured_image: "image_c4b135e91f9907792d2b3a3b.webp"
 notion_id: "4431bab9-e3f8-8103-b0cf-d5c0d0ca9095"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-8103-b0cf-d5c0d0ca9095"
 - Wan 2.2는 아파치 2.0 라이선스로 공개된 무료 오픈소스 영상 생성 모델입니다.
 - 로컬 실행의 문턱은 그래픽 메모리입니다. 24GB 이상과 저장 공간 약 40GB 이상이 권장 기준입니다.
 - ComfyUI로 파이프라인을 짜고 MCP로 클로드를 연결하면, 프롬프트부터 결과 확인까지 자동화할 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post635-diagram.webp>)
+![Image](image_c4b135e91f9907792d2b3a3b.webp)
 
 GitHub 저장소: [https://github.com/Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 

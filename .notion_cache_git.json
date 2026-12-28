@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "336c96a72d23764915e6b3657c3b93668eacef0a1cf64c6b51e2ec40ad7f98b8",
+    "content_hash": "1ceb50872e4a8c559e5230f2ac98fe3b3d1d8cbc1a4c00aae283a807aba5c312",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "93e5e61becd5f6139d925f843341be238503199e6b98ae337ced260d14b887b5",
+    "content_hash": "c55f2b8042b2e21ce9e0e8b54621f323a6de3dfe50bd0cade2f54ca8dd5d5fef",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "155b330ffbe7d92df7628d9c7c6d052cb725af9af523052e9ebe1f8026a987c8",
+    "content_hash": "5f5c9f9d9fba33e80a108dc7ce8d5e58f2ab44feecbdd7027af209ff396c756a",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15086,10 +15086,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "7e9adf17d77f2a51da6077af4357834c850f45dd7d43643da0d66df11f27bd05",
+    "content_hash": "a2e27f6ac807f5986af1aae7175b8917261fb9902d0a4ec41d5dd923cb5ad439",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4431bab9-e3f8-810e-a5a9-ccfb3cb88da8": {
     "last_edited_time": "2026-12-28T00:24:00.000Z",
@@ -15104,10 +15104,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "5356eaa968968eb932f965d0481bfc29707bf29fac1ea79188a1e8ce934e58e9",
+    "content_hash": "966e1d6bd9780bc681c306841bef040f8e12369448fb6c395e342d22f5ca8387",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4431bab9-e3f8-8145-b7d9-f138e63a75c7": {
     "last_edited_time": "2026-12-28T00:24:00.000Z",
@@ -15122,10 +15122,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "a73bb9dbca3bc442ff0889b746c8fc891e3c7c9b5bbc1bbd28c14d898261bd44",
+    "content_hash": "26c5101e05d51df25a8cd2f3ad8edcc0b47f07823420a8e921c8d8e57d6b6559",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4431bab9-e3f8-8171-868d-e594ba3dc25a": {
     "last_edited_time": "2026-12-28T00:23:00.000Z",
@@ -15140,10 +15140,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "50d919b041081f7f2baef0bfe14b2caee9f693044ec0a5902c7037583dcd65cc",
+    "content_hash": "01f4aae52d162a2492c4e84bb898026f062496b04ce42c27369e7420b186f47a",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4431bab9-e3f8-81ed-a017-d8d283afb720": {
     "last_edited_time": "2026-12-28T00:23:00.000Z",
@@ -15158,10 +15158,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "b583ccc79e4959e697883e0e384beaa245135a69c0825857f9fa5d252842c154",
+    "content_hash": "ef4b6c1b2dee78ee002d676f703c567387197c02356a544129fad757779da143",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4431bab9-e3f8-81f0-942f-fb9205af59e7": {
     "last_edited_time": "2026-12-28T00:24:00.000Z",
@@ -15176,10 +15176,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "15fe8a438b7e277e212b000214c8f660d85f89de2b89a93eeba3af9c97dbc3ca",
+    "content_hash": "d446e0f94a9afef7c693875f17cee302103c3cccecae37fbdc5ee6d27d4247f9",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
@@ -16550,7 +16550,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "29cd2c49e36e87ac907d6b92b0f94e959b04d33b2528dd5079ff6ddd00b72608",
+    "content_hash": "0a34e284b387676cd1fb5c6f5a2029089adb3f2e1de9784b550f672fd2301aa3",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17338,7 +17338,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "5290a6f952c5ec7f0048b375bef0a35d83cdf0e8b776a3ca302f20ebf2dac019",
+    "content_hash": "e94c528161239ede4c45f03e6083cacfcdff58dc0439e5a50355cfef885514c3",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1

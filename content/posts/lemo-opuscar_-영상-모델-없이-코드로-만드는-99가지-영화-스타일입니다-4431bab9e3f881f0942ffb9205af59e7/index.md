@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","skill"]
 series: ["AI Media"]
 description: "99가지 스타일과 데모 영화, 연출과 기술 가이드로 코드만으로 영화를 만드는 구조를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post638-diagram.webp"
+featured_image: "image_f34de465787f36e5320475d4.webp"
 notion_id: "4431bab9-e3f8-81f0-942f-fb9205af59e7"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-81f0-942f-fb9205af59e7"
 - lemo-opuscar는 영상 생성 모델 없이 코드만으로 영화를 만드는 99가지 스타일 도구함입니다.
 - 스타일마다 스타일 프롬프트와 코드로 만든 데모 영화가 함께 들어 있어, 고르고 이야기만 가져가면 됩니다.
 - 에이전트가 연출과 그림과 음악과 믹싱까지 코드로 수행하며, 한 편에 30분에서 60분이 걸립니다.
-![Image](<https://cybecho.github.io/covers/post638-diagram.webp>)
+![Image](image_f34de465787f36e5320475d4.webp)
 
 GitHub 저장소: [https://github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 

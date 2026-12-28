@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","Claude"]
 series: ["AI Media"]
 description: "세 단계의 실험을 통해 영상 편집 품질은 프롬프트보다 리서치와 레퍼런스 분석, 재사용 가능한 부품 라이브러리에서 향상됨을 확인했습니다. 소재를 부품화해도 선택과 반복 개선은 사람의 역할이며, 완성된 워크플로는 다음 영상에 재사용할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post640-diagram.webp"
+featured_image: "image_f462317ed1c8f7cbcb69f18b.webp"
 notion_id: "4431bab9-e3f8-8145-b7d9-f138e63a75c7"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4431bab9-e3f8-8145-b7d9-f138e63a75c7"
 - 같은 원본 클립으로 클로드 편집 쇼츠를 세 단계로 개선한 실험 기록입니다.
 - 프롬프트 한 줄에서 시작해 리서치 기반 브랜딩, 프레임 단위 레퍼런스 분석까지 갔습니다.
 - 결론은 자동화가 아니라 부품 라이브러리와 사람의 선택을 결합하는 워크플로였습니다.
-![Image](<https://cybecho.github.io/covers/post640-diagram.webp>)
+![Image](image_f462317ed1c8f7cbcb69f18b.webp)
 
 ## 프롬프트 한 줄로 쇼츠가 됩니까?
 
