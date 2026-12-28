@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "72d5cb2a919ea426426f70c26f43db5eb2e165fd1514d7a16c123cd38833b5fa",
+    "content_hash": "336c96a72d23764915e6b3657c3b93668eacef0a1cf64c6b51e2ec40ad7f98b8",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "56a3c0b82e01762a239b570b719286f3ffd07f5b4660f035aaf3dcf49fd90ef8",
+    "content_hash": "93e5e61becd5f6139d925f843341be238503199e6b98ae337ced260d14b887b5",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "2915ac6ae1ed35db789be0e6bcefdb176db22d5d08f6f24c9849c50dbb2f6381",
+    "content_hash": "155b330ffbe7d92df7628d9c7c6d052cb725af9af523052e9ebe1f8026a987c8",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15073,6 +15073,114 @@
     "has_content": true,
     "accessed_at": "2026-11-10T09:07:59.552Z"
   },
+  "4431bab9-e3f8-8103-b0cf-d5c0d0ca9095": {
+    "last_edited_time": "2026-12-28T00:23:00.000Z",
+    "title": "Wan 2.2: 무료 영상 모델, 문턱은 그래픽 메모리 24GB입니다",
+    "slug": "Wan-2.2_-무료-영상-모델,-문턱은-그래픽-메모리-24GB입니다-4431bab9e3f88103b0cfd5c0d0ca9095",
+    "tags": [
+      "AI",
+      "video-generation",
+      "local-llm"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "7e9adf17d77f2a51da6077af4357834c850f45dd7d43643da0d66df11f27bd05",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4431bab9-e3f8-810e-a5a9-ccfb3cb88da8": {
+    "last_edited_time": "2026-12-28T00:24:00.000Z",
+    "title": "비공개 모델 규모와 GPU 원가, 공개 파라미터로 역산합니다",
+    "slug": "비공개-모델-규모와-GPU-원가,-공개-파라미터로-역산합니다-4431bab9e3f8810ea5a9ccfb3cb88da8",
+    "tags": [
+      "AI",
+      "인사이트",
+      "Infra"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "5356eaa968968eb932f965d0481bfc29707bf29fac1ea79188a1e8ce934e58e9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4431bab9-e3f8-8145-b7d9-f138e63a75c7": {
+    "last_edited_time": "2026-12-28T00:24:00.000Z",
+    "title": "클로드 영상 편집 94시간: 프롬프트가 아니라 부품 라이브러리입니다",
+    "slug": "클로드-영상-편집-94시간_-프롬프트가-아니라-부품-라이브러리입니다-4431bab9e3f88145b7d9f138e63a75c7",
+    "tags": [
+      "AI",
+      "video-generation",
+      "Claude"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "a73bb9dbca3bc442ff0889b746c8fc891e3c7c9b5bbc1bbd28c14d898261bd44",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4431bab9-e3f8-8171-868d-e594ba3dc25a": {
+    "last_edited_time": "2026-12-28T00:23:00.000Z",
+    "title": "t3os: 사람이 아니라 에이전트를 위한 운영체제입니다",
+    "slug": "t3os_-사람이-아니라-에이전트를-위한-운영체제입니다-4431bab9e3f88171868de594ba3dc25a",
+    "tags": [
+      "AI",
+      "agent",
+      "Infra"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "50d919b041081f7f2baef0bfe14b2caee9f693044ec0a5902c7037583dcd65cc",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4431bab9-e3f8-81ed-a017-d8d283afb720": {
+    "last_edited_time": "2026-12-28T00:23:00.000Z",
+    "title": "cinematic-city-blender: 모델 없이 코드만으로 만든 맨해튼 8K 영상입니다",
+    "slug": "cinematic-city-blender_-모델-없이-코드만으로-만든-맨해튼-8K-영상입니다-4431bab9e3f881eda017d8d283afb720",
+    "tags": [
+      "AI",
+      "video-generation",
+      "coding"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "b583ccc79e4959e697883e0e384beaa245135a69c0825857f9fa5d252842c154",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4431bab9-e3f8-81f0-942f-fb9205af59e7": {
+    "last_edited_time": "2026-12-28T00:24:00.000Z",
+    "title": "lemo-opuscar: 영상 모델 없이 코드로 만드는 99가지 영화 스타일입니다",
+    "slug": "lemo-opuscar_-영상-모델-없이-코드로-만드는-99가지-영화-스타일입니다-4431bab9e3f881f0942ffb9205af59e7",
+    "tags": [
+      "AI",
+      "video-generation",
+      "skill"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "15fe8a438b7e277e212b000214c8f660d85f89de2b89a93eeba3af9c97dbc3ca",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16442,7 +16550,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "3f7f69d9f1e275a797e17178cb691cbd157a64a20537311ec8394ad174ec0ffd",
+    "content_hash": "29cd2c49e36e87ac907d6b92b0f94e959b04d33b2528dd5079ff6ddd00b72608",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17230,7 +17338,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "ea8b40504b5ac7cda2f18d2e29305f639bfc1360db2a8dfd4f54d8f6ea4a2a7c",
+    "content_hash": "5290a6f952c5ec7f0048b375bef0a35d83cdf0e8b776a3ca302f20ebf2dac019",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
