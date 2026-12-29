@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "1ceb50872e4a8c559e5230f2ac98fe3b3d1d8cbc1a4c00aae283a807aba5c312",
+    "content_hash": "be7f71e59b0d9cbcef791a9bf76aee838306a113c9073d851eeb252c41d5664e",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "c55f2b8042b2e21ce9e0e8b54621f323a6de3dfe50bd0cade2f54ca8dd5d5fef",
+    "content_hash": "91a8c6d41df3f3c049293a1e88a50bc19051f54a67c668749b3eb6e15a680973",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "5f5c9f9d9fba33e80a108dc7ce8d5e58f2ab44feecbdd7027af209ff396c756a",
+    "content_hash": "d095d89ff7695acd46f1ab76d5a4e40f32516b38bae6793a6ba267ccddea02dd",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15181,6 +15181,78 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4441bab9-e3f8-8110-885f-ddfc412810af": {
+    "last_edited_time": "2026-12-29T00:22:00.000Z",
+    "title": "AI 2027: 초인적 AI 연구자 전망은 가속 근거와 비공개 증거 사이에 있습니다",
+    "slug": "AI-2027_-초인적-AI-연구자-전망은-가속-근거와-비공개-증거-사이에-있습니다-4441bab9e3f88110885fddfc412810af",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "a26100d385376a021875f2aa8df8bb1eac20f9546cf0f14c916e27099fe6a6b4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4441bab9-e3f8-8114-8bd4-fc24398dc437": {
+    "last_edited_time": "2026-12-29T00:21:00.000Z",
+    "title": "Popost: 링크를 구조로 바꾸면 영상과 카드뉴스를 계속 고칠 수 있습니다",
+    "slug": "Popost_-링크를-구조로-바꾸면-영상과-카드뉴스를-계속-고칠-수-있습니다-4441bab9e3f881148bd4fc24398dc437",
+    "tags": [
+      "AI",
+      "video-generation",
+      "skill"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "32a6d646507c226f5338fce315d7701995424064f93e3cb46e27aff7c39bdb6e",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4441bab9-e3f8-8122-aa6c-f0154221d053": {
+    "last_edited_time": "2026-12-29T00:22:00.000Z",
+    "title": "한 시대의 끝: 직접 코드를 쓰는 일은 자부심에서 약점이 됩니다",
+    "slug": "한-시대의-끝_-직접-코드를-쓰는-일은-자부심에서-약점이-됩니다-4441bab9e3f88122aa6cf0154221d053",
+    "tags": [
+      "AI",
+      "agent",
+      "인사이트"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "6db7f431ecfb6ff9291d8be923b9bcc1538b7ce0035fb3e91e47ce3d9e1a8abe",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 2
+  },
+  "4441bab9-e3f8-8129-9dce-fb4e24fbf64a": {
+    "last_edited_time": "2026-12-29T00:22:00.000Z",
+    "title": "노트북 공개 모델: 최첨단까지 평균 11.2개월, 코딩은 반년 차이입니다",
+    "slug": "노트북-공개-모델_-최첨단까지-평균-11.2개월,-코딩은-반년-차이입니다-4441bab9e3f881299dcefb4e24fbf64a",
+    "tags": [
+      "AI",
+      "local-llm",
+      "인사이트"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "5dee631b49da76235bd5f9a8477c037e0b9706036dc566cc62efaabd6c42a320",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16550,7 +16622,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "0a34e284b387676cd1fb5c6f5a2029089adb3f2e1de9784b550f672fd2301aa3",
+    "content_hash": "8ce2198a931379b1e556fabcfbed632484180184deb098844ff0690dc3a1b10f",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17338,7 +17410,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "e94c528161239ede4c45f03e6083cacfcdff58dc0439e5a50355cfef885514c3",
+    "content_hash": "ddbbc528671ee809284909faa17106dc97f22d7e5cdd059dba414aac94361fff",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
