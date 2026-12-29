@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["On-Device AI"]
 description: "노트북에서 실행 가능한 공개 AI 모델은 최첨단 모델보다 평균 11.2개월 뒤처지며, 코딩과 과학 추론 격차는 5~7개월까지 좁혀졌지만 검색 없는 사실 지식은 28.5개월 차이가 납니다. 최첨단 모델이 더 빠르게 발전해 현재 종합 격차는 2026년 12월 기준 16.2개월로 벌어졌으며, 압축·양자화 등 기술 발전으로 노트북에서도 실무 수준의 모델을 실행할 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post643-diagram.webp"
+featured_image: "image_376b7755db790900962015c8.webp"
 notion_id: "4441bab9-e3f8-8129-9dce-fb4e24fbf64a"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4441bab9-e3f8-8129-9dce-fb4e24fbf64a"
 - 노트북에서 실행할 수 있는 공개 AI 모델이 최첨단 모델 성능에 도달하는 데 평균 11.2개월이 걸립니다.
 - 코딩 에이전트와 과학 추론은 5~7개월 차이까지 좁혀졌지만, 검색 없는 사실 지식은 28.5개월 뒤처집니다!
 - 다만 최첨단 모델이 더 빨리 발전해 종합 격차는 2024년 1월 6.3개월에서 2026년 12월 16.2개월로 벌어졌습니다.
-![Image](<https://cybecho.github.io/covers/post643-diagram.webp>)
+![Image](image_376b7755db790900962015c8.webp)
 
 1년 전만 해도 클라우드 대형 모델로만 가능했던 코딩과 고급 추론을 이제는 외부 API 없이 노트북에서 직접 수행할 수 있습니다. Epoch AI 분석이 그 거리를 개월 수로 환산했습니다!
 

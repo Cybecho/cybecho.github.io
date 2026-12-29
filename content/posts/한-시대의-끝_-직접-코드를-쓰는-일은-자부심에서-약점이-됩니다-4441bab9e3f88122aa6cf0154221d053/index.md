@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["Essays"]
 description: "에이전트 기반 개발은 게임·운영체제·앱의 복제와 이식 비용을 크게 낮춰 IDE, 미들웨어, 플랫폼 독점 같은 기술적 해자를 약화시키고 있습니다. 앞으로 경쟁력은 직접 코드를 쓰는 능력보다 에이전트를 활용하는 안목과 고유한 팬층에서 나올 수 있습니다."
-featured_image: "https://cybecho.github.io/covers/post642-diagram.webp"
+featured_image: "image_bc5dee5967994a483bbe83cd.webp"
 notion_id: "4441bab9-e3f8-8122-aa6c-f0154221d053"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4441bab9-e3f8-8122-aa6c-f0154221d053"
 - 25년 넘게 코드를 써 온 개발자가 지난 3월 이후 직접 코드를 작성해 새 프로젝트를 시작한 적이 없다고 합니다.
 - 하루 만에 iPhone 5 에뮬레이터에서 iOS 6을 부팅하고, 20분 만에 SimCity 2000 도시 지도를 자체 Swift 엔진에서 실행했습니다!
 - 결론은 IDE와 미들웨어, 플랫폼 독점의 시대가 끝나고 남는 경쟁력은 안목과 팬층이라는 것입니다.
-![Image](<https://cybecho.github.io/covers/post642-diagram.webp>)
+![Image](image_bc5dee5967994a483bbe83cd.webp)
 
 연말이면 밀린 게임을 몰아서 즐기던 개발자가 올해는 소프트웨어 시대의 종말을 애도하고 있습니다. 에이전트 기반 개발이 있으면 편한 도구에서 누구도 막을 수 없는 흐름으로 바뀌는 걸 1년간 지켜봤기 때문입니다!
 
@@ -31,7 +31,7 @@ notion_id: "4441bab9-e3f8-8122-aa6c-f0154221d053"
 
 본인의 실험은 더 극단적입니다. iPhone 5 에뮬레이션 코어를 처음부터 만들어 하루 만에 원본 펌웨어로 iOS 6을 설치하고 부팅했고, 하루에 하나씩 버전을 더해 마지막 지원 버전까지 도달했습니다. 셀룰러 모뎀까지 구현해 전화와 문자, GPS가 됐고, 전례 없던 Windows Phone 에뮬레이터와 개발 환경까지 만들었습니다!
 
-![Image](<https://highcaffeinecontent.com/blog/images/20261224-citygame.jpg>)
+![Image](image_ddec87423b937d2958bb45e7.jpg)
 
 ## 게임 개발은 어떻게 달라졌을까요?
 

@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","인사이트"]
 series: ["AI Harness"]
 description: "AI Futures 연구진은 AI 연구개발 가속을 근거로 초인적 AI 연구자(SAR)가 2027~2028년 중반에 등장할 수 있다고 전망하며, 일부 분석에서는 2027년 초까지 앞당겨집니다. 다만 핵심 근거가 비공개이고 벤치마크 향상이 실제 연구 능력으로 이어질지는 불확실하므로, 연구진은 업계의 AI 연구개발 일시 중단과 국제 합의를 제안합니다."
-featured_image: "https://cybecho.github.io/covers/post644-diagram.webp"
+featured_image: "image_56cfbf6f50d788fef820d9d4.webp"
 notion_id: "4441bab9-e3f8-8110-885f-ddfc412810af"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4441bab9-e3f8-8110-885f-ddfc412810af"
 - AI Futures 연구진은 개발 속도를 크게 늦추지 않는다면 2027년에 초인적 AI 연구자가 등장할 가능성이 높다고 봅니다.
 - 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR 추정이며, AI 기여분은 약 1.7배 가속에 해당합니다!
 - 다만 핵심 근거 상당수가 비공개이고, 벤치마크 향상이 실제 연구 능력으로 일반화되는지도 불확실합니다.
-![Image](<https://cybecho.github.io/covers/post644-diagram.webp>)
+![Image](image_56cfbf6f50d788fef820d9d4.webp)
 
 AI가 AI 연구를 가속하면 무슨 일이 벌어질까요? AI 2027 시나리오를 만든 연구진이 새 전망을 내놨습니다. 코딩을 모두 맡고, 실험을 고르고 결과를 해석하는 안목까지 최고 인간 연구자에 견주는 초인적 AI 연구자, SAR가 2027년에 올 수 있다는 것입니다!
 

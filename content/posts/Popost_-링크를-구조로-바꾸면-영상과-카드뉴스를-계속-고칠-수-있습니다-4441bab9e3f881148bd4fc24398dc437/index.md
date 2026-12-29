@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","skill"]
 series: ["AI Media"]
 description: "Popost는 SNS 링크나 파일을 분석해 영상·이미지의 구성과 리듬을 재현하고, 결과물을 코드 기반의 편집 가능한 프로젝트로 제공합니다. AI 에이전트와 내장 편집기에서 수정할 수 있으며, 영상은 MP4·CapCut, 이미지는 PNG·JPG·HTML로 내보낼 수 있습니다. 200개 이상의 템플릿과 다양한 AI 에이전트를 지원하고, 자체 운영과 고객용 콘텐츠 제작은 허용되지만 외부 SaaS 제공과 상업적 재배포에는 별도 허가가 필요합니다."
-featured_image: "https://cybecho.github.io/covers/post641-diagram.webp"
+featured_image: "image_f1f2fd4058b6edee03572c15.webp"
 notion_id: "4441bab9-e3f8-8114-8bd4-fc24398dc437"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4441bab9-e3f8-8114-8bd4-fc24398dc437"
 - Popost는 SNS 게시물 링크를 넣으면 화면 구성과 편집 리듬을 분석해 내 소재로 다시 만드는 AI 에이전트입니다.
 - 핵심은 결과물이 완성본 한 개가 아니라, 코드로 표현돼 계속 고칠 수 있는 프로젝트라는 점입니다!
 - 영상은 MP4와 CapCut으로, 이미지는 PNG·JPG·HTML로 내보낼 수 있고 템플릿이 200개 넘게 있습니다.
-![Image](<https://cybecho.github.io/covers/post641-diagram.webp>)
+![Image](image_f1f2fd4058b6edee03572c15.webp)
 
 GitHub 저장소: [https://github.com/PopostAI/popost](https://github.com/PopostAI/popost)
 
