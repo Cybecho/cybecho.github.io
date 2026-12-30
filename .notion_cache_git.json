@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "c3b7ecdc1776d7886c74e26f3dd632b007106bf859d81eacf266ba1035fd5d1a",
+    "content_hash": "ab99fc1a19c44c35199c48a29dc204bf726493d6543bc6a5a0cecc1c4b98f35b",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "0ddc7eb6c02d5dc3530f044db6e25b2c3c95f4e4572eeb276e20210d955b9dbc",
+    "content_hash": "28030a9d7c232005eecf22f90eeb89d97fdf3eeb646dfa1352540153fc011459",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "18bfd07e9af484b4949ee2180911f8f532324f12d9b9a7ea31b8a91fe62db02d",
+    "content_hash": "1dc1c231e74a997179f8a0bd80d441f338315ea38024063a07f87a9678cdf266",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15253,6 +15253,95 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4451bab9-e3f8-812b-a502-d5af5a99452f": {
+    "last_edited_time": "2026-12-30T00:17:00.000Z",
+    "title": "쓰면서 생각이 정리됩니다: 메모 정리가 아니라 원고 분량이 답입니다",
+    "slug": "쓰면서-생각이-정리됩니다_-메모-정리가-아니라-원고-분량이-답입니다-4451bab9e3f8812ba502d5af5a99452f",
+    "tags": [
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "d006be0ef162befc6442d69065e4f790d6dd0208b82ca7ab9b26bcf5089516f5",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4451bab9-e3f8-8182-b5e9-d7d0b426bc2b": {
+    "last_edited_time": "2026-12-30T00:17:00.000Z",
+    "title": "Hy4.1 Flash: 플래그십의 19분의 1 비용으로 문서와 PC를 다룹니다",
+    "slug": "Hy4.1-Flash_-플래그십의-19분의-1-비용으로-문서와-PC를-다룹니다-4451bab9e3f88182b5e9d7d0b426bc2b",
+    "tags": [
+      "AI",
+      "local-llm",
+      "인사이트"
+    ],
+    "themes": [
+      "On-Device AI"
+    ],
+    "has_content": true,
+    "content_hash": "33932bdfef7e183b4c358d8de153bacdd77c3f755b50d39865233ebd9d074942",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4451bab9-e3f8-8194-84b7-fee8545148fd": {
+    "last_edited_time": "2026-12-30T00:17:00.000Z",
+    "title": "SimReady Assets: 506GB 무료 3D 에셋, 필요한 것만 골라 씁니다",
+    "slug": "SimReady-Assets_-506GB-무료-3D-에셋,-필요한-것만-골라-씁니다-4451bab9e3f8819484b7fee8545148fd",
+    "tags": [
+      "AI",
+      "Util",
+      "인사이트"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "965dbc1505be509e200562c0c645ad1663ebe1b7f161f7206ff80f07a61c31d4",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4451bab9-e3f8-81bc-a8e9-eb57a40c4ae2": {
+    "last_edited_time": "2026-12-30T00:17:00.000Z",
+    "title": "Blackbird: 사용자명 하나로 600개 플랫폼 계정을 찾는 OSINT 도구입니다",
+    "slug": "Blackbird_-사용자명-하나로-600개-플랫폼-계정을-찾는-OSINT-도구입니다-4451bab9e3f881bca8e9eb57a40c4ae2",
+    "tags": [
+      "보안",
+      "Python",
+      "Util"
+    ],
+    "themes": [
+      "Security"
+    ],
+    "has_content": true,
+    "content_hash": "8a32ad4dcf1f1efb0238ae376e4ddfc58c8524e25cd08ed93a91410f39f6c97c",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4451bab9-e3f8-81e3-a48e-fc8d27545366": {
+    "last_edited_time": "2026-12-30T00:17:00.000Z",
+    "title": "UI UX Pro Max: 디자인 판단을 규칙으로 만들면 AI 화면이 일관됩니다",
+    "slug": "UI-UX-Pro-Max_-디자인-판단을-규칙으로-만들면-AI-화면이-일관됩니다-4451bab9e3f881e3a48efc8d27545366",
+    "tags": [
+      "AI",
+      "skill",
+      "coding"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "b865c4e7b58c9021e2fc12e1fcf0be5601403e3de4378ec23eac7deeda625532",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16622,7 +16711,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "2524e57b949dd625231da786482e22cd914d1b3a1725652a5a85e77f9e400121",
+    "content_hash": "8084f2937c99dd5e18c989c0a702a891ea1f6008ba611550697f130a7e593511",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17410,7 +17499,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "4e6e5295013f5a05af3e3432bc059bbd04d0b1371100e1f716b19df8060082f5",
+    "content_hash": "2ae41c2333ed21a5c8833858bd9abfdd4f02026c0c36b0ae7116687c3d49fa17",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
