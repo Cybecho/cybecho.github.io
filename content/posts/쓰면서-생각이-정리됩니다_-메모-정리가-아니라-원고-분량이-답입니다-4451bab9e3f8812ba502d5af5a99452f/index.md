@@ -5,7 +5,7 @@ draft: false
 tags: ["인사이트","Other"]
 series: ["Essays"]
 description: "생각을 정리한 뒤 쓰는 것이 아니라 쓰면서 생각이 형태를 갖추는 과정과 무밭의 법칙을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post648-diagram.webp"
+featured_image: "image_f25af088d77c021b55f65fce.webp"
 notion_id: "4451bab9-e3f8-812b-a502-d5af5a99452f"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4451bab9-e3f8-812b-a502-d5af5a99452f"
 - 글쓰기는 머릿속 생각을 옮겨 적는 일이 아니라, 쓰면서 생각이 형태를 갖추는 과정입니다.
 - 메모 정리는 집 청소와 비슷해서 기분은 좋아져도 원고 한 쪽은 나오지 않습니다!
 - 무밭의 법칙처럼, 고치더라도 원고 분량은 매일 늘어나야 초고가 완성됩니다.
-![Image](<https://cybecho.github.io/covers/post648-diagram.webp>)
+![Image](image_f25af088d77c021b55f65fce.webp)
 
 자료는 잔뜩 모아 뒀는데 빈 화면 앞에서는 한 줄도 안 나오는 경험, 있으시죠? 생각이 정리되면 쓰겠다고 미루다 보면 자료만 늘어납니다. 2010년에 나온 이 글쓰기 에세이는 순서를 뒤집으라고 말합니다!
 

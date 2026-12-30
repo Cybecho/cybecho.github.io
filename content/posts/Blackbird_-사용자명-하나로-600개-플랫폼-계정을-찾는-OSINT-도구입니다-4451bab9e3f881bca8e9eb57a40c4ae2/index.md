@@ -5,7 +5,7 @@ draft: false
 tags: ["보안","Python","Util"]
 series: ["Security"]
 description: "사용자명·이메일 계정 검색과 오탐을 낮추는 커뮤니티 데이터베이스, AI 프로파일링과 사용 허가 범위를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post647-diagram.webp"
+featured_image: "image_8f84c0243278e210ee448977.webp"
 notion_id: "4451bab9-e3f8-81bc-a8e9-eb57a40c4ae2"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4451bab9-e3f8-81bc-a8e9-eb57a40c4ae2"
 - Blackbird는 사용자명이나 이메일 하나로 600개가 넘는 플랫폼에서 계정을 찾는 OSINT 도구입니다.
 - 핵심은 커뮤니티 데이터베이스와 붙어 오탐을 낮추고, 결과를 PDF와 CSV로 정리해 주는 것입니다!
 - 무료 AI 프로파일링까지 붙지만, 허가 없는 사용은 금지라는 면책 조항이 분명히 적혀 있습니다.
-![Image](<https://cybecho.github.io/covers/post647-diagram.webp>)
+![Image](image_8f84c0243278e210ee448977.webp)
 
 GitHub 저장소: [https://github.com/antoniaci/blackbird](https://github.com/antoniaci/blackbird)
 

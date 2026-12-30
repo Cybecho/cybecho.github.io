@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","Util","인사이트"]
 series: ["AI Media"]
 description: "3,285개 OpenUSD 에셋과 CC BY 4.0 라이선스, 개별 다운로드와 변환 시 주의점을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post649-diagram.webp"
+featured_image: "image_c1d8cf7830543e5494f2206d.webp"
 notion_id: "4451bab9-e3f8-8194-84b7-fee8545148fd"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4451bab9-e3f8-8194-84b7-fee8545148fd"
 - 엔비디아 SimReady Assets는 3,285개 모델, 약 506GB 규모의 무료 3D 에셋 라이브러리입니다.
 - CC BY 4.0 라이선스라 출처를 밝히면 상업적 이용과 수정, 재배포까지 가능합니다!
 - 전체를 내려받을 필요 없이 필요한 에셋만 골라 가져오는 구조입니다.
-![Image](<https://cybecho.github.io/covers/post649-diagram.webp>)
+![Image](image_c1d8cf7830543e5494f2206d.webp)
 
 3D 장면을 만들 때 모델링보다 에셋 구하는 데 시간이 더 걸린 적 있으시죠? 의자 하나, 공구 하나가 없어서 작업이 멈추는 일이 흔합니다. 이 라이브러리는 그 병목을 통째로 겨냥합니다!
 

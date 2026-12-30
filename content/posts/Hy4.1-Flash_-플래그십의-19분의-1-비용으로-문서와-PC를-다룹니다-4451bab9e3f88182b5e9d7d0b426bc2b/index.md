@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","local-llm","인사이트"]
 series: ["On-Device AI"]
 description: "Hy4.1 Flash ist ein multimodales MoE-Modell mit 220 Milliarden Parametern, von denen pro Token etwa 12 Milliarden aktiv sind. In einer unternehmenseigenen Bewertung erzielte es nahezu die Leistung des Flaggschiffs zu rund einem Neunzehntel der Kosten und erreichte bei Computeraufgaben eine Erfolgsquote von 74,9 Prozent. Die offenen Gewichte, Unterstützung für gängige Bereitstellungswerkzeuge und ein Kontextfenster von bis zu einer Million Tokens machen es für Dokumenten- und PC-Aufgaben interessant; komplexe App-übergreifende Abläufe und die eingeschränkte Aussagekraft der Eigenbewertungen bleiben zu beachten."
-featured_image: "https://cybecho.github.io/covers/post646-diagram.webp"
+featured_image: "image_a9e3092f02109dba3204efd1.webp"
 notion_id: "4451bab9-e3f8-8182-b5e9-d7d0b426bc2b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4451bab9-e3f8-8182-b5e9-d7d0b426bc2b"
 - 텐센트 Hy4.1 Flash는 전체 2,200억 개 매개변수 중 토큰당 약 120억 개만 켜는 멀티모달 MoE 모델입니다.
 - 자체 업무 평가에서 플래그십의 약 19분의 1 비용으로 비슷한 점수를 기록했습니다!
 - 컴퓨터 조작 벤치마크 성공률 74.9%, 최대 100만 토큰 컨텍스트, 가중치 공개까지 갖췄습니다.
-![Image](<https://cybecho.github.io/covers/post646-diagram.webp>)
+![Image](image_a9e3092f02109dba3204efd1.webp)
 
 모델 성능표에서 점수는 높은데 작업당 비용을 보면 손이 멈추는 순간, 있으시죠? 에이전트 업무는 한 번의 호출로 끝나지 않으니까요. Hy4.1 Flash는 그 비용 쪽을 정면으로 겨냥한 모델입니다!
 

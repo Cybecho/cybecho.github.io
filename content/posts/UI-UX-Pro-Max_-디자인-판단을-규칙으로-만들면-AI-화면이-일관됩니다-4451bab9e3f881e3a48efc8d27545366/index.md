@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","coding"]
 series: ["AI Harness"]
 description: "산업별 규칙 194개와 스타일·팔레트·글꼴 데이터를 검색해 디자인 시스템을 먼저 만드는 AI 디자인 스킬을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post645-diagram.webp"
+featured_image: "image_e9a8b68831da430b51cd8ed0.webp"
 notion_id: "4451bab9-e3f8-81e3-a48e-fc8d27545366"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4451bab9-e3f8-81e3-a48e-fc8d27545366"
 - UI UX Pro Max는 AI 코딩 도구에 디자인 판단 기준을 넣어 주는 오픈소스 스킬입니다.
 - 핵심은 예쁜 화면을 한 번 뽑는 것이 아니라, 산업별 규칙으로 디자인 시스템을 먼저 만드는 것입니다!
 - 스타일 80종, 색상 팔레트 194개, 글꼴 조합 74개, UX 가이드라인 141개를 검색해 조합합니다.
-![Image](<https://cybecho.github.io/covers/post645-diagram.webp>)
+![Image](image_e9a8b68831da430b51cd8ed0.webp)
 
 GitHub 저장소: [https://github.com/nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
