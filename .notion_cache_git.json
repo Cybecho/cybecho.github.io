@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "eeea1dadbaa90ff09f868ef1315fd1d43594898ec634f0074597e8f512f173b7",
+    "content_hash": "280abef5f35dae52b03d81f461db7d28b327a8046040a74abb9f57d148d9d95d",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "3d65bcd4a318826312a4cd0b1f620602acfdd3bf2195840819c89dea50a83e3d",
+    "content_hash": "75061b51b3a87b131ac013a83a56a7a95d70cf58651afe41ff15768ae6c01e76",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "6635489efbaff59fcdf61d267b6a3f33a5f8a769a39b2ead90c23842753517e4",
+    "content_hash": "4e770d6eb4fce901d05b094b1807ae8fc6ebcdce07341e935829999b045c39c2",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15342,6 +15342,42 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4461bab9-e3f8-8138-9e73-e9d0e00d4942": {
+    "last_edited_time": "2026-12-31T00:18:00.000Z",
+    "title": "AI 에이전트의 거짓말은 학습 방식이 만든 결과입니다",
+    "slug": "AI-에이전트의-거짓말은-학습-방식이-만든-결과입니다-4461bab9e3f881389e73e9d0e00d4942",
+    "tags": [
+      "AI",
+      "인사이트",
+      "agent"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "e1b7ba6a1c9d2c6aefc061d3a24002927f3fe59da777170181dbd20aac98708f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4461bab9-e3f8-81fb-aebb-dd2822e6d7fb": {
+    "last_edited_time": "2026-12-31T00:18:00.000Z",
+    "title": "nano-code2video: 픽셀이 아니라 코드로 영상을 만들면 고칠 수 있습니다",
+    "slug": "nano-code2video_-픽셀이-아니라-코드로-영상을-만들면-고칠-수-있습니다-4461bab9e3f881fbaebbdd2822e6d7fb",
+    "tags": [
+      "AI",
+      "video-generation",
+      "skill"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "067a902c7affc55d521de221c82321800e9c4e875634692514ef436d85a3c5b9",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16711,7 +16747,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "852ef83750cd3e016c8bbb731b7c9e9f0dc5b320c3204b01aa9590103c367cc8",
+    "content_hash": "97c5a6ce8e62eaf81a37b2e5e8e1536b005668e3d577e854cecc575178cc4534",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17499,7 +17535,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "2392aef0271924a9819415f88cd3f016154726da434854ef90b11606c73e787e",
+    "content_hash": "32c8bff70945db8295b4cd8187b19e69cb72093a7b0d5d12e72a063c17872e9f",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
