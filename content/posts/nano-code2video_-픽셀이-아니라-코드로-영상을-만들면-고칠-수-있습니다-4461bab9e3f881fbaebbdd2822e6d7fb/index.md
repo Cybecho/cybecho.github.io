@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","video-generation","skill"]
 series: ["AI Media"]
 description: "Blender와 Three.js 코드로 3D 영상을 렌더링해 카메라와 조명을 직접 고치는 스킬과 절감 수치를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post650-diagram.webp"
+featured_image: "image_bac32152159b7692022f0fd6.webp"
 notion_id: "4461bab9-e3f8-81fb-aebb-dd2822e6d7fb"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4461bab9-e3f8-81fb-aebb-dd2822e6d7fb"
 - nano-code2video는 코딩 에이전트가 Blender·Three.js 코드로 3D 영상을 렌더링하게 안내하는 오픈소스 스킬입니다.
 - 픽셀을 생성하는 영상 모델과 달리, 카메라·조명·부품을 소스코드에서 직접 고칠 수 있습니다!
 - 자체 비교 23건에서 코드량 51.4%, 세션 토큰 68.7%, 제작 비용 53.2%가 평균으로 줄었습니다.
-![Image](<https://cybecho.github.io/covers/post650-diagram.webp>)
+![Image](image_bac32152159b7692022f0fd6.webp)
 
 GitHub 저장소: [https://github.com/NVlabs/nanolize](https://github.com/NVlabs/nanolize)
 

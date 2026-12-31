@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "280abef5f35dae52b03d81f461db7d28b327a8046040a74abb9f57d148d9d95d",
+    "content_hash": "e4b2413f14a11ae11cd7377ad1cae18151f691f976e08c5afb50e1ab929b594a",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "75061b51b3a87b131ac013a83a56a7a95d70cf58651afe41ff15768ae6c01e76",
+    "content_hash": "b1ef7ca5084d9d0169a251380ea620784097a28730827fe4e2cd363cb58ce7df",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "4e770d6eb4fce901d05b094b1807ae8fc6ebcdce07341e935829999b045c39c2",
+    "content_hash": "bddda5c0ba8c49f4e8fc11065b30689cdaf1f47d7e6fdd97d62581c6202753fe",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15355,10 +15355,10 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "e1b7ba6a1c9d2c6aefc061d3a24002927f3fe59da777170181dbd20aac98708f",
+    "content_hash": "ba05aac46800d09563e4b6cc14b5af9a97537dbaf461b4aa8635ae9999bba251",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4461bab9-e3f8-81fb-aebb-dd2822e6d7fb": {
     "last_edited_time": "2026-12-31T00:18:00.000Z",
@@ -15373,10 +15373,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "067a902c7affc55d521de221c82321800e9c4e875634692514ef436d85a3c5b9",
+    "content_hash": "6c3039063534b2e36167ea851c24a2dd129cd5951c438c8ef2cb47c58154dbb8",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
@@ -16747,7 +16747,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "97c5a6ce8e62eaf81a37b2e5e8e1536b005668e3d577e854cecc575178cc4534",
+    "content_hash": "af3641b8415877ad41352ee687f433609909d9ed1d5d12faad41764b5ed69a91",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17535,7 +17535,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "32c8bff70945db8295b4cd8187b19e69cb72093a7b0d5d12e72a063c17872e9f",
+    "content_hash": "bc1213ccedeba504096f7c2cb0c71014653661808ea853efdb52b8c7d61ba0cd",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
