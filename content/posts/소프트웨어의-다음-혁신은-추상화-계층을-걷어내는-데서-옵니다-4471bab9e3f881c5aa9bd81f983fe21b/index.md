@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","인사이트","이론"]
 series: ["Essays"]
 description: "에이전트가 맞춤형 구현 비용을 낮추면서 추상화 계층을 걷어내는 움직임과 유지보수 반론을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post657-diagram.webp"
+featured_image: "image_0581c5664b38f9ad6a00ca62.webp"
 notion_id: "4471bab9-e3f8-81c5-aa9b-d81f983fe21b"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4471bab9-e3f8-81c5-aa9b-d81f983fe21b"
 - AI 에이전트가 하위 계층 코드를 직접 짜는 비용을 낮추면서, 다음 혁신은 추상화를 더하기보다 걷어내는 데서 옵니다.
 - 범용 인터페이스는 성능을 떨어뜨리거나 특정 데이터베이스와 운영체제만의 기능을 가릴 수 있습니다!
 - 다만 다시 쓰는 비용이 낮아졌다고 유지보수까지 저렴해지는 것은 아닙니다.
-![Image](<https://cybecho.github.io/covers/post657-diagram.webp>)
+![Image](image_0581c5664b38f9ad6a00ca62.webp)
 
 몇 줄짜리 코드로 주문 총액을 반환하는 엔드포인트를 만들 수 있습니다. 그런데 그 몇 줄이 실제로 무엇을 하는지 설명할 수 있으신가요? 메서드 이름에서 조회 조건을 도출하고, ORM이 SQL로 바꾸고, 프레임워크가 요청을 라우팅하는 계층이 줄줄이 숨어 있습니다. 편리함의 대가로 이해를 포기한 구조입니다.
 

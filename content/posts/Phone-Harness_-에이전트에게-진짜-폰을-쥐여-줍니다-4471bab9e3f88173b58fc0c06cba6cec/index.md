@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","phone-automation"]
 series: ["AI Harness"]
 description: "미러링과 디버깅 연결로 에이전트가 진짜 폰 앱을 조작하는 구조와 한계를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post655-diagram.webp"
+featured_image: "image_a55fb7fe66d13ad0342862f3.webp"
 notion_id: "4471bab9-e3f8-8173-b58f-c0c06cba6cec"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4471bab9-e3f8-8173-b58f-c0c06cba6cec"
 - Phone Harness는 에이전트가 진짜 아이폰과 안드로이드를 화면 보고 탭하고 스와이프하며 조작하게 합니다.
 - 탈옥도 폰에 앱 설치도 없습니다. 아이폰은 미러링 창을 읽고, 안드로이드는 디버깅 연결로 조작합니다!
 - API가 없는 앱 전용 서비스를 에이전트에게 여는 우회로입니다.
-![Image](<https://cybecho.github.io/covers/post655-diagram.webp>)
+![Image](image_a55fb7fe66d13ad0342862f3.webp)
 
 GitHub 저장소: [https://github.com/phone-harness/phone-harness](https://github.com/phone-harness/phone-harness)
 

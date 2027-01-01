@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","phone-automation"]
 series: ["AI Harness"]
 description: "DroidPod은 남는 안드로이드 공기계에 MCP 서버를 실행해 AI 에이전트가 앱 화면을 읽고 조작하며 알림에 답장할 수 있게 하는 오픈소스 앱입니다. 접근성 권한이 강력하므로 전용 기기와 사설 네트워크를 사용하고, 민감한 앱을 차단하는 등 권한 경계를 설정해야 합니다."
-featured_image: "https://cybecho.github.io/covers/post652-diagram.webp"
+featured_image: "image_d920b047de6bf86b6849f498.webp"
 notion_id: "4471bab9-e3f8-8135-a270-c3e2496cc6ed"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4471bab9-e3f8-8135-a270-c3e2496cc6ed"
 - DroidPod은 남는 안드로이드 공기계 한 대를 에이전트 전용 폰으로 바꾸는 무료 오픈소스 앱입니다.
 - 폰 안에서 MCP 서버가 돌아서, 컴퓨터를 켜 두지 않아도 에이전트가 앱을 열고 화면을 읽습니다!
 - 접근성 권한은 강력하므로 메인 폰이 아니라 전용 공기계에 쓰는 것이 전제입니다.
-![Image](<https://cybecho.github.io/covers/post652-diagram.webp>)
+![Image](image_d920b047de6bf86b6849f498.webp)
 
 GitHub 저장소: [https://github.com/HyunSeob/droidpod](https://github.com/HyunSeob/droidpod)
 

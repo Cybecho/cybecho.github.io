@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","skill","prompt-engineering"]
 series: ["AI Harness"]
 description: "에이전트 답변의 군말을 규칙 파일로 걷어내는 방식과 외부 A/B 시험의 토큰 절감 수치를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post654-diagram.webp"
+featured_image: "image_990d62ac33d17c2d0e15bf1d.webp"
 notion_id: "4471bab9-e3f8-8130-a1ae-e6ff57c4f4c9"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4471bab9-e3f8-8130-a1ae-e6ff57c4f4c9"
 - Caveman은 코딩 에이전트 답변의 인사와 요약과 마무리를 걷어내고 본론부터 짧게 답하게 만드는 스킬입니다.
 - 숫자, 코드, 하지 말라는 지시는 그대로 두고, 세기를 단계별로 조절합니다!
 - 외부 A/B 시험 인용 기준 출력 토큰 8.5% 절감에 품질 차이는 거의 없었습니다.
-![Image](<https://cybecho.github.io/covers/post654-diagram.webp>)
+![Image](image_990d62ac33d17c2d0e15bf1d.webp)
 
 GitHub 저장소: [https://github.com/JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 

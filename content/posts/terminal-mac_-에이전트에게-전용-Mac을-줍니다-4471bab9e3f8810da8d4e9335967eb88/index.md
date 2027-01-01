@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","MAC"]
 series: ["AI Harness"]
 description: "가상 Mac 게스트 안에서만 에이전트가 컴퓨터를 쓰게 격리하는 구조와 요구 조건을 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post656-diagram.webp"
+featured_image: "image_ba9a66a78ef49b6831a1159e.webp"
 notion_id: "4471bab9-e3f8-810d-a8d4-e9335967eb88"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4471bab9-e3f8-810d-a8d4-e9335967eb88"
 - terminal-mac은 터미널 안에서 macOS 전체를 가상 머신으로 띄워, 에이전트가 그 안에서만 컴퓨터를 씁니다.
 - 내 Mac의 포인터와 키보드와 클립보드와 로그인 세션에는 닿지 않습니다!
 - MCP 도구와 관찰하고 행동하고 검증하는 스킬이 함께 제공됩니다.
-![Image](<https://cybecho.github.io/covers/post656-diagram.webp>)
+![Image](image_ba9a66a78ef49b6831a1159e.webp)
 
 GitHub 저장소: [https://github.com/govijr/terminal-mac](https://github.com/govijr/terminal-mac)
 
