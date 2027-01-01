@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "e4b2413f14a11ae11cd7377ad1cae18151f691f976e08c5afb50e1ab929b594a",
+    "content_hash": "c16c749a1ae5b7701e0b3e4d5cede050dee8134534ad609ca102e599b153ffa6",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "b1ef7ca5084d9d0169a251380ea620784097a28730827fe4e2cd363cb58ce7df",
+    "content_hash": "69c41a118ab58a4433a0d995fb754485633da76736d1a926c78130906d70ada4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "bddda5c0ba8c49f4e8fc11065b30689cdaf1f47d7e6fdd97d62581c6202753fe",
+    "content_hash": "654fb26961c637484893c50dac9eea0f5e6631cb375926f5ff68d249ee34251a",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15378,6 +15378,113 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4471bab9-e3f8-810d-a8d4-e9335967eb88": {
+    "last_edited_time": "2027-01-01T00:18:00.000Z",
+    "title": "terminal-mac: 에이전트에게 전용 Mac을 줍니다",
+    "slug": "terminal-mac_-에이전트에게-전용-Mac을-줍니다-4471bab9e3f8810da8d4e9335967eb88",
+    "tags": [
+      "AI",
+      "agent",
+      "MAC"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "1fc0f5d9ebcade141eda47c8ae40f38a42e79e99347fccf4a5c58c10582bd46f",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4471bab9-e3f8-8130-a1ae-e6ff57c4f4c9": {
+    "last_edited_time": "2027-01-01T00:18:00.000Z",
+    "title": "Caveman: 군말을 걷어내면 토큰이 줄어듭니다",
+    "slug": "Caveman_-군말을-걷어내면-토큰이-줄어듭니다-4471bab9e3f88130a1aee6ff57c4f4c9",
+    "tags": [
+      "AI",
+      "skill",
+      "prompt-engineering"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "0ad31423cae24f081a1f52b463dbb30dfb5293875976ac6512706fb7fb320cad",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4471bab9-e3f8-8135-a270-c3e2496cc6ed": {
+    "last_edited_time": "2027-01-01T00:18:00.000Z",
+    "title": "DroidPod: 공기계가 에이전트 전용 폰이 됩니다",
+    "slug": "DroidPod_-공기계가-에이전트-전용-폰이-됩니다-4471bab9e3f88135a270c3e2496cc6ed",
+    "tags": [
+      "AI",
+      "agent",
+      "phone-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "84fff827b2a2c57c4495b15291978bfdb3f097f8c20f8c5c152d08c26486764a",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4471bab9-e3f8-8173-b58f-c0c06cba6cec": {
+    "last_edited_time": "2027-01-01T00:18:00.000Z",
+    "title": "Phone Harness: 에이전트에게 진짜 폰을 쥐여 줍니다",
+    "slug": "Phone-Harness_-에이전트에게-진짜-폰을-쥐여-줍니다-4471bab9e3f88173b58fc0c06cba6cec",
+    "tags": [
+      "AI",
+      "agent",
+      "phone-automation"
+    ],
+    "themes": [
+      "AI Harness"
+    ],
+    "has_content": true,
+    "content_hash": "7b9a7548157132bacab041e3aca83dac06b358f1920fbdd44e2d06b71162ce41",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4471bab9-e3f8-8176-9f61-d1be3850e638": {
+    "last_edited_time": "2027-01-01T00:18:00.000Z",
+    "title": "하드웨어가 새 해자입니다: 공장 소싱부터 협상까지 실물 제품을 만드는 법",
+    "slug": "하드웨어가-새-해자입니다_-공장-소싱부터-협상까지-실물-제품을-만드는-법-4471bab9e3f881769f61d1be3850e638",
+    "tags": [
+      "인사이트",
+      "Other"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "has_content": true,
+    "content_hash": "ff567b650112b41ea03adeef85cfd08c08dd3354fdcd2036664456c7b03dd443",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
+  "4471bab9-e3f8-81c5-aa9b-d81f983fe21b": {
+    "last_edited_time": "2027-01-01T00:19:00.000Z",
+    "title": "소프트웨어의 다음 혁신은 추상화 계층을 걷어내는 데서 옵니다",
+    "slug": "소프트웨어의-다음-혁신은-추상화-계층을-걷어내는-데서-옵니다-4471bab9e3f881c5aa9bd81f983fe21b",
+    "tags": [
+      "AI",
+      "인사이트",
+      "이론"
+    ],
+    "themes": [
+      "Essays"
+    ],
+    "has_content": true,
+    "content_hash": "3ed7ac29d209db905dd78221a7b26e9ec8a494d8c934277a7884c6802053dcfc",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16747,7 +16854,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "af3641b8415877ad41352ee687f433609909d9ed1d5d12faad41764b5ed69a91",
+    "content_hash": "c1fb964814bfc295580deb4402e7615113ad75f0e4c5960d18d7e00758900ea7",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17535,7 +17642,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "bc1213ccedeba504096f7c2cb0c71014653661808ea853efdb52b8c7d61ba0cd",
+    "content_hash": "c504a8be9728e43698d6362335208949097a05766c49f289544a7b7860a83d67",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
