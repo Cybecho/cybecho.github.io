@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "fe401e4f7453de6dbb228cbacf6385b792b80d440497236312868779e099f8fe",
+    "content_hash": "f6c8c60c928041aa301a71547d8788471a2f9b6b49dc079886ca6c47e9a1c88f",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "4a4b6f9abe1c2c89148ee46bb12e729e89787a594209fb69e055f8f7e41f73c3",
+    "content_hash": "a190ab78c957807396df656999344cb09766669a2c07f58e507917e17196a7b0",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "2fd6f2555c05ba9171497b34c2c39844d10bcdc06cc775e67ba6aa572a7461a8",
+    "content_hash": "316668e4658e723bc5979bc42e17c70de56d6fd3cf998062032ce821455d4cd7",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15498,10 +15498,10 @@
       "AI Media"
     ],
     "has_content": true,
-    "content_hash": "2b5791381bf805836c5b85d9e431afb5edabd1e3795433717374a43f8585efe6",
+    "content_hash": "52dff5f7d4f5da67c8713afce925082fb98f9c28f3a8bda44c5a3ceaf00ec217",
     "sync_version": 2,
     "status": "published",
-    "asset_warnings": 1
+    "asset_warnings": 0
   },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
@@ -16872,7 +16872,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "d5a51008c75c9d5f2db6fe386a2ee77bac13b86949b52faadfa73cdb7bd0b78f",
+    "content_hash": "73ff669db1931630567fb056e38ab53eb542d78cef6c2b2fc3a5ce4777a034ce",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17660,7 +17660,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "b8d164aa3d316575a3681c20a004ed7850d6312c161f1fab118ed32f4e0ec8ec",
+    "content_hash": "a2530bf040b9895c5508e174b5597c4f3462f5dc7ce77bfb07da2661cc3c77e4",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1

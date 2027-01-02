@@ -5,7 +5,7 @@ draft: false
 tags: ["AI","agent","coding"]
 series: ["AI Media"]
 description: "자바스크립트 몇 줄로 곡을 쓰고 JSON 악보로 컴파일해 작은 Rust/WASM 엔진으로 앱 안에서 재생하거나 WAV로 렌더링하는 구조와 한계를 정리했습니다."
-featured_image: "https://cybecho.github.io/covers/post658-diagram.webp"
+featured_image: "image_9e074351482b099a2f68db89.webp"
 notion_id: "4481bab9-e3f8-81f2-b63c-c3454a897b16"
 ---
 
@@ -21,7 +21,7 @@ notion_id: "4481bab9-e3f8-81f2-b63c-c3454a897b16"
 - Walzer는 자바스크립트 몇 줄로 곡을 쓰고, 작은 Rust/WASM 엔진이 앱 안에서 재생하는 오픈소스입니다.
 - 곡은 JSON 악보로 컴파일되고, 명령줄에서 WAV 파일로도 렌더링됩니다!
 - 에이전트가 곡을 쓰는 상황을 전제로 설계됐고, 아직 초기 단계라 문법이 바뀔 수 있습니다.
-![Image](<https://cybecho.github.io/covers/post658-diagram.webp>)
+![Image](image_9e074351482b099a2f68db89.webp)
 
 GitHub 저장소: [https://github.com/DominikScholz/walzer](https://github.com/DominikScholz/walzer)
 
