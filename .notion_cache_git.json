@@ -376,7 +376,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "d55880b621d3e4d9e7e4c552812646021ffee73c57fc2a669a7862cf2911766b",
+    "content_hash": "fe401e4f7453de6dbb228cbacf6385b792b80d440497236312868779e099f8fe",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -4612,7 +4612,7 @@
       "AI Harness"
     ],
     "has_content": true,
-    "content_hash": "87221120c5ff9ed6b632bf758191dd5728963875ca97b5c61bc1acb1f5720036",
+    "content_hash": "4a4b6f9abe1c2c89148ee46bb12e729e89787a594209fb69e055f8f7e41f73c3",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
@@ -7696,7 +7696,7 @@
       "Dev Environment"
     ],
     "has_content": true,
-    "content_hash": "2b0b7dfe7e8e03fa5c4b0202eae4e08ed9dc924fc849291615aab5d213dd658a",
+    "content_hash": "2fd6f2555c05ba9171497b34c2c39844d10bcdc06cc775e67ba6aa572a7461a8",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 4
@@ -15485,6 +15485,24 @@
     "status": "published",
     "asset_warnings": 0
   },
+  "4481bab9-e3f8-81f2-b63c-c3454a897b16": {
+    "last_edited_time": "2027-01-02T00:16:00.000Z",
+    "title": "Walzer: 곡을 코드 몇 줄로 쓰면 앱 안에서 바로 재생됩니다",
+    "slug": "Walzer_-곡을-코드-몇-줄로-쓰면-앱-안에서-바로-재생됩니다-4481bab9e3f881f2b63cc3454a897b16",
+    "tags": [
+      "AI",
+      "agent",
+      "coding"
+    ],
+    "themes": [
+      "AI Media"
+    ],
+    "has_content": true,
+    "content_hash": "2b5791381bf805836c5b85d9e431afb5edabd1e3795433717374a43f8585efe6",
+    "sync_version": 2,
+    "status": "published",
+    "asset_warnings": 1
+  },
   "4537e5ec-748a-4e25-90aa-05849af7338d": {
     "last_edited_time": "2026-12-10T01:45:00.000Z",
     "title": "oh my posh 윈도우 터미널 커스터마이징",
@@ -16854,7 +16872,7 @@
       "Don't Hate Windows!"
     ],
     "has_content": true,
-    "content_hash": "fcb535778824995fef28f08fa36050a71e83d38a42fe1d0d7e3bb886ec70a2fb",
+    "content_hash": "d5a51008c75c9d5f2db6fe386a2ee77bac13b86949b52faadfa73cdb7bd0b78f",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 2
@@ -17642,7 +17660,7 @@
       "Unity Game Clones"
     ],
     "has_content": true,
-    "content_hash": "d78cb031183cc711badf3f63ac56cc74e45f05e4d0b1b11e832d8353df470943",
+    "content_hash": "b8d164aa3d316575a3681c20a004ed7850d6312c161f1fab118ed32f4e0ec8ec",
     "sync_version": 2,
     "status": "published",
     "asset_warnings": 1
